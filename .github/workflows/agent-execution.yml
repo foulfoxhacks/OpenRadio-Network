@@ -120,6 +120,11 @@ jobs:
           if [ ! -d "$wt" ]; then gh issue comment "$ISSUE" --body "OAES run failed before creating a worktree; see the workflow log."; exit 1; fi
           git -C "$wt" push origin "$branch"
           status=$(jq -r .status task.json)
+          # Nothing but OAES run logs on the branch (e.g. the provider was unavailable): no PR, just say so.
+          if [ -z "$(git -C "$wt" diff --name-only origin/main...HEAD | grep -v '^engineering/REPORTS/runs/' || true)" ]; then
+            gh issue comment "$ISSUE" --body "OAES run produced no changes (outcome \`$status\`); no pull request opened. The run log is on branch \`$branch\`."
+            exit 0
+          fi
           { echo "Automated change for #$ISSUE (task \`$id\`). Outcome: \`$status\`."; echo
             echo "This PR was produced by an OAES agent. It needs independent review and a human approval before merge."; echo
             cat "$wt/engineering/REPORTS/runs/$id.md"; } > pr-body.md
@@ -128,7 +133,11 @@ jobs:
           if [ -n "$existing" ]; then
             gh pr comment "$existing" --body-file pr-body.md   # resumed task: same PR, new session log
           else
-            gh pr create --head "$branch" --base main --title "$id: $title" --body-file pr-body.md $draft
+            if ! gh pr create --head "$branch" --base main --title "$id: $title" --body-file pr-body.md $draft 2> pr-error.txt; then
+              cat pr-error.txt
+              gh issue comment "$ISSUE" --body "OAES pushed branch \`$branch\` but could not open the pull request: \`$(head -c 300 pr-error.txt)\`. An administrator can enable *Allow GitHub Actions to create and approve pull requests* (Settings → Actions → General → Workflow permissions) or add the \`OAES_GH_TOKEN\` secret. Until then, open the PR from the branch by hand."
+              exit 1
+            fi
           fi
           for l in "oaes:status/$status"; do gh label create "$l" --color 0b5cad 2>/dev/null || true; done
           gh issue edit "$ISSUE" --remove-label "oaes:status/specified" --add-label "oaes:status/$status" || true
