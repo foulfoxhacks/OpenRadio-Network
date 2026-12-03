@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/foulfoxhacks/OpenRadio-Network/.openradio/prompt-schema.json",
+  "title": "OAES prompt intake",
+  "type": "object",
+  "required": [
+    "title",
+    "body"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "number": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "body": {
+      "type": "string"
+    },
+    "author": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "labels": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "description": "Input accepted by `oaes intake`. GitHub issue events are converted to this shape; prompt files supply title + body."
+}

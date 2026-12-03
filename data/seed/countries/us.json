@@ -1,0 +1,2 @@
+{ "code": "US", "name": "United States", "slug": "united-states",
+  "regions": [ { "code": "US-OH", "name": "Ohio", "slug": "ohio", "kind": "state", "fips": "39" } ] }

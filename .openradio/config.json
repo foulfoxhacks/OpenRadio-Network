@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "task_id_prefix": "OR",
+  "branch_prefix": "oaes/",
+  "worktree_root": "oaes-worktrees",
+  "max_repair_attempts": 3,
+  "max_parallel_agents": 2,
+  "agent_timeout_minutes": 60,
+  "stale_after_days": 14,
+  "approval_label": "oaes:human-approved",
+  "execute_label": "oaes:approved",
+  "default_provider": "claude-code",
+  "providers": {
+    "claude-code": {
+      "description": "Anthropic Claude Code CLI in non-interactive mode. Needs ANTHROPIC_API_KEY.",
+      "command": ["claude", "-p", "--permission-mode", "acceptEdits", "--max-turns", "80", "--disallowedTools", "Bash(git push:*)", "Bash(gh:*)", "WebFetch"],
+      "secret_env": "ANTHROPIC_API_KEY"
+    },
+    "custom": {
+      "description": "Any CLI agent that reads the task prompt on stdin and edits files in the working directory.",
+      "command": ["your-agent", "--stdin"],
+      "secret_env": null
+    }
+  }
+}

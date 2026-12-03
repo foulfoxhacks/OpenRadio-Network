@@ -1,0 +1,243 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/foulfoxhacks/OpenRadio-Network/.openradio/task-schema.json",
+  "title": "OAES task",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-(P[0-9a-f]{8}|[0-9]+)$",
+      "description": "Deterministic: <prefix>-<issue number>, or <prefix>-P<hash> for prompt files"
+    },
+    "title": {
+      "type": "string"
+    },
+    "original_prompt": {
+      "type": "string",
+      "description": "The request exactly as received; never rewritten"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "kind",
+        "reference",
+        "author"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "github_issue",
+            "prompt_file",
+            "schedule",
+            "handoff"
+          ]
+        },
+        "reference": {
+          "type": "string"
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "category": {
+      "enum": [
+        "feature",
+        "bug",
+        "data_correction",
+        "security",
+        "documentation",
+        "maintenance"
+      ]
+    },
+    "priority": {
+      "enum": [
+        "low",
+        "normal",
+        "high",
+        "critical"
+      ]
+    },
+    "objective": {
+      "type": "string"
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Areas touched (agent ids)"
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Implementing agent ids"
+    },
+    "reviewers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Independent reviewer ids; never an implementing agent"
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Task ids that must be integrated first"
+    },
+    "acceptance_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": ""
+    },
+    "tests_required": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": ""
+    },
+    "security_classification": {
+      "enum": [
+        "standard",
+        "sensitive",
+        "restricted"
+      ]
+    },
+    "requires_human_approval": {
+      "type": "boolean"
+    },
+    "approval_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": ""
+    },
+    "possible_duplicates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": ""
+    },
+    "conflicts_with": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": ""
+    },
+    "status": {
+      "enum": [
+        "received",
+        "analyzing",
+        "specified",
+        "queued",
+        "executing",
+        "verifying",
+        "awaiting_approval",
+        "integrated",
+        "reported",
+        "blocked"
+      ]
+    },
+    "branch": {
+      "type": "string"
+    },
+    "pull_request": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repair_attempts": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "at",
+          "from",
+          "to",
+          "note"
+        ],
+        "properties": {
+          "at": {
+            "type": "string"
+          },
+          "from": {
+            "enum": [
+              "received",
+              "analyzing",
+              "specified",
+              "queued",
+              "executing",
+              "verifying",
+              "awaiting_approval",
+              "integrated",
+              "reported",
+              "blocked",
+              null
+            ]
+          },
+          "to": {
+            "enum": [
+              "received",
+              "analyzing",
+              "specified",
+              "queued",
+              "executing",
+              "verifying",
+              "awaiting_approval",
+              "integrated",
+              "reported",
+              "blocked"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "original_prompt",
+    "source",
+    "category",
+    "priority",
+    "objective",
+    "components",
+    "agents",
+    "reviewers",
+    "dependencies",
+    "acceptance_criteria",
+    "tests_required",
+    "security_classification",
+    "requires_human_approval",
+    "approval_reasons",
+    "possible_duplicates",
+    "conflicts_with",
+    "status",
+    "branch",
+    "pull_request",
+    "repair_attempts",
+    "history"
+  ]
+}

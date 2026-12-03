@@ -1,0 +1,47 @@
+# Independent AI review for OAES pull requests. The reviewer runs read-only with a different role
+# prompt than the implementer and posts a comment; it never approves. Human approval is still
+# required by branch protection.
+name: agent-review
+on:
+  pull_request:
+    types: [opened, synchronize, ready_for_review]
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  review:
+    if: startsWith(github.head_ref, 'oaes/') && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+      BASE_SHA: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check provider credentials
+        id: creds
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "ok=false" >> "$GITHUB_OUTPUT"; echo "::notice::ANTHROPIC_API_KEY not configured; independent AI review skipped. Human review is still required."; else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@v4
+        if: steps.creds.outputs.ok == 'true'
+        with:
+          node-version: 22
+      - name: Review (read-only tools)
+        if: steps.creds.outputs.ok == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          { cat AGENTS.md .github/agents/security.md .github/agents/design-review.md .github/agents/qa.md
+            echo; echo "# Review task"
+            echo "You are the independent reviewer. You did not write this change. Review the diff below against the rules above."
+            echo "Report: blocking issues, non-blocking issues, missing tests, security/licensing/data-governance concerns, SEO impact. Do not approve; a human decides."
+            echo; echo '```diff'; git diff "$BASE_SHA"...HEAD | head -c 200000; echo '```'; } > review-prompt.md
+          claude -p --allowedTools "Read,Grep,Glob" --max-turns 30 < review-prompt.md > review.md
+          { echo "## OAES independent review (automated, read-only)"; echo; cat review.md; } > comment.md
+          gh pr comment "$PR" --body-file comment.md

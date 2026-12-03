@@ -1,0 +1,69 @@
+[
+  {
+    "id": "census-tiger", "name": "US Census Bureau geographic data (county names, FIPS, boundaries)",
+    "class": "public_record", "acquisition": "bulk_download",
+    "authorization": { "status": "not_required", "basis": "US federal government work (17 U.S.C. §105)" },
+    "homepage": "https://www.census.gov/geographies/mapping-files.html", "license": "Public domain",
+    "permitted_fields": ["*"], "storage_permitted": true, "redistribution": "public",
+    "retention_days": null, "attribution": "US Census Bureau", "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-03"
+  },
+  {
+    "id": "fcc-uls", "name": "FCC Universal Licensing System public bulk data",
+    "class": "public_record", "acquisition": "bulk_download",
+    "authorization": { "status": "not_required", "basis": "Public license records published by the FCC" },
+    "homepage": "https://www.fcc.gov/uls", "license": "Public record",
+    "permitted_fields": ["callsign", "licensee_name", "radio_service", "frequency", "emission", "station_class", "location", "latitude", "longitude", "county", "state", "grant_date", "expiration_date", "status"],
+    "storage_permitted": true, "redistribution": "attribution_required",
+    "retention_days": null, "attribution": "Source: FCC Universal Licensing System", "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-03",
+    "notes": "Connector not built yet. Personal contact fields of individual licensees are deliberately excluded. Bulk file names and record layouts must be confirmed from fcc.gov before implementation (automated fetch was refused with HTTP 403 on 2026-12-03)."
+  },
+  {
+    "id": "oh-das-marcs", "name": "Ohio DAS MARCS official publications",
+    "class": "public_record", "acquisition": "manual_transcription",
+    "authorization": { "status": "not_required", "basis": "Facts from officially published agency information; documents themselves are not copied" },
+    "homepage": null, "license": "Facts from official publications (cite each document)",
+    "permitted_fields": ["name", "operator", "scope", "protocol", "description", "site_name", "county"],
+    "storage_permitted": true, "redistribution": "attribution_required",
+    "retention_days": null, "attribution": "Ohio Department of Administrative Services (MARCS)", "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-03"
+  },
+  {
+    "id": "openradio-community", "name": "OpenRadio community contributions",
+    "class": "community", "acquisition": "user_submission",
+    "authorization": { "status": "granted", "evidence": "licensing/contributor-terms/README.md", "scope": "Contributor confirms independent sourcing and rights to contribute" },
+    "homepage": null, "license": "Proposed ODbL 1.0 (see LICENSES/DATA.md; not yet confirmed)",
+    "permitted_fields": ["*"], "storage_permitted": true, "redistribution": "attribution_required",
+    "retention_days": null, "attribution": "OpenRadio contributors", "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-03"
+  },
+  {
+    "id": "user-import", "name": "User-authorized private imports (SDRTrunk playlists, CSV, scanner exports)",
+    "class": "user_import", "acquisition": "file_upload",
+    "authorization": { "status": "granted", "evidence": "Per-upload rights confirmation recorded in audit_events", "scope": "Private to the importing user" },
+    "homepage": null, "license": "Owned by the importing user",
+    "permitted_fields": ["*"], "storage_permitted": true, "redistribution": "internal_only",
+    "retention_days": null, "attribution": null, "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-03",
+    "notes": "Imports never become public automatically. A user may separately submit items as community contributions."
+  },
+  {
+    "id": "radioreference-api", "name": "RadioReference SOAP Web Service",
+    "class": "licensed", "acquisition": "api", "expect": "reject",
+    "authorization": { "status": "pending", "note": "No written license on file. RadioReference terms (updated 2024-04-06, §8) prohibit using database tables or data beyond private non-commercial viewing without a prior written license." },
+    "homepage": "https://www.radioreference.com/", "license": null,
+    "permitted_fields": ["system_id", "talkgroup", "alpha_tag"], "storage_permitted": false, "redistribution": "none",
+    "retention_days": 0, "attribution": null, "rate_limit_per_minute": 10,
+    "last_policy_review": "2026-12-03"
+  },
+  {
+    "id": "broadcastify", "name": "Broadcastify feeds, Calls API and archives",
+    "class": "licensed", "acquisition": "api", "expect": "reject",
+    "authorization": { "status": "denied", "reason": "Broadcastify terms (updated 2026-07-22, §9) require an advance commercial license for any programmatic access, scraping, AI/ML use, or relay/rebroadcast of audio. OpenRadio operates its own receiver network instead." },
+    "homepage": "https://www.broadcastify.com/", "license": null,
+    "permitted_fields": ["feed_id"], "storage_permitted": false, "redistribution": "none",
+    "retention_days": 0, "attribution": null, "rate_limit_per_minute": 1,
+    "last_policy_review": "2026-12-03"
+  }
+]

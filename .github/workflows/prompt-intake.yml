@@ -1,0 +1,44 @@
+# Turns an issue labelled `oaes` into a structured OAES task: deterministic classification (no LLM),
+# a specification comment with the embedded task record, and status/area labels. Nothing is
+# executed here; a maintainer starts execution by applying `oaes:approved`.
+name: prompt-intake
+on:
+  issues:
+    types: [opened, labeled]
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: oaes-intake-${{ github.event.issue.number }}
+jobs:
+  intake:
+    if: >-
+      (github.event.action == 'opened' && contains(github.event.issue.labels.*.name, 'oaes')) ||
+      (github.event.action == 'labeled' && github.event.label.name == 'oaes')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Skip if already specified
+        id: seen
+        run: |
+          if gh api "repos/$GH_REPO/issues/$ISSUE/comments" --paginate --jq '.[].body' | grep -q '<!-- oaes-task '; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Classify and specify
+        if: steps.seen.outputs.done != 'true'
+        run: |
+          gh issue list --label oaes --state open --limit 500 --json number,title,labels > existing.json
+          cargo run -q -p oaes -- intake --event "$GITHUB_EVENT_PATH" --existing existing.json \
+            --out-task task.json --out-comment spec.md --out-labels labels.txt
+      - name: Publish specification and labels
+        if: steps.seen.outputs.done != 'true'
+        run: |
+          while read -r label; do
+            gh label create "$label" --color 0b5cad --description "OAES" 2>/dev/null || true
+            gh issue edit "$ISSUE" --add-label "$label"
+          done < labels.txt
+          gh issue comment "$ISSUE" --body-file spec.md

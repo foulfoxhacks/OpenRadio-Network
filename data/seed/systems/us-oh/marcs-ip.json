@@ -1,0 +1,23 @@
+{
+  "id": "us-oh-marcs-ip",
+  "slug": "marcs-ip",
+  "name": "MARCS-IP (Multi-Agency Radio Communications System)",
+  "region": "US-OH",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Ohio Department of Administrative Services",
+  "description": "Ohio's statewide public-safety and public-service radio system. Sites, frequencies and talkgroups are added only from official publications, FCC records or verified community contributions.",
+  "verification": "unverified",
+  "provenance": [
+    {
+      "source_id": "oh-das-marcs",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-03",
+      "confidence": 60,
+      "notes": "Seed record. Citation needed: link the official Ohio DAS MARCS publication and verify protocol phase and bands before marking official_source."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

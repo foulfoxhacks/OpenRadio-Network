@@ -24,6 +24,15 @@ OpenRadio brings radio system directories, live community feeds, receiver infras
 
 ---
 
+## 🚦 Implementation status
+
+OpenRadio is early. **Working and tested:** the policy-filtered read-only API, server-rendered directory pages (Ohio pilot, 88 counties inventoried and none assessed yet), SDRTrunk v4 playlist tools, the source-licensing policy engine, the PostGIS schema, the SEO/AEO/GEO audit, and the OAES engineering automation. Everything else below is the plan. See [ROADMAP.md](ROADMAP.md) and [engineering/REPORTS/OAES_IMPLEMENTATION_REPORT.md](engineering/REPORTS/OAES_IMPLEMENTATION_REPORT.md).
+
+```
+cargo test --workspace          # all tests
+cargo run -p openradio-api      # http://127.0.0.1:8080
+```
+
 ## 🌐 The vision
 
 Radio information and listening are fragmented across directories, streaming services, scanner-programming tools, government records, and independent communities. Important functionality can be separated by subscriptions, proprietary interfaces, incompatible data formats, and limited developer access.

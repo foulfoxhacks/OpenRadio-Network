@@ -1,0 +1,299 @@
+use axum::{body::Body, http::Request};
+use http_body_util::BodyExt;
+use openradio_api::{Store, audit, router, seo};
+use serde_json::Value;
+use std::path::PathBuf;
+use tower::ServiceExt;
+
+const TODAY: &str = "2026-12-03";
+const BASE: &str = "https://openradio.example";
+fn data() -> PathBuf {
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../data/seed")
+}
+fn store() -> Store {
+    Store::load(&data(), TODAY, BASE).unwrap()
+}
+
+async fn get_with(st: Store, uri: &str) -> (u16, String, String) {
+    let res = router(st)
+        .oneshot(Request::get(uri).body(Body::empty()).unwrap())
+        .await
+        .unwrap();
+    let ct = res
+        .headers()
+        .get("content-type")
+        .map(|v| v.to_str().unwrap().to_string())
+        .unwrap_or_default();
+    let status = res.status().as_u16();
+    (
+        status,
+        ct,
+        String::from_utf8(res.into_body().collect().await.unwrap().to_bytes().to_vec()).unwrap(),
+    )
+}
+async fn get(uri: &str) -> (u16, String, String) {
+    get_with(store(), uri).await
+}
+async fn json(uri: &str) -> Value {
+    let (s, _, b) = get(uri).await;
+    assert_eq!(s, 200, "{uri}: {b}");
+    serde_json::from_str(&b).unwrap()
+}
+
+/// Temporary data dir seeded from the real registry and geography, plus the given system files.
+fn temp_data(tag: &str, systems: &[(&str, String)]) -> PathBuf {
+    let dir = std::env::temp_dir().join(format!("openradio-{tag}-{}", std::process::id()));
+    let _ = std::fs::remove_dir_all(&dir);
+    for sub in ["countries", "regions/us-oh", "sources", "systems"] {
+        std::fs::create_dir_all(dir.join(sub)).unwrap()
+    }
+    for f in [
+        "countries/us.json",
+        "regions/us-oh/counties.json",
+        "sources/registry.json",
+    ] {
+        std::fs::copy(data().join(f), dir.join(f)).unwrap();
+    }
+    for (name, body) in systems {
+        std::fs::write(dir.join("systems").join(name), body).unwrap()
+    }
+    dir
+}
+fn prov(src: &str) -> String {
+    format!(r#"[{{"source_id":"{src}","observed_at":"2026-12-01"}}]"#)
+}
+
+#[tokio::test]
+async fn ohio_has_88_counties_all_unassessed() {
+    let v = json("/api/v1/regions/US-OH/children?limit=1000").await;
+    assert_eq!(v["meta"]["total"], 88);
+    assert!(
+        v["data"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .all(|c| c["assessment"]["status"] == "not_assessed")
+    );
+    assert_eq!(v["meta"]["attribution"][0]["source"], "census-tiger");
+    assert_eq!(
+        json("/api/v1/states/OH/counties?limit=1").await["meta"]["total"],
+        88,
+        "state alias"
+    );
+}
+
+#[tokio::test]
+async fn pagination_and_filters() {
+    let v = json("/api/v1/regions/us-oh/children?limit=10&offset=80").await;
+    assert_eq!(
+        (
+            v["data"].as_array().unwrap().len(),
+            v["meta"]["limit"].as_u64()
+        ),
+        (8, Some(10))
+    );
+    assert_eq!(
+        json("/api/v1/systems?state=OH&q=marcs").await["meta"]["total"],
+        1
+    );
+    assert_eq!(
+        json("/api/v1/systems?region=US-OH").await["meta"]["total"],
+        1
+    );
+    assert_eq!(
+        json("/api/v1/systems?region=US-XX").await["meta"]["total"],
+        0
+    );
+    assert_eq!(json("/api/v1/regions?country=US").await["meta"]["total"], 1);
+    assert_eq!(get("/api/v1/frequencies?mhz=abc").await.0, 400);
+    assert_eq!(get("/api/v1/nope").await.0, 404);
+}
+
+#[tokio::test]
+async fn restricted_sources_are_visible_as_policy_but_never_admitted() {
+    let v = json("/api/v1/sources/broadcastify").await;
+    assert_eq!(
+        (v["admitted"].as_bool(), v["publicly_exposed"].as_bool()),
+        (Some(false), Some(false))
+    );
+    let rr = json("/api/v1/sources/radioreference-api").await;
+    assert!(
+        rr["violations"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .any(|x| x.as_str().unwrap().contains("restricted-source"))
+    );
+}
+
+#[tokio::test]
+async fn records_from_unexposable_sources_are_withheld() {
+    let a = format!(
+        r#"{{"id":"a","slug":"a","name":"Example County System","region":"US-OH","scope":"county","protocol":"p25","counties":["greene-county"],"description":"Fixture.","provenance":{},
+        "talkgroups":[{{"id":1,"alpha_tag":"PublicTG","provenance":{}}},{{"id":2,"alpha_tag":"PrivateTG","provenance":{}}}]}}"#,
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("user-import")
+    );
+    let b = format!(
+        r#"{{"id":"b","slug":"b","name":"B","region":"US-OH","scope":"county","protocol":"p25","provenance":{}}}"#,
+        prov("broadcastify")
+    );
+    let dir = temp_data("withheld", &[("a.json", a), ("b.json", b)]);
+    let st = Store::load(&dir, TODAY, BASE).unwrap();
+    assert_eq!(
+        (
+            st.systems.len(),
+            st.systems[0].talkgroups.len(),
+            st.withheld
+        ),
+        (1, 1, 2)
+    );
+    let (_, _, body) = get_with(st, "/api/v1/talkgroups?county=Greene").await;
+    assert!(
+        body.contains("PublicTG") && !body.contains("PrivateTG"),
+        "{body}"
+    );
+    let (_, _, page) = get_with(
+        Store::load(&dir, TODAY, BASE).unwrap(),
+        "/countries/united-states/ohio/greene-county/",
+    )
+    .await;
+    assert!(
+        !page.contains("noindex"),
+        "county with county-specific records is indexable"
+    );
+    // The whole site stays audit-clean with real records present.
+    let st = Store::load(&dir, TODAY, BASE).unwrap();
+    let eligible: Vec<String> = seo::eligible_urls(&st)
+        .into_iter()
+        .map(|e| e.path)
+        .collect();
+    assert!(eligible.contains(&"/countries/united-states/ohio/greene-county/".to_string()));
+    let report = audit::run(router(st), BASE, &eligible).await;
+    assert_eq!(report.blockers(), 0, "{}", report.to_markdown());
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+#[tokio::test]
+async fn invalid_references_fail_load() {
+    let x = r#"{"id":"x","slug":"x","name":"X","region":"US-OH","scope":"county","protocol":"p25","counties":["atlantis"],"provenance":[{"source_id":"mystery","observed_at":"2026-12-03"}]}"#;
+    let dir = temp_data("bad", &[("x.json", x.into())]);
+    let err = Store::load(&dir, TODAY, BASE).err().unwrap().to_string();
+    assert!(
+        err.contains("unknown source `mystery`") && err.contains("unknown county `atlantis`"),
+        "{err}"
+    );
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+#[tokio::test]
+async fn pages_are_crawlable_and_thin_pages_noindexed() {
+    let (s, ct, html) = get("/countries/united-states/ohio/").await;
+    assert_eq!(s, 200);
+    assert!(ct.starts_with("text/html"));
+    assert!(html.contains(
+        r#"<link rel="canonical" href="https://openradio.example/countries/united-states/ohio/">"#
+    ));
+    assert!(
+        html.contains("BreadcrumbList")
+            && html.contains("Montgomery County")
+            && html.contains("Wyandot County")
+    );
+    assert!(html.contains(r#""name":"FoulFoxHacks""#) && html.contains("og:title"));
+    assert!(!html.contains("noindex"));
+    let (_, _, county) = get("/countries/united-states/ohio/montgomery-county/").await;
+    assert!(
+        county.contains(r#"content="noindex,follow""#),
+        "unassessed county must be noindex"
+    );
+    let (_, ct, idx) = get("/sitemap.xml").await;
+    assert!(
+        ct.starts_with("application/xml")
+            && idx.contains("<sitemapindex")
+            && idx.contains("/sitemaps/systems.xml")
+            && idx.contains("xml-stylesheet")
+    );
+    let (_, _, regions) = get("/sitemaps/regions.xml").await;
+    assert!(
+        regions.contains("/countries/united-states/ohio/</loc>")
+            && !regions.contains("montgomery-county")
+    );
+    assert_eq!(get("/sitemaps/bogus.xml").await.0, 404);
+    assert_eq!(get("/countries/united-states/ohio/atlantis/").await.0, 404);
+    let (_, _, llms) = get("/llms.txt").await;
+    assert!(llms.starts_with("# OpenRadio") && llms.contains("/api/docs/"));
+}
+
+#[tokio::test]
+async fn seed_site_passes_release_blocking_audit() {
+    let st = store();
+    let eligible: Vec<String> = seo::eligible_urls(&st)
+        .into_iter()
+        .map(|e| e.path)
+        .collect();
+    let report = audit::run(router(st), BASE, &eligible).await;
+    assert_eq!(report.blockers(), 0, "{}", report.to_markdown());
+    assert!(
+        report.html_pages >= 90,
+        "crawled all county pages: {}",
+        report.html_pages
+    );
+    assert_eq!(report.sitemap_urls, eligible.len());
+}
+
+#[tokio::test]
+async fn audit_detects_violations() {
+    // A router serving deliberately broken pages must produce blocking findings.
+    use axum::{response::Html, routing::get};
+    let bad = axum::Router::new()
+        .route("/", get(|| async { Html(r#"<html><head><title>X</title></head><body><h1>a</h1><h1>b</h1><a href="/missing">m</a><img src="x.png"><script type="application/ld+json">{oops</script></body></html>"#) }))
+        .route("/robots.txt", get(|| async { "User-agent: *" }))
+        .route("/sitemap.xml", get(|| async { "<sitemapindex></sitemapindex>" }));
+    let report = audit::run(bad, BASE, &["/".to_string()]).await;
+    let rules: Vec<&str> = report.findings.iter().map(|f| f.rule).collect();
+    for want in [
+        "robots",
+        "llms-txt",
+        "sitemap-missing",
+        "lang",
+        "description",
+        "canonical",
+        "h1",
+        "structured-data",
+        "img-alt",
+        "broken-link",
+    ] {
+        assert!(rules.contains(&want), "missing {want}: {rules:?}");
+    }
+}
+
+#[tokio::test]
+async fn system_detail_and_playlist_without_channels() {
+    let v = json("/api/v1/systems/marcs-ip").await;
+    assert_eq!(v["verification"], "unverified");
+    assert_eq!(v["attribution"][0]["source"], "oh-das-marcs");
+    let (s, _, body) = get("/api/v1/systems/marcs-ip/sdrtrunk.xml").await;
+    assert_eq!(s, 422, "no verified control channels yet: {body}");
+    let (_, _, page) = get("/systems/marcs-ip/").await;
+    assert!(
+        page.contains("Live feeds: none authorized yet") && page.contains(r#""@type":"Dataset""#)
+    );
+}
+
+#[tokio::test]
+async fn openapi_lists_core_endpoints() {
+    let v = json("/api/v1/openapi.json").await;
+    for p in [
+        "/systems",
+        "/talkgroups",
+        "/frequencies",
+        "/feeds",
+        "/sources/{id}",
+        "/regions/{code}/children",
+        "/systems/{id}/sdrtrunk.xml",
+    ] {
+        assert!(v["paths"].get(p).is_some(), "{p}")
+    }
+    assert!(json("/api/v1/feeds?region=US-OH").await["meta"]["notice"].is_string());
+}

@@ -27,3 +27,11 @@ Closes #
 ## Additional notes
 
 Include migration, compatibility, rollout, or rollback notes.
+
+## OpenRadio checks
+
+- [ ] `cargo fmt`, `cargo clippy -D warnings` and `cargo test --workspace` pass
+- [ ] Public-facing change: SEO/AEO/GEO impact assessed and `seo-audit` has zero blocking findings
+- [ ] New or changed data has provenance; new sources pass `openradio-policy`
+- [ ] Protected paths (see `.openradio/permissions.json`) changed? A maintainer must review and apply `oaes:human-approved`
+- [ ] OAES task (if any): handoff report in `engineering/HANDOFFS/`

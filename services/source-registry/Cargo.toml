@@ -1,0 +1,12 @@
+[package]
+name = "openradio-policy"
+description = "Source registry and acquisition policy engine: rejects sources with missing or incompatible permissions."
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

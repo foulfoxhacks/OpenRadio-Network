@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = ["packages/radio-schema", "packages/sdrtrunk", "services/source-registry", "services/api", "tools/oaes"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "AGPL-3.0-or-later"
+publish = false
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+openradio-types = { path = "packages/radio-schema" }
+openradio-sdrtrunk = { path = "packages/sdrtrunk" }
+openradio-policy = { path = "services/source-registry" }

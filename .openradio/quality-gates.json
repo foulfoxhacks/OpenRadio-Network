@@ -1,0 +1,10 @@
+[
+  { "id": "format", "name": "Rust formatting", "always": true, "paths": [], "command": ["cargo", "fmt", "--all", "--check"], "blocking": true },
+  { "id": "lint", "name": "Clippy (warnings are errors)", "always": true, "paths": [], "command": ["cargo", "clippy", "--workspace", "--all-targets", "--", "-D", "warnings"], "blocking": true },
+  { "id": "unit", "name": "Unit and integration tests", "always": true, "paths": [], "command": ["cargo", "test", "--workspace"], "blocking": true },
+  { "id": "source-policy", "name": "Source licensing policy", "always": false, "paths": ["data/seed/**", "services/source-registry/**"], "command": ["cargo", "run", "-q", "-p", "openradio-policy", "--", "data/seed/sources/registry.json"], "blocking": true },
+  { "id": "seo", "name": "SEO / AEO / GEO release audit", "always": false, "paths": ["services/api/**", "data/seed/**", "packages/radio-schema/**"], "command": ["cargo", "run", "-q", "-p", "openradio-api", "--bin", "seo-audit"], "blocking": true },
+  { "id": "sdrtrunk", "name": "SDRTrunk compatibility", "always": false, "paths": ["packages/sdrtrunk/**", "tests/fixtures/**"], "command": ["cargo", "test", "-p", "openradio-sdrtrunk"], "blocking": true },
+  { "id": "oaes", "name": "OAES config and schemas", "always": false, "paths": [".openradio/**", "tools/oaes/**", ".github/agents/**", "engineering/**"], "command": ["cargo", "run", "-q", "-p", "oaes", "--", "check"], "blocking": true },
+  { "id": "migrations", "name": "PostGIS migrations up/down (CI only, needs PostgreSQL)", "always": false, "paths": ["data/schemas/**"], "command": [], "blocking": true, "ci_only": true }
+]
