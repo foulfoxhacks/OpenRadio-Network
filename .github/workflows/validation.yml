@@ -1,0 +1,90 @@
+# Required checks for every pull request and push to main. Mark `rust`, `migrations` and
+# `approval-policy` as required status checks in branch protection.
+name: validation
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+permissions:
+  contents: read
+concurrency:
+  group: validation-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  CARGO_TERM_COLOR: always
+jobs:
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: Format
+        run: cargo fmt --all --check
+      - name: Clippy (warnings are errors)
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Tests
+        run: cargo test --workspace
+      - name: Source licensing policy
+        run: cargo run -q -p openradio-policy -- data/seed/sources/registry.json
+      - name: OAES configuration, schemas and documentation drift
+        run: cargo run -q -p oaes -- check
+      - name: SEO / AEO / GEO release audit
+        run: |
+          cargo run -q -p openradio-api --bin seo-audit -- --json seo-audit.json --md seo-audit.md
+          cat seo-audit.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seo-audit
+          path: seo-audit.*
+          if-no-files-found: ignore
+
+  migrations:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgis/postgis:17-3.5
+        env:
+          POSTGRES_PASSWORD: ci-only-not-a-secret
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      PGHOST: localhost
+      PGUSER: postgres
+      PGPASSWORD: ci-only-not-a-secret
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply, test, roll back and re-apply every migration
+        run: |
+          set -euo pipefail
+          psql -v ON_ERROR_STOP=1 -c "CREATE DATABASE openradio_ci"
+          export PGDATABASE=openradio_ci
+          for up in $(ls data/schemas/migrations/*.up.sql | sort); do psql -v ON_ERROR_STOP=1 -q -f "$up"; done
+          psql -v ON_ERROR_STOP=1 -f data/schemas/migrations/test.sql
+          for down in $(ls data/schemas/migrations/*.down.sql | sort -r); do psql -v ON_ERROR_STOP=1 -q -f "$down"; done
+          test "$(psql -tAc "select count(*) from pg_tables where schemaname='public' and tablename not like 'spatial_ref_sys'")" = "0"
+          for up in $(ls data/schemas/migrations/*.up.sql | sort); do psql -v ON_ERROR_STOP=1 -q -f "$up"; done
+          echo "migrations: up, constraint tests, down (clean), up again — OK" >> "$GITHUB_STEP_SUMMARY"
+
+  approval-policy:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Required gates and protected-path approval
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_LABELS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
+        run: |
+          git diff --name-only "$BASE_SHA"...HEAD > changed-files.txt
+          cargo run -q -p oaes -- gates --files changed-files.txt --labels "$PR_LABELS" --enforce | tee gates.json
+          { echo '### OAES gate plan'; echo '```json'; cat gates.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

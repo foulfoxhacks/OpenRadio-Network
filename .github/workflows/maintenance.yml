@@ -1,0 +1,42 @@
+# Scheduled, idempotent maintenance: task status / stale-task report (updates one tracking issue),
+# documentation drift, source-policy review freshness, and workflow health.
+name: maintenance
+on:
+  schedule:
+    - cron: "41 7 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  actions: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Task status and stale tasks
+        run: |
+          gh issue list --label oaes --state all --limit 1000 --json number,title,state,labels,updatedAt,url > issues.json
+          cargo run -q -p oaes -- report --issues issues.json > report.md
+      - name: Documentation drift and source policy freshness
+        run: |
+          { echo; echo "## Checks"; echo; echo '```text'
+            cargo run -q -p oaes -- check 2>&1 || true
+            cargo run -q -p openradio-policy -- data/seed/sources/registry.json 2>&1 || true
+            echo '```'; } >> report.md
+      - name: Workflow health (last 100 runs)
+        run: |
+          { echo; echo "## Workflow health (last 100 runs)"; echo; echo "| Workflow | Failures | Runs |"; echo "|---|---|---|"
+            gh run list --limit 100 --json workflowName,conclusion --jq 'group_by(.workflowName)[] | "| \(.[0].workflowName) | \(map(select(.conclusion=="failure"))|length) | \(length) |"'
+          } >> report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Update tracking issue (idempotent)
+        run: |
+          gh label create "oaes:report" --color 6e7781 --description "OAES status report" 2>/dev/null || true
+          n=$(gh issue list --label "oaes:report" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then gh issue edit "$n" --body-file report.md; else gh issue create --title "OAES status report" --label "oaes:report" --body-file report.md; fi

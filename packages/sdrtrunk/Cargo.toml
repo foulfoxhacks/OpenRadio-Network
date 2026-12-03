@@ -1,0 +1,17 @@
+[package]
+name = "openradio-sdrtrunk"
+description = "Generate, validate, import and diff SDRTrunk playlist (version 4) XML."
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+openradio-types.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+roxmltree = "0.20"
+csv = "1"
+
+[dev-dependencies]
+serde_json.workspace = true

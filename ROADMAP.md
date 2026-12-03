@@ -1,0 +1,29 @@
+# Roadmap
+
+Status labels: **done** (implemented and tested), **partial**, **planned**, **blocked** (external dependency).
+Updated 2026-12-03. A phase is done only when it has working code and test evidence.
+
+| Phase | Item | Status |
+|---|---|---|
+| 0 Research & compliance | Competitive matrix, third-party terms register, source policy | done (`documentation/research`, `licensing/`) |
+| 0 | FCC ULS bulk file verification | blocked: fcc.gov refused automated fetch; verify manually |
+| 1 Foundation | Domain types, policy engine, read-only API, provenance on every record | done |
+| 1 | PostgreSQL + PostGIS schema with constraint tests | done (CI) |
+| 1 | DB loader (seed JSON → PostgreSQL), API on PostgreSQL | planned |
+| 1 | Authentication, RBAC, admin interface | planned |
+| 2 Ohio directory | 88-county inventory, region and county pages | partial: inventoried, 0 assessed |
+| 2 | MARCS-IP sites/talkgroups, independent systems | planned: needs permitted sources |
+| 3 Studio | SDRTrunk v4 render / validate / CSV import / diff, API download | done |
+| 3 | Selection UI, saved profiles, compatibility tests against SDRTrunk binaries | planned |
+| 4 Live | Node agent, provider onboarding, eligibility review, audio gateway | planned (schema constraints exist) |
+| 5 Community | Contributions, moderation, verification, reputation | planned (schema exists) |
+| 6 National | More states and countries | planned: data-only change |
+| SEO/AEO/GEO | SSR pages, JSON-LD, split sitemaps + XSL, robots, llms.txt, release-blocking audit | done |
+| SEO | Search Console / Bing / IndexNow, webhooks, Discoverability dashboard | blocked: production domain and credentials |
+| OAES 1 | AGENTS.md, role instructions, schemas, handoff template | done |
+| OAES 2 | Issue intake, classification, specification, labels | done (workflow untested on GitHub until merged) |
+| OAES 2 | Agent execution with worktrees, bounded repair, PR creation | done locally; blocked on GitHub: `ANTHROPIC_API_KEY` |
+| OAES 3 | Independent review, gates, protected-path approval, security scans | done; AI review blocked on the secret |
+| OAES 4 | Daily status report, stale tasks, doc drift, workflow health | done |
+| OAES 5 | Engineering Control Center dashboard | planned (status report and labels are its data source) |
+| OAES 6 | Self-improvement proposals from failure metrics | planned |

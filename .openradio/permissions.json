@@ -1,0 +1,38 @@
+{
+  "operations": {
+    "inspect_repository": "automatic",
+    "analyze_prompt": "automatic",
+    "create_task_branch": "automatic",
+    "modify_task_scoped_files": "automatic",
+    "run_tests_and_builds": "automatic",
+    "repair_test_failures": "bounded",
+    "update_generated_docs": "automatic",
+    "create_pull_request": "automatic",
+    "update_task_status": "automatic",
+    "merge": "human_approval",
+    "change_licensing": "human_approval",
+    "delete_repositories_or_data": "human_approval",
+    "change_production_infrastructure": "human_approval",
+    "publish_live_audio_or_restricted_data": "explicit_authorization",
+    "access_production_secrets": "restricted",
+    "modify_auth_or_security_boundaries": "human_approval"
+  },
+  "protected_paths": [
+    { "glob": "LICENSE", "reason": "licensing", "requires": "human_approval" },
+    { "glob": "LICENSES/**", "reason": "licensing", "requires": "human_approval" },
+    { "glob": "licensing/**", "reason": "licensing and source permissions", "requires": "human_approval" },
+    { "glob": "data/seed/sources/registry.json", "reason": "source permissions", "requires": "human_approval" },
+    { "glob": "services/source-registry/src/lib.rs", "reason": "source policy enforcement", "requires": "security_review" },
+    { "glob": "SECURITY.md", "reason": "security policy", "requires": "security_review" },
+    { "glob": "PRIVACY.md", "reason": "privacy policy", "requires": "human_approval" },
+    { "glob": "TERMS.md", "reason": "legal terms", "requires": "human_approval" },
+    { "glob": "AUDIO-POLICY.md", "reason": "audio publication policy", "requires": "human_approval" },
+    { "glob": ".github/workflows/**", "reason": "CI and automation permissions", "requires": "security_review" },
+    { "glob": ".github/agents/**", "reason": "agent instructions (self-improvement must be reviewed)", "requires": "human_approval" },
+    { "glob": ".openradio/**", "reason": "OAES configuration and permissions", "requires": "human_approval" },
+    { "glob": "AGENTS.md", "reason": "agent instructions", "requires": "human_approval" },
+    { "glob": "infrastructure/deployment/**", "reason": "production infrastructure", "requires": "human_approval" }
+  ],
+  "restricted_keywords": ["credential", "secret", "token", "password", "authentication", "authorization", "permission", "encrypt", "decrypt", "license", "licensing", "scrape", "scraping", "broadcastify", "radioreference", "rebroadcast", "live audio", "production", "delete", "takedown"],
+  "sensitive_keywords": ["receiver location", "privacy", "personal", "telemetry", "coordinates", "email"]
+}

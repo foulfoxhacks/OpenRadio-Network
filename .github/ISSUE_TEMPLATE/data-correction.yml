@@ -1,0 +1,31 @@
+name: Data correction
+description: Report wrong or missing radio reference data, with a source.
+title: "[Data]: "
+labels: ["data-correction", "oaes"]
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record (page URL or system / talkgroup / site ID)
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What is wrong and what is correct
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (official document, FCC record, or how you observed it)
+      description: Do not cite or copy RadioReference/Broadcastify data; their terms do not permit reuse.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights
+      options:
+        - label: I have the right to contribute this information and it was not copied from a restricted source.
+          required: true

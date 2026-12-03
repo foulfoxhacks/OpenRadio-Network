@@ -1,0 +1,95 @@
+# Runs the configured coding agent for an approved task in an isolated worktree with bounded
+# repair loops (`oaes run`), then pushes the task branch and opens a pull request. Agents never
+# merge. Requires the ANTHROPIC_API_KEY secret for the default `claude-code` provider; without it
+# the task is marked blocked with an explanation. Optional OAES_GH_TOKEN (fine-grained token or
+# GitHub App token with contents + pull-requests write) makes the PR trigger CI; PRs opened with
+# the default GITHUB_TOKEN do not start other workflows.
+name: agent-execution
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+concurrency:
+  group: oaes-agent-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  execute:
+    if: github.event.label.name == 'oaes:approved'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ secrets.OAES_GH_TOKEN || github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      SENDER: ${{ github.event.sender.login }}
+    steps:
+      - name: Only maintainers can start agents
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          perm=$(gh api "repos/$GH_REPO/collaborators/$SENDER/permission" --jq .permission)
+          case "$perm" in admin|maintain|write) echo "approved by $SENDER ($perm)";; *) echo "::error::$SENDER has $perm permission"; exit 1;; esac
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.OAES_GH_TOKEN || github.token }}
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: Recover task specification
+        run: |
+          gh api "repos/$GH_REPO/issues/$ISSUE/comments" --paginate --jq '.[].body' > comments.md
+          cargo run -q -p oaes -- recover --comment comments.md --out-task task.json
+      - name: Check provider credentials
+        id: creds
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            gh label create "oaes:status/blocked" --color b60205 2>/dev/null || true
+            gh issue edit "$ISSUE" --add-label "oaes:status/blocked"
+            gh issue comment "$ISSUE" --body "OAES blocked: the \`ANTHROPIC_API_KEY\` repository secret is not configured, so no coding agent can run. An administrator must add it (Settings → Secrets and variables → Actions) and re-apply \`oaes:approved\`."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-node@v4
+        if: steps.creds.outputs.ok == 'true'
+        with:
+          node-version: 22
+      - name: Install agent CLI
+        if: steps.creds.outputs.ok == 'true'
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Run agent with bounded repair loop
+        if: steps.creds.outputs.ok == 'true'
+        id: run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          set +e
+          cargo build -q -p oaes
+          ./target/debug/oaes run --task task.json --base origin/main > result.json
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat result.json
+      - name: Push branch and open pull request
+        if: steps.creds.outputs.ok == 'true'
+        env:
+          RUN_CODE: ${{ steps.run.outputs.code }}
+        run: |
+          set -euo pipefail
+          id=$(jq -r .id task.json); branch=$(jq -r .branch task.json); title=$(jq -r .title task.json)
+          wt="oaes-worktrees/$(echo "$id" | tr '[:upper:]' '[:lower:]')"
+          if [ ! -d "$wt" ]; then gh issue comment "$ISSUE" --body "OAES run failed before creating a worktree; see the workflow log."; exit 1; fi
+          git -C "$wt" push origin "$branch"
+          status=$(jq -r .status task.json)
+          { echo "Automated change for #$ISSUE (task \`$id\`). Outcome: \`$status\`."; echo
+            echo "This PR was produced by an OAES agent. It needs independent review and a human approval before merge."; echo
+            cat "$wt/engineering/REPORTS/runs/$id.md"; } > pr-body.md
+          draft=""; [ "$RUN_CODE" = "4" ] && draft="--draft"
+          gh pr create --head "$branch" --base main --title "$id: $title" --body-file pr-body.md $draft
+          for l in "oaes:status/$status"; do gh label create "$l" --color 0b5cad 2>/dev/null || true; done
+          gh issue edit "$ISSUE" --remove-label "oaes:status/specified" --add-label "oaes:status/$status" || true

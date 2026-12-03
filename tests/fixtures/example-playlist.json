@@ -1,0 +1,13 @@
+{
+  "_comment": "FICTIONAL test fixture. Not a real radio system, site, frequency plan or talkgroup list.",
+  "alias_list": "Example County (fixture)",
+  "aliases": [
+    { "talkgroup": 1001, "name": "Example Fire & EMS Dispatch", "group": "Fire", "priority": 1, "record": true },
+    { "talkgroup": 1002, "name": "Example Fireground 1", "group": "Fire" },
+    { "talkgroup": 2001, "name": "Example Sheriff \"Main\"", "group": "Law", "priority": 50 }
+  ],
+  "channels": [
+    { "system": "Example Trunked System", "site": "Example Site 1", "name": "Example Control",
+      "frequencies": ["851.0125", "851.5125"], "modulation": "C4FM" }
+  ]
+}

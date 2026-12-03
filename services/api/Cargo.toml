@@ -1,0 +1,19 @@
+[package]
+name = "openradio-api"
+description = "OpenRadio public read-only API, server-rendered directory pages and SEO audit."
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+openradio-types.workspace = true
+openradio-policy.workspace = true
+openradio-sdrtrunk.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal"] }
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"
