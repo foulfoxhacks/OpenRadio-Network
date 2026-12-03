@@ -36,7 +36,7 @@ jobs:
         run: |
           cargo run -q -p openradio-api --bin seo-audit -- --json seo-audit.json --md seo-audit.md
           cat seo-audit.md >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: seo-audit
