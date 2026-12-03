@@ -50,6 +50,12 @@ schema, idempotently, with policy filtering, tested in the `migrations` CI job. 
 - **Next dependency-ready task:** a database-backed `Store` (API on PostgreSQL behind the same interface), then Ohio
   county assessments from cited public sources. Neither needs new credentials.
 
+### Brand identity (2026-12-03)
+The site now follows the Open-Radio Network brand sheet: Midnight theme, the six-color palette, an Orbitron
+wordmark and headings, Montserrat body, and the tagline. The public name is *Open-Radio Network*. The logo,
+favicon, OG card and font files are wired, but each appears only once its file is added under
+`services/api/assets/` (see its README). The image files are not in the repository yet.
+
 ### End-to-end pipeline test (issue #12, 2026-12-03)
 A harmless docs-only task, run on GitHub against the merged `main`.
 | Stage | Result |
