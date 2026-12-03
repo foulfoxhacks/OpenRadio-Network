@@ -42,6 +42,13 @@ jobs:
             echo "You are the independent reviewer. You did not write this change. Review the diff below against the rules above."
             echo "Report: blocking issues, non-blocking issues, missing tests, security/licensing/data-governance concerns, SEO impact. Do not approve; a human decides."
             echo; echo '```diff'; git diff "$BASE_SHA"...HEAD | head -c 200000; echo '```'; } > review-prompt.md
-          claude -p --allowedTools "Read,Grep,Glob" --max-turns 30 < review-prompt.md > review.md
+          if ! claude -p --allowedTools "Read,Grep,Glob" --max-turns 30 < review-prompt.md > review.md 2>&1; then
+            # The CLI reports provider errors (invalid key, no credit, overload) on its own output; surface
+            # them instead of failing silently. The output never contains the key.
+            reason=$(head -c 600 review.md)
+            echo "::error::Claude Code review failed: ${reason:-no output}"
+            gh pr comment "$PR" --body "OAES independent review could not run: \`${reason:-no output from the claude CLI}\`. Human review is still required."
+            exit 1
+          fi
           { echo "## OAES independent review (automated, read-only)"; echo; cat review.md; } > comment.md
           gh pr comment "$PR" --body-file comment.md
