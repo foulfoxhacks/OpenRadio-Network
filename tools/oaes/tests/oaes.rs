@@ -203,7 +203,7 @@ fn writer() -> Provider {
     Provider {
         description: "test".into(),
         command: command.into_iter().map(String::from).collect(),
-        secret_env: None,
+        secret_env: vec![],
     }
 }
 fn queued(c: &Config, n: u64) -> oaes::task::Task {
@@ -289,7 +289,7 @@ fn missing_provider_secret_blocks_cleanly() {
     let c = sandbox("secret", &["git", "--version"]);
     let mut t = queued(&c, 3);
     let mut p = writer();
-    p.secret_env = Some("OAES_TEST_SECRET_THAT_IS_NOT_SET".into());
+    p.secret_env = vec!["OAES_TEST_SECRET_THAT_IS_NOT_SET".into()];
     let log = adapter::run_task(
         &c,
         &mut t,
@@ -343,4 +343,130 @@ fn keywords_match_word_starts_only() {
         "{:?}",
         t.agents
     );
+}
+
+fn shell(script: &str) -> Provider {
+    let command: Vec<String> = if cfg!(windows) {
+        vec!["cmd".into(), "/C".into(), script.into()]
+    } else {
+        vec!["sh".into(), "-c".into(), script.into()]
+    };
+    Provider {
+        description: "test".into(),
+        command,
+        secret_env: vec![],
+    }
+}
+
+#[test]
+fn unavailable_provider_falls_back_without_using_repairs() {
+    let c = sandbox("fallback", &["git", "--version"]);
+    let mut t = queued(&c, 11);
+    // First provider has no credentials, second fails authentication, third works.
+    let mut nocreds = writer();
+    nocreds.secret_env = vec!["OAES_TEST_UNSET_A".into(), "OAES_TEST_UNSET_B".into()];
+    let authfail = shell("echo API Error: 401 authentication_error && exit 1");
+    let mut ad = adapter::ChainAdapter::new(vec![
+        adapter::CommandAdapter::new("nocreds", nocreds),
+        adapter::CommandAdapter::new("authfail", authfail),
+        adapter::CommandAdapter::new("works", writer()),
+    ]);
+    let log = adapter::run_task(&c, &mut t, &mut ad, "main", TODAY).unwrap();
+    assert_eq!(log.outcome, Status::AwaitingApproval, "{}", log.note);
+    assert_eq!((t.repair_attempts, log.attempts.len()), (0, 1));
+    assert_eq!(log.attempts[0].provider, "works");
+    assert_eq!(ad.skipped.len(), 2, "{:?}", ad.skipped);
+    let run = std::fs::read_to_string(
+        c.root
+            .join(&c.settings.worktree_root)
+            .join("or-11/engineering/REPORTS/runs/OR-11.md"),
+    )
+    .unwrap();
+    assert!(run.contains("Providers skipped") && run.contains("OAES_TEST_UNSET_A"));
+    let _ = std::fs::remove_dir_all(&c.root);
+}
+
+#[test]
+fn provider_outage_blocks_immediately_and_resume_keeps_work() {
+    let c = sandbox("resume", &["git", "--version"]);
+    let mut t = queued(&c, 12);
+    // Session 1: the agent writes part of the work, then the provider runs out of capacity.
+    let flaky = shell(if cfg!(windows) {
+        "echo partial> part1.txt && echo overloaded_error && exit 1"
+    } else {
+        "echo partial > part1.txt && echo overloaded_error && exit 1"
+    });
+    let log = adapter::run_task(
+        &c,
+        &mut t,
+        &mut adapter::CommandAdapter::new("flaky", flaky),
+        "main",
+        TODAY,
+    )
+    .unwrap();
+    assert_eq!(log.outcome, Status::Blocked);
+    assert_eq!(
+        (log.attempts.len(), t.repair_attempts),
+        (1, 0),
+        "no repair spent"
+    );
+    assert!(log.note.contains("unavailable") && log.committed);
+    // The session's worktree is gone (runner recycled); only the branch and task record remain.
+    git(
+        &c.root,
+        &["worktree", "remove", "--force", "oaes-worktrees/or-12"],
+    );
+    let saved: oaes::task::Task =
+        classify::task_from_markdown(&classify::state_comment(&t, "blocked")).unwrap();
+    assert_eq!(saved, t);
+    // Session 2 resumes on the same branch: earlier work and run log are still there.
+    let mut t2 = saved;
+    t2.transition(Status::Queued, "re-approved", TODAY, 2)
+        .unwrap();
+    let log2 = adapter::run_task(
+        &c,
+        &mut t2,
+        &mut adapter::CommandAdapter::new("test", writer()),
+        "main",
+        TODAY,
+    )
+    .unwrap();
+    assert_eq!(log2.outcome, Status::AwaitingApproval, "{}", log2.note);
+    assert!(log2.start_state.contains("resumed"));
+    let wt = c.root.join(&c.settings.worktree_root).join("or-12");
+    assert!(wt.join("part1.txt").is_file() && wt.join("agent.txt").is_file());
+    let run = std::fs::read_to_string(wt.join("engineering/REPORTS/runs/OR-12.md")).unwrap();
+    assert_eq!(
+        run.matches("# OAES run log").count(),
+        2,
+        "both sessions logged"
+    );
+    let _ = std::fs::remove_dir_all(&c.root);
+}
+
+#[test]
+fn provider_unavailable_classification() {
+    let out = |code: Option<i32>, tail: &str| adapter::CmdOut {
+        argv: vec![],
+        code,
+        timed_out: false,
+        output_tail: tail.into(),
+        seconds: 0.0,
+    };
+    assert!(adapter::provider_unavailable(&out(None, "failed to start `claude`")).is_some());
+    assert!(adapter::provider_unavailable(&out(Some(1), "Invalid API key")).is_some());
+    assert!(adapter::provider_unavailable(&out(Some(1), "test failed")).is_none());
+    // A successful run that merely mentions an error string is not an outage.
+    assert!(adapter::provider_unavailable(&out(Some(0), "authentication_error")).is_none());
+}
+
+#[test]
+fn provider_secret_env_accepts_string_list_or_null() {
+    for (j, n) in [(r#""A""#, 1), (r#"["A","B"]"#, 2), ("null", 0)] {
+        let p: Provider = serde_json::from_str(&format!(
+            r#"{{"description":"d","command":["x"],"secret_env":{j}}}"#
+        ))
+        .unwrap();
+        assert_eq!(p.secret_env.len(), n);
+    }
 }

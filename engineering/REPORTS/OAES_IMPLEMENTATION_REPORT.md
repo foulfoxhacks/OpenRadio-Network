@@ -2,6 +2,42 @@
 
 Date: 2026-12-03 · Branch: `oaes/foundation` · Author: Claude Code agent session for FoulFoxHacks.
 
+## 0. Update: reliability session (2026-12-03, after PR #1 merged)
+
+**Already implemented.** Everything in sections 1–4 below. PR #1 was merged into `main`, along with Dependabot PRs
+#2–#6 (roxmltree 0.21.2; checkout v7, gitleaks-action v3, upload-artifact v7, setup-node v6).
+
+**Independently verified this session** (re-run, not taken from the earlier report):
+- `main` CI: `rust` and `migrations` pass on GitHub, against `postgis/postgis:17-3.5`. This is the first real run of the schema and its constraint tests.
+- Each Dependabot PR passed `rust`, `migrations`, `rust-advisories`, `secrets` and `approval-policy` before merging.
+- Locally on `oaes/reliability`: `cargo fmt --check`, `clippy -D warnings`, and 46 workspace tests pass, 4 of them new. `oaes check` OK.
+
+**Failures found.**
+| Failure | Cause | Status |
+|---|---|---|
+| `dependency-review` failed on every PR | The repository's dependency graph is disabled, so the API returns 403 | Repaired: the job now probes the API first and skips with a warning. Enabling the graph (Settings → Code security) restores the review |
+| `anthropic-wif-test` (added by the maintainer) fails | Token exchange returned `authentication_error: Authentication failed`. The federation rule did not accept this run's GitHub OIDC token: issuer, subject (`repo:foulfoxhacks/OpenRadio-Network:ref:refs/heads/main` for pushes) or audience mismatch, or a workspace ID is missing for a multi-workspace rule | Blocked. Needs the rule checked in the Anthropic Console; it cannot be fixed from the repository |
+| Task specs could be spoofed | `recover` and intake trusted the last `<!-- oaes-task -->` block in *any* comment, so anyone could inject a task record before a maintainer approved | Repaired: only `github-actions[bot]` comments are read |
+| A provider outage used up the repair budget | Auth or capacity failures counted as failed attempts | Repaired: they block immediately, or fall back, without using repairs |
+| Sessions could not resume | The task record was never written back, and re-running failed because the task branch already existed | Repaired: state comment after every run, resume from the existing branch, logs appended |
+
+**Configuration missing.** None of these exist yet: the `ANTHROPIC_API_KEY` secret, the federation variables
+(`ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`), `OAES_GH_TOKEN`, branch protection on `main`, and the
+dependency graph. Until one form of provider credentials works, agent execution blocks cleanly.
+
+**Repaired or added.** Provider credentials as any-of lists (`ANTHROPIC_API_KEY` or `ANTHROPIC_AUTH_TOKEN`).
+Workload identity federation in `agent-execution`, with masked tokens and only the error type/message reported.
+A `fallback_providers` chain (`ChainAdapter`) for provider independence. Outage classification. Resume from an
+existing branch with appended run logs. Interrupted-state recovery. Fresh repair budget on re-approval. A PR
+comment instead of a duplicate PR. `oaes state-comment`. See `documentation/operations/oaes.md` → Reliability.
+
+**Still blocked.** End-to-end prompt → agent → PR needs working provider credentials (above). Intake and the
+blocked path can be exercised without them. `agent-review` supports only the API key. No second agent provider
+is configured: `fallback_providers` is empty until a maintainer chooses one.
+
+**Next dependency-ready task.** The PostgreSQL/PostGIS loader (ADR-0002): load `data/seed` into the migrated
+schema, idempotently, with policy filtering, tested in the `migrations` CI job. It needs no external credentials.
+
 ## 1. Initial audit (before changes)
 The repository held only the policy pack (README, LICENSE AGPL-3.0-or-later, 17 policy documents and 3
 GitHub config files at the root). It had no code, workflows, tests or build configuration, and no existing
@@ -43,14 +79,15 @@ loop; release-management workflow; TypeScript/Python SDKs.
 ### Blocked by external configuration
 | Blocker | Unblocks | Owner |
 |---|---|---|
-| `ANTHROPIC_API_KEY` Actions secret | Agent execution and independent AI review | Repo admin |
+| `ANTHROPIC_API_KEY` secret, or a working federation rule plus the `ANTHROPIC_FEDERATION_RULE_ID` / `ANTHROPIC_ORGANIZATION_ID` variables | Agent execution (either); independent AI review (key only) | Repo admin |
+| Dependency graph (Settings → Code security) | `dependency-review` on PRs (skipped with a warning until then) | Repo admin |
 | `OAES_GH_TOKEN` (optional) | CI on agent-opened PRs; agent pushes touching workflows | Repo admin |
 | Branch protection with required checks `rust`, `migrations`, `approval-policy` and a required review | Merge policy enforcement | Repo admin |
 | Production domain + Search Console/Bing verification | Indexation monitoring, IndexNow | Maintainer |
 | FCC ULS file layout verification (fcc.gov blocks automated fetch) | FCC connector | Maintainer, manual |
 
 ### Requires human approval
-- Merging this PR. It changes protected paths (`.github/workflows/**`, `.openradio/**`, `LICENSES/**`,
+- (Done: PR #1 merged by the maintainer.) Merging it required approval because it changed protected paths (`.github/workflows/**`, `.openradio/**`, `LICENSES/**`,
   `licensing/**`, `AGENTS.md`), so `approval-policy` fails until a maintainer applies `oaes:human-approved`.
 - The data license (proposed ODbL in `LICENSES/DATA.md`) and the contributor terms draft.
 - `PRIVACY.md`, `TERMS.md` and `AUDIO-POLICY.md` were not modified; they still need legal review before any live audio.

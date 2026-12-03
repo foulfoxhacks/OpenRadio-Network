@@ -18,7 +18,9 @@ USAGE: oaes <command> [options]          (all commands accept --root <repo>, def
   transition --task <f> --to <state> [--note text] [--today d]
   gates   --files <changed-files.txt> [--labels a,b] [--enforce]
   prompt  --task <f>                      print the prompt an agent would receive
-  run     --task <f> [--provider name] [--base ref] [--out-task f] [--today d]
+  run     --task <f> [--provider name] [--no-fallback] [--base ref] [--out-task f] [--today d]
+          resumes a blocked or interrupted task from its existing branch
+  state-comment --task <f> [--note text]  issue comment carrying the task record for the next session
   report  --issues <gh-issues.json> [--today d]
   validate-handoff <report.md>
 ";
@@ -192,25 +194,50 @@ fn real_main(a: &[String]) -> Result<(), String> {
             let c = cfg()?;
             let p = need(a, "--task")?;
             let mut t = load_task(p)?;
-            if t.status == Status::Specified {
-                t.transition(
-                    Status::Queued,
-                    "approved for execution",
-                    &today,
-                    c.settings.max_repair_attempts,
+            let max = c.settings.max_repair_attempts;
+            let mv = |t: &mut Task, to, note: &str| t.transition(to, note, &today, max);
+            match t.status {
+                Status::Specified => mv(&mut t, Status::Queued, "approved for execution"),
+                // A session that died mid-run left this state behind; its branch keeps the work.
+                Status::Executing | Status::Verifying => mv(
+                    &mut t,
+                    Status::Blocked,
+                    "previous session ended before finishing",
                 )
-                .map_err(|e| e.to_string())?
+                .and_then(|_| mv(&mut t, Status::Queued, "resumed")),
+                Status::Blocked => {
+                    // Re-approval by a maintainer grants a fresh repair budget.
+                    t.repair_attempts = 0;
+                    mv(
+                        &mut t,
+                        Status::Queued,
+                        "re-approved; resuming with a fresh repair budget",
+                    )
+                }
+                _ => Ok(()),
             }
-            let name = opt(a, "--provider")
-                .unwrap_or(&c.settings.default_provider)
-                .to_string();
-            let prov = c
-                .settings
-                .providers
-                .get(&name)
-                .cloned()
-                .ok_or(format!("unknown provider `{name}`"))?;
-            let mut ad = adapter::CommandAdapter::new(&name, prov);
+            .map_err(|e| e.to_string())?;
+            let first = opt(a, "--provider").unwrap_or(&c.settings.default_provider);
+            let mut names = vec![first.to_string()];
+            if !a.iter().any(|x| x == "--no-fallback") {
+                for f in &c.settings.fallback_providers {
+                    if !names.contains(f) {
+                        names.push(f.clone())
+                    }
+                }
+            }
+            let links = names
+                .iter()
+                .map(|n| {
+                    c.settings
+                        .providers
+                        .get(n)
+                        .cloned()
+                        .map(|p| adapter::CommandAdapter::new(n, p))
+                        .ok_or(format!("unknown provider `{n}`"))
+                })
+                .collect::<Result<Vec<_>, _>>()?;
+            let mut ad = adapter::ChainAdapter::new(links);
             let log = adapter::run_task(
                 &c,
                 &mut t,
@@ -227,6 +254,14 @@ fn real_main(a: &[String]) -> Result<(), String> {
             if log.outcome == Status::Blocked {
                 std::process::exit(4)
             }
+            Ok(())
+        }
+        Some("state-comment") => {
+            let t = load_task(need(a, "--task")?)?;
+            print!(
+                "{}",
+                classify::state_comment(&t, opt(a, "--note").unwrap_or(""))
+            );
             Ok(())
         }
         Some("report") => {
