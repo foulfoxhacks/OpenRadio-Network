@@ -14,6 +14,78 @@ use openradio_types::{
 };
 use serde_json::{Value, json};
 use std::fmt::Write;
+use std::path::PathBuf;
+use std::sync::OnceLock;
+
+/// Brand files under `OPENRADIO_ASSETS` (default: this crate's `assets/`). Each is used only when the
+/// file exists, so a missing logo never renders a broken image or a broken link:
+/// `brand/logo-mark.svg|png` (header mark, favicon, Organization logo), `brand/og-card.png|jpg`
+/// (Open Graph / X card), `fonts/orbitron.woff2`, `fonts/montserrat.woff2` (SIL OFL, self-hosted).
+pub struct Brand {
+    dir: PathBuf,
+    pub mark: Option<String>,
+    pub og: Option<(String, Option<(u32, u32)>)>,
+}
+
+pub fn brand() -> &'static Brand {
+    static B: OnceLock<Brand> = OnceLock::new();
+    B.get_or_init(|| {
+        let dir = std::env::var_os("OPENRADIO_ASSETS")
+            .map(PathBuf::from)
+            .unwrap_or_else(|| PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("assets"));
+        let first = |names: &[&str]| {
+            names
+                .iter()
+                .find(|n| dir.join(n).is_file())
+                .map(|n| n.to_string())
+        };
+        let mark =
+            first(&["brand/logo-mark.svg", "brand/logo-mark.png"]).map(|n| format!("/assets/{n}"));
+        let og = first(&["brand/og-card.png", "brand/og-card.jpg"])
+            .map(|n| (format!("/assets/{n}"), png_size(&dir.join(&n))));
+        Brand { dir, mark, og }
+    })
+}
+
+/// Width and height from a PNG header, for `og:image:width`/`height`.
+fn png_size(p: &std::path::Path) -> Option<(u32, u32)> {
+    let b = std::fs::read(p).ok()?;
+    if b.len() < 24 || &b[..8] != b"\x89PNG\r\n\x1a\n" {
+        return None;
+    }
+    let n = |i: usize| u32::from_be_bytes([b[i], b[i + 1], b[i + 2], b[i + 3]]);
+    Some((n(16), n(20)))
+}
+
+async fn asset(Path((dir, file)): Path<(String, String)>) -> Response {
+    let ok_name = !file.starts_with('.')
+        && file
+            .chars()
+            .all(|c| c.is_ascii_alphanumeric() || matches!(c, '.' | '-' | '_'));
+    let ctype = match file.rsplit('.').next().unwrap_or("") {
+        "png" => "image/png",
+        "svg" => "image/svg+xml",
+        "jpg" | "jpeg" => "image/jpeg",
+        "webp" => "image/webp",
+        "ico" => "image/x-icon",
+        "woff2" => "font/woff2",
+        _ => "",
+    };
+    if !["brand", "fonts"].contains(&dir.as_str()) || !ok_name || ctype.is_empty() {
+        return missing();
+    }
+    match std::fs::read(brand().dir.join(&dir).join(&file)) {
+        Ok(bytes) => (
+            [
+                (header::CONTENT_TYPE, ctype),
+                (header::CACHE_CONTROL, "public, max-age=86400"),
+            ],
+            bytes,
+        )
+            .into_response(),
+        Err(_) => missing(),
+    }
+}
 
 pub fn routes() -> Router<AppState> {
     Router::new()
@@ -39,6 +111,7 @@ pub fn routes() -> Router<AppState> {
                 )
             }),
         )
+        .route("/assets/{dir}/{file}", get(asset))
         .fallback(|| async { missing() })
 }
 
@@ -67,8 +140,9 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
     let crumbs: Vec<Value> = p.crumbs.iter().enumerate()
         .map(|(i, (n, u))| json!({"@type": "ListItem", "position": i + 1, "name": n, "item": format!("{base}{u}")})).collect();
     let mut graph = vec![
-        json!({"@type": "Organization", "@id": format!("{base}/#publisher"), "name": PUBLISHER, "url": "https://github.com/foulfoxhacks", "sameAs": [REPO_URL]}),
-        json!({"@type": "WebSite", "@id": format!("{base}/#website"), "url": format!("{base}/"), "name": "OpenRadio", "publisher": {"@id": format!("{base}/#publisher")}, "inLanguage": "en"}),
+        json!({"@type": "Organization", "@id": format!("{base}/#publisher"), "name": PUBLISHER, "url": "https://github.com/foulfoxhacks", "sameAs": [REPO_URL],
+               "logo": brand().mark.as_ref().map(|m| format!("{base}{m}"))}),
+        json!({"@type": "WebSite", "@id": format!("{base}/#website"), "url": format!("{base}/"), "name": "Open-Radio Network", "publisher": {"@id": format!("{base}/#publisher")}, "inLanguage": "en"}),
         json!({"@type": "WebPage", "@id": canonical, "url": canonical, "name": p.title, "description": p.desc, "inLanguage": "en",
                "isPartOf": {"@id": format!("{base}/#website")}, "publisher": {"@id": format!("{base}/#publisher")},
                "breadcrumb": {"@id": format!("{canonical}#breadcrumb")}, "dateModified": p.modified}),
@@ -90,19 +164,39 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
         .map(|(n, u)| format!(r#"<a href="{}">{}</a>"#, esc(u), esc(n)))
         .collect();
     let (t, d) = (esc(&p.title), esc(&p.desc));
+    let b = brand();
+    let icon = b.mark.as_ref().map_or(String::new(), |m| {
+        format!(r#"<link rel="icon" href="{m}">"#)
+    });
+    let mark = b.mark.as_ref().map_or(String::new(), |m| {
+        format!(r#"<img class="mark" src="{m}" alt="" width="36" height="36">"#)
+    });
+    let (card, social) = match &b.og {
+        Some((u, size)) => (
+            "summary_large_image",
+            format!(
+                r#"<meta property="og:image" content="{base}{u}">{}<meta property="og:image:alt" content="Open-Radio Network logo"><meta name="twitter:image" content="{base}{u}">"#,
+                size.map_or(String::new(), |(w, h)| format!(
+                    r#"<meta property="og:image:width" content="{w}"><meta property="og:image:height" content="{h}">"#
+                ))
+            ),
+        ),
+        None => ("summary", String::new()),
+    };
     Html(format!(
         r##"<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{t} · OpenRadio</title>
+<title>{t} · Open-Radio Network</title>
 <meta name="description" content="{d}">
 <link rel="canonical" href="{canonical}">{robots}
 <meta name="author" content="{PUBLISHER}"><meta name="publisher" content="{PUBLISHER}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="OpenRadio"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{canonical}">
-<meta name="twitter:card" content="summary"><meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Open-Radio Network"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{canonical}">
+<meta name="twitter:card" content="{card}"><meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}">{social}
+<meta name="theme-color" content="#101A33">{icon}
 <link rel="stylesheet" href="/assets/site.css"><link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
 <script type="application/ld+json">{ld}</script></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="bar"><nav aria-label="Primary"><a class="brand" href="/">OpenRadio</a><a href="/countries/">Explore</a><a href="/systems/">Systems</a><a href="/tools/sdrtrunk/">Playlist Builder</a><a href="/api/docs/">API</a><a href="/about/sources/">Sources</a></nav></header>
+<header class="bar"><nav aria-label="Primary"><a class="brand" href="/" aria-label="Open-Radio Network home">{mark}<span class="wm"><span class="wm1">OPEN-RADIO</span><span class="wm2">NETWORK</span></span></a><a href="/countries/">Explore</a><a href="/systems/">Systems</a><a href="/tools/sdrtrunk/">Playlist Builder</a><a href="/api/docs/">API</a><a href="/about/sources/">Sources</a></nav></header>
 <nav class="crumbs" aria-label="Breadcrumb">{nav}</nav>
 <main id="main"><h1>{t}</h1>
 {body}</main>
@@ -119,7 +213,7 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 }
 
 pub fn missing() -> Response {
-    (StatusCode::NOT_FOUND, Html("<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Not found · OpenRadio</title><meta name=\"robots\" content=\"noindex\"></head><body><h1>Not found</h1><p><a href=\"/\">OpenRadio home</a></p></body></html>")).into_response()
+    (StatusCode::NOT_FOUND, Html("<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Not found · Open-Radio Network</title><meta name=\"robots\" content=\"noindex\"></head><body><h1>Not found</h1><p><a href=\"/\">Open-Radio Network home</a></p></body></html>")).into_response()
 }
 
 fn badge<T: serde::Serialize>(v: T) -> String {
@@ -151,7 +245,7 @@ fn home_crumb() -> (String, String) {
 
 async fn home(State(st): State<AppState>) -> Html<String> {
     let mut body = String::from(
-        r#"<p class="lede">OpenRadio is a free, community-maintained directory of public radio systems, sites, frequencies and talkgroups, with an open API and SDRTrunk playlist tools. No subscription is required for reference data or the API.</p><h2>Explore by location</h2><ul class="cols">"#,
+        r#"<p class="tagline">Listen <span>•</span> Connect <span>•</span> Broadcast</p><p class="lede">Open-Radio Network is a free, community-maintained directory of public radio systems, sites, frequencies and talkgroups, with an open API and SDRTrunk playlist tools. No subscription is required for reference data or the API.</p><h2>Explore by location</h2><ul class="cols">"#,
     );
     for c in &st.countries {
         for r in &c.regions {
@@ -193,7 +287,7 @@ async fn countries(State(st): State<AppState>) -> Html<String> {
         &st,
         Page {
             title: "Countries".into(),
-            desc: "Browse the OpenRadio directory by country.".into(),
+            desc: "Browse the Open-Radio Network directory by country.".into(),
             path: "/countries/".into(),
             crumbs: vec![home_crumb(), ("Countries".into(), "/countries/".into())],
             index: true,
@@ -258,7 +352,7 @@ async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String
         .count();
     let systems: Vec<&RadioSystem> = st.systems.iter().filter(|s| s.region == r.code).collect();
     let mut body = format!(
-        r#"<p class="lede">{name} has {n} counties in the OpenRadio inventory; {assessed} have been assessed so far. {ns} radio system record(s) are published for {name}. Unassessed counties are not claimed to have, or lack, any particular system.</p><h2>Radio systems in {name}</h2>"#,
+        r#"<p class="lede">{name} has {n} counties in the Open-Radio Network inventory; {assessed} have been assessed so far. {ns} radio system record(s) are published for {name}. Unassessed counties are not claimed to have, or lack, any particular system.</p><h2>Radio systems in {name}</h2>"#,
         name = esc(&r.name),
         n = counties.len(),
         ns = systems.len()
@@ -320,7 +414,7 @@ async fn county(
     let local: Vec<&RadioSystem> = st.systems_in_county(k).collect();
     let name = k.display_name();
     let mut body = format!(
-        r#"<p class="lede">{} is in {}, {} (FIPS {}). OpenRadio assessment status: {}.</p>"#,
+        r#"<p class="lede">{} is in {}, {} (FIPS {}). Open-Radio Network assessment status: {}.</p>"#,
         esc(&name),
         esc(&r.name),
         esc(&c.name),
@@ -396,7 +490,7 @@ async fn systems(State(st): State<AppState>) -> Html<String> {
         &st,
         Page {
             title: "Radio systems".into(),
-            desc: "Index of public radio systems in the OpenRadio directory.".into(),
+            desc: "Index of public radio systems in the Open-Radio Network directory.".into(),
             path: "/systems/".into(),
             crumbs: vec![home_crumb(), ("Systems".into(), "/systems/".into())],
             index: true,
@@ -421,7 +515,7 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         .unwrap_or("an operator not yet recorded");
     // Answer-first summary built only from stored facts.
     let mut body = format!(
-        r#"<p class="lede">{name} is a {scope} {proto} radio system in {region}, operated by {op}. OpenRadio documents {ns} site(s) and {nt} talkgroup(s) for it. Verification status: {v}. Last updated: {m}. Live feeds: none authorized yet.</p>"#,
+        r#"<p class="lede">{name} is a {scope} {proto} radio system in {region}, operated by {op}. Open-Radio Network documents {ns} site(s) and {nt} talkgroup(s) for it. Verification status: {v}. Last updated: {m}. Live feeds: none authorized yet.</p>"#,
         name = esc(&s.name),
         scope = esc(&s.scope),
         proto = s.protocol.label(),
@@ -570,7 +664,7 @@ async fn sdrtrunk_tool(State(st): State<AppState>) -> Html<String> {
         &st,
         Page {
             title: "SDRTrunk playlist builder".into(),
-            desc: "Generate validated SDRTrunk v4 playlists from verified OpenRadio system data."
+            desc: "Generate validated SDRTrunk v4 playlists from verified Open-Radio Network system data."
                 .into(),
             path: "/tools/sdrtrunk/".into(),
             crumbs: vec![
@@ -583,7 +677,7 @@ async fn sdrtrunk_tool(State(st): State<AppState>) -> Html<String> {
             index: true,
             body,
             ld: vec![
-                json!({"@type": "SoftwareApplication", "name": "OpenRadio SDRTrunk playlist builder", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}),
+                json!({"@type": "SoftwareApplication", "name": "Open-Radio Network SDRTrunk playlist builder", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}),
             ],
             modified: None,
         },
@@ -593,7 +687,7 @@ async fn sdrtrunk_tool(State(st): State<AppState>) -> Html<String> {
 async fn api_docs(State(st): State<AppState>) -> Html<String> {
     let spec = crate::openapi();
     let mut body = String::from(
-        r#"<p class="lede">The OpenRadio API is free, read-only and needs no key. Responses are JSON and include <code>meta.attribution</code> for every source they contain. Machine-readable specification: <a href="/api/v1/openapi.json">openapi.json</a>.</p><table><thead><tr><th scope="col">Endpoint</th><th scope="col">Description</th></tr></thead><tbody>"#,
+        r#"<p class="lede">The Open-Radio Network API is free, read-only and needs no key. Responses are JSON and include <code>meta.attribution</code> for every source they contain. Machine-readable specification: <a href="/api/v1/openapi.json">openapi.json</a>.</p><table><thead><tr><th scope="col">Endpoint</th><th scope="col">Description</th></tr></thead><tbody>"#,
     );
     for (path, op) in spec["paths"].as_object().unwrap() {
         let _ = write!(
@@ -604,14 +698,14 @@ async fn api_docs(State(st): State<AppState>) -> Html<String> {
         );
     }
     body.push_str("</tbody></table>");
-    render(&st, Page { title: "OpenRadio API".into(), desc: "Free public API for radio systems, talkgroups and frequencies, with attribution metadata.".into(), path: "/api/docs/".into(),
+    render(&st, Page { title: "Open-Radio Network API".into(), desc: "Free public API for radio systems, talkgroups and frequencies, with attribution metadata.".into(), path: "/api/docs/".into(),
         crumbs: vec![home_crumb(), ("API".into(), "/api/docs/".into())], index: true, body,
-        ld: vec![json!({"@type": "TechArticle", "headline": "OpenRadio API", "author": {"@id": format!("{}/#publisher", st.base_url)}})], modified: None })
+        ld: vec![json!({"@type": "TechArticle", "headline": "Open-Radio Network API", "author": {"@id": format!("{}/#publisher", st.base_url)}})], modified: None })
 }
 
 async fn sources(State(st): State<AppState>) -> Html<String> {
     let mut body = String::from(
-        r#"<p class="lede">Every OpenRadio record names its source. This registry lists each source, how it is acquired, and whether its data may be published. Sources whose terms do not permit reuse are listed for transparency, but their data is never served.</p><table><thead><tr><th scope="col">Source</th><th scope="col">Class</th><th scope="col">License</th><th scope="col">Published</th><th scope="col">Last policy review</th></tr></thead><tbody>"#,
+        r#"<p class="lede">Every Open-Radio Network record names its source. This registry lists each source, how it is acquired, and whether its data may be published. Sources whose terms do not permit reuse are listed for transparency, but their data is never served.</p><table><thead><tr><th scope="col">Source</th><th scope="col">Class</th><th scope="col">License</th><th scope="col">Published</th><th scope="col">Last policy review</th></tr></thead><tbody>"#,
     );
     for s in st.registry.sources.values() {
         let class = serde_json::to_value(s.class)
@@ -638,7 +732,8 @@ async fn sources(State(st): State<AppState>) -> Html<String> {
         &st,
         Page {
             title: "Data sources and licensing".into(),
-            desc: "Where OpenRadio data comes from, and which sources may be published.".into(),
+            desc: "Where Open-Radio Network data comes from, and which sources may be published."
+                .into(),
             path: "/about/sources/".into(),
             crumbs: vec![home_crumb(), ("Sources".into(), "/about/sources/".into())],
             index: true,
@@ -650,14 +745,38 @@ async fn sources(State(st): State<AppState>) -> Html<String> {
 }
 
 /// Design tokens: dense, console-style layout; WCAG AA contrast in both schemes.
-const CSS: &str = r#":root{--bg:#f6f8fa;--panel:#fff;--fg:#1f2328;--muted:#59636e;--line:#d1d9e0;--accent:#0b5cad;--ok-bg:#dafbe1;--ok-fg:#116329;--warn-bg:#fff8c5;--warn-fg:#6c4a00;--bad-bg:#ffebe9;--bad-fg:#a40e26;--neutral-bg:#eaeef2;--font:system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
-@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#151b23;--fg:#e6edf3;--muted:#9198a1;--line:#30363d;--accent:#4493f8;--ok-bg:#0f3d22;--ok-fg:#7ee2a0;--warn-bg:#3d2e00;--warn-fg:#f2cc60;--bad-bg:#4c1219;--bad-fg:#ffa198;--neutral-bg:#262c36}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 var(--font)}a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--panel);padding:4px 8px}
-.bar{background:var(--panel);border-bottom:1px solid var(--line);padding:.5rem 1rem}.bar nav{display:flex;flex-wrap:wrap;gap:1rem;max-width:80rem;margin:0 auto}.brand{font-weight:700}
-.crumbs,main,footer{max-width:80rem;margin:0 auto;padding:0 1rem}.crumbs{font-size:.85rem;padding-top:.5rem}.crumbs a+a::before{content:"/";margin:0 .4rem;color:var(--muted)}
-h1{font-size:1.6rem;margin:.75rem 0}h2{font-size:1.15rem;margin:1.5rem 0 .5rem;border-bottom:1px solid var(--line);padding-bottom:.25rem}.lede{font-size:1.05rem;max-width:60rem}.meta{color:var(--muted);font-size:.85rem}
-table{border-collapse:collapse;width:100%;background:var(--panel);font-size:.9rem}th,td{border-bottom:1px solid var(--line);padding:.3rem .5rem;text-align:left;vertical-align:top}th{position:sticky;top:0;background:var(--panel);font-weight:600}td:first-child{white-space:nowrap}
-.scroll{max-height:70vh;overflow:auto;border:1px solid var(--line)}.cols{columns:3 14rem}code{font-family:var(--mono);font-size:.85em}
-.badge{display:inline-block;font-size:.75rem;padding:0 .45rem;border-radius:.6rem;background:var(--neutral-bg);white-space:nowrap}.ok{background:var(--ok-bg);color:var(--ok-fg)}.warn{background:var(--warn-bg);color:var(--warn-fg)}.bad{background:var(--bad-bg);color:var(--bad-fg)}
-footer{margin-top:2rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}"#;
+const CSS: &str = r#"@font-face{font-family:"Orbitron";src:local("Orbitron"),url(/assets/fonts/orbitron.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Montserrat";src:local("Montserrat"),url(/assets/fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--midnight:#101A33;--cyan:#16C7E8;--blue:#2878E7;--violet:#7657D6;--mint:#49D6B0;--white:#F7FAFF;
+--bg:#0B1226;--panel:#121D3B;--panel2:#18254A;--fg:var(--white);--muted:#A7B3D1;--line:#26355F;--accent:var(--cyan);
+--grad:linear-gradient(90deg,var(--cyan),var(--blue) 50%,var(--violet));
+--ok-bg:rgba(73,214,176,.14);--ok-fg:var(--mint);--warn-bg:rgba(242,190,80,.14);--warn-fg:#F2BE50;--bad-bg:rgba(255,107,129,.14);--bad-fg:#FF8A9B;--neutral-bg:#223158;
+--font:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;--display:"Orbitron","Montserrat",system-ui,sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--r:.75rem}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);font:15px/1.6 var(--font);background:radial-gradient(70rem 40rem at 90% -15%,rgba(118,87,214,.28),transparent 60%),radial-gradient(55rem 32rem at -10% -5%,rgba(22,199,232,.14),transparent 60%),var(--bg);background-attachment:fixed;min-height:100vh}
+a{color:var(--accent);text-underline-offset:.18em}a:hover{color:var(--white)}a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:.25rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--panel);padding:4px 8px;z-index:9}
+.bar{position:sticky;top:0;z-index:5;background:rgba(16,26,51,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(22,199,232,.15)}
+.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1.4rem;max-width:80rem;margin:0 auto;padding:.55rem 1rem}
+.bar nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.9rem}.bar nav a:hover{color:var(--cyan)}
+.bar .brand{display:flex;align-items:center;gap:.6rem;margin-right:auto;color:var(--white)}.mark{display:block;width:36px;height:36px}
+.wm{display:flex;flex-direction:column;line-height:1}.wm1{font:800 1.02rem/1 var(--display);letter-spacing:.05em;color:var(--white)}
+.wm2{font:700 .56rem/1 var(--display);letter-spacing:.62em;margin-top:.3rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.crumbs,main,footer{max-width:80rem;margin:0 auto;padding:0 1rem}.crumbs{font-size:.8rem;padding-top:.9rem;color:var(--muted)}.crumbs a{color:var(--muted)}.crumbs a+a::before{content:"/";margin:0 .45rem;color:var(--line)}
+h1,h2,h3{font-family:var(--display);letter-spacing:.02em;line-height:1.2}
+h1{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.3rem);font-weight:800;margin:.8rem 0 .6rem}
+h2{font-size:1.05rem;font-weight:700;margin:2rem 0 .7rem;padding-bottom:.4rem;border-bottom:1px solid var(--line);position:relative}
+h2::after{content:"";position:absolute;left:0;bottom:-1px;width:3.5rem;height:2px;background:var(--grad)}
+.tagline{font:600 .78rem var(--font);letter-spacing:.42em;text-transform:uppercase;color:var(--muted);margin:.2rem 0 1rem}.tagline span{color:var(--violet);margin:0 .5em}
+.lede{font-size:1.06rem;max-width:62rem;color:#DCE3F5}.meta{color:var(--muted);font-size:.85rem}
+ul{padding-left:1.2rem}li::marker{color:var(--blue)}
+table{border-collapse:separate;border-spacing:0;width:100%;background:var(--panel);font-size:.9rem;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+th,td{border-bottom:1px solid var(--line);padding:.45rem .65rem;text-align:left;vertical-align:top}tr:last-child td{border-bottom:0}tbody tr:hover td{background:rgba(40,120,231,.08)}
+th{position:sticky;top:0;background:var(--panel2);font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}td:first-child{white-space:nowrap}
+.scroll{max-height:70vh;overflow:auto;border-radius:var(--r)}.cols{columns:3 14rem}code{font-family:var(--mono);font-size:.85em;background:var(--panel2);padding:.05rem .3rem;border-radius:.3rem}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:.8rem;overflow:auto}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;padding:.05rem .55rem;border-radius:1rem;background:var(--neutral-bg);color:var(--muted);white-space:nowrap}
+.ok{background:var(--ok-bg);color:var(--ok-fg)}.warn{background:var(--warn-bg);color:var(--warn-fg)}.bad{background:var(--bad-bg);color:var(--bad-fg)}
+.live{background:var(--violet);color:var(--white)}.live::before{content:"●";margin-right:.35em;font-size:.7em}
+footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:no-preference){a,.bar nav a{transition:color .15s}}"#;
