@@ -1,7 +1,11 @@
 # Runs the configured coding agent for an approved task in an isolated worktree with bounded
 # repair loops (`oaes run`), then pushes the task branch and opens a pull request. Agents never
-# merge. Requires the ANTHROPIC_API_KEY secret for the default `claude-code` provider; without it
-# the task is marked blocked with an explanation. Optional OAES_GH_TOKEN (fine-grained token or
+# merge. The default `claude-code` provider authenticates with the ANTHROPIC_API_KEY secret or,
+# without one, through workload identity federation (repository variables
+# ANTHROPIC_FEDERATION_RULE_ID and ANTHROPIC_ORGANIZATION_ID, optional ANTHROPIC_SERVICE_ACCOUNT_ID
+# and ANTHROPIC_WORKSPACE_ID; no stored key). With neither, the task is marked blocked.
+# Task state is posted back to the issue after every run, so a re-approval resumes the task from
+# its branch instead of starting over. Optional OAES_GH_TOKEN (fine-grained token or
 # GitHub App token with contents + pull-requests write) makes the PR trigger CI; PRs opened with
 # the default GITHUB_TOKEN do not start other workflows.
 name: agent-execution
@@ -12,6 +16,7 @@ permissions:
   contents: write
   issues: write
   pull-requests: write
+  id-token: write
 concurrency:
   group: oaes-agent-${{ github.event.issue.number }}
   cancel-in-progress: false
@@ -41,22 +46,49 @@ jobs:
           components: rustfmt, clippy
       - uses: Swatinem/rust-cache@v2
       - name: Recover task specification
+        id: recover
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "repos/$GH_REPO/issues/$ISSUE/comments" --paginate --jq '.[].body' > comments.md
+          # Only records posted by this repository's workflows count; a task block pasted into a
+          # comment by anyone else is ignored.
+          gh api "repos/$GH_REPO/issues/$ISSUE/comments" --paginate \
+            --jq '.[] | select(.user.login == "github-actions[bot]") | .body' > comments.md
           cargo run -q -p oaes -- recover --comment comments.md --out-task task.json
-      - name: Check provider credentials
+      - name: Provider credentials (API key, else workload identity federation)
         id: creds
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RULE: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ORG: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          SVC: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          WS: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
         run: |
-          if [ -z "$ANTHROPIC_API_KEY" ]; then
+          block() {
             gh label create "oaes:status/blocked" --color b60205 2>/dev/null || true
             gh issue edit "$ISSUE" --add-label "oaes:status/blocked"
-            gh issue comment "$ISSUE" --body "OAES blocked: the \`ANTHROPIC_API_KEY\` repository secret is not configured, so no coding agent can run. An administrator must add it (Settings → Secrets and variables → Actions) and re-apply \`oaes:approved\`."
-            echo "ok=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "ok=true" >> "$GITHUB_OUTPUT"
+            gh issue comment "$ISSUE" --body "OAES blocked: $1"
+            echo "ok=false" >> "$GITHUB_OUTPUT"; exit 0
+          }
+          if [ -n "$ANTHROPIC_API_KEY" ]; then echo "auth=api-key" >> "$GITHUB_OUTPUT"; echo "ok=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          [ -n "$RULE" ] && [ -n "$ORG" ] || block "no provider credentials. Add the \`ANTHROPIC_API_KEY\` secret, or the \`ANTHROPIC_FEDERATION_RULE_ID\` and \`ANTHROPIC_ORGANIZATION_ID\` repository variables for workload identity federation, then re-apply \`oaes:approved\`."
+          jwt=$(curl -sSf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" | jq -r '.value // empty') || true
+          [ -n "$jwt" ] || block "could not obtain a GitHub OIDC token for workload identity federation."
+          echo "::add-mask::$jwt"
+          body=$(jq -n --arg a "$jwt" --arg r "$RULE" --arg o "$ORG" --arg s "$SVC" --arg w "$WS" \
+            '{grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer", assertion: $a, federation_rule_id: $r, organization_id: $o}
+             + (if $s != "" then {service_account_id: $s} else {} end) + (if $w != "" then {workspace_id: $w} else {} end)')
+          resp=$(curl -sS https://api.anthropic.com/v1/oauth/token -H "content-type: application/json" --data "$body")
+          token=$(jq -r '.access_token // empty' <<<"$resp" 2>/dev/null) || true
+          if [ -z "$token" ]; then
+            # Only the error type and message are reported; the response never contains the assertion.
+            err=$(jq -r '[.error.type, .error.message] | map(select(. != null)) | join(": ")' <<<"$resp" 2>/dev/null)
+            block "workload identity federation token exchange failed (\`${err:-unparseable response}\`). Check that the federation rule trusts this repository's GitHub OIDC issuer, subject and audience \`https://api.anthropic.com\`, and that the workspace is set when the rule covers several."
           fi
+          echo "::add-mask::$token"
+          echo "ANTHROPIC_AUTH_TOKEN=$token" >> "$GITHUB_ENV"
+          echo "auth=wif" >> "$GITHUB_OUTPUT"; echo "ok=true" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v6
         if: steps.creds.outputs.ok == 'true'
         with:
@@ -71,6 +103,8 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           set +e
+          # An empty key would shadow the federation token.
+          [ -n "${ANTHROPIC_API_KEY:-}" ] || unset ANTHROPIC_API_KEY
           cargo build -q -p oaes
           ./target/debug/oaes run --task task.json --base origin/main > result.json
           echo "code=$?" >> "$GITHUB_OUTPUT"
@@ -90,6 +124,20 @@ jobs:
             echo "This PR was produced by an OAES agent. It needs independent review and a human approval before merge."; echo
             cat "$wt/engineering/REPORTS/runs/$id.md"; } > pr-body.md
           draft=""; [ "$RUN_CODE" = "4" ] && draft="--draft"
-          gh pr create --head "$branch" --base main --title "$id: $title" --body-file pr-body.md $draft
+          existing=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh pr comment "$existing" --body-file pr-body.md   # resumed task: same PR, new session log
+          else
+            gh pr create --head "$branch" --base main --title "$id: $title" --body-file pr-body.md $draft
+          fi
           for l in "oaes:status/$status"; do gh label create "$l" --color 0b5cad 2>/dev/null || true; done
           gh issue edit "$ISSUE" --remove-label "oaes:status/specified" --add-label "oaes:status/$status" || true
+      - name: Save task state for the next session
+        if: always() && steps.recover.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -x target/debug/oaes ] || cargo build -q -p oaes
+          ./target/debug/oaes state-comment --task task.json \
+            --note "Run ${{ github.run_id }} (${{ job.status }}). Re-apply \`oaes:approved\` to resume from the task branch." > state.md
+          gh issue comment "$ISSUE" --body-file state.md

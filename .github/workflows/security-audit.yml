@@ -20,7 +20,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Check that the dependency graph is enabled
+        id: graph
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RANGE: ${{ github.event.pull_request.base.sha }}...${{ github.event.pull_request.head.sha }}
+        run: |
+          if gh api "repos/${{ github.repository }}/dependency-graph/compare/$RANGE" > /dev/null 2>&1; then
+            echo "on=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Dependency review skipped: the dependency graph is disabled for this repository (Settings → Code security → Dependency graph). cargo-audit still runs."
+            echo "on=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/dependency-review-action@v5
+        if: steps.graph.outputs.on == 'true'
         with:
           fail-on-severity: high
   secrets:

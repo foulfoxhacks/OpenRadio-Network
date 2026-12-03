@@ -10,15 +10,33 @@
   "approval_label": "oaes:human-approved",
   "execute_label": "oaes:approved",
   "default_provider": "claude-code",
+  "fallback_providers": [],
   "providers": {
     "claude-code": {
-      "description": "Anthropic Claude Code CLI in non-interactive mode. Needs ANTHROPIC_API_KEY.",
-      "command": ["claude", "-p", "--permission-mode", "acceptEdits", "--max-turns", "80", "--disallowedTools", "Bash(git push:*)", "Bash(gh:*)", "WebFetch"],
-      "secret_env": "ANTHROPIC_API_KEY"
+      "description": "Anthropic Claude Code CLI in non-interactive mode. Authenticates with ANTHROPIC_API_KEY, or ANTHROPIC_AUTH_TOKEN (the agent-execution workflow obtains one through workload identity federation).",
+      "command": [
+        "claude",
+        "-p",
+        "--permission-mode",
+        "acceptEdits",
+        "--max-turns",
+        "80",
+        "--disallowedTools",
+        "Bash(git push:*)",
+        "Bash(gh:*)",
+        "WebFetch"
+      ],
+      "secret_env": [
+        "ANTHROPIC_API_KEY",
+        "ANTHROPIC_AUTH_TOKEN"
+      ]
     },
     "custom": {
       "description": "Any CLI agent that reads the task prompt on stdin and edits files in the working directory.",
-      "command": ["your-agent", "--stdin"],
+      "command": [
+        "your-agent",
+        "--stdin"
+      ],
       "secret_env": null
     }
   }

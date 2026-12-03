@@ -451,7 +451,22 @@ pub fn spec_markdown(t: &Task, cfg: &Config) -> String {
     )
 }
 
-/// Recover a task embedded by [`spec_markdown`].
+/// Short issue comment carrying the current task record, posted after every run so the next
+/// session resumes from it (recovery takes the last embedded record).
+pub fn state_comment(t: &Task, note: &str) -> String {
+    let json = serde_json::to_string(t)
+        .unwrap()
+        .replace("-->", "--\\u003e");
+    let last = t.history.last().map_or("", |e| e.note.as_str());
+    format!(
+        "**OAES state:** `{}` on `{}`. Repair attempts used: {}. {note}\n\nLast event: {last}\n\n<!-- oaes-task {json} -->\n",
+        t.status.label(),
+        t.branch,
+        t.repair_attempts
+    )
+}
+
+/// Recover a task embedded by [`spec_markdown`] or [`state_comment`].
 pub fn task_from_markdown(md: &str) -> Option<Task> {
     let start = md.rfind("<!-- oaes-task ")? + "<!-- oaes-task ".len();
     let end = md[start..].find(" -->")? + start;

@@ -19,6 +19,10 @@ pub struct Settings {
     pub approval_label: String,
     pub execute_label: String,
     pub default_provider: String,
+    /// Tried in order when the chosen provider is unavailable (no credentials, cannot start,
+    /// authentication or capacity failure). Work already on the task branch is kept.
+    #[serde(default)]
+    pub fallback_providers: Vec<String>,
     pub providers: BTreeMap<String, Provider>,
 }
 
@@ -26,7 +30,26 @@ pub struct Settings {
 pub struct Provider {
     pub description: String,
     pub command: Vec<String>,
-    pub secret_env: Option<String>,
+    /// Credential variables; any one of them being set is enough. All are removed from the
+    /// environment of quality-gate commands. Accepts a string, a list or null.
+    #[serde(default, deserialize_with = "one_or_many")]
+    pub secret_env: Vec<String>,
+}
+
+fn one_or_many<'de, D: serde::Deserializer<'de>>(
+    d: D,
+) -> std::result::Result<Vec<String>, D::Error> {
+    #[derive(Deserialize)]
+    #[serde(untagged)]
+    enum V {
+        One(String),
+        Many(Vec<String>),
+    }
+    Ok(match Option::<V>::deserialize(d)? {
+        None => vec![],
+        Some(V::One(s)) => vec![s],
+        Some(V::Many(v)) => v,
+    })
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -104,6 +127,11 @@ impl Config {
     pub fn validate(&self) -> Result<()> {
         let mut errs = Vec::new();
         let s = &self.settings;
+        for f in &s.fallback_providers {
+            if !s.providers.contains_key(f) {
+                errs.push(format!("fallback provider `{f}` is not defined"))
+            }
+        }
         if !s.providers.contains_key(&s.default_provider) {
             errs.push(format!(
                 "default_provider `{}` is not defined",

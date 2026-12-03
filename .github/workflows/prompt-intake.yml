@@ -27,7 +27,7 @@ jobs:
       - name: Skip if already specified
         id: seen
         run: |
-          if gh api "repos/$GH_REPO/issues/$ISSUE/comments" --paginate --jq '.[].body' | grep -q '<!-- oaes-task '; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
+          if gh api "repos/$GH_REPO/issues/$ISSUE/comments" --paginate --jq '.[] | select(.user.login == "github-actions[bot]") | .body' | grep -q '<!-- oaes-task '; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
       - name: Classify and specify
         if: steps.seen.outputs.done != 'true'
         run: |

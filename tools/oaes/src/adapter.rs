@@ -188,7 +188,7 @@ impl CommandAdapter {
         }
     }
     fn scrub(&self) -> Vec<String> {
-        self.provider.secret_env.iter().cloned().collect()
+        self.provider.secret_env.clone()
     }
 }
 
@@ -205,12 +205,16 @@ impl AgentAdapter for CommandAdapter {
         ))
     }
     fn submit_task(&mut self, _task: &Task, prompt: &str, _ws: &Workspace) -> Result<()> {
-        if let Some(k) = &self.provider.secret_env
-            && std::env::var_os(k).is_none()
+        let env = &self.provider.secret_env;
+        if !env.is_empty()
+            && !env
+                .iter()
+                .any(|k| std::env::var_os(k).is_some_and(|v| !v.is_empty()))
         {
             return Err(Error::Invalid(format!(
-                "provider `{}` needs the {k} secret, which is not configured",
-                self.provider_name
+                "provider `{}` needs one of these credentials, none is configured: {}",
+                self.provider_name,
+                env.join(", ")
             )));
         }
         self.prompt = Some(prompt.to_string());
@@ -277,9 +281,154 @@ impl AgentAdapter for CommandAdapter {
     }
 }
 
+/// Failures that are the provider's, not the task's: the agent could not start, could not
+/// authenticate, or had no capacity. They never consume a repair attempt.
+pub fn provider_unavailable(out: &CmdOut) -> Option<String> {
+    if out.ok() || out.timed_out {
+        return None;
+    }
+    if out.code.is_none() {
+        return Some(
+            out.output_tail
+                .lines()
+                .next()
+                .unwrap_or("agent did not start")
+                .into(),
+        );
+    }
+    const MARKERS: [&str; 8] = [
+        "authentication_error",
+        "permission_error",
+        "invalid api key",
+        "invalid x-api-key",
+        "credit balance is too low",
+        "overloaded_error",
+        "rate_limit_error",
+        "not_found_error: model",
+    ];
+    let t = out.output_tail.to_lowercase();
+    MARKERS
+        .iter()
+        .find(|m| t.contains(*m))
+        .map(|m| format!("provider reported `{m}`"))
+}
+
+/// Tries providers in order: one without credentials is skipped, and one that turns out to be
+/// unavailable while running hands the same prompt to the next. Provider-independent by design.
+pub struct ChainAdapter {
+    links: Vec<CommandAdapter>,
+    cur: usize,
+    task: Option<Task>,
+    prompt: Option<String>,
+    /// Why each skipped provider was skipped (recorded in the run log).
+    pub skipped: Vec<String>,
+}
+
+impl ChainAdapter {
+    pub fn new(links: Vec<CommandAdapter>) -> Self {
+        Self {
+            links,
+            cur: 0,
+            task: None,
+            prompt: None,
+            skipped: vec![],
+        }
+    }
+    fn advance(&mut self, ws: &Workspace) -> bool {
+        let (Some(task), Some(prompt)) = (self.task.clone(), self.prompt.clone()) else {
+            return false;
+        };
+        while self.cur + 1 < self.links.len() {
+            self.cur += 1;
+            match self.links[self.cur].submit_task(&task, &prompt, ws) {
+                Ok(()) => return true,
+                Err(e) => self.skipped.push(e.to_string()),
+            }
+        }
+        false
+    }
+}
+
+impl AgentAdapter for ChainAdapter {
+    fn name(&self) -> &str {
+        self.links.get(self.cur).map_or("none", |l| l.name())
+    }
+    fn inspect_repository(&mut self, ws: &Workspace) -> Result<String> {
+        self.links[self.cur].inspect_repository(ws)
+    }
+    fn submit_task(&mut self, task: &Task, prompt: &str, ws: &Workspace) -> Result<()> {
+        self.task = Some(task.clone());
+        self.prompt = Some(prompt.into());
+        match self.links[self.cur].submit_task(task, prompt, ws) {
+            Ok(()) => Ok(()),
+            Err(e) => {
+                self.skipped.push(e.to_string());
+                if self.advance(ws) {
+                    Ok(())
+                } else {
+                    Err(Error::Invalid(format!(
+                        "no provider available: {}",
+                        self.skipped.join("; ")
+                    )))
+                }
+            }
+        }
+    }
+    fn execute_plan(&mut self, ws: &Workspace, timeout: Duration) -> Result<CmdOut> {
+        loop {
+            let out = self.links[self.cur].execute_plan(ws, timeout)?;
+            match provider_unavailable(&out) {
+                Some(why) => {
+                    self.skipped.push(format!("{}: {why}", self.name()));
+                    if !self.advance(ws) {
+                        return Ok(out);
+                    }
+                }
+                None => return Ok(out),
+            }
+        }
+    }
+    fn collect_changes(&self, ws: &Workspace) -> Result<Vec<String>> {
+        self.links[self.cur].collect_changes(ws)
+    }
+    fn collect_test_results(
+        &self,
+        ws: &Workspace,
+        gates: &[&Gate],
+        timeout: Duration,
+    ) -> Vec<GateResult> {
+        // Scrub every provider's credentials, not only the active one's.
+        let scrub: Vec<String> = self.links.iter().flat_map(|l| l.scrub()).collect();
+        gates
+            .iter()
+            .filter(|g| !g.ci_only)
+            .map(|g| GateResult {
+                gate: g.id.clone(),
+                blocking: g.blocking,
+                result: run_cmd(&g.command, &ws.dir, None, timeout, &scrub),
+            })
+            .collect()
+    }
+    fn cancel_task(&mut self) -> Result<()> {
+        self.prompt = None;
+        self.links[self.cur].cancel_task()
+    }
+    fn report_completion(&self, task: &Task, run: &RunLog) -> String {
+        let mut s = run.to_markdown(task, self.name());
+        if !self.skipped.is_empty() {
+            s.push_str("## Providers skipped\n\n");
+            for k in &self.skipped {
+                s.push_str(&format!("- {k}\n"))
+            }
+        }
+        s
+    }
+}
+
 #[derive(Debug, Clone, Serialize)]
 pub struct Attempt {
     pub number: u32,
+    pub provider: String,
     pub agent: CmdOut,
     pub changed_files: Vec<String>,
     pub gates: Vec<GateResult>,
@@ -311,8 +460,8 @@ impl RunLog {
             self.note
         );
         for a in &self.attempts {
-            s.push_str(&format!("## Attempt {}\n\nAgent exit: {:?}{} in {:.0}s. Changed files: {}.\n\n| Gate | Blocking | Result | Seconds |\n|---|---|---|---|\n",
-                a.number, a.agent.code, if a.agent.timed_out { " (timed out)" } else { "" }, a.agent.seconds, a.changed_files.len()));
+            s.push_str(&format!("## Attempt {} (`{}`)\n\nAgent exit: {:?}{} in {:.0}s. Changed files: {}.\n\n| Gate | Blocking | Result | Seconds |\n|---|---|---|---|\n",
+                a.number, a.provider, a.agent.code, if a.agent.timed_out { " (timed out)" } else { "" }, a.agent.seconds, a.changed_files.len()));
             for g in &a.gates {
                 s.push_str(&format!(
                     "| {} | {} | {} | {:.0} |\n",
@@ -371,17 +520,21 @@ pub fn run_task(
             dir.display()
         )));
     }
-    let wt = git(
-        &cfg.root,
-        &[
-            "worktree",
-            "add",
-            "-b",
-            &task.branch,
-            &dir.to_string_lossy(),
-            base,
-        ],
-    );
+    // Resume: a branch left by an earlier session keeps its commits; nothing is redone.
+    let exists = |r: String| git(&cfg.root, &["rev-parse", "--verify", "--quiet", &r]).ok();
+    let d = dir.to_string_lossy().to_string();
+    let remote = format!("origin/{}", task.branch);
+    let (args, resumed): (Vec<&str>, bool) = if exists(format!("refs/heads/{}", task.branch)) {
+        (vec!["worktree", "add", &d, &task.branch], true)
+    } else if exists(format!("refs/remotes/{remote}")) {
+        (
+            vec!["worktree", "add", "-b", &task.branch, &d, &remote],
+            true,
+        )
+    } else {
+        (vec!["worktree", "add", "-b", &task.branch, &d, base], false)
+    };
+    let wt = git(&cfg.root, &args);
     if !wt.ok() {
         return Err(Error::Invalid(format!(
             "git worktree add failed: {}",
@@ -392,7 +545,15 @@ pub fn run_task(
         dir: dir.clone(),
         branch: task.branch.clone(),
     };
-    let start_state = adapter.inspect_repository(&ws)?;
+    let start_state = format!(
+        "{}{}",
+        adapter.inspect_repository(&ws)?,
+        if resumed {
+            " (resumed from existing task branch)"
+        } else {
+            ""
+        }
+    );
     let timeout = Duration::from_secs(s.agent_timeout_minutes * 60);
     let mut log = RunLog {
         task_id: task.id.clone(),
@@ -413,7 +574,10 @@ pub fn run_task(
     )?;
     let mut failure: Option<String> = None;
     loop {
-        let prompt = build_prompt(cfg, task, failure.as_deref());
+        let mut prompt = build_prompt(cfg, task, failure.as_deref());
+        if resumed && log.attempts.is_empty() {
+            prompt.push_str(&format!("\n# Resuming\nBranch `{}` already holds work from an earlier session; the task history above and `engineering/REPORTS/runs/{}.md` say what was done. Continue from the current files. Do not redo completed work.\n", task.branch, task.id));
+        }
         if let Err(e) = adapter.submit_task(task, &prompt, &ws) {
             log.note = e.to_string();
             task.transition(Status::Blocked, &log.note, today, s.max_repair_attempts)?;
@@ -421,6 +585,18 @@ pub fn run_task(
         }
         let agent = adapter.execute_plan(&ws, timeout)?;
         let changed = adapter.collect_changes(&ws)?;
+        if let Some(why) = provider_unavailable(&agent) {
+            log.note = format!("provider `{}` unavailable: {why}", adapter.name());
+            log.attempts.push(Attempt {
+                number: log.attempts.len() as u32 + 1,
+                provider: adapter.name().into(),
+                agent,
+                changed_files: changed,
+                gates: vec![],
+            });
+            task.transition(Status::Blocked, &log.note, today, s.max_repair_attempts)?;
+            break;
+        }
         task.transition(
             Status::Verifying,
             &format!(
@@ -469,6 +645,7 @@ pub fn run_task(
         };
         log.attempts.push(Attempt {
             number: log.attempts.len() as u32 + 1,
+            provider: adapter.name().into(),
             agent,
             changed_files: changed,
             gates: results,
@@ -510,7 +687,11 @@ pub fn run_task(
     std::fs::create_dir_all(&report_dir)
         .map_err(|e| Error::Io(report_dir.display().to_string(), e))?;
     let log_path = report_dir.join(format!("{}.md", task.id));
-    std::fs::write(&log_path, adapter.report_completion(task, &log))
+    // Earlier sessions' logs on a resumed branch are kept; this session is appended.
+    let earlier = std::fs::read_to_string(&log_path)
+        .map(|s| s + "\n---\n\n")
+        .unwrap_or_default();
+    std::fs::write(&log_path, earlier + &adapter.report_completion(task, &log))
         .map_err(|e| Error::Io(log_path.display().to_string(), e))?;
     let msg = format!(
         "oaes: {} {}{}\n\nTask: {}\nOutcome: {}\n",
