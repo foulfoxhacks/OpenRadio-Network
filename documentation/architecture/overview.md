@@ -9,7 +9,7 @@
             └──────────────────────────────┴▶ seo-audit (CI) ─────┘
  packages/radio-schema  — shared types (integer Hz, talkgroups, provenance, geography)
  packages/sdrtrunk      — SDRTrunk v4 playlists (used by /api/v1/systems/{id}/sdrtrunk.xml)
- data/schemas           — PostgreSQL + PostGIS target schema (CI-tested; API still reads JSON seed)
+ data/schemas           — PostgreSQL + PostGIS target schema (CI-tested); `openradio-sql` loads the seed into it
  tools/oaes             — engineering automation (see documentation/operations/oaes.md)
 ```
 
