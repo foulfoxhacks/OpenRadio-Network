@@ -1,6 +1,3 @@
-[OPENRADIO_README_BLUEPRINT.md](https://github.com/user-attachments/files/35826002/OPENRADIO_README_BLUEPRINT.md)
-<div align="center">
-
 # 📡 OpenRadio-Network a free community alternative to Radio Reference offering zero paywall and better features:
 
 ### The Open Platform for Radio Discovery, Live Listening & Community-Powered Intelligence
