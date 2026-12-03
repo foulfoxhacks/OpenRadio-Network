@@ -70,6 +70,25 @@ jobs:
           test "$(psql -tAc "select count(*) from pg_tables where schemaname='public' and tablename not like 'spatial_ref_sys'")" = "0"
           for up in $(ls data/schemas/migrations/*.up.sql | sort); do psql -v ON_ERROR_STOP=1 -q -f "$up"; done
           echo "migrations: up, constraint tests, down (clean), up again — OK" >> "$GITHUB_STEP_SUMMARY"
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Load seed data twice (idempotency) and check the database
+        env:
+          PGDATABASE: openradio_ci
+        run: |
+          set -euo pipefail
+          cargo run -q -p openradio-api --bin openradio-sql > load.sql
+          snapshot() { psql -tA -c "select (select count(*) from countries), (select count(*) from states), (select count(*) from counties),
+            (select count(*) from source_registry where admitted), (select count(*) from radio_systems), (select count(*) from provenance_records),
+            (select count(*) from public_radio_systems), (select count(*) from talkgroups), (select count(*) from frequencies)"; }
+          psql -v ON_ERROR_STOP=1 -q -f load.sql; first=$(snapshot)
+          psql -v ON_ERROR_STOP=1 -q -f load.sql; second=$(snapshot)
+          echo "after load 1: $first"; echo "after load 2: $second"
+          test "$first" = "$second"
+          test "$(psql -tAc "select count(*) from counties where state = 'US-OH'")" = "88"
+          test "$(psql -tAc "select count(*) from source_registry where id in ('radioreference-api','broadcastify')")" = "0"
+          test "$(psql -tAc "select count(*) from audit_events where action = 'seed_load'")" = "2"
+          echo "seed load: applied twice, identical row counts ($second) — OK" >> "$GITHUB_STEP_SUMMARY"
 
   approval-policy:
     if: github.event_name == 'pull_request'

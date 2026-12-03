@@ -9,7 +9,8 @@ Updated 2026-12-03. A phase is done only when it has working code and test evide
 | 0 | FCC ULS bulk file verification | blocked: fcc.gov refused automated fetch; verify manually |
 | 1 Foundation | Domain types, policy engine, read-only API, provenance on every record | done |
 | 1 | PostgreSQL + PostGIS schema with constraint tests | done (CI) |
-| 1 | DB loader (seed JSON → PostgreSQL), API on PostgreSQL | planned |
+| 1 | DB loader (seed JSON → PostgreSQL) | done (CI-verified load, idempotent) |
+| 1 | API on PostgreSQL | planned |
 | 1 | Authentication, RBAC, admin interface | planned |
 | 2 Ohio directory | 88-county inventory, region and county pages | partial: inventoried, 0 assessed |
 | 2 | MARCS-IP sites/talkgroups, independent systems | planned: needs permitted sources |

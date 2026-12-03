@@ -297,3 +297,36 @@ async fn openapi_lists_core_endpoints() {
     }
     assert!(json("/api/v1/feeds?region=US-OH").await["meta"]["notice"].is_string());
 }
+
+#[test]
+fn seed_sql_loads_only_admitted_sources_and_is_idempotent_shaped() {
+    let store = openradio_api::Store::load(
+        &std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../data/seed"),
+        "2026-12-03",
+        "https://openradio.example",
+    )
+    .unwrap();
+    let (sql, skipped) = openradio_api::sql::seed_sql(&store);
+    assert!(sql.starts_with("-- Generated") && sql.trim_end().ends_with("COMMIT;"));
+    for bad in ["radioreference-api", "broadcastify"] {
+        assert!(
+            skipped.contains(&bad.to_string()),
+            "{bad} must not be loaded"
+        );
+        assert!(!sql.contains(&format!("VALUES ('{bad}'")));
+    }
+    assert_eq!(sql.matches("INSERT INTO counties").count(), 88);
+    // Every insert is an upsert or follows a delete of the same seed rows, so re-running is safe.
+    for line in sql
+        .lines()
+        .filter(|l| l.starts_with("INSERT INTO") && !l.starts_with("INSERT INTO audit_events"))
+    {
+        assert!(
+            line.contains("ON CONFLICT") || line.starts_with("INSERT INTO provenance_records"),
+            "{line}"
+        );
+    }
+    assert!(sql.contains("observation->>'origin' = 'seed'"));
+    // Quotes in data are escaped.
+    assert!(!sql.contains("O'") || sql.contains("O''"));
+}

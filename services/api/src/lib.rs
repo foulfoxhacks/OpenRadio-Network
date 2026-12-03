@@ -2,6 +2,7 @@
 //! discoverability resources (sitemaps, llms.txt) and the release-blocking SEO audit.
 pub mod audit;
 pub mod seo;
+pub mod sql;
 pub mod store;
 mod web;
 
