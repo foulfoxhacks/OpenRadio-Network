@@ -129,7 +129,7 @@ async fn robots(State(st): State<AppState>) -> impl IntoResponse {
     // Deliberate policy: all crawlers, including AI search crawlers, may read public pages and the API.
     // Generated playlist downloads are excluded because they duplicate system pages.
     format!(
-        "# OpenRadio crawler policy (published by {PUBLISHER})\nUser-agent: *\nAllow: /\nDisallow: /api/v1/systems/*/sdrtrunk.xml\nDisallow: /api/v1/playlists/\n\nSitemap: {}/sitemap.xml\n",
+        "# Open-Radio Network crawler policy (published by {PUBLISHER})\nUser-agent: *\nAllow: /\nDisallow: /api/v1/systems/*/sdrtrunk.xml\nDisallow: /api/v1/playlists/\n\nSitemap: {}/sitemap.xml\n",
         st.base_url
     )
 }
@@ -137,7 +137,7 @@ async fn robots(State(st): State<AppState>) -> impl IntoResponse {
 async fn llms(State(st): State<AppState>) -> impl IntoResponse {
     let b = &st.base_url;
     let mut t = format!(
-        "# OpenRadio\n\n> Free, community-maintained directory of public radio systems, sites, frequencies and talkgroups, with a free read-only API and SDRTrunk playlist tools. Published by {PUBLISHER}. Every record carries its source and verification status.\n\n\
+        "# Open-Radio Network\n\n> Free, community-maintained directory of public radio systems, sites, frequencies and talkgroups, with a free read-only API and SDRTrunk playlist tools. Published by {PUBLISHER}. Every record carries its source and verification status.\n\n\
 Coverage starts with an Ohio (US) pilot. Records come only from openly reusable public sources, licensed sources and verified community contributions; restricted third-party directories are not copied. Unverified records are labeled as such.\n\n## Directory\n\n"
     );
     for u in eligible_urls(&st).iter().filter(|u| u.group != "pages") {
@@ -153,7 +153,7 @@ Coverage starts with an Ohio (US) pilot. Records come only from openly reusable 
 async fn llms_full(State(st): State<AppState>) -> impl IntoResponse {
     let b = &st.base_url;
     let mut t = format!(
-        "# OpenRadio — full reference summary\n\nPublisher: {PUBLISHER}. Data as of {}. This file summarizes the facts shown on OpenRadio's public pages; each section links its canonical page.\n\n",
+        "# Open-Radio Network — full reference summary\n\nPublisher: {PUBLISHER}. Data as of {}. This file summarizes the facts shown on Open-Radio Network's public pages; each section links its canonical page.\n\n",
         st.today
     );
     for c in &st.countries {
@@ -236,10 +236,10 @@ const XSL: &str = r#"<?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:s="http://www.sitemaps.org/schemas/sitemap/0.9">
 <xsl:output method="html" encoding="UTF-8" indent="yes"/>
 <xsl:template match="/">
-<html lang="en"><head><meta charset="utf-8"/><title>OpenRadio sitemap</title><meta name="robots" content="noindex"/>
-<style>body{font:15px/1.5 system-ui,sans-serif;margin:0;background:#0d1117;color:#e6edf3}header{background:#151b23;border-bottom:1px solid #30363d;padding:1rem 1.5rem}
-header strong{color:#4493f8}main{padding:1rem 1.5rem}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #30363d;padding:.35rem .5rem;text-align:left}a{color:#4493f8}p{color:#9198a1}</style></head>
-<body><header><strong>OpenRadio</strong> sitemap · published by FoulFoxHacks</header><main>
+<html lang="en"><head><meta charset="utf-8"/><title>Open-Radio Network sitemap</title><meta name="robots" content="noindex"/>
+<style>body{font:15px/1.6 Montserrat,system-ui,sans-serif;margin:0;background:#0B1226;color:#F7FAFF}header{background:#101A33;border-bottom:1px solid #26355F;padding:1rem 1.5rem}
+header strong{font-family:Orbitron,Montserrat,sans-serif;letter-spacing:.05em;color:#16C7E8}main{padding:1rem 1.5rem}table{border-collapse:collapse;width:100%;background:#121D3B}th,td{border-bottom:1px solid #26355F;padding:.4rem .6rem;text-align:left}th{color:#A7B3D1;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}a{color:#16C7E8}p{color:#A7B3D1}</style></head>
+<body><header><strong>Open-Radio Network</strong> sitemap · published by FoulFoxHacks</header><main>
 <xsl:choose>
 <xsl:when test="s:sitemapindex"><p>Sitemap index: <xsl:value-of select="count(s:sitemapindex/s:sitemap)"/> sitemaps, split by content type.</p>
 <table><tr><th>Sitemap</th><th>Last modified</th></tr><xsl:for-each select="s:sitemapindex/s:sitemap"><tr><td><a href="{s:loc}"><xsl:value-of select="s:loc"/></a></td><td><xsl:value-of select="s:lastmod"/></td></tr></xsl:for-each></table></xsl:when>

@@ -374,7 +374,7 @@ async fn feeds(State(st): State<AppState>, Query(f): Query<Filter>) -> Json<Valu
     // No feeds are published until OpenRadio Live's authorization and eligibility review exists.
     let mut v = page(&st, vec![], &f, &[]);
     v.0["meta"]["notice"] = json!(
-        "Feeds appear only after provider authorization and eligibility review. OpenRadio does not relay third-party streams."
+        "Feeds appear only after provider authorization and eligibility review. Open-Radio Network does not relay third-party streams."
     );
     v
 }
@@ -516,7 +516,7 @@ pub fn openapi() -> Value {
     let op = |summary: &str, groups: Vec<Vec<Value>>| json!({"get": {"summary": summary, "parameters": groups.concat(), "responses": {"200": {"description": "OK"}, "404": {"description": "Not found"}}}});
     json!({
         "openapi": "3.1.0",
-        "info": {"title": "OpenRadio Public API", "version": "1.0.0-alpha",
+        "info": {"title": "Open-Radio Network Public API", "version": "1.0.0-alpha",
                  "description": "Free, read-only, no API key required. Every list response carries `meta.attribution` for the sources it contains. Restricted third-party data is never served.",
                  "contact": {"name": PUBLISHER, "url": REPO_URL}},
         "servers": [{"url": "/api/v1"}],

@@ -222,7 +222,7 @@ async fn pages_are_crawlable_and_thin_pages_noindexed() {
     assert_eq!(get("/sitemaps/bogus.xml").await.0, 404);
     assert_eq!(get("/countries/united-states/ohio/atlantis/").await.0, 404);
     let (_, _, llms) = get("/llms.txt").await;
-    assert!(llms.starts_with("# OpenRadio") && llms.contains("/api/docs/"));
+    assert!(llms.starts_with("# Open-Radio Network") && llms.contains("/api/docs/"));
 }
 
 #[tokio::test]
