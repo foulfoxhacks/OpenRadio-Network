@@ -91,6 +91,42 @@ fn section<'a>(body: &'a str, names: &[&str]) -> Option<Vec<&'a str>> {
             .collect(),
     )
 }
+/// `body` without the named sections: what a request excludes must not select agents.
+fn without_sections(body: &str, names: &[&str]) -> String {
+    let is_heading = |l: &str| {
+        let t = l.trim();
+        t.starts_with('#') || (t.ends_with(':') && !t.starts_with(['-', '*']))
+    };
+    let name_of = |l: &str| {
+        l.trim()
+            .trim_start_matches('#')
+            .trim()
+            .trim_end_matches(':')
+            .to_lowercase()
+    };
+    let mut skip = false;
+    let mut out = String::new();
+    for l in body.lines() {
+        if is_heading(l) {
+            skip = names.iter().any(|n| name_of(l) == *n);
+        }
+        if !skip {
+            out.push_str(l);
+            out.push('\n');
+        }
+    }
+    out
+}
+
+/// Title without a leading template tag such as `[Prompt]:`.
+pub fn bare_title(title: &str) -> &str {
+    let t = title.trim();
+    match t.strip_prefix('[').and_then(|r| r.split_once(']')) {
+        Some((_, r)) => r.trim_start_matches(':').trim(),
+        None => t,
+    }
+}
+
 fn bullets(lines: &[&str]) -> Vec<String> {
     lines
         .iter()
@@ -137,7 +173,15 @@ pub fn task_id(prefix: &str, number: Option<u64>, title: &str, body: &str) -> St
 }
 
 pub fn intake(cfg: &Config, req: Intake, existing: &[Existing], today: &str) -> Task {
-    let text = format!("{}\n{}", req.title, req.body).to_lowercase();
+    let text = format!(
+        "{}\n{}",
+        req.title,
+        without_sections(&req.body, &["out of scope", "non-goals"])
+    )
+    .to_lowercase();
+    let docs_only = ["docs only", "documentation only", "docs-only"]
+        .iter()
+        .any(|k| has(&text, k));
     let labels: Vec<String> = req.labels.iter().map(|l| l.to_lowercase()).collect();
     let lab = |x: &str| labels.iter().any(|l| l == x);
     let title_l = req.title.to_lowercase();
@@ -147,7 +191,7 @@ pub fn intake(cfg: &Config, req: Intake, existing: &[Existing], today: &str) -> 
         Category::Bug
     } else if lab("data-correction") || title_l.starts_with("[data]") {
         Category::DataCorrection
-    } else if lab("documentation") || title_l.starts_with("[docs]") {
+    } else if lab("documentation") || title_l.starts_with("[docs]") || docs_only {
         Category::Documentation
     } else if lab("maintenance") || title_l.starts_with("[maintenance]") {
         Category::Maintenance
@@ -177,7 +221,8 @@ pub fn intake(cfg: &Config, req: Intake, existing: &[Existing], today: &str) -> 
 
     // Agents and components from keyword matches.
     let mut agents: BTreeSet<String> = BTreeSet::new();
-    for a in cfg.agents.iter().filter(|a| a.implements) {
+    // A docs-only request mentions domain terms without asking those owners to change anything.
+    for a in cfg.agents.iter().filter(|a| a.implements && !docs_only) {
         if a.keywords.iter().any(|k| has(&text, k)) {
             agents.insert(a.id.clone());
         }
@@ -327,7 +372,7 @@ pub fn intake(cfg: &Config, req: Intake, existing: &[Existing], today: &str) -> 
             "{}{}-{}",
             cfg.settings.branch_prefix,
             id.to_lowercase(),
-            slug(&req.title)
+            slug(bare_title(&req.title))
         ),
         id,
         title: req.title.clone(),

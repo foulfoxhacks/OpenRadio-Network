@@ -45,10 +45,7 @@ fn intake_classifies_feature_prompt() {
     );
     assert!(t.possible_duplicates.iter().any(|d| d.starts_with("#40")));
     assert_eq!(t.conflicts_with, vec!["#39"]);
-    assert!(
-        t.branch
-            .starts_with("oaes/or-42-prompt-system-comparison-page")
-    );
+    assert!(t.branch.starts_with("oaes/or-42-system-comparison-page"));
     assert!(t.tests_required.iter().any(|x| x.contains("seo-audit")));
     let labels = classify::labels(&t);
     assert!(
@@ -469,4 +466,50 @@ fn provider_secret_env_accepts_string_list_or_null() {
         .unwrap();
         assert_eq!(p.secret_env.len(), n);
     }
+}
+
+#[test]
+fn docs_only_requests_and_out_of_scope_text_do_not_pull_in_domain_agents() {
+    let body = "### Request\n\nAdd a glossary of talkgroup, control channel and trunked radio system. Docs only.\n\n### Requirements\n\n- Create documentation/glossary.md\n\n### Priority\n\nlow\n\n### Out of scope\n\nCode, data, database, workflows.\n";
+    let t = classify::intake(
+        &cfg(),
+        classify::Intake {
+            number: Some(12),
+            title: "[Prompt]: OAES pipeline test — add a short glossary".into(),
+            body: body.into(),
+            author: None,
+            labels: vec!["oaes".into()],
+            url: None,
+        },
+        &[],
+        TODAY,
+    );
+    assert_eq!(t.category, oaes::task::Category::Documentation);
+    assert_eq!(t.agents, vec!["documentation", "qa"], "{:?}", t.agents);
+    assert_eq!(
+        t.branch,
+        "oaes/or-12-oaes-pipeline-test-add-a-short-glossary"
+    );
+    assert_eq!(t.priority, "low");
+    // Excluded text is ignored, but the same words in scope still select their owners.
+    let t2 = classify::intake(
+        &cfg(),
+        classify::Intake {
+            number: Some(13),
+            title: "Add database index".into(),
+            body:
+                "### Request\n\nAdd a database index for talkgroups.\n\n### Out of scope\n\nUI.\n"
+                    .into(),
+            author: None,
+            labels: vec![],
+            url: None,
+        },
+        &[],
+        TODAY,
+    );
+    assert!(
+        t2.agents.contains(&"database".to_string()) && !t2.agents.contains(&"frontend".to_string()),
+        "{:?}",
+        t2.agents
+    );
 }

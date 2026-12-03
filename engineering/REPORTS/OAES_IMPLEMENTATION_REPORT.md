@@ -38,6 +38,29 @@ is configured: `fallback_providers` is empty until a maintainer chooses one.
 **Next dependency-ready task.** The PostgreSQL/PostGIS loader (ADR-0002): load `data/seed` into the migrated
 schema, idempotently, with policy filtering, tested in the `migrations` CI job. It needs no external credentials.
 
+### End-to-end pipeline test (issue #12, 2026-12-03)
+A harmless docs-only task, run on GitHub against the merged `main`.
+| Stage | Result |
+|---|---|
+| Intake (`prompt-intake`) | **Pass.** Spec comment, embedded task `OR-12`, and status/class/area labels |
+| Approval gate | **Pass.** `oaes:approved` from a user with admin permission accepted |
+| Task recovery (bot comments only) | **Pass** |
+| Credentials | **Pass.** `ANTHROPIC_API_KEY` found |
+| Agent run | **Blocked by the provider:** `credit balance is too low`. Classified as an outage, so 0 repair attempts were used and the run log was committed |
+| Branch push | **Pass** |
+| Task state saved to the issue | **Pass.** `OAES state` comment with the blocked record |
+| Pull request | **Failed:** *GitHub Actions is not permitted to create or approve pull requests* (repository setting) |
+The independent review on #11 failed for the same reason (`Credit balance is too low`), now reported on the PR itself.
+
+Repairs from this test: when a run changes nothing but run logs, the workflow comments instead of opening a PR.
+When PR creation fails, it comments with the exact fix. Intake no longer selects agents from a request's
+"Out of scope" section, classifies "docs only" requests as documentation (documentation agent only), and drops
+the `[Prompt]:` tag from branch names.
+
+To finish the test, the maintainer must: (1) add Anthropic API credits; (2) enable *Allow GitHub Actions to
+create and approve pull requests* or add `OAES_GH_TOKEN`; (3) re-apply `oaes:approved` on #12. The task resumes on
+branch `oaes/or-12-prompt-oaes-pipeline-test-add-a-short-gl`. Its recorded branch name keeps the old format.
+
 ## 1. Initial audit (before changes)
 The repository held only the policy pack (README, LICENSE AGPL-3.0-or-later, 17 policy documents and 3
 GitHub config files at the root). It had no code, workflows, tests or build configuration, and no existing
