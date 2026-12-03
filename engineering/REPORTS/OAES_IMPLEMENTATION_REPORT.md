@@ -38,6 +38,18 @@ is configured: `fallback_providers` is empty until a maintainer chooses one.
 **Next dependency-ready task.** The PostgreSQL/PostGIS loader (ADR-0002): load `data/seed` into the migrated
 schema, idempotently, with policy filtering, tested in the `migrations` CI job. It needs no external credentials.
 
+### Outcome (end of session)
+- Merged into `main`: #8 (reliability), #9 (seed loader), Dependabot #2–#7. The maintainer removed `anthropic-wif-test`.
+  Remote branches are deleted.
+- `main` verified locally after merge: 47 tests pass, fmt and clippy clean, SEO audit 0 blockers, `oaes check` OK. On
+  GitHub, `validation` passes, including `migrations`, which now loads the seed into PostGIS twice with identical counts.
+- **Seed loader done** (`openradio-sql`, ADR-0002 update).
+- The `ANTHROPIC_API_KEY` secret now exists (added 18:57 UTC), but the `agent-review` run on #8 exited 1 two seconds
+  after starting the CLI, without a message. #10 makes the workflow report the CLI's error. Until that error is known
+  and fixed, the prompt → agent → PR test is not run, because agent execution uses the same credential.
+- **Next dependency-ready task:** a database-backed `Store` (API on PostgreSQL behind the same interface), then Ohio
+  county assessments from cited public sources. Neither needs new credentials.
+
 ## 1. Initial audit (before changes)
 The repository held only the policy pack (README, LICENSE AGPL-3.0-or-later, 17 policy documents and 3
 GitHub config files at the root). It had no code, workflows, tests or build configuration, and no existing
