@@ -57,7 +57,7 @@ jobs:
           else
             echo "ok=true" >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         if: steps.creds.outputs.ok == 'true'
         with:
           node-version: 22
