@@ -4,7 +4,7 @@
 use crate::{AppState, PUBLISHER, REPO_URL, Store};
 use axum::{
     Router,
-    extract::{Path, State},
+    extract::{Path, Query, State},
     http::{StatusCode, header},
     response::{Html, IntoResponse, Response},
     routing::get,
@@ -99,6 +99,19 @@ pub fn routes() -> Router<AppState> {
         .route("/tools/sdrtrunk/", get(sdrtrunk_tool))
         .route("/api/docs/", get(api_docs))
         .route("/about/sources/", get(sources))
+        .route("/search/", get(search))
+        .route(
+            "/assets/site.js",
+            get(|| async {
+                (
+                    [
+                        (header::CONTENT_TYPE, "text/javascript; charset=utf-8"),
+                        (header::CACHE_CONTROL, "public, max-age=3600"),
+                    ],
+                    JS,
+                )
+            }),
+        )
         .route(
             "/assets/site.css",
             get(|| async {
@@ -194,9 +207,9 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 <meta name="twitter:card" content="{card}"><meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}">{social}
 <meta name="theme-color" content="#101A33">{icon}
 <link rel="stylesheet" href="/assets/site.css"><link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
-<script type="application/ld+json">{ld}</script></head>
+<script type="application/ld+json">{ld}</script><script src="/assets/site.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="bar"><nav aria-label="Primary"><a class="brand" href="/" aria-label="Open-Radio Network home">{mark}<span class="wm"><span class="wm1">OPEN-RADIO</span><span class="wm2">NETWORK</span></span></a><a href="/countries/">Explore</a><a href="/systems/">Systems</a><a href="/tools/sdrtrunk/">Playlist Builder</a><a href="/api/docs/">API</a><a href="/about/sources/">Sources</a></nav></header>
+<header class="bar"><nav aria-label="Primary"><a class="brand" href="/" aria-label="Open-Radio Network home">{mark}<span class="wm"><span class="wm1">OPEN-RADIO</span><span class="wm2">NETWORK</span></span></a><a href="/countries/">Explore</a><a href="/systems/">Systems</a><a href="/tools/sdrtrunk/">Playlist Builder</a><a href="/api/docs/">API</a><a href="/about/sources/">Sources</a><form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the directory"></form></nav></header>
 <nav class="crumbs" aria-label="Breadcrumb">{nav}</nav>
 <main id="main"><h1>{t}</h1>
 {body}</main>
@@ -239,144 +252,334 @@ fn find_region<'a>(st: &'a Store, c: &str, r: &str) -> Option<(&'a Country, &'a 
         .find(|x| x.slug == c)
         .and_then(|x| x.regions.iter().find(|y| y.slug == r).map(|y| (x, y)))
 }
+
 fn home_crumb() -> (String, String) {
     ("Home".into(), "/".into())
 }
 
+/// Percent-encodes a query-string value.
+fn enc(s: &str) -> String {
+    s.bytes()
+        .map(|b| match b {
+            b'A'..=b'Z' | b'a'..=b'z' | b'0'..=b'9' | b'-' | b'_' | b'.' | b'~' => {
+                (b as char).to_string()
+            }
+            _ => format!("%{b:02X}"),
+        })
+        .collect()
+}
+
+/// Link to a prefilled data-correction issue for one record.
+fn contribute(st: &Store, path: &str, title: &str, label: &str) -> String {
+    format!(
+        r#"<a class="btn" href="{REPO_URL}/issues/new?template=data-correction.yml&amp;title={}&amp;record={}" rel="nofollow">{}</a>"#,
+        enc(&format!("[Data]: {title}")),
+        enc(&format!("{}{path}", st.base_url)),
+        esc(label)
+    )
+}
+
+/// Live counts for one region, or everything when `region` is None.
+struct Stats {
+    counties: usize,
+    assessed: usize,
+    in_progress: usize,
+    systems: usize,
+    sites: usize,
+    talkgroups: usize,
+}
+fn stats(st: &Store, region: Option<&str>) -> Stats {
+    let inr = |r: &str| region.is_none_or(|x| x == r);
+    let ks: Vec<&County> = st.counties.iter().filter(|k| inr(&k.region)).collect();
+    let ss: Vec<&RadioSystem> = st.systems.iter().filter(|s| inr(&s.region)).collect();
+    let n = |a: AssessmentStatus| ks.iter().filter(|k| k.assessment.status == a).count();
+    Stats {
+        counties: ks.len(),
+        assessed: n(AssessmentStatus::Assessed),
+        in_progress: n(AssessmentStatus::InProgress),
+        systems: ss.len(),
+        sites: ss.iter().map(|s| s.sites.len()).sum(),
+        talkgroups: ss.iter().map(|s| s.talkgroups.len()).sum(),
+    }
+}
+
+fn tiles(items: &[(String, &str)]) -> String {
+    let mut s = String::from(r#"<dl class="tiles">"#);
+    for (v, k) in items {
+        let _ = write!(s, "<div><dt>{k}</dt><dd>{v}</dd></div>");
+    }
+    s + "</dl>"
+}
+
+fn meter(done: usize, total: usize, label: &str) -> String {
+    let pct = (done * 100).checked_div(total).unwrap_or(0);
+    format!(
+        r#"<div class="meter"><progress max="{total}" value="{done}" aria-label="{label}">{pct}%</progress><span>{label}: <strong>{done}</strong> of {total} ({pct}%)</span></div>"#
+    )
+}
+
+/// Key/value fact sheet; rows with an empty value are dropped.
+fn facts(rows: &[(&str, String)]) -> String {
+    let mut s = String::from(r#"<dl class="facts">"#);
+    for (k, v) in rows.iter().filter(|(_, v)| !v.is_empty()) {
+        let _ = write!(s, "<div><dt>{k}</dt><dd>{v}</dd></div>");
+    }
+    s + "</dl>"
+}
+
+/// Client-side row filter for table `#target`; hidden until site.js enables it.
+fn filter_box(target: &str, hint: &str) -> String {
+    format!(
+        r#"<input class="filter" type="search" data-filter="{target}" placeholder="{hint}" aria-label="{hint}" hidden>"#
+    )
+}
+
+fn label<T: serde::Serialize>(v: T) -> String {
+    serde_json::to_value(v)
+        .ok()
+        .and_then(|v| v.as_str().map(|s| s.replace('_', " ")))
+        .unwrap_or_default()
+}
+
+const LEVELS: [(&str, &str, &str); 5] = [
+    (
+        "official_source",
+        "ok",
+        "Matches an official agency publication or an FCC licence record that is cited on the record.",
+    ),
+    (
+        "community_confirmed",
+        "ok",
+        "Independently confirmed by community contributors; no official publication cited yet.",
+    ),
+    (
+        "unverified",
+        "warn",
+        "Entered from a cited source but not yet checked against an official publication or by a second contributor.",
+    ),
+    (
+        "disputed",
+        "bad",
+        "Contributors have reported conflicting evidence. Read the sources before relying on it.",
+    ),
+    (
+        "retired",
+        "bad",
+        "No longer in service. Kept so that old playlists and links still resolve.",
+    ),
+];
+const STATUSES: [(&str, &str); 3] = [
+    (
+        "not_assessed",
+        "Nobody has reviewed this county yet. The directory makes no claim about which systems serve it.",
+    ),
+    (
+        "in_progress",
+        "A contributor is reviewing official publications and licence records for this county.",
+    ),
+    (
+        "assessed",
+        "Statewide-system participation and independent systems have been checked, with a citation for each answer.",
+    ),
+];
+const SEARCH_FORM: &str = r#"<form class="hero-q" action="/search/" role="search"><input type="search" name="q" value="{q}" placeholder="County, FIPS code, system or talkgroup" aria-label="Search the directory" required><button>Search</button></form>"#;
+
 async fn home(State(st): State<AppState>) -> Html<String> {
-    let mut body = String::from(
-        r#"<p class="tagline">Listen <span>•</span> Connect <span>•</span> Broadcast</p><p class="lede">Open-Radio Network is a free, community-maintained directory of public radio systems, sites, frequencies and talkgroups, with an open API and SDRTrunk playlist tools. No subscription is required for reference data or the API.</p><h2>Explore by location</h2><ul class="cols">"#,
+    let all = stats(&st, None);
+    let cleared = st
+        .registry
+        .sources
+        .values()
+        .filter(|s| s.publicly_exposable(&st.today))
+        .count();
+    let mut body = format!(
+        r#"<section class="hero"><p class="tagline">Listen <span>•</span> Connect <span>•</span> Broadcast</p>
+<p class="lede">Radio reference for scanner listeners, SDR users and public-safety communicators: systems, sites, talkgroups and frequencies, each shown with the source it came from and how well it has been verified. No account, subscription or API key.</p>{}</section>{}"#,
+        SEARCH_FORM.replace("{q}", ""),
+        tiles(&[
+            (all.counties.to_string(), "Counties tracked"),
+            (all.assessed.to_string(), "Counties assessed"),
+            (all.systems.to_string(), "Radio systems"),
+            (all.sites.to_string(), "Sites"),
+            (all.talkgroups.to_string(), "Talkgroups"),
+            (
+                format!("{cleared}/{}", st.registry.sources.len()),
+                "Sources cleared to publish"
+            ),
+        ])
     );
+    body.push_str(r#"<h2>Coverage</h2><div class="cards">"#);
     for c in &st.countries {
         for r in &c.regions {
+            let s = stats(&st, Some(&r.code));
             let _ = write!(
                 body,
-                r#"<li><a href="{}">{}, {}</a></li>"#,
+                r#"<article class="card"><h3><a href="{}">{}, {}</a></h3>{}<p class="meta">{} system record(s) · {} talkgroup(s)</p></article>"#,
                 Store::region_path(c, r),
                 esc(&r.name),
-                esc(&c.name)
+                esc(&c.name),
+                meter(s.assessed, s.counties, "Counties assessed"),
+                s.systems,
+                s.talkgroups
             );
         }
     }
-    let _ = write!(
-        body,
-        r#"</ul><h2>What is in the directory?</h2><p>{} radio system(s) and {} county records across {} region(s). Records are added only from openly reusable public sources, licensed sources and verified community contributions; see the <a href="/about/sources/">source registry</a>.</p><h2>For developers</h2><p>The <a href="/api/docs/">public API</a> is free and needs no key.</p>"#,
-        st.systems.len(),
-        st.counties.len(),
-        st.countries.iter().map(|c| c.regions.len()).sum::<usize>()
-    );
-    render(&st, Page { title: "Open radio communications directory".into(), desc: "Free, community-maintained directory of public radio systems, frequencies and talkgroups, with an open API.".into(),
+    body.push_str(r#"</div><h2>Use the data</h2><div class="cards">
+<article class="card"><h3><a href="/tools/sdrtrunk/">SDRTrunk playlists</a></h3><p>Download a version 4 playlist for any system with verified control channels, filtered by site, talkgroup and modulation.</p></article>
+<article class="card"><h3><a href="/api/docs/">Open API</a></h3><p>Read-only JSON with no key: <code>GET /api/v1/systems?region=US-OH</code>. Every list response names its sources in <code>meta.attribution</code>.</p></article>
+<article class="card"><h3><a href="/about/sources/">Source registry</a></h3><p>Each source's licence, how it is collected and whether it may be published. Sources that forbid reuse are listed and never served.</p></article>
+</div>"#);
+    let todo: Vec<&County> = st
+        .counties
+        .iter()
+        .filter(|k| k.assessment.status == AssessmentStatus::NotAssessed)
+        .collect();
+    if !todo.is_empty() {
+        let _ = write!(
+            body,
+            r#"<h2>Counties waiting for an assessment</h2><p>{} counties have not been reviewed yet. An assessment records whether the statewide system serves the county and whether local agencies run their own systems, with a citation for each answer. Start with one of these:</p><ul class="chips">"#,
+            todo.len()
+        );
+        for k in todo.iter().take(12) {
+            let _ = write!(
+                body,
+                r#"<li><a href="{}">{}</a></li>"#,
+                st.county_path(k),
+                esc(&k.display_name())
+            );
+        }
+        let _ = write!(
+            body,
+            r#"</ul><p class="meta">How to contribute: <a href="{REPO_URL}/blob/main/CONTRIBUTING.md">contributing guide</a>.</p>"#
+        );
+    }
+    render(&st, Page { title: "Open radio communications directory".into(), desc: "Free, community-maintained directory of public radio systems, frequencies and talkgroups, with sources on every record and an open API.".into(),
         path: "/".into(), crumbs: vec![home_crumb()], index: true, body, ld: vec![], modified: None })
 }
 
+/// Region rows: link, kind, assessment meter, systems, talkgroups.
+fn region_table(st: &Store, c: &Country) -> String {
+    let mut out = String::from(
+        r#"<table><thead><tr><th scope="col">Region</th><th scope="col">Type</th><th scope="col">County assessments</th><th scope="col">Systems</th><th scope="col">Talkgroups</th></tr></thead><tbody>"#,
+    );
+    for r in &c.regions {
+        let s = stats(st, Some(&r.code));
+        let _ = write!(
+            out,
+            r#"<tr><td><a href="{}">{}</a></td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
+            Store::region_path(c, r),
+            esc(&r.name),
+            esc(&r.kind),
+            meter(s.assessed, s.counties, "Assessed"),
+            s.systems,
+            s.talkgroups
+        );
+    }
+    out + "</tbody></table>"
+}
+
 async fn countries(State(st): State<AppState>) -> Html<String> {
-    let mut body = String::from(
-        "<p>Countries with directory data. Coverage begins with an Ohio pilot and expands region by region.</p><ul>",
+    let mut body = format!(
+        r#"<p class="lede">The directory opens one region at a time, and every county in a region is tracked from the day it opens. {} region(s) in {} country(ies) are open.</p>"#,
+        st.countries.iter().map(|c| c.regions.len()).sum::<usize>(),
+        st.countries.len()
     );
     for c in &st.countries {
         let _ = write!(
             body,
-            r#"<li><a href="{}">{}</a> — {} region(s)</li>"#,
+            r#"<h2><a href="{}">{}</a></h2>{}"#,
             Store::country_path(c),
             esc(&c.name),
-            c.regions.len()
+            region_table(&st, c)
         );
     }
-    body.push_str("</ul>");
-    render(
-        &st,
-        Page {
-            title: "Countries".into(),
-            desc: "Browse the Open-Radio Network directory by country.".into(),
-            path: "/countries/".into(),
-            crumbs: vec![home_crumb(), ("Countries".into(), "/countries/".into())],
-            index: true,
-            body,
-            ld: vec![],
-            modified: None,
-        },
-    )
+    render(&st, Page { title: "Countries".into(), desc: "Browse the Open-Radio Network directory by country, with county assessment progress for each region.".into(),
+        path: "/countries/".into(), crumbs: vec![home_crumb(), ("Countries".into(), "/countries/".into())], index: true, body, ld: vec![], modified: None })
 }
 
 async fn country(State(st): State<AppState>, Path(slug): Path<String>) -> Response {
     let Some(c) = st.countries.iter().find(|c| c.slug == slug) else {
         return missing();
     };
-    let mut body = format!(
-        "<p>{} region(s) of {} currently have directory data.</p><ul>",
+    let body = format!(
+        r#"<p class="lede">{} region(s) of {} are open in the directory. Each lists every county it contains and the assessment status of each one.</p>{}"#,
         c.regions.len(),
-        esc(&c.name)
+        esc(&c.name),
+        region_table(&st, c)
     );
-    for r in &c.regions {
+    let path = Store::country_path(c);
+    render(&st, Page { title: format!("Radio systems in {}", c.name),
+        desc: format!("Radio reference data for {} by region, with county assessment progress, sources and verification status.", c.name),
+        path: path.clone(), crumbs: vec![home_crumb(), ("Countries".into(), "/countries/".into()), (c.name.clone(), path)], index: true, body,
+        ld: vec![json!({"@type": "Country", "name": c.name, "identifier": c.code})], modified: None }).into_response()
+}
+
+fn systems_table(st: &Store, systems: &[&RadioSystem], region_col: bool) -> String {
+    let mut b = String::from(r#"<table><thead><tr><th scope="col">System</th>"#);
+    if region_col {
+        b.push_str(r#"<th scope="col">Region</th>"#);
+    }
+    b.push_str(r#"<th scope="col">Operator</th><th scope="col">Scope</th><th scope="col">Protocol</th><th scope="col">Sites</th><th scope="col">Talkgroups</th><th scope="col">Verification</th></tr></thead><tbody>"#);
+    for s in systems {
         let _ = write!(
-            body,
-            r#"<li><a href="{}">{}</a> ({})</li>"#,
-            Store::region_path(c, r),
-            esc(&r.name),
-            esc(&r.kind)
+            b,
+            r#"<tr><td><a href="{}">{}</a></td>"#,
+            Store::system_path(s),
+            esc(&s.name)
+        );
+        if region_col {
+            let r = st
+                .region(&s.region)
+                .map(|(_, r)| r.name.as_str())
+                .unwrap_or(&s.region);
+            let _ = write!(b, "<td>{}</td>", esc(r));
+        }
+        let _ = write!(
+            b,
+            "<td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>",
+            esc(s.operator.as_deref().unwrap_or("—")),
+            esc(&s.scope),
+            s.protocol.label(),
+            s.sites.len(),
+            s.talkgroups.len(),
+            badge(s.verification)
         );
     }
-    body.push_str("</ul>");
-    let path = Store::country_path(c);
-    render(
-        &st,
-        Page {
-            title: format!("Radio systems in {}", c.name),
-            desc: format!(
-                "Radio reference data for {} by region, with sources and verification status.",
-                c.name
-            ),
-            path: path.clone(),
-            crumbs: vec![
-                home_crumb(),
-                ("Countries".into(), "/countries/".into()),
-                (c.name.clone(), path),
-            ],
-            index: true,
-            body,
-            ld: vec![json!({"@type": "Country", "name": c.name, "identifier": c.code})],
-            modified: None,
-        },
-    )
-    .into_response()
+    b + "</tbody></table>"
 }
 
 async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String)>) -> Response {
     let Some((c, r)) = find_region(&st, &cs, &rs) else {
         return missing();
     };
+    let s = stats(&st, Some(&r.code));
     let counties: Vec<&County> = st.counties.iter().filter(|k| k.region == r.code).collect();
-    let assessed = counties
-        .iter()
-        .filter(|k| k.assessment.status == AssessmentStatus::Assessed)
-        .count();
     let systems: Vec<&RadioSystem> = st.systems.iter().filter(|s| s.region == r.code).collect();
     let mut body = format!(
-        r#"<p class="lede">{name} has {n} counties in the Open-Radio Network inventory; {assessed} have been assessed so far. {ns} radio system record(s) are published for {name}. Unassessed counties are not claimed to have, or lack, any particular system.</p><h2>Radio systems in {name}</h2>"#,
+        r#"<p class="lede">{name} has {n} counties in the Open-Radio Network inventory; {a} have been assessed so far. {ns} radio system record(s) are published for {name}. Unassessed counties are not claimed to have, or lack, any particular system.</p>{}{}<h2>Radio systems in {name}</h2>"#,
+        tiles(&[
+            (s.counties.to_string(), "Counties"),
+            (s.assessed.to_string(), "Assessed"),
+            (s.in_progress.to_string(), "In progress"),
+            (s.systems.to_string(), "Systems"),
+            (s.sites.to_string(), "Sites"),
+            (s.talkgroups.to_string(), "Talkgroups"),
+        ]),
+        meter(s.assessed, s.counties, "Counties assessed"),
         name = esc(&r.name),
-        n = counties.len(),
-        ns = systems.len()
+        n = s.counties,
+        a = s.assessed,
+        ns = s.systems
     );
     if systems.is_empty() {
-        body.push_str("<p>No systems published yet.</p>")
+        body.push_str("<p>No system records have been published for this region yet.</p>")
     } else {
-        body.push_str(r#"<table><thead><tr><th scope="col">System</th><th scope="col">Scope</th><th scope="col">Protocol</th><th scope="col">Verification</th></tr></thead><tbody>"#);
-        for s in &systems {
-            let _ = write!(
-                body,
-                r#"<tr><td><a href="{}">{}</a></td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
-                Store::system_path(s),
-                esc(&s.name),
-                esc(&s.scope),
-                s.protocol.label(),
-                badge(s.verification)
-            );
-        }
-        body.push_str("</tbody></table>");
+        body.push_str(&systems_table(&st, &systems, false));
     }
     let _ = write!(
         body,
-        r#"<h2>County inventory</h2><div class="scroll"><table><thead><tr><th scope="col">County</th><th scope="col">FIPS</th><th scope="col">Assessment</th><th scope="col">Statewide system</th><th scope="col">Independent systems</th></tr></thead><tbody>"#
+        r#"<h2>County inventory</h2>{}<div class="scroll"><table id="counties"><thead><tr><th scope="col">County</th><th scope="col">FIPS</th><th scope="col">Assessment</th><th scope="col">Statewide system</th><th scope="col">Independent systems</th></tr></thead><tbody>"#,
+        filter_box("counties", "Filter counties by name or FIPS")
     );
     for k in &counties {
         let _ = write!(
@@ -390,9 +593,9 @@ async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String
             badge(k.assessment.independent_systems)
         );
     }
-    body.push_str(r#"</tbody></table></div><p class="meta">County names and FIPS codes: US Census Bureau.</p>"#);
+    body.push_str(r#"</tbody></table></div><p class="meta">County names and FIPS codes: US Census Bureau. What each status means: <a href="/about/sources/#assessment">county assessment</a>.</p>"#);
     let path = Store::region_path(c, r);
-    render(&st, Page { title: format!("{} radio systems and counties", r.name), desc: format!("Radio systems, sites and talkgroups in {} with source and verification status for every record.", r.name),
+    render(&st, Page { title: format!("{} radio systems and counties", r.name), desc: format!("Radio systems, sites and talkgroups in {} with county-by-county assessment status and the source of every record.", r.name),
         path: path.clone(), crumbs: vec![home_crumb(), (c.name.clone(), Store::country_path(c)), (r.name.clone(), path)], index: true, body,
         ld: vec![json!({"@type": "AdministrativeArea", "name": r.name, "identifier": r.code, "containedInPlace": {"@type": "Country", "name": c.name}})], modified: None }).into_response()
 }
@@ -404,36 +607,79 @@ async fn county(
     let Some((c, r)) = find_region(&st, &cs, &rs) else {
         return missing();
     };
-    let Some(k) = st
-        .counties
-        .iter()
-        .find(|k| k.region == r.code && k.slug == ks)
-    else {
+    let peers: Vec<&County> = st.counties.iter().filter(|k| k.region == r.code).collect();
+    let Some(i) = peers.iter().position(|k| k.slug == ks) else {
         return missing();
     };
+    let (k, a) = (peers[i], &peers[i].assessment);
     let local: Vec<&RadioSystem> = st.systems_in_county(k).collect();
+    let statewide: Vec<&RadioSystem> = st
+        .systems
+        .iter()
+        .filter(|s| {
+            s.region == r.code && s.scope == "statewide" && !local.iter().any(|l| l.id == s.id)
+        })
+        .collect();
+    let tgs = local
+        .iter()
+        .flat_map(|s| &s.talkgroups)
+        .filter(|t| t.county.as_deref() == Some(k.slug.as_str()))
+        .count();
     let name = k.display_name();
+    let path = st.county_path(k);
     let mut body = format!(
-        r#"<p class="lede">{} is in {}, {} (FIPS {}). Open-Radio Network assessment status: {}.</p>"#,
+        r#"<p class="lede">{} is in {}, {} (FIPS {}). Open-Radio Network assessment status: {}.</p>{}"#,
         esc(&name),
         esc(&r.name),
         esc(&c.name),
         k.fips,
-        badge(k.assessment.status)
+        badge(a.status),
+        facts(&[
+            ("FIPS code", k.fips.clone()),
+            (
+                "County seat",
+                k.seat.as_deref().map(esc).unwrap_or_default()
+            ),
+            ("Statewide system", badge(a.statewide_system_presence)),
+            ("Independent systems", badge(a.independent_systems)),
+            ("Talkgroups recorded", tgs.to_string()),
+            (
+                "Last assessed",
+                a.assessed_at
+                    .as_deref()
+                    .map(esc)
+                    .unwrap_or_else(|| "never".into())
+            ),
+        ])
     );
-    if let Some(n) = &k.assessment.notes {
+    if let Some(n) = &a.notes {
         let _ = write!(body, "<p>{}</p>", esc(n));
     }
-    if local.is_empty() {
+    body.push_str("<h2>Radio systems</h2>");
+    if local.is_empty() && statewide.is_empty() {
         let _ = write!(
             body,
-            r#"<p>No county-specific records have been verified yet. Statewide systems may still serve this county; see <a href="{}">{}</a>.</p>"#,
-            Store::region_path(c, r),
+            "<p>No system records exist for {} yet.</p>",
             esc(&r.name)
         );
-    } else {
-        body.push_str("<h2>Systems with records in this county</h2><ul>");
-        for s in &local {
+    }
+    if !local.is_empty() {
+        let _ = write!(
+            body,
+            "<p>Systems with records tied to {}:</p>{}",
+            esc(&name),
+            systems_table(&st, &local, false)
+        );
+    }
+    if !statewide.is_empty() {
+        let _ = write!(
+            body,
+            r#"<p>Statewide systems in {}. Whether each one serves {} stays <strong>{}</strong> until the county is assessed from a cited source:</p><ul>"#,
+            esc(&r.name),
+            esc(&name),
+            label(a.statewide_system_presence)
+        );
+        for s in &statewide {
             let _ = write!(
                 body,
                 r#"<li><a href="{}">{}</a> {}</li>"#,
@@ -444,61 +690,100 @@ async fn county(
         }
         body.push_str("</ul>");
     }
-    if k.assessment.statewide_system_presence == Presence::Unknown {
-        body.push_str(
-            "<p>Statewide system participation in this county has not been assessed.</p>",
+    let mut needs = Vec::new();
+    if a.status != AssessmentStatus::Assessed {
+        needs.push(format!("A county assessment citing official publications or FCC licence records (currently {}).", label(a.status)));
+    }
+    if a.statewide_system_presence == Presence::Unknown {
+        let names: Vec<&str> = statewide.iter().map(|s| s.name.as_str()).collect();
+        let what = if names.is_empty() {
+            "a statewide system".to_string()
+        } else {
+            names.join(", ")
+        };
+        needs.push(format!(
+            "Whether {} serves agencies in {}.",
+            esc(&what),
+            esc(&name)
+        ));
+    }
+    if a.independent_systems == Presence::Unknown {
+        needs.push(format!("Whether county or municipal agencies in {} run their own radio systems or conventional channels.", esc(&name)));
+    }
+    if local.is_empty() {
+        needs.push(
+            "Sites and talkgroups used by agencies in the county, each with a citation.".into(),
+        );
+    }
+    if !needs.is_empty() {
+        body.push_str(r#"<h2>What this record still needs</h2><ul class="todo">"#);
+        for n in &needs {
+            let _ = write!(body, "<li>{n}</li>");
+        }
+        let _ = write!(
+            body,
+            r#"</ul><p>{} <span class="meta">Cite an official document, an FCC licence record or your own observation. Data copied from subscription directories cannot be accepted.</span></p>"#,
+            contribute(
+                &st,
+                &path,
+                &name,
+                &format!("Contribute a source for {name}")
+            )
+        );
+    }
+    body.push_str(r#"<nav class="pager" aria-label="Neighbouring counties">"#);
+    if let Some(p) = i.checked_sub(1).map(|j| peers[j]) {
+        let _ = write!(
+            body,
+            r#"<a href="{}">← {}</a>"#,
+            st.county_path(p),
+            esc(&p.display_name())
         );
     }
     let _ = write!(
         body,
-        r#"<p><a href="{}">All {} counties</a> · <a href="/api/v1/talkgroups?region={}&amp;county={}">Talkgroups (JSON)</a></p>"#,
+        r#"<a href="{}">All {} counties</a>"#,
         Store::region_path(c, r),
-        esc(&r.name),
-        r.code,
-        k.slug
+        peers.len()
     );
-    let path = st.county_path(k);
-    render(&st, Page { title: format!("{name}, {} radio", r.name), desc: format!("Radio systems and talkgroups recorded for {name}, {}, with sources and verification status.", r.name),
+    if let Some(n) = peers.get(i + 1) {
+        let _ = write!(
+            body,
+            r#"<a href="{}">{} →</a>"#,
+            st.county_path(n),
+            esc(&n.display_name())
+        );
+    }
+    let _ = write!(
+        body,
+        r#"</nav><p class="meta">Machine-readable: <a href="/api/v1/talkgroups?region={0}&amp;county={1}">talkgroups (JSON)</a> · <a href="/api/v1/regions/{0}/children">all {2} counties (JSON)</a></p>"#,
+        r.code,
+        k.fips,
+        esc(&r.name)
+    );
+    render(&st, Page { title: format!("{name}, {} radio", r.name), desc: format!("Radio systems and talkgroups recorded for {name}, {}, with assessment status, sources and verification status.", r.name),
         path: path.clone(), crumbs: vec![home_crumb(), (c.name.clone(), Store::country_path(c)), (r.name.clone(), Store::region_path(c, r)), (name.clone(), path)],
-        index: st.county_indexable(k), body, modified: k.assessment.assessed_at.clone(),
+        index: st.county_indexable(k), body, modified: a.assessed_at.clone(),
         ld: vec![json!({"@type": "AdministrativeArea", "name": name, "identifier": k.fips, "containedInPlace": {"@type": "AdministrativeArea", "name": r.name}})] }).into_response()
 }
 
 async fn systems(State(st): State<AppState>) -> Html<String> {
-    let mut body = String::from(
-        r#"<p>All published radio systems. Each record lists its sources and verification status.</p><table><thead><tr><th scope="col">System</th><th scope="col">Region</th><th scope="col">Protocol</th><th scope="col">Sites</th><th scope="col">Talkgroups</th><th scope="col">Verification</th></tr></thead><tbody>"#,
+    let all = stats(&st, None);
+    let list: Vec<&RadioSystem> = st.systems.iter().collect();
+    let official = list
+        .iter()
+        .filter(|s| label(s.verification) == "official source")
+        .count();
+    let body = format!(
+        r#"<p class="lede">{} system record(s) with {} site(s) and {} talkgroup(s); {} confirmed from an official source. Each record lists where its data came from.</p>{}"#,
+        all.systems,
+        all.sites,
+        all.talkgroups,
+        official,
+        systems_table(&st, &list, true)
     );
-    for s in &st.systems {
-        let region = st
-            .region(&s.region)
-            .map(|(_, r)| r.name.as_str())
-            .unwrap_or(&s.region);
-        let _ = write!(
-            body,
-            r#"<tr><td><a href="{}">{}</a></td><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
-            Store::system_path(s),
-            esc(&s.name),
-            esc(region),
-            s.protocol.label(),
-            s.sites.len(),
-            s.talkgroups.len(),
-            badge(s.verification)
-        );
-    }
-    body.push_str("</tbody></table>");
-    render(
-        &st,
-        Page {
-            title: "Radio systems".into(),
-            desc: "Index of public radio systems in the Open-Radio Network directory.".into(),
-            path: "/systems/".into(),
-            crumbs: vec![home_crumb(), ("Systems".into(), "/systems/".into())],
-            index: true,
-            body,
-            ld: vec![],
-            modified: None,
-        },
-    )
+    render(&st, Page { title: "Radio systems".into(), desc: "Index of public radio systems in the Open-Radio Network directory, with operator, protocol, sites, talkgroups and verification status.".into(),
+        path: "/systems/".into(), crumbs: vec![home_crumb(), ("Systems".into(), "/systems/".into())], index: true, body, ld: vec![], modified: None })
 }
 
 async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Response {
@@ -513,6 +798,12 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         .operator
         .as_deref()
         .unwrap_or("an operator not yet recorded");
+    let path = Store::system_path(s);
+    let cc = s
+        .sites
+        .iter()
+        .filter(|x| !x.control_channels.is_empty())
+        .count();
     // Answer-first summary built only from stored facts.
     let mut body = format!(
         r#"<p class="lede">{name} is a {scope} {proto} radio system in {region}, operated by {op}. Open-Radio Network documents {ns} site(s) and {nt} talkgroup(s) for it. Verification status: {v}. Last updated: {m}. Live feeds: none authorized yet.</p>"#,
@@ -529,28 +820,83 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
     if let Some(d) = &s.description {
         let _ = write!(body, "<p>{}</p>", esc(d));
     }
+    let counties: Vec<String> = s
+        .counties
+        .iter()
+        .filter_map(|k| st.county(&s.region, k))
+        .map(|k| format!(r#"<a href="{}">{}</a>"#, st.county_path(k), esc(&k.name)))
+        .collect();
+    body.push_str(&facts(&[
+        (
+            "Operator",
+            esc(s.operator.as_deref().unwrap_or("not recorded")),
+        ),
+        ("Scope", esc(&s.scope)),
+        ("Protocol", s.protocol.label().into()),
+        (
+            "Region",
+            format!(
+                r#"<a href="{}">{}</a>"#,
+                Store::region_path(c, r),
+                esc(&r.name)
+            ),
+        ),
+        (
+            "Counties linked",
+            if counties.is_empty() {
+                "none recorded".into()
+            } else {
+                counties.join(", ")
+            },
+        ),
+        ("Sources", s.provenance.len().to_string()),
+    ]));
+    let checks = [
+        (s.operator.is_some(), "Operator named".to_string()),
+        (
+            s.provenance.iter().any(|p| p.source_ref.is_some()),
+            "Source document linked".to_string(),
+        ),
+        (cc > 0, format!("Sites with control channels ({cc})")),
+        (
+            !s.talkgroups.is_empty(),
+            format!("Talkgroups ({})", s.talkgroups.len()),
+        ),
+        (cc > 0, "SDRTrunk export available".to_string()),
+    ];
+    body.push_str(r#"<h2>Record completeness</h2><ul class="checks">"#);
+    for (ok, t) in &checks {
+        let _ = write!(
+            body,
+            r#"<li class="{}">{t}</li>"#,
+            if *ok { "yes" } else { "no" }
+        );
+    }
+    body.push_str("</ul>");
     let _ = write!(body, "<h2>Sites ({})</h2>", s.sites.len());
     if s.sites.is_empty() {
         body.push_str("<p>No sites have been verified and published yet.</p>")
     } else {
-        body.push_str(r#"<table><thead><tr><th scope="col">Site</th><th scope="col">County</th><th scope="col">Control channels (MHz)</th><th scope="col">Status</th></tr></thead><tbody>"#);
+        let list = |v: &[openradio_types::Frequency]| {
+            v.iter()
+                .map(|f| f.to_string())
+                .collect::<Vec<_>>()
+                .join(", ")
+        };
+        body.push_str(r#"<table><thead><tr><th scope="col">Site</th><th scope="col">County</th><th scope="col">Control channels (MHz)</th><th scope="col">Other frequencies (MHz)</th><th scope="col">Status</th></tr></thead><tbody>"#);
         for x in &s.sites {
             let county = x
                 .county
                 .as_deref()
                 .and_then(|k| st.county(&s.region, k))
-                .map(|k| k.display_name())
+                .map(|k| format!(r#"<a href="{}">{}</a>"#, st.county_path(k), esc(&k.name)))
                 .unwrap_or_else(|| "—".into());
             let _ = write!(
                 body,
-                "<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>",
+                "<tr><td>{}</td><td>{county}</td><td>{}</td><td>{}</td><td>{}</td></tr>",
                 esc(&x.name),
-                esc(&county),
-                x.control_channels
-                    .iter()
-                    .map(|f| f.to_string())
-                    .collect::<Vec<_>>()
-                    .join(", "),
+                list(&x.control_channels),
+                list(&x.frequencies),
                 badge(x.verification)
             );
         }
@@ -560,14 +906,16 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
     if s.talkgroups.is_empty() {
         body.push_str("<p>No talkgroups have been verified and published yet.</p>")
     } else {
-        body.push_str(r#"<table><thead><tr><th scope="col">DEC</th><th scope="col">Alpha tag</th><th scope="col">Description</th><th scope="col">Category</th><th scope="col">Status</th></tr></thead><tbody>"#);
+        body.push_str(&filter_box("tgs", "Filter by ID, tag, agency or category"));
+        body.push_str(r#"<div class="scroll"><table id="tgs"><thead><tr><th scope="col">DEC</th><th scope="col">HEX</th><th scope="col">Alpha tag</th><th scope="col">Description</th><th scope="col">Agency</th><th scope="col">Category</th><th scope="col">Status</th></tr></thead><tbody>"#);
         for t in &s.talkgroups {
             let _ = write!(
                 body,
-                "<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}{}</td></tr>",
+                "<tr><td>{0}</td><td>{0:X}</td><td>{1}</td><td>{2}</td><td>{3}</td><td>{4}</td><td>{5}{6}</td></tr>",
                 t.id.get(),
                 esc(&t.alpha_tag),
                 esc(t.description.as_deref().unwrap_or("")),
+                esc(t.agency.as_deref().unwrap_or("")),
                 esc(t.category.as_deref().unwrap_or("")),
                 badge(t.verification),
                 if t.encrypted {
@@ -577,32 +925,38 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
                 }
             );
         }
-        body.push_str("</tbody></table>");
+        body.push_str("</tbody></table></div>");
     }
-    body.push_str("<h2>Sources</h2><ul>");
+    body.push_str(r#"<h2>Sources</h2><table><thead><tr><th scope="col">Source</th><th scope="col">Observed</th><th scope="col">Confidence</th><th scope="col">Notes</th></tr></thead><tbody>"#);
     for p in &s.provenance {
         let src = st.registry.get(&p.source_id);
         let _ = write!(
             body,
-            "<li>{} — observed {}{}{}</li>",
+            "<tr><td>{}{}</td><td>{}</td><td>{}%</td><td>{}</td></tr>",
             esc(src.map(|x| x.name.as_str()).unwrap_or(&p.source_id)),
-            esc(&p.observed_at),
             p.source_ref
                 .as_deref()
-                .map(|u| format!(r#" · <a href="{0}" rel="nofollow">{0}</a>"#, esc(u)))
+                .map(|u| format!(r#"<br><a href="{0}" rel="nofollow">{0}</a>"#, esc(u)))
                 .unwrap_or_default(),
-            p.notes
-                .as_deref()
-                .map(|n| format!(" · {}", esc(n)))
-                .unwrap_or_default()
+            esc(&p.observed_at),
+            p.confidence,
+            esc(p.notes.as_deref().unwrap_or(""))
         );
     }
+    let xml = if cc > 0 {
+        format!(
+            r#"<a href="/api/v1/systems/{}/sdrtrunk.xml" rel="nofollow">SDRTrunk playlist (XML)</a>"#,
+            s.slug
+        )
+    } else {
+        "SDRTrunk playlist: available once a site has a verified control channel".into()
+    };
     let _ = write!(
         body,
-        r#"</ul><p><a href="/api/v1/systems/{0}">JSON record</a> · <a href="/tools/sdrtrunk/">SDRTrunk playlist builder</a></p>"#,
-        s.slug
+        r#"</tbody></table><h2>Download</h2><ul class="dl"><li><a href="/api/v1/systems/{0}">System record (JSON)</a></li><li><a href="/api/v1/systems/{0}/sites">Sites (JSON)</a></li><li><a href="/api/v1/systems/{0}/talkgroups">Talkgroups (JSON)</a></li><li>{xml}</li></ul><p>{1}</p>"#,
+        s.slug,
+        contribute(&st, &path, &s.name, "Report a correction or add a source")
     );
-    let path = Store::system_path(s);
     let url = format!("{}{path}", st.base_url);
     let ld = json!({"@type": "Dataset", "@id": format!("{url}#dataset"), "name": s.name, "description": s.description.clone().unwrap_or_else(|| format!("Radio system record for {}", s.name)),
         "url": url, "identifier": s.id, "creator": {"@id": format!("{}/#publisher", st.base_url)}, "dateModified": modified,
@@ -613,7 +967,7 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         Page {
             title: s.name.clone(),
             desc: format!(
-                "{} ({}): sites, talkgroups, sources and verification status.",
+                "{} ({}): operator, sites, talkgroups, sources and verification status.",
                 s.name, r.name
             ),
             path: path.clone(),
@@ -632,12 +986,151 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
     .into_response()
 }
 
+#[derive(serde::Deserialize)]
+struct SearchQuery {
+    q: Option<String>,
+}
+
+async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Html<String> {
+    let q: String = sq.q.unwrap_or_default().trim().chars().take(80).collect();
+    let n = q.to_lowercase();
+    let has = |s: &str| !n.is_empty() && s.to_lowercase().contains(&n);
+    let mut body = SEARCH_FORM.replace("{q}", &esc(&q));
+    if !n.is_empty() {
+        let mut hits = 0;
+        let ks: Vec<&County> = st
+            .counties
+            .iter()
+            .filter(|k| has(&k.name) || k.fips == q)
+            .take(50)
+            .collect();
+        if !ks.is_empty() {
+            hits += ks.len();
+            let _ = write!(
+                body,
+                r#"<h2>Counties ({})</h2><table><thead><tr><th scope="col">County</th><th scope="col">Region</th><th scope="col">FIPS</th><th scope="col">Assessment</th></tr></thead><tbody>"#,
+                ks.len()
+            );
+            for k in ks {
+                let rn = st
+                    .region(&k.region)
+                    .map(|(_, r)| r.name.as_str())
+                    .unwrap_or(&k.region);
+                let _ = write!(
+                    body,
+                    r#"<tr><td><a href="{}">{}</a></td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
+                    st.county_path(k),
+                    esc(&k.display_name()),
+                    esc(rn),
+                    k.fips,
+                    badge(k.assessment.status)
+                );
+            }
+            body.push_str("</tbody></table>");
+        }
+        let ss: Vec<&RadioSystem> = st
+            .systems
+            .iter()
+            .filter(|s| has(&s.name) || has(&s.slug) || s.operator.as_deref().is_some_and(has))
+            .collect();
+        if !ss.is_empty() {
+            hits += ss.len();
+            let _ = write!(
+                body,
+                "<h2>Systems ({})</h2>{}",
+                ss.len(),
+                systems_table(&st, &ss, true)
+            );
+        }
+        let id: Option<u32> = q.parse().ok();
+        let tgs: Vec<(&RadioSystem, &openradio_types::Talkgroup)> = st
+            .systems
+            .iter()
+            .flat_map(|s| s.talkgroups.iter().map(move |t| (s, t)))
+            .filter(|(_, t)| {
+                id == Some(t.id.get())
+                    || has(&t.alpha_tag)
+                    || t.description.as_deref().is_some_and(has)
+                    || t.agency.as_deref().is_some_and(has)
+            })
+            .take(100)
+            .collect();
+        if !tgs.is_empty() {
+            hits += tgs.len();
+            let _ = write!(
+                body,
+                r#"<h2>Talkgroups ({})</h2><table><thead><tr><th scope="col">DEC</th><th scope="col">Alpha tag</th><th scope="col">Description</th><th scope="col">System</th><th scope="col">Status</th></tr></thead><tbody>"#,
+                tgs.len()
+            );
+            for (s, t) in tgs {
+                let _ = write!(
+                    body,
+                    r#"<tr><td>{}</td><td>{}</td><td>{}</td><td><a href="{}">{}</a></td><td>{}</td></tr>"#,
+                    t.id.get(),
+                    esc(&t.alpha_tag),
+                    esc(t.description.as_deref().unwrap_or("")),
+                    Store::system_path(s),
+                    esc(&s.name),
+                    badge(t.verification)
+                );
+            }
+            body.push_str("</tbody></table>");
+        }
+        if hits == 0 {
+            let _ = write!(
+                body,
+                "<p>No records match “{}”. Counties match by name or five-digit FIPS code, systems by name or operator, and talkgroups by decimal ID, alpha tag, description or agency.</p>",
+                esc(&q)
+            );
+        }
+    }
+    let title = if q.is_empty() {
+        "Search".to_string()
+    } else {
+        format!("Search: {q}")
+    };
+    render(
+        &st,
+        Page {
+            title,
+            desc:
+                "Search counties, radio systems and talkgroups in the Open-Radio Network directory."
+                    .into(),
+            path: "/search/".into(),
+            crumbs: vec![home_crumb(), ("Search".into(), "/search/".into())],
+            index: false,
+            body,
+            ld: vec![],
+            modified: None,
+        },
+    )
+}
+
 async fn sdrtrunk_tool(State(st): State<AppState>) -> Html<String> {
+    let ready: Vec<&RadioSystem> = st
+        .systems
+        .iter()
+        .filter(|s| s.sites.iter().any(|x| !x.control_channels.is_empty()))
+        .collect();
     let mut body = format!(
-        r#"<p class="lede">Generate an SDRTrunk playlist (version 4 XML) for any system that has verified control channels. The format follows {}. Import the file in SDRTrunk's playlist editor.</p>
-<p>Each link below downloads a playlist. Optional query parameters: <code>talkgroups</code>, <code>sites</code>, <code>modulation=c4fm|cqpsk</code>, <code>skip_encrypted</code>.</p><table><thead><tr><th scope="col">System</th><th scope="col">Sites with control channels</th><th scope="col">Playlist</th></tr></thead><tbody>"#,
+        r#"<p class="lede">Build an SDRTrunk playlist (version 4 XML) from verified system data. The output format is checked against {}. In SDRTrunk, add the downloaded file as a playlist from the playlist editor.</p><h2>Build a playlist</h2>"#,
         openradio_sdrtrunk::VERIFIED_AGAINST
     );
+    if ready.is_empty() {
+        body.push_str(r#"<p class="notice">No system has a site with a verified control channel yet, so no playlist can be generated. A playlist needs at least one site whose control-channel frequency comes from a cited source; talkgroups are optional.</p>"#);
+    } else {
+        body.push_str(r#"<form class="builder" id="playlist" method="get" data-action="/api/v1/systems/{slug}/sdrtrunk.xml"><label>System<select name="system" required>"#);
+        for s in &ready {
+            let _ = write!(
+                body,
+                r#"<option value="{}">{}</option>"#,
+                s.slug,
+                esc(&s.name)
+            );
+        }
+        body.push_str(r#"</select></label><label>Talkgroups (decimal IDs, comma-separated; empty for all)<input name="talkgroups" inputmode="numeric" pattern="[0-9, ]*"></label><label>Sites (site IDs, comma-separated; empty for all)<input name="sites"></label><label>Modulation<select name="modulation"><option value="">SDRTrunk default</option><option value="c4fm">C4FM</option><option value="cqpsk">CQPSK (LSM / simulcast)</option></select></label><label class="check"><input type="checkbox" name="skip_encrypted" value="false"> Include encrypted talkgroups</label><button>Download playlist</button></form>"#);
+    }
+    body.push_str(r#"<h2>Systems</h2><table><thead><tr><th scope="col">System</th><th scope="col">Sites with control channels</th><th scope="col">Talkgroups</th><th scope="col">Playlist</th></tr></thead><tbody>"#);
     for s in &st.systems {
         let n = s
             .sites
@@ -645,7 +1138,7 @@ async fn sdrtrunk_tool(State(st): State<AppState>) -> Html<String> {
             .filter(|x| !x.control_channels.is_empty())
             .count();
         let link = if n == 0 {
-            "not available yet".to_string()
+            "needs a verified control channel".to_string()
         } else {
             format!(
                 r#"<a href="/api/v1/systems/{}/sdrtrunk.xml" rel="nofollow">Download XML</a>"#,
@@ -654,95 +1147,133 @@ async fn sdrtrunk_tool(State(st): State<AppState>) -> Html<String> {
         };
         let _ = write!(
             body,
-            r#"<tr><td><a href="{}">{}</a></td><td>{n}</td><td>{link}</td></tr>"#,
+            r#"<tr><td><a href="{}">{}</a></td><td>{n}</td><td>{}</td><td>{link}</td></tr>"#,
             Store::system_path(s),
-            esc(&s.name)
+            esc(&s.name),
+            s.talkgroups.len()
         );
     }
-    body.push_str("</tbody></table>");
-    render(
-        &st,
-        Page {
-            title: "SDRTrunk playlist builder".into(),
-            desc: "Generate validated SDRTrunk v4 playlists from verified Open-Radio Network system data."
-                .into(),
-            path: "/tools/sdrtrunk/".into(),
-            crumbs: vec![
-                home_crumb(),
-                (
-                    "SDRTrunk playlist builder".into(),
-                    "/tools/sdrtrunk/".into(),
-                ),
-            ],
-            index: true,
-            body,
-            ld: vec![
-                json!({"@type": "SoftwareApplication", "name": "Open-Radio Network SDRTrunk playlist builder", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}),
-            ],
-            modified: None,
-        },
-    )
+    body.push_str(r#"</tbody></table><h2>Direct URL</h2><p>Scripts can fetch <code>/api/v1/systems/{id}/sdrtrunk.xml</code> with these optional parameters:</p><table><thead><tr><th scope="col">Parameter</th><th scope="col">Values</th><th scope="col">Default</th></tr></thead><tbody>
+<tr><td><code>talkgroups</code></td><td>Comma-separated decimal talkgroup IDs</td><td>All published talkgroups</td></tr>
+<tr><td><code>sites</code></td><td>Comma-separated site IDs</td><td>Every site with a control channel</td></tr>
+<tr><td><code>modulation</code></td><td><code>c4fm</code> or <code>cqpsk</code></td><td>SDRTrunk's default</td></tr>
+<tr><td><code>skip_encrypted</code></td><td><code>true</code> or <code>false</code></td><td><code>true</code></td></tr></tbody></table>
+<p class="meta">A system without a verified control channel returns HTTP 422 with an explanation instead of an empty playlist.</p>"#);
+    render(&st, Page { title: "SDRTrunk playlist builder".into(), desc: "Generate validated SDRTrunk v4 playlists from verified Open-Radio Network system data, filtered by site, talkgroup and modulation.".into(),
+        path: "/tools/sdrtrunk/".into(), crumbs: vec![home_crumb(), ("SDRTrunk playlist builder".into(), "/tools/sdrtrunk/".into())], index: true, body,
+        ld: vec![json!({"@type": "SoftwareApplication", "name": "Open-Radio Network SDRTrunk playlist builder", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}})],
+        modified: None })
 }
 
 async fn api_docs(State(st): State<AppState>) -> Html<String> {
     let spec = crate::openapi();
-    let mut body = String::from(
-        r#"<p class="lede">The Open-Radio Network API is free, read-only and needs no key. Responses are JSON and include <code>meta.attribution</code> for every source they contain. Machine-readable specification: <a href="/api/v1/openapi.json">openapi.json</a>.</p><table><thead><tr><th scope="col">Endpoint</th><th scope="col">Description</th></tr></thead><tbody>"#,
+    let base = &st.base_url;
+    let mut body = format!(
+        r#"<p class="lede">The Open-Radio Network API is free, read-only and needs no key or account. Responses are JSON; list responses include <code>meta.attribution</code> naming every source in the result, and data from sources that do not permit reuse is never returned. Specification: <a href="/api/v1/openapi.json">openapi.json</a> (OpenAPI 3.1).</p>
+<h2>Quick start</h2><pre><code>curl '{base}/api/v1/systems?region=US-OH'
+curl '{base}/api/v1/regions/US-OH/children?limit=5'
+curl '{base}/api/v1/talkgroups?region=US-OH&amp;county=39113'</code></pre>
+<p>Lists accept <code>limit</code> (1–1000, default 100) and <code>offset</code>. Geographic filters take an ISO 3166-2 code (<code>region=US-OH</code>, or <code>state=OH</code>) and a county name, slug or FIPS code. CORS is open, so the API can be called from a browser.</p><h2>Endpoints</h2><table><thead><tr><th scope="col">Endpoint</th><th scope="col">Description</th><th scope="col">Filters</th><th scope="col">Example</th></tr></thead><tbody>"#
     );
     for (path, op) in spec["paths"].as_object().unwrap() {
+        let params: Vec<String> = op["get"]["parameters"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .filter(|p| p["in"] == "query" && p["name"] != "limit" && p["name"] != "offset")
+            .map(|p| {
+                format!(
+                    r#"<code title="{}">{}</code>"#,
+                    esc(p["description"].as_str().unwrap_or("")),
+                    esc(p["name"].as_str().unwrap_or(""))
+                )
+            })
+            .collect();
+        let id = if path.starts_with("/sources") {
+            st.registry.sources.keys().next().map_or("", |k| k.as_str())
+        } else {
+            st.systems.first().map_or("", |s| s.slug.as_str())
+        };
+        let example = path.replace("{code}", "US-OH").replace("{id}", id);
+        let try_it = if path.ends_with(".xml") {
+            String::new()
+        } else {
+            format!(
+                r#"<a href="/api/v1{}" rel="nofollow">try it</a>"#,
+                esc(&example)
+            )
+        };
         let _ = write!(
             body,
-            "<tr><td><code>GET /api/v1{}</code></td><td>{}</td></tr>",
+            "<tr><td><code>GET /api/v1{}</code></td><td>{}</td><td>{}</td><td>{try_it}</td></tr>",
             esc(path),
-            esc(op["get"]["summary"].as_str().unwrap_or(""))
+            esc(op["get"]["summary"].as_str().unwrap_or("")),
+            params.join(" ")
         );
     }
-    body.push_str("</tbody></table>");
-    render(&st, Page { title: "Open-Radio Network API".into(), desc: "Free public API for radio systems, talkgroups and frequencies, with attribution metadata.".into(), path: "/api/docs/".into(),
+    let _ = write!(
+        body,
+        r#"</tbody></table><h2>Using the data</h2><p>Credit the sources listed in <code>meta.attribution</code> when you republish data. The full policy, including fair-use limits, is in <a href="{REPO_URL}/blob/main/API-POLICY.md">API-POLICY.md</a>.</p>"#
+    );
+    render(&st, Page { title: "Open-Radio Network API".into(), desc: "Free public API for radio systems, talkgroups and frequencies, with attribution metadata and no key required.".into(), path: "/api/docs/".into(),
         crumbs: vec![home_crumb(), ("API".into(), "/api/docs/".into())], index: true, body,
         ld: vec![json!({"@type": "TechArticle", "headline": "Open-Radio Network API", "author": {"@id": format!("{}/#publisher", st.base_url)}})], modified: None })
 }
 
 async fn sources(State(st): State<AppState>) -> Html<String> {
-    let mut body = String::from(
-        r#"<p class="lede">Every Open-Radio Network record names its source. This registry lists each source, how it is acquired, and whether its data may be published. Sources whose terms do not permit reuse are listed for transparency, but their data is never served.</p><table><thead><tr><th scope="col">Source</th><th scope="col">Class</th><th scope="col">License</th><th scope="col">Published</th><th scope="col">Last policy review</th></tr></thead><tbody>"#,
+    let cleared = st
+        .registry
+        .sources
+        .values()
+        .filter(|s| s.publicly_exposable(&st.today))
+        .count();
+    let mut body = format!(
+        r#"<p class="lede">Every Open-Radio Network record names its source. This registry lists each source, how it is collected and whether its data may be published: {cleared} of {} are cleared today. Sources whose terms do not permit reuse are listed for transparency, but their data is never served.</p><h2>Registry</h2><table><thead><tr><th scope="col">Source</th><th scope="col">Class</th><th scope="col">Collected by</th><th scope="col">License</th><th scope="col">Published</th><th scope="col">Policy review</th></tr></thead><tbody>"#,
+        st.registry.sources.len()
     );
     for s in st.registry.sources.values() {
-        let class = serde_json::to_value(s.class)
-            .unwrap()
-            .as_str()
-            .unwrap_or("")
-            .replace('_', " ");
         let public = if s.publicly_exposable(&st.today) {
             r#"<span class="badge ok">yes</span>"#
         } else {
             r#"<span class="badge bad">no</span>"#
         };
+        let name = match &s.homepage {
+            Some(h) => format!(
+                r#"<a href="{}" rel="nofollow">{}</a>"#,
+                esc(h),
+                esc(&s.name)
+            ),
+            None => esc(&s.name),
+        };
         let _ = write!(
             body,
-            "<tr><td>{}</td><td>{}</td><td>{}</td><td>{public}</td><td>{}</td></tr>",
-            esc(&s.name),
-            esc(&class),
+            "<tr><td>{name}</td><td>{}</td><td>{}</td><td>{}</td><td>{public}</td><td>{}</td></tr>",
+            esc(&label(s.class)),
+            esc(&label(s.acquisition)),
             esc(s.license.as_deref().unwrap_or("—")),
             esc(&s.last_policy_review)
         );
     }
-    body.push_str(r#"</tbody></table><p class="meta">Machine-readable: <a href="/api/v1/sources">/api/v1/sources</a>.</p>"#);
-    render(
-        &st,
-        Page {
-            title: "Data sources and licensing".into(),
-            desc: "Where Open-Radio Network data comes from, and which sources may be published."
-                .into(),
-            path: "/about/sources/".into(),
-            crumbs: vec![home_crumb(), ("Sources".into(), "/about/sources/".into())],
-            index: true,
+    body.push_str(r#"</tbody></table><p class="meta">Machine-readable: <a href="/api/v1/sources">/api/v1/sources</a>.</p><h2 id="verification">Verification levels</h2><table><thead><tr><th scope="col">Level</th><th scope="col">Meaning</th></tr></thead><tbody>"#);
+    for (k, tone, m) in LEVELS {
+        let _ = write!(
             body,
-            ld: vec![],
-            modified: None,
-        },
-    )
+            r#"<tr><td><span class="badge {tone}">{}</span></td><td>{m}</td></tr>"#,
+            k.replace('_', " ")
+        );
+    }
+    body.push_str(r#"</tbody></table><h2 id="assessment">County assessment</h2><table><thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead><tbody>"#);
+    for (k, m) in STATUSES {
+        let _ = write!(body, "<tr><td>{}</td><td>{m}</td></tr>", badge(k));
+    }
+    body.push_str("</tbody></table><p>The statewide-system and independent-system columns read <em>unknown</em> until an assessment cites evidence, then <em>present</em>, <em>partial</em> or <em>not present</em>.</p>");
+    render(&st, Page { title: "Data sources and licensing".into(), desc: "Where Open-Radio Network data comes from, which sources may be published, and what each verification level means.".into(),
+        path: "/about/sources/".into(), crumbs: vec![home_crumb(), ("Sources".into(), "/about/sources/".into())], index: true, body, ld: vec![], modified: None })
 }
+
+/// Progressive enhancement only: table filters and the playlist form; every page works without it.
+const JS: &str = r##"document.querySelectorAll("[data-filter]").forEach(i=>{i.hidden=false;const rows=[...document.querySelectorAll("#"+i.dataset.filter+" tbody tr")];i.addEventListener("input",()=>{const q=i.value.trim().toLowerCase();rows.forEach(r=>r.hidden=!!q&&!r.textContent.toLowerCase().includes(q))})});
+const f=document.getElementById("playlist");if(f)f.addEventListener("submit",e=>{e.preventDefault();const d=new FormData(f),p=new URLSearchParams();for(const[k,v]of d)if(k!=="system"&&v)p.set(k,v);location.href=f.dataset.action.replace("{slug}",encodeURIComponent(d.get("system")))+(p.size?"?"+p:"")});"##;
 
 /// Design tokens: dense, console-style layout; WCAG AA contrast in both schemes.
 const CSS: &str = r#"@font-face{font-family:"Orbitron";src:local("Orbitron"),url(/assets/fonts/orbitron.woff2) format("woff2");font-weight:400 900;font-display:swap}
@@ -779,4 +1310,22 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
 .ok{background:var(--ok-bg);color:var(--ok-fg)}.warn{background:var(--warn-bg);color:var(--warn-fg)}.bad{background:var(--bad-bg);color:var(--bad-fg)}
 .live{background:var(--violet);color:var(--white)}.live::before{content:"●";margin-right:.35em;font-size:.7em}
 footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+.btn,.hero-q button,.builder button{display:inline-block;font:700 .85rem var(--font);color:var(--midnight);background:var(--grad);border:0;border-radius:2rem;padding:.5rem 1.1rem;text-decoration:none;cursor:pointer}.btn:hover,.hero-q button:hover{color:var(--midnight);filter:brightness(1.12)}
+input,select{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.45rem .7rem}input:focus,select:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.bar .q input{width:11rem;padding:.3rem .7rem;border-radius:2rem;font-size:.85rem}
+.hero{padding:.5rem 0 1rem}.hero-q{display:flex;gap:.5rem;max-width:40rem;margin:1rem 0}.hero-q input{flex:1;padding:.65rem 1rem;border-radius:2rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.75rem;margin:1.2rem 0}.tiles div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem}
+.tiles dt{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.tiles dd{margin:.2rem 0 0;font:800 1.6rem/1.1 var(--display);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.1rem 1.5rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem;margin:1rem 0}
+.facts div{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0;border-bottom:1px dashed var(--line)}.facts dt{color:var(--muted);font-size:.85rem}.facts dd{margin:0;text-align:right;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem}.card h3{font-size:.95rem;margin:0 0 .5rem}.card p{margin:.4rem 0 0}
+.meter{display:flex;flex-direction:column;gap:.3rem;font-size:.8rem;color:var(--muted);min-width:10rem}
+progress{appearance:none;width:100%;height:.5rem;border:0;border-radius:1rem;background:var(--panel2);overflow:hidden}progress::-webkit-progress-bar{background:var(--panel2)}progress::-webkit-progress-value{background:var(--grad)}progress::-moz-progress-bar{background:var(--grad)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}.chips a{display:inline-block;padding:.25rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);text-decoration:none;font-size:.88rem}
+.checks,.todo,.dl{list-style:none;padding:0}.checks li,.todo li{padding:.3rem 0 .3rem 1.6rem;position:relative}.checks li::before,.todo li::before{position:absolute;left:0;font-weight:800}
+.checks .yes::before{content:"✓";color:var(--mint)}.checks .no{color:var(--muted)}.checks .no::before{content:"○";color:var(--warn-fg)}.todo li::before{content:"→";color:var(--cyan)}.dl li{padding:.2rem 0}
+.filter{width:100%;max-width:26rem;margin:0 0 .7rem}.notice{border-left:3px solid var(--warn-fg);background:var(--warn-bg);padding:.7rem 1rem;border-radius:0 var(--r) var(--r) 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:2rem 0 1rem;padding:.8rem 0;border-top:1px solid var(--line)}
+.builder{display:grid;gap:.8rem;max-width:34rem}.builder label{display:grid;gap:.3rem;font-size:.85rem;color:var(--muted)}.builder .check{display:flex;align-items:center;gap:.5rem}.builder button{justify-self:start}
+@media (max-width:40rem){.bar .q{order:9;width:100%}.bar .q input{width:100%}.facts div{flex-direction:column;gap:0}.facts dd{text-align:left}}
 @media (prefers-reduced-motion:no-preference){a,.bar nav a{transition:color .15s}}"#;

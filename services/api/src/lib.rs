@@ -74,7 +74,7 @@ async fn security_headers(req: Request, next: Next) -> Response {
         .get(header::CONTENT_TYPE)
         .is_some_and(|v| v.as_bytes().windows(3).any(|w| w == b"xml"));
     h.insert("content-security-policy", HeaderValue::from_static(if xml { "default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'" }
-        else { "default-src 'none'; style-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'" }));
+        else { "default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'" }));
     if api {
         h.insert("access-control-allow-origin", HeaderValue::from_static("*"));
     }
