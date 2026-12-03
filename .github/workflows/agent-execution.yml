@@ -32,7 +32,7 @@ jobs:
         run: |
           perm=$(gh api "repos/$GH_REPO/collaborators/$SENDER/permission" --jq .permission)
           case "$perm" in admin|maintain|write) echo "approved by $SENDER ($perm)";; *) echo "::error::$SENDER has $perm permission"; exit 1;; esac
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           token: ${{ secrets.OAES_GH_TOKEN || github.token }}
