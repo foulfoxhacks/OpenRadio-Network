@@ -1,0 +1,16 @@
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+OpenRadio-Network software is licensed under the GNU Affero General Public
+License, version 3 or (at your option) any later version.
+
+The complete license text is available at:
+https://www.gnu.org/licenses/agpl-3.0.html
+
+A copy of the license should accompany every distribution. If this repository
+is distributed without the complete license text, obtain the official text
+from the URL above and place it in this file before publishing a release.
+
+Unless a file or component states otherwise, this license applies to the
+software source code in this repository. It does not automatically apply to
+third-party data, radio feeds, recordings, trademarks, or other materials
+whose rights are held by someone else.
