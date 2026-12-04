@@ -1,6 +1,8 @@
 //! Server-rendered, crawlable directory pages. Every page has a unique title and description, a
 //! self-referencing canonical URL, breadcrumbs, a JSON-LD graph that mirrors visible content, and
 //! `noindex` when it does not yet carry useful information (thin-page rule).
+mod coverage;
+
 use crate::{AppState, PUBLISHER, REPO_URL, Store};
 use axum::{
     Router,
@@ -10,7 +12,7 @@ use axum::{
     routing::get,
 };
 use openradio_types::{
-    AssessmentStatus, Country, County, Presence, RadioSystem, Region, last_modified,
+    AssessmentStatus, Country, County, Frequency, Presence, RadioSystem, Region, last_modified,
 };
 use serde_json::{Value, json};
 use std::fmt::Write;
@@ -98,6 +100,8 @@ async fn asset(Path((dir, file)): Path<(String, String)>) -> Response {
 pub fn routes() -> Router<AppState> {
     Router::new()
         .route("/", get(home))
+        .route("/coverage/", get(coverage::explore))
+        .route("/coverage/compare/", get(coverage::compare))
         .route("/countries/", get(countries))
         .route("/countries/{country}/", get(country))
         .route("/countries/{country}/{region}/", get(region))
@@ -217,9 +221,9 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 <link rel="stylesheet" href="/assets/site.css"><link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
 <script type="application/ld+json">{ld}</script><script src="/assets/site.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="bar"><nav aria-label="Primary"><a class="brand" href="/" aria-label="Open-Radio Network home">{mark}<span class="wm"><span class="wm1">OPEN-RADIO</span><span class="wm2">NETWORK</span></span></a><a href="/countries/">Explore</a><a href="/systems/">Systems</a><a href="/tools/sdrtrunk/">Playlist Builder</a><a href="/api/docs/">API</a><a href="/about/sources/">Sources</a><form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the directory"></form></nav></header>
-<nav class="crumbs" aria-label="Breadcrumb">{nav}</nav>
-<main id="main"><h1>{t}</h1>
+<header class="bar"><nav aria-label="Primary"><a class="brand" href="/" aria-label="Open-Radio Network home">{mark}<span class="wm"><span class="wm1">OPEN-RADIO</span><span class="wm2">NETWORK</span></span></a><a href="/countries/">Directory</a><a href="/coverage/">Coverage</a><a href="/systems/">Systems</a><a href="/tools/sdrtrunk/">Playlist Builder</a><a href="/api/docs/">API</a><a href="/about/sources/">Sources</a><form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the directory"></form></nav></header>
+{nav}
+<main id="main"{home_class}>{heading}
 {body}</main>
 <footer><p>Free and open radio reference published by {PUBLISHER}. Every record shows its source and verification status. <a href="/about/sources/">Source registry</a> · <a href="{REPO_URL}">Source code (AGPL-3.0-or-later)</a></p></footer>
 </body></html>"##,
@@ -228,7 +232,24 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
         } else {
             "\n<meta name=\"robots\" content=\"noindex,follow\">"
         },
-        nav = nav.join(""),
+        nav = if p.path == "/" {
+            String::new()
+        } else {
+            format!(
+                r#"<nav class="crumbs" aria-label="Breadcrumb">{}</nav>"#,
+                nav.join("")
+            )
+        },
+        home_class = if p.path == "/" {
+            r#" class="home-page""#
+        } else {
+            ""
+        },
+        heading = if p.path == "/" {
+            String::new()
+        } else {
+            format!("<h1>{t}</h1>")
+        },
         body = p.body
     ))
 }
@@ -321,8 +342,9 @@ fn tiles(items: &[(String, &str)]) -> String {
 
 fn meter(done: usize, total: usize, label: &str) -> String {
     let pct = (done * 100).checked_div(total).unwrap_or(0);
+    let max = total.max(1);
     format!(
-        r#"<div class="meter"><progress max="{total}" value="{done}" aria-label="{label}">{pct}%</progress><span>{label}: <strong>{done}</strong> of {total} ({pct}%)</span></div>"#
+        r#"<div class="meter"><progress max="{max}" value="{done}" aria-label="{label}">{pct}%</progress><span>{label}: <strong>{done}</strong> of {total} ({pct}%)</span></div>"#
     )
 }
 
@@ -390,79 +412,44 @@ const STATUSES: [(&str, &str); 3] = [
         "Statewide-system participation and independent systems have been checked, with a citation for each answer.",
     ),
 ];
-const SEARCH_FORM: &str = r#"<form class="hero-q" action="/search/" role="search"><input type="search" name="q" value="{q}" placeholder="County, FIPS code, system or talkgroup" aria-label="Search the directory" required><button>Search</button></form>"#;
+const SEARCH_FORM: &str = r#"<form class="hero-q" action="/search/" role="search"><input type="search" name="q" value="{q}" placeholder="County, system, talkgroup or frequency" aria-label="Search the directory" maxlength="80" required><button>Search</button></form>"#;
+
+const HOME_TITLE: &str = "Open radio communications directory";
 
 async fn home(State(st): State<AppState>) -> Html<String> {
     let all = stats(&st, None);
-    let cleared = st
-        .registry
-        .sources
-        .values()
-        .filter(|s| s.publicly_exposable(&st.today))
-        .count();
     let mut body = format!(
-        r#"<section class="hero"><p class="tagline">Listen <span>•</span> Connect <span>•</span> Broadcast</p>
-<p class="lede">Radio reference for scanner listeners, SDR users and public-safety communicators: systems, sites, talkgroups and frequencies, each shown with the source it came from and how well it has been verified. No account, subscription or API key.</p>{}</section>{}"#,
+        r#"<section class="home-console" aria-labelledby="home-title">
+<div class="home-intro"><h1 id="home-title">{HOME_TITLE}</h1>
+<p class="lede">Find radio systems, sites and talkgroups. Trace the sources behind each record, see where county research is still underway, and take the data into your own tools.</p>
+{}
+<p class="home-actions"><a href="/coverage/">Explore radio coverage →</a><a href="/systems/">Browse radio systems</a></p></div>
+<aside class="home-status" aria-labelledby="status-title"><h2 id="status-title">Directory status</h2>
+{}
+<dl><div><dt>Radio systems</dt><dd>{}</dd></div><div><dt>Sites</dt><dd>{}</dd></div><div><dt>Talkgroups</dt><dd>{}</dd></div></dl>
+<p class="meta">Live listening <strong>Awaiting authorized feeds</strong></p></aside>
+</section>
+<section class="home-regions" aria-labelledby="regions-title"><h2 id="regions-title">Browse by region</h2>"#,
         SEARCH_FORM.replace("{q}", ""),
-        tiles(&[
-            (all.counties.to_string(), "Counties tracked"),
-            (all.assessed.to_string(), "Counties assessed"),
-            (all.systems.to_string(), "Radio systems"),
-            (all.sites.to_string(), "Sites"),
-            (all.talkgroups.to_string(), "Talkgroups"),
-            (
-                format!("{cleared}/{}", st.registry.sources.len()),
-                "Sources cleared to publish"
-            ),
-        ])
+        meter(all.assessed, all.counties, "Counties assessed"),
+        all.systems,
+        all.sites,
+        all.talkgroups,
     );
-    body.push_str(r#"<h2>Coverage</h2><div class="cards">"#);
     for c in &st.countries {
-        for r in &c.regions {
-            let s = stats(&st, Some(&r.code));
-            let _ = write!(
-                body,
-                r#"<article class="card"><h3><a href="{}">{}, {}</a></h3>{}<p class="meta">{} system record(s) · {} talkgroup(s)</p></article>"#,
-                Store::region_path(c, r),
-                esc(&r.name),
-                esc(&c.name),
-                meter(s.assessed, s.counties, "Counties assessed"),
-                s.systems,
-                s.talkgroups
-            );
-        }
+        body.push_str(&region_table(&st, c));
     }
-    body.push_str(r#"</div><h2>Use the data</h2><div class="cards">
-<article class="card"><h3><a href="/tools/sdrtrunk/">SDRTrunk playlists</a></h3><p>Download a version 4 playlist for any system with verified control channels, filtered by site, talkgroup and modulation.</p></article>
-<article class="card"><h3><a href="/api/docs/">Open API</a></h3><p>Read-only JSON with no key: <code>GET /api/v1/systems?region=US-OH</code>. Every list response names its sources in <code>meta.attribution</code>.</p></article>
-<article class="card"><h3><a href="/about/sources/">Source registry</a></h3><p>Each source's licence, how it is collected and whether it may be published. Sources that forbid reuse are listed and never served.</p></article>
-</div>"#);
-    let todo: Vec<&County> = st
-        .counties
-        .iter()
-        .filter(|k| k.assessment.status == AssessmentStatus::NotAssessed)
-        .collect();
-    if !todo.is_empty() {
-        let _ = write!(
-            body,
-            r#"<h2>Counties waiting for an assessment</h2><p>{} counties have not been reviewed yet. An assessment records whether the statewide system serves the county and whether local agencies run their own systems, with a citation for each answer. Start with one of these:</p><ul class="chips">"#,
-            todo.len()
-        );
-        for k in todo.iter().take(12) {
-            let _ = write!(
-                body,
-                r#"<li><a href="{}">{}</a></li>"#,
-                st.county_path(k),
-                esc(&k.display_name())
-            );
-        }
-        let _ = write!(
-            body,
-            r#"</ul><p class="meta">How to contribute: <a href="{REPO_URL}/blob/main/CONTRIBUTING.md">contributing guide</a>.</p>"#
-        );
-    }
-    render(&st, Page { title: "Open radio communications directory".into(), desc: "Free, community-maintained directory of public radio systems, frequencies and talkgroups, with sources on every record and an open API.".into(),
-        path: "/".into(), crumbs: vec![home_crumb()], index: true, body, ld: vec![], modified: None })
+    body.push_str(r#"</section><section aria-labelledby="tools-title"><h2 id="tools-title">Work with the directory</h2><div class="directory-tools">
+<article><h3><a href="/coverage/compare/">Compare two counties</a></h3><p>Check assessment status and see which published systems are tied to each county. Share a direct link to your comparison.</p></article>
+<article><h3><a href="/tools/sdrtrunk/">Build an SDRTrunk playlist</a></h3><p>Download XML for systems with documented control channels and see what each system still needs.</p></article>
+<article><h3><a href="/api/docs/">Use the open API</a></h3><p>Get coverage and radio records as JSON with source attribution. Access is free and needs no API key.</p></article>
+<article><h3><a href="/about/sources/">Check the sources</a></h3><p>See where the records came from, what the verification labels mean, and which sources are cleared to publish.</p></article>
+</div></section>"#);
+    render(&st, Page {
+        title: HOME_TITLE.into(),
+        desc: "Free, community-maintained directory of public radio systems, frequencies and talkgroups, with county coverage tracking, source attribution and an open API.".into(),
+        path: "/".into(), crumbs: vec![home_crumb()], index: true, body, ld: vec![], modified: None,
+    })
 }
 
 /// Region rows: link, kind, assessment meter, systems, talkgroups.
@@ -586,7 +573,8 @@ async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String
     }
     let _ = write!(
         body,
-        r#"<h2>County inventory</h2>{}<div class="scroll"><table id="counties"><thead><tr><th scope="col">County</th><th scope="col">FIPS</th><th scope="col">Assessment</th><th scope="col">Statewide system</th><th scope="col">Independent systems</th></tr></thead><tbody>"#,
+        r#"<h2>County inventory</h2><p><a href="/coverage/?region={}&amp;status=all#counties">Filter this region in the coverage explorer</a></p>{}<div class="scroll"><table id="counties"><thead><tr><th scope="col">County</th><th scope="col">FIPS</th><th scope="col">Assessment</th><th scope="col">Statewide system</th><th scope="col">Independent systems</th></tr></thead><tbody>"#,
+        enc(&r.code),
         filter_box("counties", "Filter counties by name or FIPS")
     );
     for k in &counties {
@@ -739,7 +727,13 @@ async fn county(
             )
         );
     }
-    body.push_str(r#"<nav class="pager" aria-label="Neighbouring counties">"#);
+    let _ = write!(
+        body,
+        r#"<p><a href="/coverage/compare/?left={}">Compare {}</a></p>"#,
+        enc(&format!("{}/{}", k.region, k.slug)),
+        esc(&name)
+    );
+    body.push_str(r#"<nav class="pager" aria-label="Other counties in the region">"#);
     if let Some(p) = i.checked_sub(1).map(|j| peers[j]) {
         let _ = write!(
             body,
@@ -1050,7 +1044,9 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
                 systems_table(&st, &ss, true)
             );
         }
-        let id: Option<u32> = q.parse().ok();
+        let id: Option<u32> = n
+            .strip_prefix("0x")
+            .map_or_else(|| n.parse().ok(), |id| u32::from_str_radix(id, 16).ok());
         let tgs: Vec<(&RadioSystem, &openradio_types::Talkgroup)> = st
             .systems
             .iter()
@@ -1084,10 +1080,32 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
             }
             body.push_str("</tbody></table>");
         }
+        if let Some(frequency) = search_frequency(&n) {
+            let matches = frequency_matches(&st, frequency);
+            if !matches.is_empty() {
+                hits += matches.len();
+                let _ = write!(
+                    body,
+                    r#"<h2>Frequencies ({} MHz)</h2><div class="scroll" tabindex="0" role="region" aria-label="Frequency results"><table><thead><tr><th scope="col">Site</th><th scope="col">System</th><th scope="col">Role</th><th scope="col">Verification</th></tr></thead><tbody>"#,
+                    frequency
+                );
+                for (s, site, role) in matches {
+                    let _ = write!(
+                        body,
+                        r#"<tr><th scope="row">{}</th><td><a href="{}">{}</a></td><td>{role}</td><td>{}</td></tr>"#,
+                        esc(&site.name),
+                        esc(&Store::system_path(s)),
+                        esc(&s.name),
+                        badge(site.verification)
+                    );
+                }
+                body.push_str("</tbody></table></div>");
+            }
+        }
         if hits == 0 {
             let _ = write!(
                 body,
-                "<p>No records match “{}”. Counties match by name or five-digit FIPS code, systems by name or operator, and talkgroups by decimal ID, alpha tag, description or agency.</p>",
+                "<p>No records match “{}”. Counties match by name or five-digit FIPS code, systems by name or operator, talkgroups by decimal or 0x-prefixed hexadecimal ID, alpha tag, description or agency, and frequencies by exact MHz or Hz.</p>",
                 esc(&q)
             );
         }
@@ -1102,7 +1120,7 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
         Page {
             title,
             desc:
-                "Search counties, radio systems and talkgroups in the Open-Radio Network directory."
+                "Search counties, radio systems, talkgroups and frequencies in the Open-Radio Network directory."
                     .into(),
             path: "/search/".into(),
             crumbs: vec![home_crumb(), ("Search".into(), "/search/".into())],
@@ -1112,6 +1130,43 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
             modified: None,
         },
     )
+}
+
+fn search_frequency(query: &str) -> Option<Frequency> {
+    if let Some(value) = query.strip_suffix("hz").filter(|_| !query.ends_with("mhz")) {
+        return Frequency::from_hz(value.trim().parse().ok()?).ok();
+    }
+    let explicit_mhz = query.strip_suffix("mhz");
+    let value = explicit_mhz.unwrap_or(query).trim();
+    if explicit_mhz.is_some() && !value.contains('.') && value.len() > 4 {
+        return None;
+    }
+    if value.len() <= 10 && value.bytes().all(|b| b.is_ascii_digit() || b == b'.') {
+        value.parse().ok()
+    } else {
+        None
+    }
+}
+
+fn frequency_matches(
+    st: &Store,
+    f: Frequency,
+) -> Vec<(&RadioSystem, &openradio_types::Site, &'static str)> {
+    st.systems
+        .iter()
+        .flat_map(|s| {
+            s.sites.iter().filter_map(move |site| {
+                if site.control_channels.contains(&f) {
+                    Some((s, site, "Control channel"))
+                } else if site.frequencies.contains(&f) {
+                    Some((s, site, "Site frequency"))
+                } else {
+                    None
+                }
+            })
+        })
+        .take(100)
+        .collect()
 }
 
 async fn sdrtrunk_tool(State(st): State<AppState>) -> Html<String> {
@@ -1179,7 +1234,7 @@ async fn api_docs(State(st): State<AppState>) -> Html<String> {
     let mut body = format!(
         r#"<p class="lede">The Open-Radio Network API is free, read-only and needs no key or account. Responses are JSON; list responses include <code>meta.attribution</code> naming every source in the result, and data from sources that do not permit reuse is never returned. Specification: <a href="/api/v1/openapi.json">openapi.json</a> (OpenAPI 3.1).</p>
 <h2>Quick start</h2><pre><code>curl '{base}/api/v1/systems?region=US-OH'
-curl '{base}/api/v1/regions/US-OH/children?limit=5'
+curl '{base}/api/v1/coverage?region=US-OH&amp;status=not_assessed&amp;limit=5'
 curl '{base}/api/v1/talkgroups?region=US-OH&amp;county=39113'</code></pre>
 <p>Lists accept <code>limit</code> (1–1000, default 100) and <code>offset</code>. Geographic filters take an ISO 3166-2 code (<code>region=US-OH</code>, or <code>state=OH</code>) and a county name, slug or FIPS code. CORS is open, so the API can be called from a browser.</p><h2>Endpoints</h2><table><thead><tr><th scope="col">Endpoint</th><th scope="col">Description</th><th scope="col">Filters</th><th scope="col">Example</th></tr></thead><tbody>"#
     );
@@ -1284,7 +1339,8 @@ const JS: &str = r##"document.querySelectorAll("[data-filter]").forEach(i=>{i.hi
 const f=document.getElementById("playlist");if(f)f.addEventListener("submit",e=>{e.preventDefault();const d=new FormData(f),p=new URLSearchParams();for(const[k,v]of d)if(k!=="system"&&v)p.set(k,v);location.href=f.dataset.action.replace("{slug}",encodeURIComponent(d.get("system")))+(p.size?"?"+p:"")});"##;
 
 /// Design tokens: dense, console-style layout; WCAG AA contrast in both schemes.
-const CSS: &str = r#":root{color-scheme:dark;--midnight:#101A33;--cyan:#16C7E8;--blue:#2878E7;--violet:#7657D6;--mint:#49D6B0;--white:#F7FAFF;
+const CSS: &str = concat!(
+    r#":root{color-scheme:dark;--midnight:#101A33;--cyan:#16C7E8;--blue:#2878E7;--violet:#7657D6;--mint:#49D6B0;--white:#F7FAFF;
 --bg:#0B1226;--panel:#121D3B;--panel2:#18254A;--fg:var(--white);--muted:#A7B3D1;--line:#26355F;--accent:var(--cyan);
 --grad:linear-gradient(90deg,var(--cyan),var(--blue) 50%,var(--violet));
 --ok-bg:rgba(73,214,176,.14);--ok-fg:var(--mint);--warn-bg:rgba(242,190,80,.14);--warn-fg:#F2BE50;--bad-bg:rgba(255,107,129,.14);--bad-fg:#FF8A9B;--neutral-bg:#223158;
@@ -1304,7 +1360,6 @@ h1,h2,h3{font-family:var(--display);letter-spacing:.02em;line-height:1.2}
 h1{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.3rem);font-weight:800;margin:.8rem 0 .6rem}
 h2{font-size:1.05rem;font-weight:700;margin:2rem 0 .7rem;padding-bottom:.4rem;border-bottom:1px solid var(--line);position:relative}
 h2::after{content:"";position:absolute;left:0;bottom:-1px;width:3.5rem;height:2px;background:var(--grad)}
-.tagline{font:600 .78rem var(--font);letter-spacing:.42em;text-transform:uppercase;color:var(--muted);margin:.2rem 0 1rem}.tagline span{color:var(--violet);margin:0 .5em}
 .lede{font-size:1.06rem;max-width:62rem;color:#DCE3F5}.meta{color:var(--muted);font-size:.85rem}
 ul{padding-left:1.2rem}li::marker{color:var(--blue)}
 table{border-collapse:separate;border-spacing:0;width:100%;background:var(--panel);font-size:.9rem;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
@@ -1319,7 +1374,7 @@ footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;color:var(--muted);f
 .btn,.hero-q button,.builder button{display:inline-block;font:700 .85rem var(--font);color:var(--midnight);background:var(--grad);border:0;border-radius:2rem;padding:.5rem 1.1rem;text-decoration:none;cursor:pointer}.btn:hover,.hero-q button:hover{color:var(--midnight);filter:brightness(1.12)}
 input,select{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.45rem .7rem}input:focus,select:focus{outline:2px solid var(--cyan);outline-offset:1px}
 .bar .q input{width:11rem;padding:.3rem .7rem;border-radius:2rem;font-size:.85rem}
-.hero{padding:.5rem 0 1rem}.hero-q{display:flex;gap:.5rem;max-width:40rem;margin:1rem 0}.hero-q input{flex:1;padding:.65rem 1rem;border-radius:2rem}
+.hero-q{display:flex;gap:.5rem;max-width:40rem;margin:1rem 0}.hero-q input{flex:1;padding:.65rem 1rem;border-radius:2rem}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.75rem;margin:1.2rem 0}.tiles div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem}
 .tiles dt{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.tiles dd{margin:.2rem 0 0;font:800 1.6rem/1.1 var(--display);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.1rem 1.5rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem;margin:1rem 0}
@@ -1334,4 +1389,6 @@ progress{appearance:none;width:100%;height:.5rem;border:0;border-radius:1rem;bac
 .pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:2rem 0 1rem;padding:.8rem 0;border-top:1px solid var(--line)}
 .builder{display:grid;gap:.8rem;max-width:34rem}.builder label{display:grid;gap:.3rem;font-size:.85rem;color:var(--muted)}.builder .check{display:flex;align-items:center;gap:.5rem}.builder button{justify-self:start}
 @media (max-width:40rem){.bar .q{order:9;width:100%}.bar .q input{width:100%}.facts div{flex-direction:column;gap:0}.facts dd{text-align:left}}
-@media (prefers-reduced-motion:no-preference){a,.bar nav a{transition:color .15s}}"#;
+@media (prefers-reduced-motion:no-preference){a,.bar nav a{transition:color .15s}}"#,
+    include_str!("web/directory.css")
+);

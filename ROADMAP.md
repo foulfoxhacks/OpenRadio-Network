@@ -13,6 +13,8 @@ Updated 2026-12-03. A phase is done only when it has working code and test evide
 | 1 | API on PostgreSQL | planned |
 | 1 | Authentication, RBAC, admin interface | planned |
 | 2 Ohio directory | 88-county inventory, region and county pages | partial: inventoried, 0 assessed |
+| 2 | Coverage explorer, shareable county comparisons, and public coverage API | done |
+| 2 | Search by exact frequency or hexadecimal talkgroup ID | done |
 | 2 | MARCS-IP sites/talkgroups, independent systems | planned: needs permitted sources |
 | 3 Studio | SDRTrunk v4 render / validate / CSV import / diff, API download | done |
 | 3 | Selection UI, saved profiles, compatibility tests against SDRTrunk binaries | planned |

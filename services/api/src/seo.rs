@@ -42,6 +42,7 @@ pub fn eligible_urls(st: &Store) -> Vec<Eligible> {
     let mut v: Vec<Eligible> = [
         "/",
         "/countries/",
+        "/coverage/",
         "/systems/",
         "/tools/sdrtrunk/",
         "/api/docs/",
@@ -139,6 +140,10 @@ async fn llms(State(st): State<AppState>) -> impl IntoResponse {
     let mut t = format!(
         "# Open-Radio Network\n\n> Free, community-maintained directory of public radio systems, sites, frequencies and talkgroups, with a free read-only API and SDRTrunk playlist tools. Published by {PUBLISHER}. Every record carries its source and verification status.\n\n\
 Coverage starts with an Ohio (US) pilot. Records come only from openly reusable public sources, licensed sources and verified community contributions; restricted third-party directories are not copied. Unverified records are labeled as such.\n\n## Directory\n\n"
+    );
+    let _ = writeln!(
+        t,
+        "- [Radio coverage explorer]({b}/coverage/): county assessment progress and documented systems."
     );
     for u in eligible_urls(&st).iter().filter(|u| u.group != "pages") {
         let _ = writeln!(t, "- [{b}{}]({b}{})", u.path, u.path);

@@ -330,3 +330,67 @@ fn seed_sql_loads_only_admitted_sources_and_is_idempotent_shaped() {
     // Quotes in data are escaped.
     assert!(!sql.contains("O'") || sql.contains("O''"));
 }
+
+#[tokio::test]
+async fn coverage_filters_pagination_and_canonical_policy() {
+    let (_, _, base) = get("/coverage/").await;
+    assert!(base.contains("Showing 1–25 of 88 counties"));
+    assert!(!base.contains("noindex"));
+    let (status, _, filtered) = get("/coverage/?region=us-oh&q=39113&status=not_assessed").await;
+    assert_eq!(status, 200);
+    assert!(filtered.contains("Montgomery County, Ohio"));
+    assert!(filtered.contains("Showing 1–1 of 1 counties"));
+    assert!(filtered.contains("noindex,follow"));
+    let (_, _, page) = get("/coverage/?offset=9999").await;
+    assert!(page.contains("Showing 76–88 of 88 counties"));
+    let (_, _, no_match) = get("/coverage/?status=assessed").await;
+    assert!(no_match.contains("No counties match these filters."));
+    let results = json("/api/v1/coverage?region=US-OH&q=39113&status=not_assessed").await;
+    assert_eq!(results["meta"]["total"], 1);
+    assert_eq!(results["data"][0]["county"]["fips"], "39113");
+    assert_eq!(results["data"][0]["documented_systems"], 0);
+    assert_eq!(results["meta"]["attribution"][0]["source"], "census-tiger");
+    let (_, _, sitemap) = get("/sitemaps/pages.xml").await;
+    assert!(sitemap.contains("/coverage/</loc>"));
+    assert!(!sitemap.contains("/coverage/compare/"));
+}
+
+#[tokio::test]
+async fn comparison_requires_two_distinct_records() {
+    let path = "/coverage/compare/?left=US-OH%2Fmontgomery-county";
+    let (_, _, one) = get(path).await;
+    assert!(!one.contains("Choose two different counties"));
+    let (_, _, same) = get(&format!("{path}&right=US-OH%2Fmontgomery-county")).await;
+    assert!(same.contains("Choose two different counties"));
+    let (_, _, two) = get(&format!("{path}&right=US-OH%2Fgreene-county")).await;
+    assert!(two.contains("Comparison results"));
+    assert!(two.contains("39113") && two.contains("39057"));
+    assert!(two.contains("None documented") && two.contains("unknown"));
+    assert!(two.contains("noindex,follow"));
+}
+
+#[tokio::test]
+async fn search_matches_published_site_frequencies_and_hex_talkgroups() {
+    let fixture = format!(
+        r#"{{"id":"example","slug":"example","name":"Example System","region":"US-OH","scope":"county","protocol":"p25","provenance":{},
+             "sites":[{{"id":"site","name":"Example Test Site","control_channels":[851012500],"frequencies":[851012500],"provenance":{}}}],
+             "talkgroups":[{{"id":42,"alpha_tag":"Example TG","provenance":{}}}]}}"#,
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("openradio-community")
+    );
+    let dir = temp_data("frequency-search", &[("system.json", fixture)]);
+    for q in ["851.0125", "851.0125%20MHz", "851012500%20Hz"] {
+        let (_, _, body) = get_with(
+            Store::load(&dir, TODAY, BASE).unwrap(),
+            &format!("/search/?q={q}"),
+        )
+        .await;
+        assert!(body.contains("Frequencies (851.012500 MHz)"));
+        assert!(body.contains("Control channel"));
+        assert_eq!(body.matches("Example Test Site").count(), 1);
+    }
+    let (_, _, body) = get_with(Store::load(&dir, TODAY, BASE).unwrap(), "/search/?q=0x2A").await;
+    assert!(body.contains("Example TG"));
+    let _ = std::fs::remove_dir_all(&dir);
+}
