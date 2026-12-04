@@ -48,6 +48,15 @@
     "last_policy_review": "2026-12-04"
   },
   {
+    "id": "ma-eotss-comirs", "name": "Massachusetts CoMIRS official publications",
+    "class": "public_record", "acquisition": "manual_transcription",
+    "authorization": { "status": "not_required", "basis": "Facts from the CoMIRS interoperable channel and talkgroup lists published by the Commonwealth on mass.gov; documents themselves are not copied" },
+    "homepage": "https://www.mass.gov/commonwealth-of-massachusetts-interoperable-radio-system-comirs", "license": "Facts from official publications (cite each document)",
+    "permitted_fields": ["name", "operator", "scope", "protocol", "description", "talkgroup", "alpha_tag", "category", "agency", "encrypted"], "storage_permitted": true, "redistribution": "attribution_required",
+    "retention_days": null, "attribution": "Commonwealth of Massachusetts, Executive Office of Technology Services and Security (CoMIRS)", "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-04"
+  },
+  {
     "id": "openradio-community", "name": "OpenRadio community contributions",
     "class": "community", "acquisition": "user_submission",
     "authorization": { "status": "granted", "evidence": "licensing/contributor-terms/README.md", "scope": "Contributor confirms independent sourcing and rights to contribute" },

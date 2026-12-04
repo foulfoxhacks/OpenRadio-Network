@@ -21,5 +21,1788 @@
     }
   ],
   "sites": [],
-  "talkgroups": []
+  "talkgroups": [
+    {
+      "id": 2271,
+      "alpha_tag": "LPS-1",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Essex, Middlesex (except far NW), Norfolk and Suffolk Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2273,
+      "alpha_tag": "LPS-2",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Essex, Middlesex (except far NW), Norfolk and Suffolk Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2275,
+      "alpha_tag": "LPS-3",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Bristol and Plymouth Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2277,
+      "alpha_tag": "LPS-4",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Bristol and Plymouth Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2279,
+      "alpha_tag": "LPS-5",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Barnstable, Dukes (limited coverage) and Nantucket (limited coverage) Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2281,
+      "alpha_tag": "LPS-6",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Barnstable, Dukes (limited coverage) and Nantucket (limited coverage) Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2283,
+      "alpha_tag": "LPS-7",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Hampden (far E), Hampshire (far E), Middlesex (far NW) and Worcester Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2285,
+      "alpha_tag": "LPS-8",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Hampden (far E), Hampshire (far E), Middlesex (far NW) and Worcester Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2287,
+      "alpha_tag": "LPS-9",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Berkshire, Franklin, Hampden (except far E) and Hampshire (except far E) Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2289,
+      "alpha_tag": "LPS-10",
+      "description": "Shared local public safety talkgroup for interagency communications with State Police on the 700/800 MHz trunked system. Primary area: Berkshire, Franklin, Hampden (except far E) and Hampshire (except far E) Counties.",
+      "category": "Shared Local Public Safety",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, LPS-1 to LPS-10 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2049,
+      "alpha_tag": "EVENT-1",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2051,
+      "alpha_tag": "EVENT-2",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2053,
+      "alpha_tag": "EVENT-3",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2055,
+      "alpha_tag": "EVENT-4",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2057,
+      "alpha_tag": "EVENT-5",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2059,
+      "alpha_tag": "EVENT-6",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2061,
+      "alpha_tag": "EVENT-7",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2063,
+      "alpha_tag": "EVENT-8",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2048,
+      "alpha_tag": "EVENT-9",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2050,
+      "alpha_tag": "EVENT-10",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2052,
+      "alpha_tag": "EVENT-11",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2054,
+      "alpha_tag": "EVENT-12",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2056,
+      "alpha_tag": "EVENT-13",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2058,
+      "alpha_tag": "EVENT-14",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2060,
+      "alpha_tag": "EVENT-15",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2062,
+      "alpha_tag": "EVENT-16",
+      "description": "Shared event talkgroup for intermittent single-agency use, mainly cache radios and interoperability users. Normally turned off; enabled on request.",
+      "category": "Shared Event",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, EVENT-1 to EVENT-16 table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2254,
+      "alpha_tag": "LAW OPS 1",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities.",
+      "category": "Law Operations",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2255,
+      "alpha_tag": "LAW OPS 2",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities.",
+      "category": "Law Operations",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2256,
+      "alpha_tag": "LAW OPS 3",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities.",
+      "category": "Law Operations",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2257,
+      "alpha_tag": "LAW OPS 4",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities.",
+      "category": "Law Operations",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2258,
+      "alpha_tag": "LAW OPS 5",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities.",
+      "category": "Law Operations",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2259,
+      "alpha_tag": "LAW OPS 6",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities.",
+      "category": "Law Operations",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2260,
+      "alpha_tag": "LAW OPS 7",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities.",
+      "category": "Law Operations",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2261,
+      "alpha_tag": "LAW OPS 8",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities.",
+      "category": "Law Operations",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2262,
+      "alpha_tag": "LAW OPS 9e",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities. P25 encrypted communications only.",
+      "category": "Law Operations",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2263,
+      "alpha_tag": "LAW OPS 10e",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities. P25 encrypted communications only.",
+      "category": "Law Operations",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2264,
+      "alpha_tag": "LAW OPS 11e",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities. P25 encrypted communications only.",
+      "category": "Law Operations",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2265,
+      "alpha_tag": "LAW OPS 12e",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities. P25 encrypted communications only.",
+      "category": "Law Operations",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2266,
+      "alpha_tag": "LAW OPS 13e",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities. P25 encrypted communications only.",
+      "category": "Law Operations",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2267,
+      "alpha_tag": "LAW OPS 14e",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities. P25 encrypted communications only.",
+      "category": "Law Operations",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2268,
+      "alpha_tag": "LAW OPS 15e",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities. P25 encrypted communications only.",
+      "category": "Law Operations",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2269,
+      "alpha_tag": "LAW OPS 16e",
+      "description": "Law enforcement only, for interagency coordination of law enforcement activities. P25 encrypted communications only.",
+      "category": "Law Operations",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS law enforcement talkgroups, LAW OPS table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2529,
+      "alpha_tag": "BAP AREAWIDE 3",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Greater Boston Police Council.",
+      "category": "Mutual Aid",
+      "agency": "Greater Boston Police Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2531,
+      "alpha_tag": "BAP AREAWIDE 4",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Greater Boston Police Council.",
+      "category": "Mutual Aid",
+      "agency": "Greater Boston Police Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2533,
+      "alpha_tag": "BAP NORTH",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Greater Boston Police Council.",
+      "category": "Mutual Aid",
+      "agency": "Greater Boston Police Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2535,
+      "alpha_tag": "BAP SOUTH",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Greater Boston Police Council.",
+      "category": "Mutual Aid",
+      "agency": "Greater Boston Police Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2537,
+      "alpha_tag": "BAP WEST",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Greater Boston Police Council.",
+      "category": "Mutual Aid",
+      "agency": "Greater Boston Police Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2539,
+      "alpha_tag": "BAP CENTRAL",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Greater Boston Police Council.",
+      "category": "Mutual Aid",
+      "agency": "Greater Boston Police Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2541,
+      "alpha_tag": "BAP NORTHWEST",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Greater Boston Police Council.",
+      "category": "Mutual Aid",
+      "agency": "Greater Boston Police Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2543,
+      "alpha_tag": "BAP SOUTHEAST",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Greater Boston Police Council.",
+      "category": "Mutual Aid",
+      "agency": "Greater Boston Police Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2545,
+      "alpha_tag": "BAP SOUTHWEST",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Greater Boston Police Council.",
+      "category": "Mutual Aid",
+      "agency": "Greater Boston Police Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2513,
+      "alpha_tag": "WMLEC SIM 1 PD",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Western Mass. Law Enforcement Council.",
+      "category": "Mutual Aid",
+      "agency": "Western Mass. Law Enforcement Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2425,
+      "alpha_tag": "BARN COUNTY PD",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Barnstable County Sheriff's Office.",
+      "category": "Mutual Aid",
+      "agency": "Barnstable County Sheriff's Office",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2411,
+      "alpha_tag": "BARN PD ADM 1",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Barnstable County Sheriff's Office.",
+      "category": "Mutual Aid",
+      "agency": "Barnstable County Sheriff's Office",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2413,
+      "alpha_tag": "BARN PD ADM 2",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Barnstable County Sheriff's Office.",
+      "category": "Mutual Aid",
+      "agency": "Barnstable County Sheriff's Office",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2415,
+      "alpha_tag": "BARN PD ADM 3",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Barnstable County Sheriff's Office.",
+      "category": "Mutual Aid",
+      "agency": "Barnstable County Sheriff's Office",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2377,
+      "alpha_tag": "FD1 M/A DISP",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Barnstable County Sheriff's Office.",
+      "category": "Mutual Aid",
+      "agency": "Barnstable County Sheriff's Office",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2379,
+      "alpha_tag": "FD1 BARN OPS 1",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Barnstable County Sheriff's Office.",
+      "category": "Mutual Aid",
+      "agency": "Barnstable County Sheriff's Office",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2373,
+      "alpha_tag": "FD1 BARN OPS 2",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Barnstable County Sheriff's Office.",
+      "category": "Mutual Aid",
+      "agency": "Barnstable County Sheriff's Office",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2375,
+      "alpha_tag": "FD1 BARN OPS 3",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Barnstable County Sheriff's Office.",
+      "category": "Mutual Aid",
+      "agency": "Barnstable County Sheriff's Office",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2507,
+      "alpha_tag": "FD7 ORANGE",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Massachusetts Fire District 7.",
+      "category": "Mutual Aid",
+      "agency": "Massachusetts Fire District 7",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2509,
+      "alpha_tag": "FD8 SIMULCAST",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Mid State Fire Mutual Aid Association.",
+      "category": "Mutual Aid",
+      "agency": "Mid State Fire Mutual Aid Association",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2515,
+      "alpha_tag": "WMLEC SIM 2 FD",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Western Mass. Law Enforcement Council.",
+      "category": "Mutual Aid",
+      "agency": "Western Mass. Law Enforcement Council",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 1055,
+      "alpha_tag": "FD13 METRO CTL",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, MetroFire.",
+      "category": "Mutual Aid",
+      "agency": "MetroFire",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 1057,
+      "alpha_tag": "FD13 METRO RED",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, MetroFire.",
+      "category": "Mutual Aid",
+      "agency": "MetroFire",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2851,
+      "alpha_tag": "UASI CALL-IN",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Metro Boston Homeland Security Region.",
+      "category": "Mutual Aid",
+      "agency": "Metro Boston Homeland Security Region",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2869,
+      "alpha_tag": "UASI TAC-1",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Metro Boston Homeland Security Region.",
+      "category": "Mutual Aid",
+      "agency": "Metro Boston Homeland Security Region",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2871,
+      "alpha_tag": "UASI TAC-2",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Metro Boston Homeland Security Region.",
+      "category": "Mutual Aid",
+      "agency": "Metro Boston Homeland Security Region",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2873,
+      "alpha_tag": "UASI TAC-3",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Metro Boston Homeland Security Region.",
+      "category": "Mutual Aid",
+      "agency": "Metro Boston Homeland Security Region",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    },
+    {
+      "id": 2875,
+      "alpha_tag": "UASI TAC-4",
+      "description": "Mutual aid talkgroup; use is dictated by its owner, Metro Boston Homeland Security Region.",
+      "category": "Mutual Aid",
+      "agency": "Metro Boston Homeland Security Region",
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-law-enforcement/download#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        },
+        {
+          "source_id": "ma-eotss-comirs",
+          "source_ref": "https://www.mass.gov/doc/comirs-interoperable-channels-talkgroups-public-safety/download#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-04",
+          "verified_at": "2026-12-04",
+          "confidence": 85,
+          "notes": "CoMIRS interoperable talkgroups, Mutual Aid table. Document dated February 20, 2020."
+        }
+      ]
+    }
+  ]
 }
