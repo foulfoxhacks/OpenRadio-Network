@@ -20,13 +20,13 @@
 .studio-picks { max-height: 22rem; overflow: auto; padding: .25rem; }
 .studio-picks label, .studio-checkbox { display: flex; gap: .5rem; align-items: flex-start; padding: .45rem 0; }
 .studio-picks label + label { border-top: 1px solid var(--line); }
-.studio-picks input, .studio-checkbox input { flex-shrink: 0; accent-color: var(--cyan); margin-top: .3rem; }
+.studio-picks input, .studio-checkbox input { flex-shrink: 0; accent-color: var(--blue); margin-top: .3rem; }
 .studio-picks span { min-width: 0; overflow-wrap: anywhere; }
 .studio-picks small { display: block; color: var(--muted); }
 .studio-form details { margin: .85rem 0; }
 .studio-form summary { cursor: pointer; color: var(--accent); }
 .studio-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin: 1rem 0; }
-.studio-actions .secondary { background: var(--panel); border: 1px solid var(--cyan); color: var(--accent); }
+.studio-actions .secondary { background: var(--panel); border: 1px solid var(--blue); color: var(--blue); }
 #studio-systems { scroll-margin-top: 7rem; }
 @media (max-width: 45rem) {
     .studio-columns { grid-template-columns: minmax(0, 1fr); }

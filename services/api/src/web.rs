@@ -31,6 +31,8 @@ pub struct Brand {
     pub og: Option<(String, Option<(u32, u32)>)>,
     /// Stylesheet with `@font-face` sources only for the font files that exist.
     pub css: String,
+    /// Content hash of the stylesheet and script, appended to their URLs so a deploy is never served stale.
+    pub ver: String,
 }
 
 pub fn brand() -> &'static Brand {
@@ -55,7 +57,12 @@ pub fn brand() -> &'static Brand {
 ")
         };
         let css = font("Orbitron", "orbitron.woff2", "400 900") + &font("Montserrat", "montserrat.woff2", "100 900") + CSS;
-        Brand { dir, mark, og, css }
+        // FNV-1a: stable across builds, unlike the std hasher.
+        let ver = format!(
+            "{:08x}",
+            css.bytes().chain(JS.bytes()).fold(0x811c_9dc5_u32, |h, b| (h ^ u32::from(b)).wrapping_mul(0x0100_0193))
+        );
+        Brand { dir, mark, og, css, ver }
     })
 }
 
@@ -197,8 +204,8 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
     let icon = b.mark.as_ref().map_or(String::new(), |m| {
         format!(r#"<link rel="icon" href="{m}">"#)
     });
-    let mark = b.mark.as_ref().map_or(String::new(), |m| {
-        format!(r#"<img class="mark" src="{m}" alt="" width="36" height="36">"#)
+    let mark = b.mark.as_ref().map_or(LOGO.to_string(), |m| {
+        format!(r#"<img class="mark" src="{m}" alt="" width="38" height="38">"#)
     });
     let (card, social) = match &b.og {
         Some((u, size)) => (
@@ -221,15 +228,22 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 <meta name="author" content="{PUBLISHER}"><meta name="publisher" content="{PUBLISHER}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Open-Radio Network"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{canonical}">
 <meta name="twitter:card" content="{card}"><meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}">{social}
-<meta name="theme-color" content="#101A33">{icon}
-<link rel="stylesheet" href="/assets/site.css"><link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
-<script type="application/ld+json">{ld}</script><script src="/assets/site.js" defer></script></head>
+<meta name="theme-color" content="#0B1B3D">{icon}
+<link rel="stylesheet" href="/assets/site.css?v={ver}"><link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+<script type="application/ld+json">{ld}</script><script src="/assets/site.js?v={ver}" defer></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="bar"><nav aria-label="Primary"><a class="brand" href="/" aria-label="Open-Radio Network home">{mark}<span class="wm"><span class="wm1">OPEN-RADIO</span><span class="wm2">NETWORK</span></span></a><a href="/countries/">Directory</a><a href="/coverage/">Coverage</a><a href="/systems/">Systems</a><a href="/tools/sdrtrunk/">SDRTrunk Studio</a><a href="/api/docs/">API</a><a href="/about/sources/">Sources</a><form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the directory"></form></nav></header>
-{nav}
+<header class="bar"><div class="bar-in"><a class="brand" href="/" aria-label="Open-Radio Network home">{logo}<span class="wm"><span class="wm1">OpenRadio</span><span class="wm1">Network</span></span></a><span class="tag">The open scanner radio &amp; frequency resource</span>
+<nav class="nav" aria-label="Primary">{menu}</nav>
+<form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="Search frequencies, systems…" aria-label="Search the directory"></form></div></header>
+<div class="page">{nav}
 <main id="main"{home_class}>{heading}
-{body}</main>
-<footer><p>Free and open radio reference published by {PUBLISHER}. Every record shows its source and verification status. <a href="/about/sources/">Source registry</a> · <a href="{REPO_URL}">Source code (AGPL-3.0-or-later)</a></p></footer>
+{body}</main></div>
+<footer class="site-foot"><div class="foot-in"><div class="foot-brand"><a class="brand" href="/">{logo}<span class="wm"><span class="wm1">OpenRadio</span><span class="wm1">Network</span></span></a><p>A free, open, community-maintained scanner radio and frequency reference for the United States. Every record shows its source and verification status.</p><a class="foot-gh" href="{REPO_URL}">{gh} Open source on GitHub →</a></div>
+<div><h2>Database</h2><ul><li><a href="/systems/">Radio systems</a></li><li><a href="/countries/">Directory by state</a></li><li><a href="/coverage/">Coverage explorer</a></li><li><a href="/search/?q=155.475">Frequency search</a></li></ul></div>
+<div><h2>Tools</h2><ul><li><a href="/tools/sdrtrunk/">SDRTrunk Studio</a></li><li><a href="/tools/sdrtrunk/check/">Playlist checker</a></li><li><a href="/coverage/compare/">Compare counties</a></li></ul></div>
+<div><h2>Developers</h2><ul><li><a href="/api/docs/">API documentation</a></li><li><a href="/api/v1/openapi.json">OpenAPI specification</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="/about/sources/">Sources &amp; policy</a></li><li><a href="{REPO_URL}/blob/main/ROADMAP.md">Roadmap</a></li><li><a href="{REPO_URL}/blob/main/LICENSE">License (AGPL-3.0)</a></li><li><a href="{REPO_URL}/issues/new?template=data-correction.yml" rel="nofollow">Report a correction</a></li></ul></div></div>
+<div class="foot-base"><p>Published by {PUBLISHER}. Not affiliated with any government agency; always confirm operational details with the agency concerned.</p></div></footer>
 </body></html>"##,
         robots = if p.index {
             ""
@@ -254,12 +268,82 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
         } else {
             format!("<h1>{t}</h1>")
         },
-        body = p.body
+        body = p.body,
+        logo = mark,
+        ver = b.ver,
+        gh = GH_ICON,
+        menu = menu(&p.path),
     ))
 }
 
+const LOGO: &str = r##"<svg class="logo" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M13.5 13.5a9 9 0 0 0 0 13M26.5 13.5a9 9 0 0 1 0 13M8.5 8.5a16 16 0 0 0 0 23M31.5 8.5a16 16 0 0 1 0 23"/><circle cx="20" cy="17" r="3" fill="currentColor" stroke="none"/><path d="M20 20.5 15 36M20 20.5 25 36M16.6 31h6.8" stroke="#FFFFFF"/></svg>"##;
+const GH_ICON: &str = r#"<svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>"#;
+
+/// Primary navigation with icons; marks the current section.
+fn menu(path: &str) -> String {
+    const ITEMS: &[(&str, &str, &str)] = &[
+        (
+            "/",
+            "Home",
+            r#"<path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h13V9.5"/>"#,
+        ),
+        (
+            "/countries/",
+            "Directory",
+            r#"<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>"#,
+        ),
+        (
+            "/coverage/",
+            "Coverage",
+            r#"<path d="M9 4 3 6.5v13.5L9 17.5l6 2.5 6-2.5V4L15 6.5 9 4ZM9 4v13.5M15 6.5V20"/>"#,
+        ),
+        (
+            "/systems/",
+            "Systems",
+            r#"<path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.5 5.5a9 9 0 0 0 0 13M18.5 5.5a9 9 0 0 1 0 13"/><circle cx="12" cy="12" r="1.6"/>"#,
+        ),
+        (
+            "/tools/sdrtrunk/",
+            "SDRTrunk",
+            r#"<path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v3h16v-3"/>"#,
+        ),
+        (
+            "/api/docs/",
+            "Developers",
+            r#"<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/>"#,
+        ),
+        (
+            "/about/sources/",
+            "Sources",
+            r#"<path d="M6 3h9l4 4v14H6zM14.5 3v4.5H19M9 12h7M9 16h7"/>"#,
+        ),
+    ];
+    ITEMS
+        .iter()
+        .map(|(href, label, icon)| {
+            let here = if *href == "/" { path == "/" } else { path.starts_with(href) || (*href == "/api/docs/" && path.starts_with("/api/")) };
+            format!(
+                r#"<a href="{href}"{}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{icon}</svg>{label}</a>"#,
+                if here { r#" aria-current="page""# } else { "" }
+            )
+        })
+        .collect()
+}
+
 pub fn missing() -> Response {
-    (StatusCode::NOT_FOUND, Html("<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Not found · Open-Radio Network</title><meta name=\"robots\" content=\"noindex\"></head><body><h1>Not found</h1><p><a href=\"/\">Open-Radio Network home</a></p></body></html>")).into_response()
+    let b = brand();
+    let logo = b.mark.as_ref().map_or(LOGO.to_string(), |m| {
+        format!(r#"<img class="mark" src="{m}" alt="" width="38" height="38">"#)
+    });
+    let page = format!(
+        r##"<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Not found · Open-Radio Network</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0B1B3D"><link rel="stylesheet" href="/assets/site.css?v={ver}"></head><body>
+<header class="bar"><div class="bar-in"><a class="brand" href="/" aria-label="Open-Radio Network home">{logo}<span class="wm"><span class="wm1">OpenRadio</span><span class="wm1">Network</span></span></a><nav class="nav" aria-label="Primary">{menu}</nav></div></header>
+<div class="page"><main id="main" class="solo"><h1>Page not found</h1><p class="lede">No page exists at this address. It may have moved, or the link may be mistyped.</p><form class="hero-q" action="/search/" role="search"><input type="search" name="q" placeholder="County, system, talkgroup or frequency" aria-label="Search the directory"><button type="submit">Search</button></form><p><a href="/">Go to the home page</a> · <a href="/countries/">Browse the directory</a></p></main></div>
+<footer class="site-foot"><div class="foot-base"><p>Published by {PUBLISHER}.</p></div></footer></body></html>"##,
+        ver = b.ver,
+        menu = menu(""),
+    );
+    (StatusCode::NOT_FOUND, Html(page)).into_response()
 }
 
 fn badge<T: serde::Serialize>(v: T) -> String {
@@ -787,8 +871,8 @@ async fn home(State(st): State<AppState>) -> Html<String> {
     // Map + statewide networks
     let _ = write!(
         body,
-        r#"<div class="fp-row fp-row-map"><section class="fp-card" aria-labelledby="map-title"><header class="fp-head"><h2 id="map-title">Browse by location</h2><p>Select a state for its counties, systems and FCC licences. Colour shows county research progress.</p></header>{}</section>
-<section class="fp-card" aria-labelledby="nets-title"><header class="fp-head"><h2 id="nets-title">Statewide networks</h2><p>{} states with a shared public-safety radio network, each cited to the state agency behind it.</p></header><ul class="fp-nets">"#,
+        r#"<div class="fp-row fp-row-map"><section class="fp-card" aria-labelledby="map-title"><header class="fp-head"><h2 id="map-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>Browse by location</h2><p>Select a state for its counties, systems and FCC licences. Colour shows county research progress.</p></header>{}</section>
+<section class="fp-card" aria-labelledby="nets-title"><header class="fp-head"><h2 id="nets-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.5 5.5a9 9 0 0 0 0 13M18.5 5.5a9 9 0 0 1 0 13"/><circle cx="12" cy="12" r="1.6"/></svg></span>Statewide networks</h2><p>{} states with a shared public-safety radio network, each cited to the state agency behind it.</p></header><ul class="fp-nets">"#,
         us_tile_map(&st),
         nets.len()
     );
@@ -812,25 +896,26 @@ async fn home(State(st): State<AppState>) -> Html<String> {
     // Explore the database
     let _ = write!(
         body,
-        r#"<section class="fp-card" aria-labelledby="db-title"><header class="fp-head fp-head-row"><h2 id="db-title">Explore the database</h2><p>Every figure below is a live count from the published data.</p></header><ul class="fp-cats">
-<li><a href="/search/?q=155.475"><strong>{}</strong><span>Licensed frequencies</span><small>Search any frequency in MHz</small></a></li>
-<li><a href="/search/?q=WPKY337"><strong>{}</strong><span>FCC licences</span><small>Public-safety licences by callsign</small></a></li>
-<li><a href="/systems/"><strong>{}</strong><span>Radio systems</span><small>Trunked and statewide networks</small></a></li>
+        r#"<section class="fp-card" aria-labelledby="db-title"><header class="fp-head fp-head-row"><h2 id="db-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span>Explore the database</h2><p>Every figure below is a live count from the published data.</p></header><ul class="fp-cats">
+<li><a href="/search/?q=155.475"><span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3l2.5-6 4 13 3.5-10 2 3H22"/></svg></span><strong>{}</strong><span>Licensed frequencies</span><small>Search any frequency in MHz</small></a></li>
+<li><a href="/search/?q=WPKY337"><span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M14.5 10h4M14.5 13.5h3"/></svg></span><strong>{}</strong><span>FCC licences</span><small>Public-safety licences by callsign</small></a></li>
+<li><a href="/systems/"><span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.5 5.5a9 9 0 0 0 0 13M18.5 5.5a9 9 0 0 1 0 13"/><circle cx="12" cy="12" r="1.6"/></svg></span><strong>{}</strong><span>Radio systems</span><small>Trunked and statewide networks</small></a></li>
 {}
-<li><a href="/coverage/"><strong>{}</strong><span>Counties</span><small>Every US county equivalent tracked</small></a></li>
-<li><a href="/about/sources/"><strong>{}</strong><span>Sources</span><small>Registry of cited publishers</small></a></li>
-</ul></section>"#,
+<li><a href="/coverage/"><span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.5v13.5L9 17.5l6 2.5 6-2.5V4L15 6.5 9 4ZM9 4v13.5M15 6.5V20"/></svg></span><strong>{}</strong><span>Counties</span><small>Every US county equivalent tracked</small></a></li>
+<li><a href="/about/sources/"><span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14.5 3v4.5H19M9 12h7M9 16h7"/></svg></span><strong>{}</strong><span>Sources</span><small>Registry of cited publishers</small></a></li>
+</ul></section>
+<ul class="fp-values" aria-label="Project principles"><li><span class="v-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-4.6-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.4-8 11-8 11Z"/></svg></span><span><strong>Free and open</strong>No paywall, no account, no advertising.</span></li><li><span class="v-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/></svg></span><span><strong>Source-cited</strong>Every record names its publisher and verification status.</span></li><li><span class="v-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></span><span><strong>Open data API</strong>JSON for every record, with no key required.</span></li><li><span class="v-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="7" r="2.2"/><path d="M6 7.2v9.6M18 9.2c0 5-6 3.3-11 7.6"/></svg></span><span><strong>Open source</strong>AGPL-3.0 source code on GitHub.</span></li></ul>"#,
         num(all.frequencies),
         num(all.licenses),
         num(all.systems),
         if all.talkgroups > 0 {
             format!(
-                r#"<li><a href="/systems/"><strong>{}</strong><span>Talkgroups</span><small>Decimal and hex IDs with aliases</small></a></li>"#,
+                r#"<li><a href="/systems/"><span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l9 9-8 8-9-9Z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg></span><strong>{}</strong><span>Talkgroups</span><small>Decimal and hex IDs with aliases</small></a></li>"#,
                 num(all.talkgroups)
             )
         } else {
             format!(
-                r#"<li><a href="/systems/"><strong>{}</strong><span>Statewide networks</span><small>Shared first-responder networks</small></a></li>"#,
+                r#"<li><a href="/systems/"><span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.5 5.5a9 9 0 0 0 0 13M18.5 5.5a9 9 0 0 1 0 13"/><circle cx="12" cy="12" r="1.6"/></svg></span><strong>{}</strong><span>Statewide networks</span><small>Shared first-responder networks</small></a></li>"#,
                 nets.len()
             )
         },
@@ -922,7 +1007,7 @@ async fn home(State(st): State<AppState>) -> Html<String> {
         ));
     }
     updates.sort_by(|a, b| b.0.cmp(&a.0));
-    body.push_str(r#"<div class="fp-row fp-row-upd"><section class="fp-card" aria-labelledby="upd-title"><header class="fp-head fp-head-row"><h2 id="upd-title">Recent database updates</h2><a href="/systems/">View all systems →</a></header><div class="fp-table"><table><thead><tr><th scope="col">Date</th><th scope="col">Location</th><th scope="col">Update</th></tr></thead><tbody>"#);
+    body.push_str(r#"<div class="fp-row fp-row-upd"><section class="fp-card fp-upd" aria-labelledby="upd-title"><header class="fp-head fp-head-row"><h2 id="upd-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>Recent database updates</h2><a href="/systems/">View all systems →</a></header><div class="fp-table"><table><thead><tr><th scope="col">Date</th><th scope="col">Location</th><th scope="col">Update</th></tr></thead><tbody>"#);
     for (date, loc, text, href) in updates.iter().take(9) {
         let text = if href.is_empty() {
             esc(text)
@@ -938,7 +1023,7 @@ async fn home(State(st): State<AppState>) -> Html<String> {
     }
     let _ = write!(
         body,
-        r#"</tbody></table></div></section><section class="fp-card fp-progress" aria-labelledby="prog-title"><header class="fp-head"><h2 id="prog-title">Research progress</h2><p>Counties with cited radio research, out of every US county equivalent.</p></header>
+        r#"</tbody></table></div></section><section class="fp-card fp-progress" aria-labelledby="prog-title"><header class="fp-head"><h2 id="prog-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>Research progress</h2><p>Counties with cited radio research, out of every US county equivalent.</p></header>
 <p class="big-num"><strong>{}</strong> <span>of {} counties</span></p>{}
 <dl class="fp-legend"><div><dt><span class="sw sw-done"></span>Assessed</dt><dd>{}</dd></div><div><dt><span class="sw sw-prog"></span>In progress</dt><dd>{}</dd></div><div><dt><span class="sw sw-none"></span>Not started</dt><dd>{}</dd></div></dl>
 <p class="fp-note">Live listening is not offered yet: no audio feed has passed the provider eligibility review.</p><p class="fp-more"><a href="/coverage/">Open the coverage explorer →</a></p></section></div>"#,
@@ -952,13 +1037,13 @@ async fn home(State(st): State<AppState>) -> Html<String> {
 
     // Tools
     body.push_str(r#"<div class="fp-row fp-row-3">
-<section class="fp-card" aria-labelledby="exp-title"><header class="fp-head"><h2 id="exp-title">Radio programming &amp; exports</h2><p>Take published data straight into your scanner software.</p></header>
+<section class="fp-card" aria-labelledby="exp-title"><header class="fp-head"><h2 id="exp-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v3h16v-3"/></svg></span>Radio programming &amp; exports</h2><p>Take published data straight into your scanner software.</p></header>
 <a class="fp-tool" href="/tools/sdrtrunk/"><strong>SDRTrunk playlist builder</strong><span>Pick sites and talkgroups, preview, and download validated SDRTrunk XML.</span></a>
 <a class="fp-tool" href="/tools/sdrtrunk/check/"><strong>Playlist checker</strong><span>Validate an SDRTrunk XML file or compare two in your browser; nothing is uploaded.</span></a></section>
-<section class="fp-card" aria-labelledby="api-title"><header class="fp-head"><h2 id="api-title">Open API</h2><p>JSON with source attribution on every record. No key, no sign-up.</p></header>
+<section class="fp-card" aria-labelledby="api-title"><header class="fp-head"><h2 id="api-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></span>Open API</h2><p>JSON with source attribution on every record. No key, no sign-up.</p></header>
 <ul class="fp-list"><li><code>/api/v1/coverage</code> county research status</li><li><code>/api/v1/systems</code> systems, sites and talkgroups</li><li><code>/api/v1/licenses</code> by county, callsign or MHz</li><li><code>/api/v1/frequencies</code> and <code>/talkgroups</code></li><li><code>/api/v1/openapi.json</code> full specification</li></ul>
 <p class="fp-more"><a href="/api/docs/">API documentation →</a></p></section>
-<section class="fp-card" aria-labelledby="con-title"><header class="fp-head"><h2 id="con-title">Contribute</h2><p>Corrections need a source anyone can check. Scanner-hobby databases are not accepted as sources.</p></header>
+<section class="fp-card" aria-labelledby="con-title"><header class="fp-head"><h2 id="con-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2 .7 3.2 2.4 3.6 5.2"/></svg></span>Contribute</h2><p>Corrections need a source anyone can check. Scanner-hobby databases are not accepted as sources.</p></header>
 <ul class="fp-list fp-ticks"><li>Report a wrong or missing record from its page</li><li>Cite an official publication or public record</li><li>Review the source policy before submitting</li></ul>"#);
     let _ = write!(
         body,
@@ -1058,7 +1143,7 @@ fn us_tile_map(st: &Store) -> String {
         let (px, py) = (u32::from(*x) * (w + gap), u32::from(*y) * (w + gap));
         let _ = write!(
             out,
-            r#"<a href="{}" aria-label="{}: {} of {} counties researched or in progress"><rect class="{tier}" x="{px}" y="{py}" width="{w}" height="{w}" rx="6"/><text x="{}" y="{}">{code}</text></a>"#,
+            r#"<a class="{tier}" href="{}" aria-label="{}: {} of {} counties researched or in progress"><rect x="{px}" y="{py}" width="{w}" height="{w}" rx="6"/><text x="{}" y="{}">{code}</text></a>"#,
             Store::region_path(us, r),
             esc(&r.name),
             s.assessed + s.in_progress,
@@ -2058,11 +2143,11 @@ async fn sources(State(st): State<AppState>) -> Html<String> {
         };
         let _ = write!(
             body,
-            "<tr><td>{name}</td><td>{}</td><td>{}</td><td>{}</td><td>{public}</td><td>{}</td></tr>",
+            "<tr><td>{name}</td><td>{}</td><td>{}</td><td>{}</td><td>{public}</td><td><time datetime=\"{date}\">{date}</time></td></tr>",
             esc(&label(s.class)),
             esc(&label(s.acquisition)),
             esc(s.license.as_deref().unwrap_or("—")),
-            esc(&s.last_policy_review)
+            date = esc(&s.last_policy_review)
         );
     }
     body.push_str(r#"</tbody></table><p class="meta">Machine-readable: <a href="/api/v1/sources">/api/v1/sources</a>.</p><h2 id="verification">Verification levels</h2><table><thead><tr><th scope="col">Level</th><th scope="col">Meaning</th></tr></thead><tbody>"#);
@@ -2087,55 +2172,71 @@ const JS: &str = r##"document.querySelectorAll("[data-filter]").forEach(i=>{i.hi
 
 /// Design tokens: dense, console-style layout; WCAG AA contrast in both schemes.
 const CSS: &str = concat!(
-    r#":root{color-scheme:dark;--midnight:#101A33;--cyan:#16C7E8;--blue:#2878E7;--violet:#7657D6;--mint:#49D6B0;--white:#F7FAFF;
---bg:#0B1226;--panel:#121D3B;--panel2:#18254A;--fg:var(--white);--muted:#A7B3D1;--line:#26355F;--accent:var(--cyan);
---grad:linear-gradient(90deg,var(--cyan),var(--blue) 50%,var(--violet));
---ok-bg:rgba(73,214,176,.14);--ok-fg:var(--mint);--warn-bg:rgba(242,190,80,.14);--warn-fg:#F2BE50;--bad-bg:rgba(255,107,129,.14);--bad-fg:#FF8A9B;--neutral-bg:#223158;
---font:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;--display:"Orbitron","Montserrat",system-ui,sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--r:.75rem}
+    r#":root{color-scheme:light;--navy:#0B1B3D;--navy2:#13295A;--blue:#1F66D9;--blue2:#2F7DF0;--cyan:#22B3E6;--violet:#6A5AE0;--mint:#14A37F;--white:#FFFFFF;
+--bg:#EEF2F8;--panel:#FFFFFF;--panel2:#F4F7FC;--fg:#0F1D3A;--muted:#5B6B88;--line:#DCE3EE;--line2:#C9D4E5;--accent:#1F66D9;
+--grad:linear-gradient(90deg,#2F7DF0,#22B3E6);
+--ok-bg:#E3F6EF;--ok-fg:#0E7A5E;--warn-bg:#FFF4DB;--warn-fg:#9A6400;--bad-bg:#FDE7EA;--bad-fg:#B4233A;--neutral-bg:#EBEFF6;
+--shadow:0 1px 2px rgba(15,29,58,.06),0 4px 14px rgba(15,29,58,.05);
+--font:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;--display:"Montserrat",system-ui,sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--r:.75rem;--wrap:78rem;--gut:clamp(1rem,3vw,1.75rem)}
 *{box-sizing:border-box}
-body{margin:0;color:var(--fg);font:15px/1.6 var(--font);background:radial-gradient(70rem 40rem at 90% -15%,rgba(118,87,214,.28),transparent 60%),radial-gradient(55rem 32rem at -10% -5%,rgba(22,199,232,.14),transparent 60%),var(--bg);background-attachment:fixed;min-height:100vh}
-a{color:var(--accent);text-underline-offset:.18em}a:hover{color:var(--white)}a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:.25rem}
+html{scroll-padding-top:5.5rem}
+body{margin:0;color:var(--fg);font:15px/1.6 var(--font);background:var(--bg);min-height:100vh;display:flex;flex-direction:column;overflow-x:clip}
+a{color:var(--accent);text-underline-offset:.18em}a:hover{color:var(--navy2)}a:focus-visible{outline:2px solid var(--blue2);outline-offset:3px;border-radius:.25rem}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--panel);padding:4px 8px;z-index:9}
-.bar{position:sticky;top:0;z-index:5;background:rgba(16,26,51,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(22,199,232,.15)}
-.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1.4rem;max-width:80rem;margin:0 auto;padding:.55rem 1rem}
-.bar nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.9rem}.bar nav a:hover{color:var(--cyan)}
-.bar .brand{display:flex;align-items:center;gap:.6rem;margin-right:auto;color:var(--white)}.mark{display:block;width:36px;height:36px}
-.wm{display:flex;flex-direction:column;line-height:1}.wm1{font:800 1.02rem/1 var(--display);letter-spacing:.05em;color:var(--white)}
-.wm2{font:700 .56rem/1 var(--display);letter-spacing:.62em;margin-top:.3rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.crumbs,main,footer{max-width:80rem;margin:0 auto;padding:0 1rem}.crumbs{font-size:.8rem;padding-top:.9rem;color:var(--muted)}.crumbs a{color:var(--muted)}.crumbs a+a::before{content:"/";margin:0 .45rem;color:var(--line)}
-h1,h2,h3{font-family:var(--display);letter-spacing:.02em;line-height:1.2}
-h1{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.3rem);font-weight:800;margin:.8rem 0 .6rem}
-h2{font-size:1.05rem;font-weight:700;margin:2rem 0 .7rem;padding-bottom:.4rem;border-bottom:1px solid var(--line);position:relative}
-h2::after{content:"";position:absolute;left:0;bottom:-1px;width:3.5rem;height:2px;background:var(--grad)}
-.lede{font-size:1.06rem;max-width:62rem;color:#DCE3F5}.meta{color:var(--muted);font-size:.85rem}
+.bar{position:sticky;top:0;z-index:5;background:var(--navy);color:var(--white);box-shadow:0 2px 10px rgba(6,15,35,.25)}
+.bar-in{display:flex;align-items:center;gap:1rem 1.5rem;max-width:var(--wrap);margin:0 auto;padding:.45rem var(--gut)}
+.brand{display:flex;align-items:center;gap:.65rem;color:var(--white);text-decoration:none;flex-shrink:0}.brand:hover{color:var(--white)}
+.logo{width:38px;height:38px;flex-shrink:0;color:var(--cyan)}.mark{display:block;width:38px;height:38px}
+.wm{display:flex;flex-direction:column;line-height:1.05}.wm1{font:800 1.15rem/1 var(--display);letter-spacing:-.01em}.wm2{font:600 .62rem/1.3 var(--font);color:#AFC2E6;margin-top:.2rem;max-width:11rem}
+.tag{font:600 .68rem/1.3 var(--font);color:#AFC2E6;padding-left:1rem;border-left:1px solid #2A4174;max-width:10.5rem}
+.nav{display:flex;align-items:stretch;gap:.15rem;margin-left:auto;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
+.nav a{display:flex;flex-direction:column;align-items:center;gap:.2rem;min-width:4.4rem;padding:.4rem .55rem .35rem;color:#C9D6EE;text-decoration:none;font-size:.74rem;font-weight:600;border-radius:.5rem;border-bottom:2px solid transparent;white-space:nowrap}
+.nav a svg{width:20px;height:20px}.nav a:hover{color:var(--white);background:rgba(255,255,255,.06)}.nav a[aria-current="page"]{color:var(--white);border-bottom-color:var(--cyan)}
+.bar .q{display:flex;align-items:center;flex-shrink:0}.bar .q input{width:12rem;padding:.45rem .8rem;border-radius:.5rem;border:1px solid #2A4174;background:#102552;color:var(--white);font-size:.85rem}.bar .q input::placeholder{color:#9FB2D6}
+.page{flex:1;width:100%}
+.crumbs,main,.foot-in{max-width:var(--wrap);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+.crumbs{font-size:.8rem;padding-top:1.1rem;color:var(--muted)}.crumbs a{color:var(--muted)}.crumbs a+a::before{content:"/";margin:0 .5rem;color:var(--line2)}
+main{padding-bottom:3rem}main.solo{padding-top:2.5rem;min-height:50vh}main:not(.home-page)>h1{margin:.6rem 0 1.1rem}
+h1,h2,h3{font-family:var(--display);line-height:1.22;color:var(--fg)}
+h1{font-size:clamp(1.55rem,1.2rem + 1.4vw,2.3rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.15rem;font-weight:800;margin:2.25rem 0 .85rem;letter-spacing:-.01em}
+h3{font-size:1rem;font-weight:700}
+p{margin:.6rem 0}.lede{font-size:1.05rem;max-width:62rem;color:#33425F;margin:.2rem 0 1.2rem}.meta{color:var(--muted);font-size:.85rem}
 ul{padding-left:1.2rem}li::marker{color:var(--blue)}
-table{border-collapse:separate;border-spacing:0;width:100%;background:var(--panel);font-size:.9rem;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-th,td{border-bottom:1px solid var(--line);padding:.45rem .65rem;text-align:left;vertical-align:top}tr:last-child td{border-bottom:0}tbody tr:hover td{background:rgba(40,120,231,.08)}
-th{position:sticky;top:0;background:var(--panel2);font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}td:first-child{white-space:nowrap}
-.scroll{max-height:70vh;overflow:auto;border-radius:var(--r)}.cols{columns:3 14rem}code{font-family:var(--mono);font-size:.85em;background:var(--panel2);padding:.05rem .3rem;border-radius:.3rem}
-pre{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:.8rem;overflow:auto}
-.badge{display:inline-block;font-size:.72rem;font-weight:700;padding:.05rem .55rem;border-radius:1rem;background:var(--neutral-bg);color:var(--muted);white-space:nowrap}
+table{border-collapse:separate;border-spacing:0;width:100%;background:var(--panel);font-size:.9rem;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);margin:0 0 1.25rem}
+th,td{border-bottom:1px solid var(--line);padding:.6rem .8rem;text-align:left;vertical-align:top}tr:last-child td{border-bottom:0}tbody tr:hover td{background:#F6F9FE}
+th{position:sticky;top:0;background:var(--panel2);font-weight:700;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}td:first-child,td time{white-space:nowrap}
+.scroll{max-height:70vh;overflow:auto;border-radius:var(--r);margin:0 0 1.25rem}.scroll table{margin:0}.cols{columns:3 14rem}
+code{font-family:var(--mono);font-size:.85em;background:var(--panel2);border:1px solid var(--line);padding:.05rem .3rem;border-radius:.3rem}
+pre{background:var(--navy);color:#DCE6F8;border-radius:var(--r);padding:1rem;overflow:auto}pre code{background:none;border:0;color:inherit}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;padding:.1rem .6rem;border-radius:1rem;background:var(--neutral-bg);color:var(--muted);white-space:nowrap}
 .ok{background:var(--ok-bg);color:var(--ok-fg)}.warn{background:var(--warn-bg);color:var(--warn-fg)}.bad{background:var(--bad-bg);color:var(--bad-fg)}
-.live{background:var(--violet);color:var(--white)}.live::before{content:"●";margin-right:.35em;font-size:.7em}
-footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
-.btn,.hero-q button{display:inline-block;font:700 .85rem var(--font);color:var(--midnight);background:var(--grad);border:0;border-radius:2rem;padding:.5rem 1.1rem;text-decoration:none;cursor:pointer}.btn:hover,.hero-q button:hover{color:var(--midnight);filter:brightness(1.12)}
-input,select{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.45rem .7rem}input:focus,select:focus{outline:2px solid var(--cyan);outline-offset:1px}
-.bar .q input{width:11rem;padding:.3rem .7rem;border-radius:2rem;font-size:.85rem}
-.hero-q{display:flex;gap:.5rem;max-width:40rem;margin:1rem 0}.hero-q input{flex:1;padding:.65rem 1rem;border-radius:2rem}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.75rem;margin:1.2rem 0}.tiles div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem}
-.tiles dt{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.tiles dd{margin:.2rem 0 0;font:800 1.6rem/1.1 var(--display);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.1rem 1.5rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem;margin:1rem 0}
-.facts div{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0;border-bottom:1px dashed var(--line)}.facts dt{color:var(--muted);font-size:.85rem}.facts dd{margin:0;text-align:right;font-weight:600}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem}.card h3{font-size:.95rem;margin:0 0 .5rem}.card p{margin:.4rem 0 0}
+.live{background:var(--mint);color:var(--white)}.live::before{content:"●";margin-right:.35em;font-size:.7em}
+.btn,.hero-q button{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;font:700 .88rem var(--font);color:var(--white);background:var(--blue);border:0;border-radius:.5rem;padding:.6rem 1.2rem;text-decoration:none;cursor:pointer;box-shadow:0 1px 2px rgba(15,29,58,.15)}.btn:hover,.hero-q button:hover{color:var(--white);background:var(--blue2)}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line2);border-radius:.5rem;padding:.5rem .75rem}input:focus,select:focus,textarea:focus{outline:2px solid var(--blue2);outline-offset:1px}
+.hero-q{display:flex;gap:.5rem;max-width:44rem;margin:1rem 0}.hero-q input{flex:1;min-width:0;padding:.7rem 1rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1rem;margin:1.25rem 0}.tiles div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:.9rem 1.1rem;box-shadow:var(--shadow)}
+.tiles dt{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}.tiles dd{margin:.3rem 0 0;font:800 1.6rem/1.1 var(--display);color:var(--blue)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.1rem 2rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.25rem;margin:1.25rem 0;box-shadow:var(--shadow)}
+.facts div{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px solid var(--line)}.facts dt{color:var(--muted);font-size:.86rem}.facts dd{margin:0;text-align:right;font-weight:650}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin:0 0 1.25rem}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem 1.25rem;box-shadow:var(--shadow)}.card h3{margin:0 0 .5rem}.card p{margin:.4rem 0 0}
 .meter{display:flex;flex-direction:column;gap:.3rem;font-size:.8rem;color:var(--muted);min-width:10rem}
-progress{appearance:none;width:100%;height:.5rem;border:0;border-radius:1rem;background:var(--panel2);overflow:hidden}progress::-webkit-progress-bar{background:var(--panel2)}progress::-webkit-progress-value{background:var(--grad)}progress::-moz-progress-bar{background:var(--grad)}
-.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}.chips a{display:inline-block;padding:.25rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);text-decoration:none;font-size:.88rem}
+progress{appearance:none;width:100%;height:.5rem;border:0;border-radius:1rem;background:var(--line);overflow:hidden}progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress-value{background:var(--blue)}progress::-moz-progress-bar{background:var(--blue)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}.chips a{display:inline-block;padding:.3rem .85rem;border:1px solid var(--line2);border-radius:2rem;background:var(--panel);text-decoration:none;font-size:.88rem}.chips a:hover{border-color:var(--blue)}
 .checks,.todo,.dl{list-style:none;padding:0}.checks li,.todo li{padding:.3rem 0 .3rem 1.6rem;position:relative}.checks li::before,.todo li::before{position:absolute;left:0;font-weight:800}
-.checks .yes::before{content:"✓";color:var(--mint)}.checks .no{color:var(--muted)}.checks .no::before{content:"○";color:var(--warn-fg)}.todo li::before{content:"→";color:var(--cyan)}.dl li{padding:.2rem 0}
-.filter{width:100%;max-width:26rem;margin:0 0 .7rem}.notice{border-left:3px solid var(--warn-fg);background:var(--warn-bg);padding:.7rem 1rem;border-radius:0 var(--r) var(--r) 0}
-.pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:2rem 0 1rem;padding:.8rem 0;border-top:1px solid var(--line)}
-@media (max-width:40rem){.bar .q{order:9;width:100%}.bar .q input{width:100%}.facts div{flex-direction:column;gap:0}.facts dd{text-align:left}}
-@media (prefers-reduced-motion:no-preference){a,.bar nav a{transition:color .15s}}"#,
+.checks .yes::before{content:"✓";color:var(--mint)}.checks .no{color:var(--muted)}.checks .no::before{content:"○";color:var(--warn-fg)}.todo li::before{content:"→";color:var(--blue)}.dl li{padding:.2rem 0}
+.filter{width:100%;max-width:26rem;margin:0 0 .8rem}.notice{border-left:3px solid #E0A526;background:var(--warn-bg);padding:.8rem 1.1rem;border-radius:0 var(--r) var(--r) 0;margin:1rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:2rem 0 1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.site-foot{background:var(--navy);color:#C2CFE6;margin-top:auto;font-size:.86rem}
+.foot-in{display:grid;grid-template-columns:minmax(14rem,1.4fr) repeat(4,minmax(8.5rem,1fr));gap:2rem;padding-top:2.5rem;padding-bottom:2rem}
+.foot-brand p{margin:.8rem 0;max-width:22rem;color:#AFC2E6}.foot-brand .brand{margin:0}
+.site-foot h2{color:var(--white);font-size:.92rem;margin:0 0 .7rem;padding:0;border:0}.site-foot h2::after{display:none}
+.site-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}.site-foot a{color:#C2CFE6;text-decoration:none}.site-foot a:hover{color:var(--white);text-decoration:underline}
+.foot-gh{display:inline-flex;align-items:center;gap:.45rem;font-weight:700;color:var(--white)!important}
+.foot-base{border-top:1px solid #20365F}.foot-base p{max-width:var(--wrap);margin:0 auto;padding:1rem var(--gut);color:#8FA3C8;font-size:.8rem}
+@media (max-width:64rem){.tag{display:none}.foot-in{grid-template-columns:repeat(2,minmax(0,1fr))}.foot-brand{grid-column:1/-1}}
+@media (max-width:48rem){.bar{position:static}html{scroll-padding-top:1rem}.bar-in{flex-wrap:wrap;gap:.4rem .8rem}.nav{order:3;width:100%;margin:0 calc(var(--gut) * -1);padding:0 var(--gut)}.bar .q{margin-left:auto}.bar .q input{width:9.5rem}.facts div{flex-direction:column;gap:0}.facts dd{text-align:left}}
+@media (prefers-reduced-motion:no-preference){a,.nav a{transition:color .15s,background .15s}}"#,
     include_str!("web/directory.css"),
     include_str!("web/studio.css")
 );

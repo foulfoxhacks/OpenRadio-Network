@@ -83,7 +83,7 @@ pub(super) async fn explore(
     let end = (offset + PAGE_SIZE).min(rows.len());
     let all = stats(&st, None);
     let mut body = format!(
-        r#"<p class="lede">See where radio records have been documented and which county assessments still need evidence. The inventory starts with Ohio. Assessment tracks directory research, and reception depends on where and how you listen.</p>
+        r#"<p class="lede">See where radio records have been documented and which county assessments still need evidence. Assessment tracks directory research, and reception depends on where and how you listen.</p>
 <section class="coverage-summary" aria-label="Directory assessment progress"><div>{}</div><dl><div><dt>In progress</dt><dd>{}</dd></div><div><dt>Awaiting assessment</dt><dd>{}</dd></div></dl></section>
 <div class="directory-actions"><a class="btn" href="{COMPARE}">Compare counties</a><a href="/about/sources/#assessment">How assessments work</a></div>
 <h2 id="counties">County inventory</h2>
