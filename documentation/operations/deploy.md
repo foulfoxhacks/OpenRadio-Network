@@ -34,3 +34,24 @@ needs a rebuild and deploy.
 
 `cf workers deployments list openradio` shows earlier versions; redeploy an older commit with the
 steps above.
+
+## Continuous deployment
+
+`.github/workflows/deploy.yml` builds and deploys on every push to `main` that changes the site or
+data, on demand, and after a weekly data refresh. It runs the release audit first, smoke-tests the
+live site afterwards, and then notifies IndexNow. It needs, in the `production` environment:
+
+- secret `CLOUDFLARE_API_TOKEN`: an API token with Workers Scripts Edit and Workers Routes Edit on
+  the `foulfoxhacks.dev` zone;
+- variable `CLOUDFLARE_ACCOUNT_ID`.
+
+Until both exist the job warns and skips deployment.
+
+## Weekly FCC data refresh
+
+`.github/workflows/uls-refresh.yml` runs every Monday at 09:17 UTC (the FCC publishes the weekly
+`l_LMpriv.zip` on Sundays). It re-imports Ohio public-safety licences with `tools/uls`, runs the test
+suite and release audit, commits changed licence files straight to `main` and calls the deploy
+workflow. If branch protection is enabled on `main`, allow `github-actions[bot]` to push or the
+commit step will fail.
+

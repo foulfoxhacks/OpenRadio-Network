@@ -553,3 +553,18 @@ async fn playlist_checker_serves_local_wasm_under_scoped_policy() {
     let bytes = response.into_body().collect().await.unwrap().to_bytes();
     assert!(bytes.starts_with(b"\0asm"));
 }
+
+#[tokio::test]
+async fn indexnow_key_file_and_payload() {
+    let key = seo::INDEXNOW_KEY;
+    let (s, ct, body) = get(&format!("/{key}.txt")).await;
+    assert_eq!(
+        (s, ct.starts_with("text/plain"), body.as_str()),
+        (200, true, key)
+    );
+    let p = seo::indexnow_payload(&store());
+    assert_eq!(p["host"], "openradio.example");
+    assert_eq!(p["keyLocation"], format!("{BASE}/{key}.txt"));
+    let urls = p["urlList"].as_array().unwrap();
+    assert!(urls.len() > 88 && urls.iter().all(|u| u.as_str().unwrap().starts_with(BASE)));
+}

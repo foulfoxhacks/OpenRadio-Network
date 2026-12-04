@@ -1,5 +1,6 @@
-//! `seo-audit [--json out.json] [--md out.md]` — release-blocking discoverability audit over the
-//! seed data. Exits 1 when any blocking finding exists.
+//! `seo-audit [--json out.json] [--md out.md] [--indexnow out.json]` — release-blocking
+//! discoverability audit over the seed data. Exits 1 when any blocking finding exists.
+//! `--indexnow` also writes the IndexNow submission body for every indexable URL.
 use std::path::PathBuf;
 
 #[tokio::main]
@@ -20,6 +21,10 @@ async fn main() {
         eprintln!("data load failed:\n{e}");
         std::process::exit(2)
     });
+    if let Some(p) = opt("--indexnow") {
+        let body = openradio_api::seo::indexnow_payload(&store);
+        std::fs::write(p, serde_json::to_string_pretty(&body).unwrap()).unwrap()
+    }
     let eligible: Vec<String> = openradio_api::seo::eligible_urls(&store)
         .into_iter()
         .map(|e| e.path)

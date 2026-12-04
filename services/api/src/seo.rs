@@ -12,8 +12,31 @@ use axum::{
 use openradio_types::last_modified;
 use std::fmt::Write;
 
+/// IndexNow key (public by design: engines fetch `/<key>.txt` to confirm ownership of submissions).
+pub const INDEXNOW_KEY: &str = "17b1c8c9b0bf32b6ca26aeca6a8fbd54";
+
+/// IndexNow submission body for every indexable URL (POST to https://api.indexnow.org/indexnow).
+pub fn indexnow_payload(st: &Store) -> serde_json::Value {
+    let host = st.base_url.split("://").nth(1).unwrap_or(&st.base_url);
+    serde_json::json!({
+        "host": host,
+        "key": INDEXNOW_KEY,
+        "keyLocation": format!("{}/{INDEXNOW_KEY}.txt", st.base_url),
+        "urlList": eligible_urls(st).into_iter().map(|e| format!("{}{}", st.base_url, e.path)).collect::<Vec<_>>(),
+    })
+}
+
 pub fn routes() -> Router<AppState> {
     Router::new()
+        .route(
+            &format!("/{INDEXNOW_KEY}.txt"),
+            get(|| async {
+                (
+                    [(header::CONTENT_TYPE, "text/plain; charset=utf-8")],
+                    INDEXNOW_KEY,
+                )
+            }),
+        )
         .route("/robots.txt", get(robots))
         .route("/sitemap.xml", get(sitemap_index))
         .route("/sitemaps/{file}", get(sitemap))

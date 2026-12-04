@@ -24,7 +24,7 @@ Updated 2026-12-03. A phase is done only when it has working code and test evide
 | 5 Community | Contributions, moderation, verification, reputation | planned (schema exists) |
 | 6 National | More states and countries | planned: data-only change |
 | SEO/AEO/GEO | SSR pages, JSON-LD, split sitemaps + XSL, robots, llms.txt, release-blocking audit | done |
-| SEO | Search Console / Bing / IndexNow, webhooks, Discoverability dashboard | blocked: production domain and credentials |
+| SEO | IndexNow live (submitted on every deploy); Search Console / Bing verification, webhooks, Discoverability dashboard | Search Console / Bing need site verification by the maintainer |
 | OAES 1 | AGENTS.md, role instructions, schemas, handoff template | done |
 | OAES 2 | Issue intake, classification, specification, labels | done (workflow untested on GitHub until merged) |
 | OAES 2 | Agent execution with worktrees, bounded repair, PR creation | done locally; blocked on GitHub: `ANTHROPIC_API_KEY` |
