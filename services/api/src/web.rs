@@ -746,103 +746,329 @@ const HOME_TITLE: &str = "Open radio communications directory";
 
 async fn home(State(st): State<AppState>) -> Html<String> {
     let all = stats(&st, None);
-    let statewide: Vec<&RadioSystem> = st
+    let started = all.assessed + all.in_progress;
+    let region_name = |code: &str| {
+        st.countries
+            .iter()
+            .flat_map(|c| &c.regions)
+            .find(|r| r.code == code)
+            .map_or_else(|| code.to_string(), |r| r.name.clone())
+    };
+    let mut nets: Vec<(String, &RadioSystem)> = st
         .systems
         .iter()
         .filter(|s| s.scope == "statewide")
+        .map(|s| (region_name(&s.region), s))
         .collect();
-    let started = all.assessed + all.in_progress;
+    nets.sort_by(|a, b| a.0.cmp(&b.0));
+
+    // Hero
     let mut body = format!(
-        r#"<section class="home-console" aria-labelledby="home-title">
-<div class="home-intro"><p class="eyebrow">Free · open data · no paywall</p><h1 id="home-title">{HOME_TITLE}</h1>
-<p class="lede">Find public-safety radio systems, FCC licences and frequencies for every US county. Every record links to its source, and county research is tracked in the open.</p>
+        r#"<section class="fp-hero" aria-labelledby="home-title"><div class="fp-hero-in">
+<h1 id="home-title">Radio information. <span>Open to everyone.</span></h1>
+<p class="fp-sub">A free, community-maintained alternative to RadioReference and Broadcastify, built on public records and official sources.</p>
+<ul class="fp-checks"><li>FCC licences for every US county</li><li>Trunked systems and talkgroups</li><li>Open API</li><li>No paywall, no account</li></ul>
+{search}
+<p class="fp-examples"><span>Try:</span>{examples}</p></div></section>"#,
+        search = SEARCH_FORM.replace("{q}", ""),
+        examples = [
+            ("Franklin County", "Franklin County"),
+            ("MARCS", "MARCS"),
+            ("STARCOM21", "STARCOM21"),
+            ("155.475 MHz", "155.475"),
+            ("WPKY337", "WPKY337"),
+            ("FIPS 39049", "39049"),
+        ]
+        .iter()
+        .map(|(label, q)| format!(r#"<a href="/search/?q={}">{}</a>"#, enc(q), esc(label)))
+        .collect::<String>(),
+    );
+
+    // Map + statewide networks
+    let _ = write!(
+        body,
+        r#"<div class="fp-row fp-row-map"><section class="fp-card" aria-labelledby="map-title"><header class="fp-head"><h2 id="map-title">Browse by location</h2><p>Select a state for its counties, systems and FCC licences. Colour shows county research progress.</p></header>{}</section>
+<section class="fp-card" aria-labelledby="nets-title"><header class="fp-head"><h2 id="nets-title">Statewide networks</h2><p>{} states with a shared public-safety radio network, each cited to the state agency behind it.</p></header><ul class="fp-nets">"#,
+        us_tile_map(&st),
+        nets.len()
+    );
+    for (state, s) in &nets {
+        let proto = if s.protocol == openradio_types::Protocol::Unknown {
+            "Protocol not yet recorded".to_string()
+        } else {
+            esc(s.protocol.label())
+        };
+        let _ = write!(
+            body,
+            r#"<li><a href="{}"><span class="fp-net-st">{}</span><strong>{}</strong><span class="fp-net-p">{}</span></a></li>"#,
+            Store::system_path(s),
+            esc(state),
+            esc(&s.name),
+            proto
+        );
+    }
+    body.push_str(r#"</ul><p class="fp-more"><a href="/systems/">All radio systems →</a></p></section></div>"#);
+
+    // Explore the database
+    let _ = write!(
+        body,
+        r#"<section class="fp-card" aria-labelledby="db-title"><header class="fp-head fp-head-row"><h2 id="db-title">Explore the database</h2><p>Every figure below is a live count from the published data.</p></header><ul class="fp-cats">
+<li><a href="/search/?q=155.475"><strong>{}</strong><span>Licensed frequencies</span><small>Search any frequency in MHz</small></a></li>
+<li><a href="/search/?q=WPKY337"><strong>{}</strong><span>FCC licences</span><small>Public-safety licences by callsign</small></a></li>
+<li><a href="/systems/"><strong>{}</strong><span>Radio systems</span><small>Trunked and statewide networks</small></a></li>
 {}
-<p class="home-actions"><a href="/coverage/">Explore radio coverage →</a><a href="/systems/">Browse radio systems</a><a href="/tools/sdrtrunk/">Build an SDRTrunk playlist</a></p></div>
-<aside class="home-status" aria-labelledby="status-title"><h2 id="status-title">Research progress</h2>
-<p class="big-num"><strong>{}</strong> <span>of {} counties researched or in progress</span></p>
-{}
-<dl class="home-figures"><div><dt>Statewide networks</dt><dd>{}</dd></div><div><dt>Radio systems</dt><dd>{}</dd></div><div><dt>FCC licences</dt><dd>{}</dd></div><div><dt>Licensed frequencies</dt><dd>{}</dd></div></dl>
-<p class="meta">Live listening: <strong>awaiting authorized feeds</strong></p></aside>
-</section>"#,
-        SEARCH_FORM.replace("{q}", ""),
+<li><a href="/coverage/"><strong>{}</strong><span>Counties</span><small>Every US county equivalent tracked</small></a></li>
+<li><a href="/about/sources/"><strong>{}</strong><span>Sources</span><small>Registry of cited publishers</small></a></li>
+</ul></section>"#,
+        num(all.frequencies),
+        num(all.licenses),
+        num(all.systems),
+        if all.talkgroups > 0 {
+            format!(
+                r#"<li><a href="/systems/"><strong>{}</strong><span>Talkgroups</span><small>Decimal and hex IDs with aliases</small></a></li>"#,
+                num(all.talkgroups)
+            )
+        } else {
+            format!(
+                r#"<li><a href="/systems/"><strong>{}</strong><span>Statewide networks</span><small>Shared first-responder networks</small></a></li>"#,
+                nets.len()
+            )
+        },
+        num(all.counties),
+        num(st.registry.sources.len()),
+    );
+
+    // Recent updates + research progress
+    let mut updates: Vec<(String, String, String, String)> = Vec::new();
+    if !st.lic.summary.as_of.is_empty() {
+        updates.push((
+            st.lic.summary.as_of.clone(),
+            "United States".into(),
+            format!(
+                "FCC licence data refreshed: {} licences, {} frequency assignments",
+                num(all.licenses),
+                num(all.frequencies)
+            ),
+            String::new(),
+        ));
+    }
+    let sys_date = |s: &RadioSystem| {
+        s.provenance
+            .iter()
+            .map(|p| {
+                p.verified_at
+                    .clone()
+                    .unwrap_or_else(|| p.observed_at.clone())
+            })
+            .max()
+            .unwrap_or_default()
+    };
+    let mut by_date: std::collections::BTreeMap<String, Vec<&RadioSystem>> =
+        std::collections::BTreeMap::new();
+    for s in &st.systems {
+        if s.scope == "statewide" {
+            by_date.entry(sys_date(s)).or_default().push(s);
+        } else {
+            updates.push((
+                sys_date(s),
+                region_name(&s.region),
+                format!("System recorded: {}", s.name),
+                Store::system_path(s),
+            ));
+        }
+    }
+    for (date, list) in by_date {
+        let mut codes: Vec<&str> = list
+            .iter()
+            .map(|s| s.region.trim_start_matches("US-"))
+            .collect();
+        codes.sort_unstable();
+        updates.push((
+            date,
+            if codes.len() == 1 {
+                region_name(&list[0].region)
+            } else {
+                format!("{} states", codes.len())
+            },
+            format!(
+                "Statewide networks recorded from official state pages: {}",
+                codes.join(", ")
+            ),
+            "/systems/".into(),
+        ));
+    }
+    for k in st.counties.iter().filter(|k| {
+        k.assessment.status != AssessmentStatus::NotAssessed
+            && !k
+                .assessment
+                .sources
+                .iter()
+                .any(|p| p.source_id == "us-state-gov")
+    }) {
+        let label = if k.assessment.status == AssessmentStatus::Assessed {
+            "assessed"
+        } else {
+            "research in progress"
+        };
+        updates.push((
+            k.assessment.assessed_at.clone().unwrap_or_default(),
+            format!(
+                "{}, {}",
+                k.display_name(),
+                k.region.trim_start_matches("US-")
+            ),
+            format!("County-level sources cited; {label}"),
+            st.county_path(k),
+        ));
+    }
+    updates.sort_by(|a, b| b.0.cmp(&a.0));
+    body.push_str(r#"<div class="fp-row fp-row-upd"><section class="fp-card" aria-labelledby="upd-title"><header class="fp-head fp-head-row"><h2 id="upd-title">Recent database updates</h2><a href="/systems/">View all systems →</a></header><div class="fp-table"><table><thead><tr><th scope="col">Date</th><th scope="col">Location</th><th scope="col">Update</th></tr></thead><tbody>"#);
+    for (date, loc, text, href) in updates.iter().take(9) {
+        let text = if href.is_empty() {
+            esc(text)
+        } else {
+            format!(r#"<a href="{href}">{}</a>"#, esc(text))
+        };
+        let _ = write!(
+            body,
+            "<tr><td><time datetime=\"{0}\">{0}</time></td><td>{1}</td><td>{text}</td></tr>",
+            esc(date),
+            esc(loc)
+        );
+    }
+    let _ = write!(
+        body,
+        r#"</tbody></table></div></section><section class="fp-card fp-progress" aria-labelledby="prog-title"><header class="fp-head"><h2 id="prog-title">Research progress</h2><p>Counties with cited radio research, out of every US county equivalent.</p></header>
+<p class="big-num"><strong>{}</strong> <span>of {} counties</span></p>{}
+<dl class="fp-legend"><div><dt><span class="sw sw-done"></span>Assessed</dt><dd>{}</dd></div><div><dt><span class="sw sw-prog"></span>In progress</dt><dd>{}</dd></div><div><dt><span class="sw sw-none"></span>Not started</dt><dd>{}</dd></div></dl>
+<p class="fp-note">Live listening is not offered yet: no audio feed has passed the provider eligibility review.</p><p class="fp-more"><a href="/coverage/">Open the coverage explorer →</a></p></section></div>"#,
         num(started),
         num(all.counties),
         progress(all.assessed, all.in_progress, all.counties),
-        statewide.len(),
-        num(all.systems),
-        num(all.licenses),
-        num(all.frequencies),
+        num(all.assessed),
+        num(all.in_progress),
+        num(all.counties - started),
     );
-    if !statewide.is_empty() {
-        let name_of = |code: &str| {
-            st.countries
-                .iter()
-                .flat_map(|c| &c.regions)
-                .find(|r| r.code == code)
-                .map_or_else(|| code.to_string(), |r| r.name.clone())
-        };
-        let mut nets: Vec<(String, &RadioSystem)> =
-            statewide.iter().map(|s| (name_of(&s.region), *s)).collect();
-        nets.sort_by(|a, b| a.0.cmp(&b.0));
-        let _ = write!(
-            body,
-            r#"<section aria-labelledby="nets-title"><div class="section-head"><h2 id="nets-title">Statewide public-safety networks</h2><p>{} states have a shared statewide radio network for first responders, in service or being built. Each entry cites the state agency behind it.</p></div><ul class="net-grid">"#,
-            nets.len()
-        );
-        for (state, s) in &nets {
-            let _ = write!(
-                body,
-                r#"<li><a href="{}"><span class="net-state">{}</span><strong>{}</strong><span class="net-proto">{}</span></a></li>"#,
-                Store::system_path(s),
-                esc(state),
-                esc(&s.name),
-                if s.protocol == openradio_types::Protocol::Unknown {
-                    "Protocol not yet recorded".to_string()
-                } else {
-                    esc(s.protocol.label())
-                }
-            );
-        }
-        body.push_str("</ul></section>");
-    }
-    for c in &st.countries {
-        let _ = write!(
-            body,
-            r#"<section aria-labelledby="regions-{0}"><div class="section-head"><h2 id="regions-{0}">Browse {1} by state</h2><p class="legend"><span class="sw sw-done"></span>Assessed <span class="sw sw-prog"></span>In progress <span class="sw sw-none"></span>Not started · <a href="{2}">Full table</a></p></div><ul class="state-grid">"#,
-            esc(&c.code.to_lowercase()),
-            esc(&c.name),
-            Store::country_path(c)
-        );
-        for r in &c.regions {
-            let s = stats(&st, Some(&r.code));
-            let _ = write!(
-                body,
-                r#"<li><a href="{}"><strong>{}</strong><span class="state-meta">{} {} · {} licences</span>{}</a></li>"#,
-                Store::region_path(c, r),
-                esc(&r.name),
-                s.counties,
-                if s.counties == 1 {
-                    "county"
-                } else {
-                    "counties"
-                },
-                num(s.licenses),
-                progress(s.assessed, s.in_progress, s.counties)
-            );
-        }
-        body.push_str("</ul></section>");
-    }
-    body.push_str(r#"<section aria-labelledby="tools-title"><h2 id="tools-title">Work with the directory</h2><div class="directory-tools">
-<article><h3><a href="/coverage/compare/">Compare two counties</a></h3><p>Check assessment status and see which published systems are tied to each county. Share a direct link to your comparison.</p></article>
-<article><h3><a href="/tools/sdrtrunk/">Build an SDRTrunk playlist</a></h3><p>Choose published sites and talkgroups, preview the selection, and download SDRTrunk XML.</p></article>
-<article><h3><a href="/api/docs/">Use the open API</a></h3><p>Get coverage and radio records as JSON with source attribution. Access is free and needs no API key.</p></article>
-<article><h3><a href="/about/sources/">Check the sources</a></h3><p>See where the records came from, what the verification labels mean, and which sources are cleared to publish.</p></article>
-</div></section>"#);
+
+    // Tools
+    body.push_str(r#"<div class="fp-row fp-row-3">
+<section class="fp-card" aria-labelledby="exp-title"><header class="fp-head"><h2 id="exp-title">Radio programming &amp; exports</h2><p>Take published data straight into your scanner software.</p></header>
+<a class="fp-tool" href="/tools/sdrtrunk/"><strong>SDRTrunk playlist builder</strong><span>Pick sites and talkgroups, preview, and download validated SDRTrunk XML.</span></a>
+<a class="fp-tool" href="/tools/sdrtrunk/check/"><strong>Playlist checker</strong><span>Validate an SDRTrunk XML file or compare two in your browser; nothing is uploaded.</span></a></section>
+<section class="fp-card" aria-labelledby="api-title"><header class="fp-head"><h2 id="api-title">Open API</h2><p>JSON with source attribution on every record. No key, no sign-up.</p></header>
+<ul class="fp-list"><li><code>/api/v1/coverage</code> county research status</li><li><code>/api/v1/systems</code> systems, sites and talkgroups</li><li><code>/api/v1/licenses</code> by county, callsign or MHz</li><li><code>/api/v1/frequencies</code> and <code>/talkgroups</code></li><li><code>/api/v1/openapi.json</code> full specification</li></ul>
+<p class="fp-more"><a href="/api/docs/">API documentation →</a></p></section>
+<section class="fp-card" aria-labelledby="con-title"><header class="fp-head"><h2 id="con-title">Contribute</h2><p>Corrections need a source anyone can check. Scanner-hobby databases are not accepted as sources.</p></header>
+<ul class="fp-list fp-ticks"><li>Report a wrong or missing record from its page</li><li>Cite an official publication or public record</li><li>Review the source policy before submitting</li></ul>"#);
+    let _ = write!(
+        body,
+        r#"<p class="fp-cta"><a class="btn" href="{REPO_URL}/issues/new?template=data-correction.yml" rel="nofollow">Submit a correction</a> <a href="/about/sources/">Source policy</a></p></section></div>"#
+    );
+
     render(&st, Page {
         title: HOME_TITLE.into(),
-        desc: "Free, community-maintained directory of public radio systems, frequencies and talkgroups, with county coverage tracking, source attribution and an open API.".into(),
+        desc: "Free, community-maintained directory of public radio systems, FCC licences, frequencies and talkgroups for every US county, with source attribution and an open API.".into(),
         path: "/".into(), crumbs: vec![home_crumb()], index: true, body, ld: vec![], modified: None,
     })
+}
+
+/// US tile-grid map (one square per state), shaded by county research progress.
+fn us_tile_map(st: &Store) -> String {
+    const GRID: &[(&str, u8, u8)] = &[
+        ("AK", 0, 0),
+        ("ME", 11, 0),
+        ("VT", 10, 1),
+        ("NH", 11, 1),
+        ("WA", 1, 2),
+        ("ID", 2, 2),
+        ("MT", 3, 2),
+        ("ND", 4, 2),
+        ("MN", 5, 2),
+        ("IL", 6, 2),
+        ("WI", 7, 2),
+        ("MI", 8, 2),
+        ("NY", 9, 2),
+        ("RI", 10, 2),
+        ("MA", 11, 2),
+        ("OR", 1, 3),
+        ("NV", 2, 3),
+        ("WY", 3, 3),
+        ("SD", 4, 3),
+        ("IA", 5, 3),
+        ("IN", 6, 3),
+        ("OH", 7, 3),
+        ("PA", 8, 3),
+        ("NJ", 9, 3),
+        ("CT", 10, 3),
+        ("CA", 1, 4),
+        ("UT", 2, 4),
+        ("CO", 3, 4),
+        ("NE", 4, 4),
+        ("MO", 5, 4),
+        ("KY", 6, 4),
+        ("WV", 7, 4),
+        ("VA", 8, 4),
+        ("MD", 9, 4),
+        ("DE", 10, 4),
+        ("AZ", 2, 5),
+        ("NM", 3, 5),
+        ("KS", 4, 5),
+        ("AR", 5, 5),
+        ("TN", 6, 5),
+        ("NC", 7, 5),
+        ("SC", 8, 5),
+        ("DC", 9, 5),
+        ("OK", 4, 6),
+        ("LA", 5, 6),
+        ("MS", 6, 6),
+        ("AL", 7, 6),
+        ("GA", 8, 6),
+        ("HI", 0, 7),
+        ("TX", 4, 7),
+        ("FL", 9, 7),
+        ("PR", 8, 8),
+        ("VI", 9, 8),
+        ("GU", 0, 8),
+        ("MP", 1, 8),
+        ("AS", 2, 8),
+    ];
+    let Some(us) = st.countries.iter().find(|c| c.code == "US") else {
+        return String::new();
+    };
+    let (w, gap) = (46u32, 4u32);
+    let mut out = format!(
+        r#"<svg class="fp-map" viewBox="0 0 {} {}" role="group" aria-label="Map of US states and territories">"#,
+        12 * (w + gap),
+        9 * (w + gap)
+    );
+    for (code, x, y) in GRID {
+        let Some(r) = us.regions.iter().find(|r| r.code == format!("US-{code}")) else {
+            continue;
+        };
+        let s = stats(st, Some(&r.code));
+        let pct = ((s.assessed + s.in_progress) * 100)
+            .checked_div(s.counties)
+            .unwrap_or(0);
+        let tier = match pct {
+            0 => "t0",
+            1..=49 => "t1",
+            50..=99 => "t2",
+            _ => "t3",
+        };
+        let (px, py) = (u32::from(*x) * (w + gap), u32::from(*y) * (w + gap));
+        let _ = write!(
+            out,
+            r#"<a href="{}" aria-label="{}: {} of {} counties researched or in progress"><rect class="{tier}" x="{px}" y="{py}" width="{w}" height="{w}" rx="6"/><text x="{}" y="{}">{code}</text></a>"#,
+            Store::region_path(us, r),
+            esc(&r.name),
+            s.assessed + s.in_progress,
+            s.counties,
+            px + w / 2,
+            py + w / 2 + 5
+        );
+    }
+    out.push_str("</svg>");
+    out + r#"<p class="fp-map-key"><span class="sw t0"></span>Not started <span class="sw t1"></span>Under 50% <span class="sw t2"></span>50–99% <span class="sw t3"></span>All counties started</p>"#
 }
 
 /// Thousands separators for display counts.
