@@ -12,7 +12,7 @@ Updated 2026-12-03. A phase is done only when it has working code and test evide
 | 1 | DB loader (seed JSON → PostgreSQL) | done (CI-verified load, idempotent) |
 | 1 | API on PostgreSQL | planned |
 | 1 | Authentication, RBAC, admin interface | planned |
-| 2 Ohio directory | 88-county inventory, region and county pages | partial: inventoried, 0 assessed |
+| 2 Ohio directory | 88-county inventory, region and county pages | partial: 2 assessed, 3 in progress, each with cited official sources |
 | 2 | Coverage explorer, shareable county comparisons, and public coverage API | done |
 | 2 | Search by exact frequency or hexadecimal talkgroup ID | done |
 | 2 | FCC licence pages (one per callsign, merged across counties) and related State of Ohio trunked licences on the MARCS page | done |

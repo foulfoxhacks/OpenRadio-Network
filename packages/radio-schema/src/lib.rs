@@ -225,6 +225,9 @@ pub struct CountyAssessment {
     pub notes: Option<String>,
     #[serde(default)]
     pub assessed_at: Option<String>,
+    /// Documents the assessment rests on. Required once a county leaves `not_assessed`.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub sources: Vec<Provenance>,
 }
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Default)]
 #[serde(rename_all = "snake_case")]

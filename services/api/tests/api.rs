@@ -64,16 +64,13 @@ fn prov(src: &str) -> String {
 }
 
 #[tokio::test]
-async fn ohio_has_88_counties_all_unassessed() {
+async fn ohio_has_88_counties_and_every_assessment_is_cited() {
     let v = json("/api/v1/regions/US-OH/children?limit=1000").await;
     assert_eq!(v["meta"]["total"], 88);
-    assert!(
-        v["data"]
-            .as_array()
-            .unwrap()
-            .iter()
-            .all(|c| c["assessment"]["status"] == "not_assessed")
-    );
+    assert!(v["data"].as_array().unwrap().iter().all(|c| {
+        let a = &c["assessment"];
+        a["status"] == "not_assessed" || a["sources"].as_array().is_some_and(|s| !s.is_empty())
+    }));
     assert_eq!(v["meta"]["attribution"][0]["source"], "census-tiger");
     assert_eq!(
         json("/api/v1/states/OH/counties?limit=1").await["meta"]["total"],
@@ -209,8 +206,8 @@ async fn pages_are_crawlable_and_thin_pages_noindexed() {
     );
     // Thin-page rule: the same county without any records falls back to noindex.
     let mut thin = store();
-    thin.licenses.retain(|l| l.county != "montgomery-county");
-    let (_, _, county) = get_with(thin, "/countries/united-states/ohio/montgomery-county/").await;
+    thin.licenses.retain(|l| l.county != "adams-county");
+    let (_, _, county) = get_with(thin, "/countries/united-states/ohio/adams-county/").await;
     assert!(
         county.contains(r#"content="noindex,follow""#),
         "unassessed county without records must be noindex"
@@ -359,6 +356,12 @@ async fn fcc_licences_are_served_with_attribution() {
 }
 
 #[tokio::test]
+async fn assessed_counties_cite_their_sources() {
+    let (_, _, html) = get("/countries/united-states/ohio/summit-county/").await;
+    assert!(html.contains(r#"id="assessment-sources""#) && html.contains("co.summitoh.net"));
+}
+
+#[tokio::test]
 async fn licence_pages_merge_counties_and_link_back() {
     // WPKY337 has sites in five county files; the page merges them.
     let (status, _, html) = get("/licenses/wpky337/").await;
@@ -382,18 +385,20 @@ async fn coverage_filters_pagination_and_canonical_policy() {
     let (_, _, base) = get("/coverage/").await;
     assert!(base.contains("Showing 1–25 of 88 counties"));
     assert!(!base.contains("noindex"));
-    let (status, _, filtered) = get("/coverage/?region=us-oh&q=39113&status=not_assessed").await;
+    let (status, _, filtered) = get("/coverage/?region=us-oh&q=39001&status=not_assessed").await;
     assert_eq!(status, 200);
-    assert!(filtered.contains("Montgomery County, Ohio"));
+    assert!(filtered.contains("Adams County, Ohio"));
     assert!(filtered.contains("Showing 1–1 of 1 counties"));
     assert!(filtered.contains("noindex,follow"));
     let (_, _, page) = get("/coverage/?offset=9999").await;
     assert!(page.contains("Showing 76–88 of 88 counties"));
-    let (_, _, no_match) = get("/coverage/?status=assessed").await;
+    let (_, _, no_match) = get("/coverage/?status=assessed&q=39001").await;
     assert!(no_match.contains("No counties match these filters."));
-    let results = json("/api/v1/coverage?region=US-OH&q=39113&status=not_assessed").await;
+    let (_, _, assessed) = get("/coverage/?status=assessed").await;
+    assert!(assessed.contains("Summit County, Ohio") && assessed.contains("Cuyahoga County, Ohio"));
+    let results = json("/api/v1/coverage?region=US-OH&q=39001&status=not_assessed").await;
     assert_eq!(results["meta"]["total"], 1);
-    assert_eq!(results["data"][0]["county"]["fips"], "39113");
+    assert_eq!(results["data"][0]["county"]["fips"], "39001");
     assert_eq!(results["data"][0]["documented_systems"], 0);
     assert_eq!(results["meta"]["attribution"][0]["source"], "census-tiger");
     let (_, _, sitemap) = get("/sitemaps/pages.xml").await;

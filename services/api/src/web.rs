@@ -997,6 +997,28 @@ async fn county(
     if let Some(n) = &a.notes {
         let _ = write!(body, "<p>{}</p>", esc(n));
     }
+    if !a.sources.is_empty() {
+        body.push_str(r#"<h2 id="assessment-sources">Assessment sources</h2><ol class="sources">"#);
+        for p in &a.sources {
+            let name = st
+                .registry
+                .get(&p.source_id)
+                .map_or(p.source_id.as_str(), |s| s.name.as_str());
+            let link = p.source_ref.as_deref().map_or(String::new(), |u| {
+                format!(r#" <a href="{}" rel="nofollow">{}</a>"#, esc(u), esc(u))
+            });
+            let _ = write!(
+                body,
+                "<li>{}.{link} Checked {}.{}</li>",
+                esc(name),
+                esc(p.verified_at.as_deref().unwrap_or(&p.observed_at)),
+                p.notes
+                    .as_deref()
+                    .map_or(String::new(), |n| format!(" {}", esc(n)))
+            );
+        }
+        body.push_str("</ol>");
+    }
     body.push_str("<h2>Radio systems</h2>");
     if local.is_empty() && statewide.is_empty() {
         let _ = write!(

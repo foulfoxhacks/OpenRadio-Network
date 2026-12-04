@@ -159,6 +159,25 @@ impl Store {
             licenses: Vec::new(),
         };
         store.check_references(&systems)?;
+        for k in &store.counties {
+            let a = &k.assessment;
+            if let Some(p) = a
+                .sources
+                .iter()
+                .find(|p| store.registry.get(&p.source_id).is_none())
+            {
+                return Err(LoadError::Invalid(format!(
+                    "{}: unknown source `{}`",
+                    k.fips, p.source_id
+                )));
+            }
+            if a.status != AssessmentStatus::NotAssessed && !store.exposable(&a.sources) {
+                return Err(LoadError::Invalid(format!(
+                    "{}: an assessment needs a publicly exposable source",
+                    k.fips
+                )));
+            }
+        }
         for s in &mut systems {
             let before = s.sites.len() + s.talkgroups.len();
             s.sites.retain(|x| store.exposable(&x.provenance));

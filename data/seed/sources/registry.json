@@ -30,6 +30,15 @@
     "last_policy_review": "2026-12-03"
   },
   {
+    "id": "oh-local-gov", "name": "Ohio county and sheriff official publications",
+    "class": "public_record", "acquisition": "manual_transcription",
+    "authorization": { "status": "not_required", "basis": "Facts from radio-system pages published by Ohio county governments and sheriff's offices; documents themselves are not copied" },
+    "homepage": null, "license": "Facts from official publications (cite each document)",
+    "permitted_fields": ["name", "operator", "scope", "protocol", "description", "county"], "storage_permitted": true, "redistribution": "attribution_required",
+    "retention_days": null, "attribution": "The publishing Ohio county government or sheriff's office (cited on each record)", "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-04"
+  },
+  {
     "id": "openradio-community", "name": "OpenRadio community contributions",
     "class": "community", "acquisition": "user_submission",
     "authorization": { "status": "granted", "evidence": "licensing/contributor-terms/README.md", "scope": "Contributor confirms independent sourcing and rights to contribute" },

@@ -213,9 +213,22 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "assessed",
+    "statewide_system_presence": "present",
+    "independent_systems": "present",
+    "notes": "The Cuyahoga County Office of Emergency Management names three main radio systems in the county: MARCS, the Greater Cleveland Radio Communication Network (GCRCN) and the Parma system, and says most public safety forces use at least one of them. Technical details for GCRCN and the Parma system are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://cuyahogacounty.gov/ready/1st-responders/radios",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The Ready Cuyahoga radios page lists MARCS, GCRCN and the Parma system as the county's three main radio systems."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -297,9 +310,22 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Franklin County Emergency Management and Homeland Security reports that in 2021 it managed the merger of the Franklin County Emergency Communications Radio System into the State of Ohio MARCS network. Whether any agency in the county still runs a separate system has not been checked against an official source.",
+    "sources": [
+     {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://www.franklincountyohio.gov/Agency-Directory/Emergency-Management-and-Homeland-Security/911-Regional-Communications",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The 911 Regional Communications page describes the 2021 merger of the county radio system with MARCS."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -369,9 +395,22 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
+    "status": "in_progress",
     "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "independent_systems": "present",
+    "notes": "Hamilton County's Communications Center history records the county's 15-site, 20-channel Motorola Astro 25 simulcast trunked system, dedicated on 16 July 2003, and the City of Cincinnati's 10-site, 20-channel system placed in service near the end of 2004. The page does not give the systems' current status or their relationship to MARCS.",
+    "sources": [
+     {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://www.hamiltoncountyohio.gov/government/departments/communications_center/history.php",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 70,
+      "notes": "Hamilton County Communications Center history page (undated; latest event 2016)."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -681,9 +720,22 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
+    "status": "in_progress",
     "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "independent_systems": "unknown",
+    "notes": "The Montgomery County Sheriff's Office administers an 800 MHz radio system that serves numerous local public safety agencies and public service departments. The sheriff's page does not say whether the system is part of MARCS, so both presence fields stay unknown until an official source settles it.",
+    "sources": [
+     {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://www.mcohiosheriff.org/support_services/communications_systems/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 75,
+      "notes": "The Sheriff's Office Communications Systems page describes the 800 MHz system it administers."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -921,9 +973,22 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "assessed",
+    "statewide_system_presence": "present",
+    "independent_systems": "present",
+    "notes": "The Summit County – Akron 800MHz Regional Radio System, a 25-channel, 10-site simulcast P25 trunked system jointly owned by the County of Summit and the City of Akron, carries more than 80 public safety and public works departments. It is connected to MARCS as a Tier 4 partner, so MARCS interoperability is available while the county system remains locally operated.",
+    "sources": [
+     {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://co.summitoh.net/departments/Akron-800MHz-Regional-Radio-System",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 90,
+      "notes": "The Summit County Division of Public Safety page describes the system's ownership, governance, technology and Tier 4 MARCS connection."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
