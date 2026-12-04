@@ -85,3 +85,41 @@ td ul { margin: 0; }
 @media (max-width: 32rem) {
     .query-field { flex-basis: 100%; }
 }
+
+/* Front page */
+.eyebrow { margin: 0 0 .6rem; color: var(--mint); font: 650 .78rem/1.2 var(--font); letter-spacing: .12em; text-transform: uppercase; }
+.big-num { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .55rem; margin: 0 0 .6rem; }
+.big-num strong { font: 800 clamp(1.9rem, 1.4rem + 1.6vw, 2.6rem)/1 var(--display); background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.big-num span { color: var(--muted); }
+.home-figures { margin-top: 1rem; }
+.progress { display: block; width: 100%; height: .5rem; border-radius: 99px; overflow: hidden; }
+.p-bg { fill: var(--line); }
+.p-done { fill: var(--mint); }
+.p-prog { fill: var(--blue); }
+.sw-done { background: var(--mint); }
+.sw-prog { background: var(--blue); }
+.sw-none { background: var(--line); }
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem 1.5rem; margin-top: 2.5rem; }
+.section-head h2 { margin: 0; }
+.section-head p { margin: .3rem 0 0; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .5rem; font-size: .85rem; }
+.sw { display: inline-block; width: .7rem; height: .7rem; border-radius: 3px; }
+.sw:not(:first-child) { margin-inline-start: .45rem; }
+.net-grid, .state-grid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .6rem; }
+.net-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); }
+.state-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); }
+.net-grid a, .state-grid a {
+    display: grid; gap: .3rem; height: 100%; padding: .75rem .9rem; text-decoration: none; color: var(--fg);
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--r);
+    transition: border-color .15s, transform .15s;
+}
+.net-grid a:hover, .state-grid a:hover, .net-grid a:focus-visible, .state-grid a:focus-visible { border-color: var(--cyan); transform: translateY(-1px); }
+.net-grid strong { font-size: .95rem; line-height: 1.3; }
+.net-state { color: var(--cyan); font: 650 .75rem/1.2 var(--font); letter-spacing: .08em; text-transform: uppercase; }
+.net-proto { color: var(--muted); font: .8rem/1.3 var(--mono); }
+.state-grid strong { font-size: .95rem; }
+.state-meta { color: var(--muted); font-size: .78rem; }
+.state-grid .progress { height: .35rem; margin-top: .2rem; }
+td .progress { min-width: 8rem; margin-bottom: .25rem; }
+td .meta { font-size: .8rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .net-grid a, .state-grid a { transition: none; } .net-grid a:hover, .state-grid a:hover { transform: none; } }

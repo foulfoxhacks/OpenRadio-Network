@@ -746,29 +746,93 @@ const HOME_TITLE: &str = "Open radio communications directory";
 
 async fn home(State(st): State<AppState>) -> Html<String> {
     let all = stats(&st, None);
+    let statewide: Vec<&RadioSystem> = st
+        .systems
+        .iter()
+        .filter(|s| s.scope == "statewide")
+        .collect();
+    let started = all.assessed + all.in_progress;
     let mut body = format!(
         r#"<section class="home-console" aria-labelledby="home-title">
-<div class="home-intro"><h1 id="home-title">{HOME_TITLE}</h1>
-<p class="lede">Find radio systems, sites and talkgroups. Trace the sources behind each record, see where county research is still underway, and take the data into your own tools.</p>
+<div class="home-intro"><p class="eyebrow">Free · open data · no paywall</p><h1 id="home-title">{HOME_TITLE}</h1>
+<p class="lede">Find public-safety radio systems, FCC licences and frequencies for every US county. Every record links to its source, and county research is tracked in the open.</p>
 {}
-<p class="home-actions"><a href="/coverage/">Explore radio coverage →</a><a href="/systems/">Browse radio systems</a></p></div>
-<aside class="home-status" aria-labelledby="status-title"><h2 id="status-title">Directory status</h2>
+<p class="home-actions"><a href="/coverage/">Explore radio coverage →</a><a href="/systems/">Browse radio systems</a><a href="/tools/sdrtrunk/">Build an SDRTrunk playlist</a></p></div>
+<aside class="home-status" aria-labelledby="status-title"><h2 id="status-title">Research progress</h2>
+<p class="big-num"><strong>{}</strong> <span>of {} counties researched or in progress</span></p>
 {}
-<dl><div><dt>Radio systems</dt><dd>{}</dd></div><div><dt>FCC licences</dt><dd>{}</dd></div><div><dt>Licensed frequencies</dt><dd>{}</dd></div><div><dt>Talkgroups</dt><dd>{}</dd></div></dl>
-<p class="meta">Live listening <strong>Awaiting authorized feeds</strong></p></aside>
-</section>
-<section class="home-regions" aria-labelledby="regions-title"><h2 id="regions-title">Browse by region</h2>"#,
+<dl class="home-figures"><div><dt>Statewide networks</dt><dd>{}</dd></div><div><dt>Radio systems</dt><dd>{}</dd></div><div><dt>FCC licences</dt><dd>{}</dd></div><div><dt>Licensed frequencies</dt><dd>{}</dd></div></dl>
+<p class="meta">Live listening: <strong>awaiting authorized feeds</strong></p></aside>
+</section>"#,
         SEARCH_FORM.replace("{q}", ""),
-        meter(all.assessed, all.counties, "Counties assessed"),
-        all.systems,
-        all.licenses,
-        all.frequencies,
-        all.talkgroups,
+        num(started),
+        num(all.counties),
+        progress(all.assessed, all.in_progress, all.counties),
+        statewide.len(),
+        num(all.systems),
+        num(all.licenses),
+        num(all.frequencies),
     );
-    for c in &st.countries {
-        body.push_str(&region_table(&st, c));
+    if !statewide.is_empty() {
+        let name_of = |code: &str| {
+            st.countries
+                .iter()
+                .flat_map(|c| &c.regions)
+                .find(|r| r.code == code)
+                .map_or_else(|| code.to_string(), |r| r.name.clone())
+        };
+        let mut nets: Vec<(String, &RadioSystem)> =
+            statewide.iter().map(|s| (name_of(&s.region), *s)).collect();
+        nets.sort_by(|a, b| a.0.cmp(&b.0));
+        let _ = write!(
+            body,
+            r#"<section aria-labelledby="nets-title"><div class="section-head"><h2 id="nets-title">Statewide public-safety networks</h2><p>{} states have a shared statewide radio network for first responders, in service or being built. Each entry cites the state agency behind it.</p></div><ul class="net-grid">"#,
+            nets.len()
+        );
+        for (state, s) in &nets {
+            let _ = write!(
+                body,
+                r#"<li><a href="{}"><span class="net-state">{}</span><strong>{}</strong><span class="net-proto">{}</span></a></li>"#,
+                Store::system_path(s),
+                esc(state),
+                esc(&s.name),
+                if s.protocol == openradio_types::Protocol::Unknown {
+                    "Protocol not yet recorded".to_string()
+                } else {
+                    esc(s.protocol.label())
+                }
+            );
+        }
+        body.push_str("</ul></section>");
     }
-    body.push_str(r#"</section><section aria-labelledby="tools-title"><h2 id="tools-title">Work with the directory</h2><div class="directory-tools">
+    for c in &st.countries {
+        let _ = write!(
+            body,
+            r#"<section aria-labelledby="regions-{0}"><div class="section-head"><h2 id="regions-{0}">Browse {1} by state</h2><p class="legend"><span class="sw sw-done"></span>Assessed <span class="sw sw-prog"></span>In progress <span class="sw sw-none"></span>Not started · <a href="{2}">Full table</a></p></div><ul class="state-grid">"#,
+            esc(&c.code.to_lowercase()),
+            esc(&c.name),
+            Store::country_path(c)
+        );
+        for r in &c.regions {
+            let s = stats(&st, Some(&r.code));
+            let _ = write!(
+                body,
+                r#"<li><a href="{}"><strong>{}</strong><span class="state-meta">{} {} · {} licences</span>{}</a></li>"#,
+                Store::region_path(c, r),
+                esc(&r.name),
+                s.counties,
+                if s.counties == 1 {
+                    "county"
+                } else {
+                    "counties"
+                },
+                num(s.licenses),
+                progress(s.assessed, s.in_progress, s.counties)
+            );
+        }
+        body.push_str("</ul></section>");
+    }
+    body.push_str(r#"<section aria-labelledby="tools-title"><h2 id="tools-title">Work with the directory</h2><div class="directory-tools">
 <article><h3><a href="/coverage/compare/">Compare two counties</a></h3><p>Check assessment status and see which published systems are tied to each county. Share a direct link to your comparison.</p></article>
 <article><h3><a href="/tools/sdrtrunk/">Build an SDRTrunk playlist</a></h3><p>Choose published sites and talkgroups, preview the selection, and download SDRTrunk XML.</p></article>
 <article><h3><a href="/api/docs/">Use the open API</a></h3><p>Get coverage and radio records as JSON with source attribution. Access is free and needs no API key.</p></article>
@@ -781,6 +845,30 @@ async fn home(State(st): State<AppState>) -> Html<String> {
     })
 }
 
+/// Thousands separators for display counts.
+fn num(n: usize) -> String {
+    let d = n.to_string();
+    let mut out = String::new();
+    for (i, ch) in d.chars().enumerate() {
+        if i > 0 && (d.len() - i).is_multiple_of(3) {
+            out.push(',');
+        }
+        out.push(ch);
+    }
+    out
+}
+
+/// Two-part bar: assessed, then in progress, out of the total. SVG keeps it within the CSP (no inline styles).
+fn progress(done: usize, prog: usize, total: usize) -> String {
+    let w = |n: usize| (n * 1000).checked_div(total).unwrap_or(0);
+    format!(
+        r#"<svg class="progress" viewBox="0 0 1000 10" preserveAspectRatio="none" role="img" aria-label="{done} assessed and {prog} in progress of {total} counties"><rect class="p-bg" width="1000" height="10"/><rect class="p-done" width="{}" height="10"/><rect class="p-prog" x="{}" width="{}" height="10"/></svg>"#,
+        w(done),
+        w(done),
+        w(prog)
+    )
+}
+
 /// Region rows: link, kind, assessment meter, systems, talkgroups.
 fn region_table(st: &Store, c: &Country) -> String {
     let mut out = String::from(
@@ -790,11 +878,14 @@ fn region_table(st: &Store, c: &Country) -> String {
         let s = stats(st, Some(&r.code));
         let _ = write!(
             out,
-            r#"<tr><td><a href="{}">{}</a></td><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
+            r#"<tr><td><a href="{}">{}</a></td><td>{}</td><td>{}<span class="meta">{} assessed · {} in progress of {}</span></td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
             Store::region_path(c, r),
             esc(&r.name),
             esc(&r.kind),
-            meter(s.assessed, s.counties, "Assessed"),
+            progress(s.assessed, s.in_progress, s.counties),
+            s.assessed,
+            s.in_progress,
+            s.counties,
             s.systems,
             s.talkgroups,
             s.licenses
