@@ -45,6 +45,7 @@ pub fn eligible_urls(st: &Store) -> Vec<Eligible> {
         "/coverage/",
         "/systems/",
         "/tools/sdrtrunk/",
+        crate::web::playlist_check::PATH,
         "/api/docs/",
         "/about/sources/",
     ]
@@ -150,7 +151,8 @@ Coverage starts with an Ohio (US) pilot. Records come only from openly reusable 
     }
     let _ = write!(
         t,
-        "\n## Developers\n\n- [API documentation]({b}/api/docs/): free, no key, JSON with attribution metadata\n- [OpenAPI specification]({b}/api/v1/openapi.json)\n- [SDRTrunk playlist builder]({b}/tools/sdrtrunk/)\n- [Source code]({REPO_URL})\n\n## Data provenance\n\n- [Source registry]({b}/about/sources/): which sources are used and which may be published\n\n## Optional\n\n- [Full text summary]({b}/llms-full.txt)\n"
+        "\n## Developers\n\n- [API documentation]({b}/api/docs/): free, no key, JSON with attribution metadata\n- [OpenAPI specification]({b}/api/v1/openapi.json)\n- [SDRTrunk playlist builder]({b}/tools/sdrtrunk/)\n- [SDRTrunk playlist checker]({b}{checker})\n- [Source code]({REPO_URL})\n\n## Data provenance\n\n- [Source registry]({b}/about/sources/): which sources are used and which may be published\n\n## Optional\n\n- [Full text summary]({b}/llms-full.txt)\n",
+        checker = crate::web::playlist_check::PATH
     );
     ([(header::CONTENT_TYPE, "text/plain; charset=utf-8")], t)
 }

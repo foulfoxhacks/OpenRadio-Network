@@ -4,7 +4,7 @@
 |---|---|
 | Counties inventoried | 88 of 88 (US Census names + FIPS 39001–39175) |
 | Counties assessed | 0 — every county is `not_assessed`, with statewide-system presence and independent systems `unknown` |
-| Systems | 1 seed record: MARCS-IP (statewide P25, Ohio DAS), `unverified`; citation still needed |
+| Systems | 1 seed record: MARCS-IP (statewide P25, Ohio DAS), with system-level verification from the DAS network summary and MARCS policy MPP-14 §3 |
 | Sites / frequencies / talkgroups | 0 published — none are added without a permitted source |
 
 ## Assessment procedure (per county)

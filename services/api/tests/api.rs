@@ -271,7 +271,13 @@ async fn audit_detects_violations() {
 #[tokio::test]
 async fn system_detail_and_playlist_without_channels() {
     let v = json("/api/v1/systems/marcs-ip").await;
-    assert_eq!(v["verification"], "unverified");
+    assert_eq!(v["verification"], "official_source");
+    assert!(
+        v["provenance"][1]["source_ref"]
+            .as_str()
+            .unwrap()
+            .contains("MPP%2014")
+    );
     assert_eq!(v["attribution"][0]["source"], "oh-das-marcs");
     let (s, _, body) = get("/api/v1/systems/marcs-ip/sdrtrunk.xml").await;
     assert_eq!(s, 422, "no verified control channels yet: {body}");
@@ -494,4 +500,35 @@ async fn studio_previews_and_downloads_the_selected_public_records() {
             .unwrap();
     assert_eq!(invalid.status(), 422);
     let _ = std::fs::remove_dir_all(&dir);
+}
+
+#[tokio::test]
+async fn playlist_checker_serves_local_wasm_under_scoped_policy() {
+    let app = router(store());
+    for (uri, allows_wasm) in [
+        ("/tools/sdrtrunk/check/", true),
+        ("/tools/sdrtrunk/", false),
+    ] {
+        let response = app
+            .clone()
+            .oneshot(Request::get(uri).body(Body::empty()).unwrap())
+            .await
+            .unwrap();
+        assert_eq!(response.status(), 200);
+        let policy = response.headers()["content-security-policy"]
+            .to_str()
+            .unwrap();
+        assert_eq!(policy.contains("'wasm-unsafe-eval'"), allows_wasm);
+    }
+    let response = app
+        .oneshot(
+            Request::get("/assets/playlist-check.wasm")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(response.headers()["content-type"], "application/wasm");
+    let bytes = response.into_body().collect().await.unwrap().to_bytes();
+    assert!(bytes.starts_with(b"\0asm"));
 }

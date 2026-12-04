@@ -61,6 +61,7 @@ pub fn router(store: Store) -> Router {
 
 async fn security_headers(req: Request, next: Next) -> Response {
     let api = req.uri().path().starts_with("/api/");
+    let playlist_check = req.uri().path() == web::playlist_check::PATH;
     let mut res = next.run(req).await;
     let h = res.headers_mut();
     h.insert(
@@ -76,6 +77,7 @@ async fn security_headers(req: Request, next: Next) -> Response {
         .get(header::CONTENT_TYPE)
         .is_some_and(|v| v.as_bytes().windows(3).any(|w| w == b"xml"));
     h.insert("content-security-policy", HeaderValue::from_static(if xml { "default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'" }
+        else if playlist_check { "default-src 'none'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; font-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'" }
         else { "default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'" }));
     if api {
         h.insert("access-control-allow-origin", HeaderValue::from_static("*"));
