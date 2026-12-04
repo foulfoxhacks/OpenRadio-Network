@@ -1,6 +1,7 @@
 [workspace]
 resolver = "3"
 members = ["packages/radio-schema", "packages/sdrtrunk", "services/source-registry", "services/api", "tools/oaes"]
+exclude = ["services/edge"]
 
 [workspace.package]
 edition = "2024"

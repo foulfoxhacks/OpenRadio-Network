@@ -1,0 +1,26 @@
+[package]
+name = "openradio-edge"
+description = "Cloudflare Worker that serves the Open-Radio Network site and API from the embedded seed data."
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-or-later"
+publish = false
+
+# Built for wasm32 by worker-build, so it stays outside the native workspace.
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+openradio-api = { path = "../api", default-features = false }
+openradio-policy = { path = "../source-registry" }
+worker = { version = "0.9", features = ["http", "axum"] }
+axum = { version = "0.8", default-features = false }
+tower-service = "0.3"
+console_error_panic_hook = "0.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1

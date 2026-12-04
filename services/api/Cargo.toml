@@ -13,7 +13,26 @@ openradio-sdrtrunk.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 thiserror.workspace = true
-axum = "0.8"
-tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal"] }
+# `server` (default) adds the Tokio HTTP server binaries; without it the library compiles to Wasm for
+# the Cloudflare Worker in services/edge.
+axum = { version = "0.8", default-features = false, features = ["json", "query", "matched-path"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal"], optional = true }
 tower = { version = "0.5", features = ["util"] }
 http-body-util = "0.1"
+
+[features]
+default = ["server"]
+server = ["dep:tokio", "axum/tokio", "axum/http1"]
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+
+[[bin]]
+name = "openradio-api"
+path = "src/main.rs"
+required-features = ["server"]
+
+[[bin]]
+name = "seo-audit"
+path = "src/bin/seo-audit.rs"
+required-features = ["server"]

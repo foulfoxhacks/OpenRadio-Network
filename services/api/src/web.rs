@@ -25,6 +25,8 @@ pub struct Brand {
     dir: PathBuf,
     pub mark: Option<String>,
     pub og: Option<(String, Option<(u32, u32)>)>,
+    /// Stylesheet with `@font-face` sources only for the font files that exist.
+    pub css: String,
 }
 
 pub fn brand() -> &'static Brand {
@@ -43,7 +45,13 @@ pub fn brand() -> &'static Brand {
             first(&["brand/logo-mark.svg", "brand/logo-mark.png"]).map(|n| format!("/assets/{n}"));
         let og = first(&["brand/og-card.png", "brand/og-card.jpg"])
             .map(|n| (format!("/assets/{n}"), png_size(&dir.join(&n))));
-        Brand { dir, mark, og }
+        let font = |name: &str, file: &str, w: &str| {
+            let url = if dir.join("fonts").join(file).is_file() { format!(",url(/assets/fonts/{file}) format(\"woff2\")") } else { String::new() };
+            format!("@font-face{{font-family:\"{name}\";src:local(\"{name}\"){url};font-weight:{w};font-display:swap}}
+")
+        };
+        let css = font("Orbitron", "orbitron.woff2", "400 900") + &font("Montserrat", "montserrat.woff2", "100 900") + CSS;
+        Brand { dir, mark, og, css }
     })
 }
 
@@ -120,7 +128,7 @@ pub fn routes() -> Router<AppState> {
                         (header::CONTENT_TYPE, "text/css; charset=utf-8"),
                         (header::CACHE_CONTROL, "public, max-age=3600"),
                     ],
-                    CSS,
+                    brand().css.as_str(),
                 )
             }),
         )
@@ -1276,9 +1284,7 @@ const JS: &str = r##"document.querySelectorAll("[data-filter]").forEach(i=>{i.hi
 const f=document.getElementById("playlist");if(f)f.addEventListener("submit",e=>{e.preventDefault();const d=new FormData(f),p=new URLSearchParams();for(const[k,v]of d)if(k!=="system"&&v)p.set(k,v);location.href=f.dataset.action.replace("{slug}",encodeURIComponent(d.get("system")))+(p.size?"?"+p:"")});"##;
 
 /// Design tokens: dense, console-style layout; WCAG AA contrast in both schemes.
-const CSS: &str = r#"@font-face{font-family:"Orbitron";src:local("Orbitron"),url(/assets/fonts/orbitron.woff2) format("woff2");font-weight:400 900;font-display:swap}
-@font-face{font-family:"Montserrat";src:local("Montserrat"),url(/assets/fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:dark;--midnight:#101A33;--cyan:#16C7E8;--blue:#2878E7;--violet:#7657D6;--mint:#49D6B0;--white:#F7FAFF;
+const CSS: &str = r#":root{color-scheme:dark;--midnight:#101A33;--cyan:#16C7E8;--blue:#2878E7;--violet:#7657D6;--mint:#49D6B0;--white:#F7FAFF;
 --bg:#0B1226;--panel:#121D3B;--panel2:#18254A;--fg:var(--white);--muted:#A7B3D1;--line:#26355F;--accent:var(--cyan);
 --grad:linear-gradient(90deg,var(--cyan),var(--blue) 50%,var(--violet));
 --ok-bg:rgba(73,214,176,.14);--ok-fg:var(--mint);--warn-bg:rgba(242,190,80,.14);--warn-fg:#F2BE50;--bad-bg:rgba(255,107,129,.14);--bad-fg:#FF8A9B;--neutral-bg:#223158;

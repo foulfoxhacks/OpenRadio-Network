@@ -26,11 +26,6 @@ pub struct Store {
     pub withheld: usize,
 }
 
-fn read<T: serde::de::DeserializeOwned>(p: &Path) -> Result<T, LoadError> {
-    let s = std::fs::read_to_string(p).map_err(|e| LoadError::Io(p.display().to_string(), e))?;
-    serde_json::from_str(&s).map_err(|e| LoadError::Json(p.display().to_string(), e))
-}
-
 fn json_files(dir: &Path) -> Vec<PathBuf> {
     let mut out = Vec::new();
     if let Ok(rd) = std::fs::read_dir(dir) {
@@ -56,26 +51,58 @@ pub fn region_matches(code: &str, q: &str) -> bool {
 
 impl Store {
     pub fn load(data: &Path, today: &str, base_url: &str) -> Result<Self, LoadError> {
-        let reg_path = data.join("sources/registry.json");
-        let raw = std::fs::read_to_string(&reg_path)
-            .map_err(|e| LoadError::Io(reg_path.display().to_string(), e))?;
-        let registry = Registry::from_json(&raw)
-            .map_err(|e| LoadError::Json(reg_path.display().to_string(), e))?;
-        let countries: Vec<Country> = json_files(&data.join("countries"))
+        let mut files = Vec::new();
+        for p in json_files(data) {
+            let s = std::fs::read_to_string(&p)
+                .map_err(|e| LoadError::Io(p.display().to_string(), e))?;
+            let rel = p
+                .strip_prefix(data)
+                .unwrap_or(&p)
+                .to_string_lossy()
+                .replace(std::path::MAIN_SEPARATOR, "/");
+            files.push((rel, s));
+        }
+        let refs: Vec<(&str, &str)> = files
             .iter()
-            .map(|p| read(p))
-            .collect::<Result<_, _>>()?;
+            .map(|(a, b)| (a.as_str(), b.as_str()))
+            .collect();
+        Self::from_files(&refs, today, base_url)
+    }
+
+    /// Builds the store from `(path relative to the seed root, JSON text)` pairs, e.g. data embedded
+    /// in the Worker build. Same layout and checks as [`Store::load`].
+    pub fn from_files(
+        files: &[(&str, &str)],
+        today: &str,
+        base_url: &str,
+    ) -> Result<Self, LoadError> {
+        fn parse<T: serde::de::DeserializeOwned>(p: &str, s: &str) -> Result<T, LoadError> {
+            serde_json::from_str(s).map_err(|e| LoadError::Json(p.into(), e))
+        }
         #[derive(serde::Deserialize)]
         struct CountyFile {
             counties: Vec<County>,
         }
-        let mut counties = Vec::new();
-        for p in json_files(&data.join("regions")) {
-            counties.extend(read::<CountyFile>(&p)?.counties)
-        }
-        let mut systems: Vec<RadioSystem> = json_files(&data.join("systems"))
+        let under = |dir: &'static str| files.iter().filter(move |(p, _)| p.starts_with(dir));
+        let (rp, raw) = files
             .iter()
-            .map(|p| read(p))
+            .find(|(p, _)| *p == "sources/registry.json")
+            .ok_or_else(|| {
+                LoadError::Io(
+                    "sources/registry.json".into(),
+                    std::io::ErrorKind::NotFound.into(),
+                )
+            })?;
+        let registry = Registry::from_json(raw).map_err(|e| LoadError::Json(rp.to_string(), e))?;
+        let countries: Vec<Country> = under("countries/")
+            .map(|(p, s)| parse(p, s))
+            .collect::<Result<_, _>>()?;
+        let mut counties = Vec::new();
+        for (p, s) in under("regions/") {
+            counties.extend(parse::<CountyFile>(p, s)?.counties)
+        }
+        let mut systems: Vec<RadioSystem> = under("systems/")
+            .map(|(p, s)| parse(p, s))
             .collect::<Result<_, _>>()?;
 
         let mut store = Store {

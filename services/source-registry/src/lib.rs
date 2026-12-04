@@ -203,10 +203,16 @@ pub fn days(date: &str) -> Option<i64> {
 
 /// Today's UTC date as YYYY-MM-DD.
 pub fn today_utc() -> String {
-    let secs = std::time::SystemTime::now()
-        .duration_since(std::time::UNIX_EPOCH)
-        .map(|d| d.as_secs() as i64)
-        .unwrap_or(0);
+    date_from_unix(
+        std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_secs() as i64)
+            .unwrap_or(0),
+    )
+}
+
+/// UTC calendar date (YYYY-MM-DD) of a Unix timestamp; usable where `SystemTime` is unavailable (Wasm).
+pub fn date_from_unix(secs: i64) -> String {
     let z = secs.div_euclid(86_400) + 719_468;
     let era = z.div_euclid(146_097);
     let doe = z - era * 146_097;
