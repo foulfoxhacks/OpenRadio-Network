@@ -2,6 +2,7 @@
 //! discoverability resources (sitemaps, llms.txt) and the release-blocking SEO audit.
 pub mod audit;
 mod coverage;
+pub mod licenses;
 pub mod seo;
 pub mod sql;
 pub mod store;
@@ -114,8 +115,10 @@ impl Filter {
 
 pub const MAX_LIMIT: usize = 1000;
 
+/// Licence records need a narrowing key at national scale: a county (with its region), an exact
+/// callsign in `q`, or an exact frequency in `mhz`. Without one the result is empty.
 async fn licenses(State(st): State<AppState>, Query(f): Query<Filter>) -> Json<Value> {
-    let q = f.q.as_deref().map(str::to_uppercase);
+    let q = f.q.as_deref().map(|q| q.trim().to_uppercase());
     let mhz = f.mhz.as_deref().map(|m| {
         m.trim()
             .trim_end_matches('0')
@@ -123,21 +126,59 @@ async fn licenses(State(st): State<AppState>, Query(f): Query<Filter>) -> Json<V
             .to_string()
     });
     let mut rows = Vec::new();
-    for c in st
-        .licenses
-        .iter()
-        .filter(|c| f.region_ok(&c.region) && f.county_ok(&st, &c.region, Some(&c.county)))
-    {
-        for l in &c.licenses {
-            let qok = q
-                .as_deref()
-                .is_none_or(|q| l.callsign == q || l.licensee.contains(q));
-            if qok
-                && mhz
-                    .as_deref()
-                    .is_none_or(|m| l.frequencies.iter().any(|x| x.mhz == m))
+    let as_of = &st.lic.summary.as_of;
+    let row = |k: &str, l: &store::License| {
+        let (region, county) = k.split_once('/').unwrap_or(("", ""));
+        let fips = st.county(region, county).map(|c| c.fips.clone());
+        json!({"region": region, "county": county, "fips": fips, "as_of": as_of, "license": l})
+    };
+    let counties: Vec<&openradio_types::County> = match &f.county {
+        Some(_) => st
+            .counties
+            .iter()
+            .filter(|c| f.region_ok(&c.region) && f.county_ok(&st, &c.region, Some(&c.slug)))
+            .collect(),
+        None => vec![],
+    };
+    if let Some(c) = counties.first().filter(|_| counties.len() == 1) {
+        let pages = st
+            .lic
+            .county_summary(&c.region, &c.slug)
+            .map_or(0, |s| s.pages);
+        for p in 1..=pages {
+            for l in st
+                .lic
+                .county(&c.region, &c.slug, p)
+                .await
+                .map(|x| x.licenses)
+                .unwrap_or_default()
             {
-                rows.push(json!({"region": c.region, "county": c.county, "fips": c.fips, "as_of": c.as_of, "license": l}));
+                let ok = q
+                    .as_deref()
+                    .is_none_or(|q| l.callsign == q || l.licensee.contains(q))
+                    && mhz
+                        .as_deref()
+                        .is_none_or(|m| l.frequencies.iter().any(|x| x.mhz == m));
+                if ok {
+                    rows.push(row(&crate::licenses::key(&c.region, &c.slug), &l))
+                }
+            }
+        }
+    } else if let Some((l, keys)) = match &q {
+        Some(q) => st.lic.callsign(q).await,
+        None => None,
+    } {
+        if keys
+            .iter()
+            .any(|k| k.split('/').next().is_some_and(|r| f.region_ok(r)))
+        {
+            rows.push(json!({"counties": keys, "as_of": as_of, "license": l}))
+        }
+    } else if let Some(m) = &mhz {
+        for h in st.lic.mhz(m).await {
+            let region = h.county.split('/').next().unwrap_or("");
+            if f.region_ok(region) {
+                rows.push(json!({"region": region, "county": h.county.split('/').nth(1), "as_of": as_of, "assignment": h}))
             }
         }
     }

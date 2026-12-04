@@ -24,8 +24,8 @@ pub struct Store {
     pub base_url: String,
     /// Records removed by policy at load time (count only; never served).
     pub withheld: usize,
-    /// FCC ULS public-safety licences by county (`data/seed/licenses/<region>/<county>.json`).
-    pub licenses: Vec<CountyLicenses>,
+    /// FCC ULS public-safety licences: counts in memory, detail read on demand (see `licenses`).
+    pub lic: crate::licenses::Licences,
 }
 
 /// Licence file written by `tools/uls` for one county. Only fields the `fcc-uls` policy permits.
@@ -109,7 +109,23 @@ impl Store {
             .iter()
             .map(|(a, b)| (a.as_str(), b.as_str()))
             .collect();
-        Self::from_files(&refs, today, base_url)
+        let store = Self::from_files(&refs, today, base_url)?;
+        // National licence files (`license-data` output) replace the seed's, when present.
+        match std::env::var("OPENRADIO_LICENSE_DATA") {
+            Ok(dir) if !dir.is_empty() => {
+                let dir = PathBuf::from(dir);
+                let p = dir.join("licenses/summary.json");
+                let raw = std::fs::read_to_string(&p)
+                    .map_err(|e| LoadError::Io(p.display().to_string(), e))?;
+                let sum = serde_json::from_str(&raw)
+                    .map_err(|e| LoadError::Json(p.display().to_string(), e))?;
+                Ok(store.with_licences(crate::licenses::Licences::new(
+                    sum,
+                    std::sync::Arc::new(crate::licenses::Dir(dir)),
+                )))
+            }
+            _ => Ok(store),
+        }
     }
 
     /// Builds the store from `(path relative to the seed root, JSON text)` pairs, e.g. data embedded
@@ -156,7 +172,7 @@ impl Store {
             today: today.into(),
             base_url: base_url.trim_end_matches('/').into(),
             withheld: 0,
-            licenses: Vec::new(),
+            lic: Default::default(),
         };
         store.check_references(&systems)?;
         for k in &store.counties {
@@ -188,6 +204,7 @@ impl Store {
         systems.retain(|s| store.exposable(&s.provenance));
         store.withheld += n - systems.len();
         store.systems = systems;
+        let mut lic_files = Vec::new();
         for (p, s) in under("licenses/") {
             let mut f: CountyLicenses = parse(p, s)?;
             f.region = p.split('/').nth(1).unwrap_or("").to_uppercase();
@@ -202,12 +219,25 @@ impl Store {
                 .get(&f.source_id)
                 .is_some_and(|s| s.publicly_exposable(today))
             {
-                store.licenses.push(f)
+                lic_files.push(f)
             } else {
                 store.withheld += f.licenses.len()
             }
         }
+        if !lic_files.is_empty() {
+            let (sum, files) = crate::licenses::derive(&lic_files);
+            store.lic = crate::licenses::Licences::new(
+                sum,
+                std::sync::Arc::new(crate::licenses::Mem(files)),
+            );
+        }
         Ok(store)
+    }
+
+    /// Replaces the licence data, e.g. with the national files built by `license-data`.
+    pub fn with_licences(mut self, lic: crate::licenses::Licences) -> Self {
+        self.lic = lic;
+        self
     }
 
     /// A record is public if at least one observation comes from a publicly exposable source.
@@ -338,59 +368,7 @@ impl Store {
     pub fn county_indexable(&self, c: &County) -> bool {
         c.assessment.status != AssessmentStatus::NotAssessed
             || self.systems_in_county(c).next().is_some()
-            || self.licenses_in(c).is_some_and(|l| !l.licenses.is_empty())
-    }
-    pub fn licenses_in(&self, c: &County) -> Option<&CountyLicenses> {
-        self.licenses
-            .iter()
-            .find(|l| l.region == c.region && l.county == c.slug)
-    }
-    /// One licence with its sites and frequencies merged across every county file it appears in.
-    pub fn license(&self, callsign: &str) -> Option<(License, Vec<&CountyLicenses>)> {
-        let mut out: Option<License> = None;
-        let mut files = Vec::new();
-        for c in &self.licenses {
-            let Some(l) = c.licenses.iter().find(|l| l.callsign == callsign) else {
-                continue;
-            };
-            files.push(c);
-            let m = out.get_or_insert_with(|| License {
-                locations: vec![],
-                frequencies: vec![],
-                ..l.clone()
-            });
-            for x in &l.locations {
-                if !m.locations.iter().any(|y| y.number == x.number) {
-                    m.locations.push(x.clone())
-                }
-            }
-            for f in &l.frequencies {
-                if !m
-                    .frequencies
-                    .iter()
-                    .any(|g| g.mhz == f.mhz && g.location == f.location && g.class == f.class)
-                {
-                    m.frequencies.push(f.clone())
-                }
-            }
-        }
-        let mut m = out?;
-        m.locations.sort_by_key(|x| x.number);
-        m.frequencies.sort_by(|a, b| {
-            a.mhz
-                .parse::<f64>()
-                .unwrap_or(0.0)
-                .total_cmp(&b.mhz.parse().unwrap_or(0.0))
-                .then(a.location.cmp(&b.location))
-        });
-        Some((m, files))
-    }
-    /// Distinct callsigns, sorted, with the region of their first county file.
-    pub fn callsigns(&self) -> std::collections::BTreeSet<&str> {
-        self.licenses
-            .iter()
-            .flat_map(|c| c.licenses.iter().map(|l| l.callsign.as_str()))
-            .collect()
+            || self.lic.county_summary(&c.region, &c.slug).is_some()
     }
     pub fn license_path(callsign: &str) -> String {
         format!("/licenses/{}/", callsign.to_lowercase())

@@ -426,8 +426,10 @@ version = "0.1.0"
 dependencies = [
  "axum",
  "console_error_panic_hook",
+ "http-body-util",
  "openradio-api",
  "openradio-policy",
+ "serde_json",
  "tower-service",
  "worker",
 ]

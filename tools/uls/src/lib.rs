@@ -119,7 +119,8 @@ pub trait Tables {
     fn open(&self, table: &str) -> std::io::Result<Box<dyn BufRead + '_>>;
 }
 
-/// Active public-safety licences with at least one fixed location in `state`, grouped by the
+/// Active public-safety licences with at least one fixed location in `state` (`*` for every state,
+/// keyed `ST|COUNTY`), grouped by the
 /// upper-case county name ULS reports for that location. Each county gets only its own locations
 /// and their frequencies.
 pub fn by_county(f: &impl Tables, state: &str) -> std::io::Result<BTreeMap<String, Vec<License>>> {
@@ -151,7 +152,7 @@ pub fn by_county(f: &impl Tables, state: &str) -> std::io::Result<BTreeMap<Strin
         let usi = col(r, 1);
         if !hd.contains_key(usi)
             || individual.contains(usi)
-            || !col(r, 14).eq_ignore_ascii_case(state)
+            || !(state == "*" || col(r, 14).eq_ignore_ascii_case(state))
             || col(r, 13).is_empty()
         {
             return;
@@ -163,7 +164,15 @@ pub fn by_county(f: &impl Tables, state: &str) -> std::io::Result<BTreeMap<Strin
         lo.insert(
             (usi.into(), n),
             (
-                col(r, 13).to_uppercase(),
+                if state == "*" {
+                    format!(
+                        "{}|{}",
+                        col(r, 14).to_uppercase(),
+                        col(r, 13).to_uppercase()
+                    )
+                } else {
+                    col(r, 13).to_uppercase()
+                },
                 Location {
                     number: n,
                     city,

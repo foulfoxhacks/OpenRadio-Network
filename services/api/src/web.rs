@@ -335,20 +335,19 @@ fn stats(st: &Store, region: Option<&str>) -> Stats {
         systems: ss.len(),
         sites: ss.iter().map(|s| s.sites.len()).sum(),
         talkgroups: ss.iter().map(|s| s.talkgroups.len()).sum(),
-        licenses: st
-            .licenses
-            .iter()
-            .filter(|l| inr(&l.region))
-            .map(|l| l.licenses.len())
-            .sum(),
-        frequencies: st
-            .licenses
-            .iter()
-            .filter(|l| inr(&l.region))
-            .flat_map(|l| &l.licenses)
-            .map(|l| l.frequencies.len())
-            .sum(),
+        licenses: lic_sum(st, region).0,
+        frequencies: lic_sum(st, region).1,
     }
+}
+
+/// Licence and frequency-assignment counts for one region, or nationwide.
+fn lic_sum(st: &Store, region: Option<&str>) -> (usize, usize) {
+    st.lic
+        .summary
+        .counties
+        .iter()
+        .filter(|(k, _)| region.is_none_or(|r| k.split('/').next() == Some(r)))
+        .fold((0, 0), |a, (_, c)| (a.0 + c.licenses, a.1 + c.frequencies))
 }
 
 fn tiles(items: &[(String, &str)]) -> String {
@@ -453,12 +452,16 @@ fn mode(emission: &str) -> Option<&'static str> {
     }
 }
 
-fn license_section(c: &crate::store::CountyLicenses, county: &str) -> String {
+fn license_section(
+    c: &crate::store::CountyLicenses,
+    county: &str,
+    sm: &crate::licenses::CountySummary,
+    page: usize,
+    path: &str,
+) -> String {
     let mut rows: Vec<(f64, String)> = Vec::new();
-    let (mut nf, trunked) = (0, c.licenses.iter().filter(|l| l.trunked).count());
     for l in &c.licenses {
         for f in &l.frequencies {
-            nf += 1;
             let site = l
                 .locations
                 .iter()
@@ -487,22 +490,33 @@ fn license_section(c: &crate::store::CountyLicenses, county: &str) -> String {
     }
     rows.sort_by(|a, b| a.0.total_cmp(&b.0));
     format!(
-        r#"<h2 id="licences">FCC public-safety licences ({n})</h2><p>Active public-safety land-mobile licences in the FCC Universal Licensing System with a transmitter site in {county} (weekly file of {as_of}): {n} licence(s), {nf} frequency assignment(s), {trunked} trunked. A licence shows that a frequency is authorised at a site, not that it is in use or what it carries. Modes are read from the FCC emission designator where it is unambiguous.</p>{filter}<div class="scroll"><table id="lic"><thead><tr><th scope="col">MHz</th><th scope="col">Licensee</th><th scope="col">Callsign</th><th scope="col">Service</th><th scope="col">Station class</th><th scope="col">Mode / emission</th><th scope="col">Site</th></tr></thead><tbody>{rows}</tbody></table></div><p class="meta">Source: FCC Universal Licensing System public access files (l_LMpriv). Licences held by individuals and all contact details are excluded.</p>"#,
-        n = c.licenses.len(),
+        r#"<h2 id="licences">FCC public-safety licences ({n})</h2><p>Active public-safety land-mobile licences in the FCC Universal Licensing System with a transmitter site in {county} (weekly file of {as_of}): {n} licence(s), {nf} frequency assignment(s), {trunked} trunked. A licence shows that a frequency is authorised at a site, not that it is in use or what it carries. Modes are read from the FCC emission designator where it is unambiguous.</p>{filter}<div class="scroll"><table id="lic"><thead><tr><th scope="col">MHz</th><th scope="col">Licensee</th><th scope="col">Callsign</th><th scope="col">Service</th><th scope="col">Station class</th><th scope="col">Mode / emission</th><th scope="col">Site</th></tr></thead><tbody>{rows}</tbody></table></div>{pager}<p class="meta">Source: FCC Universal Licensing System public access files (l_LMpriv). Licences held by individuals and all contact details are excluded.</p>"#,
+        n = sm.licenses,
+        nf = sm.frequencies,
+        trunked = sm.trunked,
+        pager = if sm.pages > 1 {
+            format!(
+                r#"<nav class="pager" aria-label="Licence pages"><span>Licence page {page} of {}</span> {}</nav>"#,
+                sm.pages,
+                (1..=sm.pages)
+                    .map(|i| match i {
+                        _ if i == page => format!("<b>{i}</b>"),
+                        1 => format!(r##"<a href="{path}#licences">1</a>"##),
+                        _ =>
+                            format!(r##"<a href="{path}?lp={i}#licences" rel="nofollow">{i}</a>"##),
+                    })
+                    .collect::<Vec<_>>()
+                    .join(" ")
+            )
+        } else {
+            String::new()
+        },
         county = esc(county),
         as_of = esc(&c.as_of),
         filter = filter_box("lic", "Filter by frequency, licensee, callsign or mode"),
         rows = rows.into_iter().map(|r| r.1).collect::<String>()
     )
 }
-
-/// Per-callsign rollup for a system's related licences: county links, site cities, MHz, service.
-type Related<'a> = (
-    Vec<String>,
-    std::collections::BTreeSet<&'a str>,
-    std::collections::BTreeSet<&'a str>,
-    &'a str,
-);
 
 fn lic_link(callsign: &str) -> String {
     format!(
@@ -548,19 +562,18 @@ async fn license(State(st): State<AppState>, Path(cs): Path<String>) -> Response
     if cs != up.to_lowercase() {
         return missing();
     }
-    let Some((l, files)) = st.license(&up) else {
+    let Some((l, keys)) = st.lic.callsign(&up).await else {
         return missing();
     };
     let path = Store::license_path(&up);
-    let as_of = files
+    let as_of = st.lic.summary.as_of.clone();
+    let places: Vec<&County> = keys
         .iter()
-        .map(|c| c.as_of.as_str())
-        .max()
-        .unwrap_or("")
-        .to_string();
-    let counties: Vec<String> = files
+        .filter_map(|k| k.split_once('/'))
+        .filter_map(|(r, c)| st.county(r, c))
+        .collect();
+    let counties: Vec<String> = places
         .iter()
-        .filter_map(|c| st.county(&c.region, &c.county))
         .map(|k| {
             format!(
                 r#"<a href="{}#licences">{}</a>"#,
@@ -569,7 +582,7 @@ async fn license(State(st): State<AppState>, Path(cs): Path<String>) -> Response
             )
         })
         .collect();
-    let region = files.first().and_then(|c| st.region(&c.region));
+    let region = places.first().and_then(|k| st.region(&k.region));
     let mhz: std::collections::BTreeSet<&str> =
         l.frequencies.iter().map(|f| f.mhz.as_str()).collect();
     let svc = service(&l.service);
@@ -640,25 +653,6 @@ async fn license(State(st): State<AppState>, Path(cs): Path<String>) -> Response
         r#"<h2>Frequencies ({n})</h2>{}<div class="scroll"><table id="freqs"><thead><tr><th scope="col">MHz</th><th scope="col">Station class</th><th scope="col">Mode</th><th scope="col">Emission</th><th scope="col">Location</th></tr></thead><tbody>{rows}</tbody></table></div>"#,
         filter_box("freqs", "Filter by frequency, class or mode")
     );
-    let others: Vec<&crate::store::License> = files
-        .iter()
-        .flat_map(|c| c.licenses.iter())
-        .filter(|o| o.licensee == l.licensee && o.callsign != l.callsign)
-        .collect();
-    let mut seen = std::collections::BTreeSet::new();
-    let others: Vec<String> = others
-        .into_iter()
-        .filter(|o| seen.insert(o.callsign.as_str()))
-        .map(|o| lic_link(&o.callsign))
-        .collect();
-    if !others.is_empty() {
-        let _ = write!(
-            body,
-            "<h2>Other licences held by {} in these counties</h2><p>{}</p>",
-            esc(&l.licensee),
-            others.join(", ")
-        );
-    }
     let _ = write!(
         body,
         r#"<p class="meta">Source: FCC Universal Licensing System public access files (l_LMpriv, {}). Contact details are excluded. Search the FCC record by callsign at <a href="https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp">wireless2.fcc.gov</a>.</p>{}"#,
@@ -923,11 +917,9 @@ async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String
             badge(k.assessment.status),
             badge(k.assessment.statewide_system_presence),
             badge(k.assessment.independent_systems),
-            st.licenses_in(k).map_or(0, |l| l
-                .licenses
-                .iter()
-                .map(|x| x.frequencies.len())
-                .sum::<usize>())
+            st.lic
+                .county_summary(&k.region, &k.slug)
+                .map_or(0, |l| l.frequencies)
         );
     }
     body.push_str(r#"</tbody></table></div><p class="meta">County names and FIPS codes: US Census Bureau. What each status means: <a href="/about/sources/#assessment">county assessment</a>.</p>"#);
@@ -937,9 +929,15 @@ async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String
         ld: vec![json!({"@type": "AdministrativeArea", "name": r.name, "identifier": r.code, "containedInPlace": {"@type": "Country", "name": c.name}})], modified: None }).into_response()
 }
 
+#[derive(serde::Deserialize)]
+struct LicPage {
+    lp: Option<usize>,
+}
+
 async fn county(
     State(st): State<AppState>,
     Path((cs, rs, ks)): Path<(String, String, String)>,
+    Query(q): Query<LicPage>,
 ) -> Response {
     let Some((c, r)) = find_region(&st, &cs, &rs) else {
         return missing();
@@ -964,7 +962,16 @@ async fn county(
         .count();
     let name = k.display_name();
     let path = st.county_path(k);
-    let lic = st.licenses_in(k).filter(|l| !l.licenses.is_empty());
+    let lsum = st.lic.county_summary(&k.region, &k.slug).cloned();
+    let lp = q.lp.unwrap_or(1);
+    if lsum.as_ref().map_or(lp != 1, |s| lp == 0 || lp > s.pages) && q.lp.is_some() {
+        return missing();
+    }
+    let lic = match &lsum {
+        Some(_) => st.lic.county(&k.region, &k.slug, lp).await,
+        None => None,
+    };
+    let lic = lic.as_ref();
     let mut body = format!(
         r#"<p class="lede">{} is in {}, {} (FIPS {}). Open-Radio Network assessment status: {}.</p>{}"#,
         esc(&name),
@@ -983,7 +990,7 @@ async fn county(
             ("Talkgroups recorded", tgs.to_string()),
             (
                 "FCC licences",
-                lic.map_or(0, |l| l.licenses.len()).to_string()
+                lsum.as_ref().map_or(0, |l| l.licenses).to_string()
             ),
             (
                 "Last assessed",
@@ -1054,8 +1061,8 @@ async fn county(
         }
         body.push_str("</ul>");
     }
-    if let Some(l) = lic {
-        body.push_str(&license_section(l, &name));
+    if let (Some(l), Some(sm)) = (lic, &lsum) {
+        body.push_str(&license_section(l, &name, sm, lp, &path));
     }
     let mut needs = Vec::new();
     if a.status != AssessmentStatus::Assessed {
@@ -1076,7 +1083,7 @@ async fn county(
     }
     if a.independent_systems == Presence::Unknown {
         needs.push(match lic {
-            Some(l) => format!("Which of the {} FCC licences below are in active use, and whether any form a trunked or conventional system run by agencies in {}.", l.licenses.len(), esc(&name)),
+            Some(_) => format!("Which of the {} FCC licences below are in active use, and whether any form a trunked or conventional system run by agencies in {}.", lsum.as_ref().map_or(0, |l| l.licenses), esc(&name)),
             None => format!("Whether county or municipal agencies in {} run their own radio systems or conventional channels.", esc(&name)),
         });
     }
@@ -1139,7 +1146,8 @@ async fn county(
     );
     render(&st, Page { title: format!("{name}, {} radio", r.name), desc: format!("Radio systems and talkgroups recorded for {name}, {}, with assessment status, sources and verification status.", r.name),
         path: path.clone(), crumbs: vec![home_crumb(), (c.name.clone(), Store::country_path(c)), (r.name.clone(), Store::region_path(c, r)), (name.clone(), path)],
-        index: st.county_indexable(k), body, modified: a.assessed_at.clone(),
+        // Extra licence pages (?lp=N) repeat the county page, so only the plain URL is indexed.
+        index: st.county_indexable(k) && q.lp.is_none(), body, modified: a.assessed_at.clone(),
         ld: vec![json!({"@type": "AdministrativeArea", "name": name, "identifier": k.fips, "containedInPlace": {"@type": "AdministrativeArea", "name": r.name}})] }).into_response()
 }
 
@@ -1279,36 +1287,16 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         body.push_str("</tbody></table>");
     }
     if !s.license_holders.is_empty() {
-        // Group the holder's trunked licences by callsign; a callsign can span several county files.
-        let mut by: std::collections::BTreeMap<&str, Related> = Default::default();
-        for c in st.licenses.iter().filter(|c| c.region == s.region) {
-            for l in c
-                .licenses
-                .iter()
-                .filter(|l| l.trunked && s.license_holders.contains(&l.licensee))
-            {
-                let e = by.entry(l.callsign.as_str()).or_insert_with(|| {
-                    (
-                        vec![],
-                        Default::default(),
-                        Default::default(),
-                        l.service.as_str(),
-                    )
-                });
-                if let Some(k) = st.county(&c.region, &c.county) {
-                    e.0.push(format!(
-                        r#"<a href="{}#licences">{}</a>"#,
-                        st.county_path(k),
-                        esc(&k.name)
-                    ))
-                }
-                e.1.extend(l.locations.iter().filter_map(|x| x.city.as_deref()));
-                e.2.extend(l.frequencies.iter().map(|f| f.mhz.as_str()));
-            }
-        }
+        let rows = st.lic.trunked(&s.region).await;
+        let by: Vec<&crate::licenses::TrunkedRow> = rows
+            .iter()
+            .filter(|r| s.license_holders.contains(&r.licensee))
+            .collect();
         if !by.is_empty() {
-            let nf: std::collections::BTreeSet<&str> =
-                by.values().flat_map(|v| v.2.iter().copied()).collect();
+            let nf: std::collections::BTreeSet<&str> = by
+                .iter()
+                .flat_map(|r| r.mhz.iter().map(String::as_str))
+                .collect();
             let _ = write!(
                 body,
                 r#"<h2 id="licences">Related FCC trunked licences ({n})</h2><p>Trunked public-safety licences that the FCC Universal Licensing System lists for {who}: {n} callsign(s) covering {nf} distinct frequencies. The FCC record names the licensee, not the network, so these are shown as related authorisations, not as confirmed {name} sites or control channels.</p>{filter}<div class="scroll"><table id="rel"><thead><tr><th scope="col">Callsign</th><th scope="col">Service</th><th scope="col">Counties</th><th scope="col">Site cities</th><th scope="col">Frequencies</th></tr></thead><tbody>"#,
@@ -1323,15 +1311,33 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
                 name = esc(&s.name),
                 filter = filter_box("rel", "Filter by callsign, county, city or frequency")
             );
-            for (cs, (counties, cities, mhz, svc)) in &by {
+            for r in &by {
+                let counties: Vec<String> = r
+                    .counties
+                    .iter()
+                    .filter_map(|c| st.county(&s.region, c))
+                    .map(|k| {
+                        format!(
+                            r#"<a href="{}#licences">{}</a>"#,
+                            st.county_path(k),
+                            esc(&k.name)
+                        )
+                    })
+                    .collect();
+                let mut mhz: Vec<&str> = r.mhz.iter().map(String::as_str).collect();
+                mhz.sort_by(|a, b| {
+                    a.parse::<f64>()
+                        .unwrap_or(0.0)
+                        .total_cmp(&b.parse().unwrap_or(0.0))
+                });
                 let _ = write!(
                     body,
                     "<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>",
-                    lic_link(cs),
-                    service(svc),
+                    lic_link(&r.callsign),
+                    service(&r.service),
                     counties.join(", "),
-                    esc(&cities.iter().copied().collect::<Vec<_>>().join(", ")),
-                    mhz.iter().copied().collect::<Vec<_>>().join(", ")
+                    esc(&r.cities.join(", ")),
+                    mhz.join(", ")
                 );
             }
             body.push_str("</tbody></table></div>");
@@ -1541,17 +1547,19 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
         }
         let up = q.to_uppercase();
         let m = crate_mhz(&q);
-        let ls: Vec<(&crate::store::CountyLicenses, &crate::store::License)> = st
-            .licenses
-            .iter()
-            .flat_map(|c| c.licenses.iter().map(move |l| (c, l)))
-            .filter(|(_, l)| {
-                l.callsign == up
-                    || (up.len() > 3 && l.licensee.contains(&up))
-                    || l.frequencies.iter().any(|f| Some(&f.mhz) == m.as_ref())
-            })
-            .take(100)
-            .collect();
+        // (callsign, licensee, service, county keys, frequencies)
+        let mut ls: Vec<(String, String, String, Vec<String>, String)> = Vec::new();
+        if let Some((l, keys)) = st.lic.callsign(&up).await {
+            let f: std::collections::BTreeSet<&str> =
+                l.frequencies.iter().map(|f| f.mhz.as_str()).collect();
+            let f = f.into_iter().collect::<Vec<_>>().join(", ");
+            ls.push((l.callsign, l.licensee, l.service, keys, f));
+        }
+        if let Some(m) = &m {
+            for h in st.lic.mhz(m).await.into_iter().take(200) {
+                ls.push((h.callsign, h.licensee, h.service, vec![h.county], h.mhz));
+            }
+        }
         if !ls.is_empty() {
             hits += ls.len();
             let _ = write!(
@@ -1559,28 +1567,27 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
                 r#"<h2>FCC licences ({})</h2><table><thead><tr><th scope="col">Callsign</th><th scope="col">Licensee</th><th scope="col">Service</th><th scope="col">County</th><th scope="col">Frequencies</th></tr></thead><tbody>"#,
                 ls.len()
             );
-            for (c, l) in ls {
-                let county = st.county(&c.region, &c.county);
-                let _ = write!(
-                    body,
-                    r#"<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
-                    lic_link(&l.callsign),
-                    esc(&l.licensee),
-                    service(&l.service),
-                    county
-                        .map(|k| format!(
+            for (cs, who, svc, keys, f) in &ls {
+                let counties: Vec<String> = keys
+                    .iter()
+                    .filter_map(|k| k.split_once('/'))
+                    .filter_map(|(r, c)| st.county(r, c))
+                    .map(|k| {
+                        format!(
                             r#"<a href="{}#licences">{}</a>"#,
                             st.county_path(k),
                             esc(&k.display_name())
-                        ))
-                        .unwrap_or_default(),
-                    l.frequencies
-                        .iter()
-                        .map(|f| f.mhz.as_str())
-                        .collect::<std::collections::BTreeSet<_>>()
-                        .into_iter()
-                        .collect::<Vec<_>>()
-                        .join(", ")
+                        )
+                    })
+                    .collect();
+                let _ = write!(
+                    body,
+                    r#"<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
+                    lic_link(cs),
+                    esc(who),
+                    service(svc),
+                    counties.join(", "),
+                    esc(f)
                 );
             }
             body.push_str("</tbody></table>");
@@ -1588,7 +1595,7 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
         if hits == 0 {
             let _ = write!(
                 body,
-                "<p>No records match “{}”. Counties match by name or five-digit FIPS code, systems by name or operator, talkgroups by decimal or 0x-prefixed hexadecimal ID, alpha tag, description or agency, frequencies by exact MHz or Hz, and FCC licences by callsign or licensee.</p>",
+                "<p>No records match “{}”. Counties match by name or five-digit FIPS code, systems by name or operator, talkgroups by decimal or 0x-prefixed hexadecimal ID, alpha tag, description or agency, frequencies by exact MHz or Hz, and FCC licences by callsign or exact frequency.</p>",
                 esc(&q)
             );
         }

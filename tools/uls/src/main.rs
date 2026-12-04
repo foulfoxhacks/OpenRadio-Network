@@ -1,10 +1,10 @@
-//! `openradio-uls <dir> [--state OH] [--region us-oh] [--as-of YYYY-MM-DD]`
+//! `openradio-uls <dir> [--state OH|ALL] [--as-of YYYY-MM-DD] [--seed data/seed] [--out data/seed]`
 //!
 //! Reads `HD.dat`, `EN.dat`, `LO.dat`, `FR.dat` and `EM.dat` extracted from the FCC ULS licence
 //! download `l_LMpriv.zip` (https://data.fcc.gov/download/pub/uls/complete/) and writes
-//! `data/seed/licenses/<region>/<county-slug>.json` for every county of the region that has an active
-//! public-safety licence location. County names are matched against the region's Census county list;
-//! unmatched ULS county names are reported and skipped.
+//! `<out>/licenses/<region>/<county-slug>.json` for every county with an active public-safety licence
+//! location. `--state ALL` reads every region in one pass. County names are matched against the
+//! Census county lists in `<seed>/regions`; unmatched ULS county names are reported and skipped.
 use std::{collections::HashMap, fs, io::BufReader, path::PathBuf};
 
 struct Dir(PathBuf);
@@ -15,6 +15,25 @@ impl openradio_uls::Tables for Dir {
             fs::File::open(self.0.join(format!("{t}.dat")))?,
         )))
     }
+}
+
+/// Upper-case form without accents, punctuation or spaces, used to match ULS county names to Census
+/// names ("LA SALLE" = "LaSalle", "BAYAMON" = "Bayamón").
+fn norm(s: &str) -> String {
+    s.to_uppercase()
+        .replace("SAINT ", "ST ")
+        .chars()
+        .map(|c| match c {
+            'Á' | 'À' | 'Â' | 'Ä' => 'A',
+            'É' | 'È' | 'Ê' | 'Ë' => 'E',
+            'Í' | 'Ì' | 'Î' | 'Ï' => 'I',
+            'Ó' | 'Ò' | 'Ô' | 'Ö' => 'O',
+            'Ú' | 'Ù' | 'Û' | 'Ü' => 'U',
+            'Ñ' => 'N',
+            c => c,
+        })
+        .filter(|c| c.is_ascii_alphanumeric())
+        .collect()
 }
 
 fn main() {
@@ -28,48 +47,76 @@ fn main() {
     };
     let Some(dir) = args.first().filter(|a| !a.starts_with("--")) else {
         eprintln!(
-            "usage: openradio-uls <dir with HD/EN/LO/FR/EM.dat> [--state OH] [--region us-oh] [--as-of YYYY-MM-DD]"
+            "usage: openradio-uls <dir with HD/EN/LO/FR/EM.dat> [--state OH|ALL] [--as-of YYYY-MM-DD] [--seed data/seed] [--out data/seed]"
         );
         std::process::exit(2)
     };
-    let (state, region, as_of) = (
-        opt("--state", "OH"),
-        opt("--region", "us-oh"),
-        opt("--as-of", ""),
-    );
+    let (state, as_of) = (opt("--state", "OH").to_uppercase(), opt("--as-of", ""));
     let seed = PathBuf::from(opt("--seed", "data/seed"));
-    let counties: serde_json::Value = serde_json::from_str(
-        &fs::read_to_string(seed.join("regions").join(&region).join("counties.json"))
-            .expect("county list"),
-    )
-    .expect("county json");
-    let by_name: HashMap<String, (String, String)> = counties["counties"]
-        .as_array()
-        .unwrap()
-        .iter()
-        .map(|c| {
-            (
-                c["name"].as_str().unwrap().to_uppercase(),
-                (
-                    c["slug"].as_str().unwrap().into(),
-                    c["fips"].as_str().unwrap().into(),
-                ),
-            )
-        })
-        .collect();
-    let data = openradio_uls::by_county(&Dir(dir.into()), &state).expect("read ULS tables");
-    let out = seed.join("licenses").join(&region);
-    fs::create_dir_all(&out).unwrap();
-    let (mut files, mut lic, mut freqs) = (0, 0, 0);
-    for (name, licenses) in data {
-        let key = name.trim_end_matches(" COUNTY").to_string();
-        let Some((slug, fips)) = by_name.get(&key) else {
+    let out_root = PathBuf::from(opt("--out", &seed.to_string_lossy()));
+    // (state, normalised county name) -> (region dir, slug, fips)
+    let mut by_name: HashMap<(String, String), (String, String, String)> = HashMap::new();
+    for e in fs::read_dir(seed.join("regions"))
+        .expect("regions dir")
+        .flatten()
+    {
+        let region = e.file_name().to_string_lossy().to_string();
+        let st = region.trim_start_matches("us-").to_uppercase();
+        if state != "ALL" && st != state {
+            continue;
+        }
+        let Ok(text) = fs::read_to_string(e.path().join("counties.json")) else {
+            continue;
+        };
+        let doc: serde_json::Value = serde_json::from_str(&text).expect("county json");
+        for c in doc["counties"].as_array().unwrap() {
+            let name = c["name"].as_str().unwrap();
+            let kind = c["kind"].as_str().unwrap_or("county");
+            let v = (
+                region.clone(),
+                c["slug"].as_str().unwrap().to_string(),
+                c["fips"].as_str().unwrap().to_string(),
+            );
+            for k in [norm(name), norm(&format!("{name} {kind}"))] {
+                by_name.entry((st.clone(), k)).or_insert_with(|| v.clone());
+            }
+        }
+    }
+    let filter = if state == "ALL" { "*" } else { state.as_str() };
+    let data = openradio_uls::by_county(&Dir(dir.into()), filter).expect("read ULS tables");
+    let (mut files, mut lic, mut freqs, mut skipped) = (0, 0, 0, 0);
+    let mut merged: HashMap<(String, String, String), Vec<openradio_uls::License>> = HashMap::new();
+    for (key, licenses) in data {
+        let (st, name) = key
+            .split_once('|')
+            .unwrap_or((state.as_str(), key.as_str()));
+        let n = norm(name);
+        // DC has one county equivalent, whatever name ULS gives it.
+        // Renamed or merged county equivalents (Census Bureau change notes); split ones stay unmatched.
+        let n = match (st, n.as_str()) {
+            ("DC", _) => norm("District of Columbia"),
+            ("SD", "SHANNON") => norm("Oglala Lakota"),
+            ("AK", "WADEHAMPTON") => norm("Kusilvak"),
+            ("VA", "BEDFORDCITY") => norm("Bedford County"),
+            _ => n,
+        };
+        let hit = by_name
+            .get(&(st.to_string(), n.clone()))
+            .or_else(|| by_name.get(&(st.to_string(), n.trim_end_matches("COUNTY").to_string())))
+            .or_else(|| by_name.get(&(st.to_string(), format!("{n}ISLAND"))));
+        let Some(v) = hit else {
+            skipped += licenses.len();
             eprintln!(
-                "skipped unmatched ULS county {name:?} ({} licences)",
+                "skipped unmatched ULS county {st} {name:?} ({} licences)",
                 licenses.len()
             );
             continue;
         };
+        merged.entry(v.clone()).or_default().extend(licenses);
+    }
+    for ((region, slug, fips), licenses) in merged {
+        let out = out_root.join("licenses").join(&region);
+        fs::create_dir_all(&out).unwrap();
         lic += licenses.len();
         freqs += licenses.iter().map(|l| l.frequencies.len()).sum::<usize>();
         let doc = serde_json::json!({"source_id": "fcc-uls", "dataset": "l_LMpriv", "as_of": as_of, "county": slug, "fips": fips, "licenses": licenses});
@@ -80,5 +127,7 @@ fn main() {
         .unwrap();
         files += 1;
     }
-    eprintln!("wrote {files} county files: {lic} licence entries, {freqs} frequency rows");
+    eprintln!(
+        "wrote {files} county files: {lic} licence entries, {freqs} frequency rows; {skipped} licence entries unmatched"
+    );
 }

@@ -95,17 +95,9 @@ pub fn eligible_urls(st: &Store) -> Vec<Eligible> {
             last_modified(&s.provenance).map(String::from),
         ))
     }
-    for cs in st.callsigns() {
-        let as_of = st
-            .licenses
-            .iter()
-            .find(|c| c.licenses.iter().any(|l| l.callsign == cs))
-            .map(|c| c.as_of.clone());
-        v.push(e("licenses", Store::license_path(cs), as_of))
-    }
     v
 }
-pub const GROUPS: [&str; 4] = ["pages", "regions", "systems", "licenses"];
+pub const GROUPS: [&str; 3] = ["pages", "regions", "systems"];
 
 fn xml(body: String) -> Response {
     (
@@ -135,11 +127,48 @@ async fn sitemap_index(State(st): State<AppState>) -> Response {
         }
         x.push_str("</sitemap>\n");
     }
+    // One licence sitemap per region; each lists that region's callsign pages.
+    for r in st.lic.regions() {
+        let _ = writeln!(
+            x,
+            "  <sitemap><loc>{}/sitemaps/licenses-{}.xml</loc><lastmod>{}</lastmod></sitemap>",
+            esc(&st.base_url),
+            r.to_lowercase(),
+            esc(&st.lic.summary.as_of)
+        );
+    }
     x.push_str("</sitemapindex>\n");
     xml(x)
 }
 
 async fn sitemap(State(st): State<AppState>, Path(file): Path<String>) -> Response {
+    if let Some(r) = file
+        .strip_prefix("licenses-")
+        .and_then(|f| f.strip_suffix(".xml"))
+    {
+        let region = r.to_uppercase();
+        if !st.lic.regions().contains(region.as_str()) {
+            return crate::web::missing();
+        }
+        let mut x = format!(
+            "{HEAD}<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">
+"
+        );
+        for cs in st.lic.callsigns(&region).await {
+            let _ = writeln!(
+                x,
+                "  <url><loc>{}{}</loc><lastmod>{}</lastmod></url>",
+                esc(&st.base_url),
+                esc(&Store::license_path(&cs)),
+                esc(&st.lic.summary.as_of)
+            );
+        }
+        x.push_str(
+            "</urlset>
+",
+        );
+        return xml(x);
+    }
     let Some(g) = file
         .strip_suffix(".xml")
         .and_then(|g| GROUPS.iter().find(|x| **x == g))
@@ -185,7 +214,7 @@ Coverage starts with an Ohio (US) pilot. Records come only from openly reusable 
     }
     let _ = write!(
         t,
-        "- [FCC licence pages]({b}/sitemaps/licenses.xml): one page per public-safety callsign, from the FCC ULS weekly file\n\n## Developers\n\n- [API documentation]({b}/api/docs/): free, no key, JSON with attribution metadata\n- [OpenAPI specification]({b}/api/v1/openapi.json)\n- [SDRTrunk playlist builder]({b}/tools/sdrtrunk/)\n- [SDRTrunk playlist checker]({b}{checker})\n- [Source code]({REPO_URL})\n\n## Data provenance\n\n- [Source registry]({b}/about/sources/): which sources are used and which may be published\n\n## Optional\n\n- [Full text summary]({b}/llms-full.txt)\n",
+        "- [FCC licence pages]({b}/sitemap.xml): one page per public-safety callsign, from the FCC ULS weekly file, in per-state licence sitemaps\n\n## Developers\n\n- [API documentation]({b}/api/docs/): free, no key, JSON with attribution metadata\n- [OpenAPI specification]({b}/api/v1/openapi.json)\n- [SDRTrunk playlist builder]({b}/tools/sdrtrunk/)\n- [SDRTrunk playlist checker]({b}{checker})\n- [Source code]({REPO_URL})\n\n## Data provenance\n\n- [Source registry]({b}/about/sources/): which sources are used and which may be published\n\n## Optional\n\n- [Full text summary]({b}/llms-full.txt)\n",
         checker = crate::web::playlist_check::PATH
     );
     ([(header::CONTENT_TYPE, "text/plain; charset=utf-8")], t)

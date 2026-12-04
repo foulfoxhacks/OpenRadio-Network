@@ -209,7 +209,12 @@ async fn pages_are_crawlable_and_thin_pages_noindexed() {
     );
     // Thin-page rule: the same county without any records falls back to noindex.
     let mut thin = store();
-    thin.licenses.retain(|l| l.county != "adams-county");
+    let mut sum = (*thin.lic.summary).clone();
+    sum.counties.remove("US-OH/adams-county");
+    thin = thin.with_licences(openradio_api::licenses::Licences::new(
+        sum,
+        std::sync::Arc::new(openradio_api::licenses::Mem(Default::default())),
+    ));
     let (_, _, county) = get_with(thin, "/countries/united-states/ohio/adams-county/").await;
     assert!(
         county.contains(r#"content="noindex,follow""#),
@@ -247,7 +252,8 @@ async fn seed_site_passes_release_blocking_audit() {
         "crawled all county pages: {}",
         report.html_pages
     );
-    assert_eq!(report.sitemap_urls, eligible.len());
+    // Sitemaps list every eligible page plus one licence page per callsign (2,782 in Ohio).
+    assert_eq!(report.sitemap_urls, eligible.len() + 2782);
 }
 
 #[tokio::test]
@@ -377,7 +383,7 @@ async fn licence_pages_merge_counties_and_link_back() {
         "one canonical, lower-case URL"
     );
     assert_eq!(get("/licenses/zz0000/").await.0, 404);
-    let (_, _, sm) = get("/sitemaps/licenses.xml").await;
+    let (_, _, sm) = get("/sitemaps/licenses-us-oh.xml").await;
     assert!(sm.contains("/licenses/wpky337/"));
     let (_, _, marcs) = get("/systems/marcs-ip/").await;
     assert!(marcs.contains("Related FCC trunked licences") && marcs.contains("not as confirmed"));

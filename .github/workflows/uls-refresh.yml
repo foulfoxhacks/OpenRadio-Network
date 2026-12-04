@@ -1,7 +1,8 @@
 # Weekly FCC ULS refresh: downloads the Land Mobile Private licence file (published Sundays),
 # re-imports Ohio public-safety licences with tools/uls, and commits the result to main only when the
-# full test suite and the release audit pass. A changed dataset is then deployed by the deploy
-# workflow (called directly, because pushes made with GITHUB_TOKEN do not trigger workflows).
+# full test suite and the release audit pass (Ohio is the test fixture). The deploy workflow then
+# rebuilds the national licence data from the same weekly file and deploys it, every week (called
+# directly, because pushes made with GITHUB_TOKEN do not trigger workflows).
 name: uls-refresh
 on:
   schedule:
@@ -52,6 +53,5 @@ jobs:
           git show --stat --format="Committed %h" HEAD | tail -3 >> "$GITHUB_STEP_SUMMARY"
   deploy:
     needs: refresh
-    if: needs.refresh.outputs.changed == 'true'
     uses: ./.github/workflows/deploy.yml
     secrets: inherit

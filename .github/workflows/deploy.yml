@@ -1,5 +1,6 @@
-# Builds the Cloudflare Worker (services/edge) and deploys it to openradio.foulfoxhacks.dev, then
-# notifies IndexNow of every indexable URL. Runs on pushes to main that change the site or data, on
+# Builds national FCC licence data from the weekly ULS file, deploys it to the `openradio-data`
+# static-assets Worker (services/data), builds the site Worker (services/edge) against it, deploys
+# that to openradio.foulfoxhacks.dev and notifies IndexNow of every indexable page. Runs on pushes to main that change the site or data, on
 # demand, and from uls-refresh. Needs the CLOUDFLARE_API_TOKEN secret (Workers Scripts: Edit,
 # Workers Routes / custom domains on the zone) and CLOUDFLARE_ACCOUNT_ID (secret or variable); without them
 # the job reports that deployment is not configured and succeeds without deploying.
@@ -7,7 +8,7 @@ name: deploy
 on:
   push:
     branches: [main]
-    paths: ["services/**", "packages/**", "data/seed/**", "Cargo.lock", ".github/workflows/deploy.yml"]
+    paths: ["services/**", "packages/**", "tools/uls/**", "data/seed/**", "Cargo.lock", ".github/workflows/deploy.yml"]
   workflow_dispatch:
   workflow_call:
     secrets:
@@ -56,9 +57,32 @@ jobs:
         if: steps.cfg.outputs.ready == 'true'
         with:
           node-version: 22
+      - name: ULS week
+        if: steps.cfg.outputs.ready == 'true'
+        id: week
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Cache FCC ULS file
+        if: steps.cfg.outputs.ready == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/uls-zip
+          key: uls-l_LMpriv-${{ steps.week.outputs.week }}
+      - name: Build national licence data
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/uls-zip" "$RUNNER_TEMP/uls" && cd "$RUNNER_TEMP/uls"
+          z="$RUNNER_TEMP/uls-zip/l_LMpriv.zip"
+          [ -f "$z" ] || curl -fsS --retry 3 -o "$z" https://data.fcc.gov/download/pub/uls/complete/l_LMpriv.zip
+          unzip -q -o "$z" HD.dat EN.dat LO.dat FR.dat EM.dat counts
+          as_of=$(date -u -d "$(sed -n 's/^File Creation Date: //p' counts | head -1)" +%F)
+          cd "$GITHUB_WORKSPACE"
+          cargo run -q --release -p openradio-uls -- "$RUNNER_TEMP/uls" --state ALL --as-of "$as_of" --out "$RUNNER_TEMP/uls-out" 2> uls.log || { cat uls.log; exit 1; }
+          tail -1 uls.log
+          cargo run -q --release -p openradio-api --bin license-data -- "$RUNNER_TEMP/uls-out" "$RUNNER_TEMP/data"
+          echo "OPENRADIO_LICENSE_DATA=$RUNNER_TEMP/data" >> "$GITHUB_ENV"
       - name: Release audit gate
         if: steps.cfg.outputs.ready == 'true'
-        run: cargo run -q -p openradio-api --bin seo-audit -- --md seo-audit.md --indexnow indexnow.json > /dev/null
+        run: cargo run -q --release -p openradio-api --bin seo-audit -- --md seo-audit.md --indexnow indexnow.json > /dev/null
       - name: Build Worker
         if: steps.cfg.outputs.ready == 'true'
         working-directory: services/edge
@@ -66,6 +90,10 @@ jobs:
           cargo install worker-build --version ^0.9 --locked
           npm ci
           worker-build --release
+      - name: Deploy licence data
+        if: steps.cfg.outputs.ready == 'true'
+        working-directory: services/data
+        run: ../edge/node_modules/.bin/cf deploy "$OPENRADIO_LICENSE_DATA" --message "${GITHUB_SHA::7} ${GITHUB_EVENT_NAME}"
       - name: Deploy
         if: steps.cfg.outputs.ready == 'true'
         working-directory: services/edge
@@ -73,7 +101,7 @@ jobs:
       - name: Smoke test
         if: steps.cfg.outputs.ready == 'true'
         run: |
-          for u in /healthz / /countries/united-states/ohio/ /api/v1/systems /sitemap.xml; do
+          for u in /healthz / /countries/united-states/ohio/ /api/v1/systems /sitemap.xml /sitemaps/licenses-us-ca.xml /licenses/wpky337/; do
             for i in 1 2 3 4 5 6; do
               c=$(curl -s -o /dev/null -w "%{http_code}" "$OPENRADIO_BASE_URL$u"); [ "$c" = 200 ] && break; sleep 10
             done
