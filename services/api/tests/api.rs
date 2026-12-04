@@ -601,3 +601,113 @@ async fn indexnow_key_file_and_payload() {
     let urls = p["urlList"].as_array().unwrap();
     assert!(urls.len() > 88 && urls.iter().all(|u| u.as_str().unwrap().starts_with(BASE)));
 }
+
+/// Seed files as `(relative path, text)`, plus extra files, for `Store::from_files`.
+fn seed_with(extra: &[(&str, String)]) -> Vec<(String, String)> {
+    fn walk(root: &std::path::Path, dir: &std::path::Path, out: &mut Vec<(String, String)>) {
+        for e in std::fs::read_dir(dir).unwrap().flatten() {
+            let p = e.path();
+            if p.is_dir() {
+                walk(root, &p, out)
+            } else if p.extension().is_some_and(|x| x == "json") {
+                let rel = p
+                    .strip_prefix(root)
+                    .unwrap()
+                    .to_string_lossy()
+                    .replace(std::path::MAIN_SEPARATOR, "/");
+                out.push((rel, std::fs::read_to_string(&p).unwrap()))
+            }
+        }
+    }
+    let mut out = Vec::new();
+    walk(&data(), &data(), &mut out);
+    out.extend(extra.iter().map(|(a, b)| (a.to_string(), b.clone())));
+    out
+}
+fn feed_json(url: &str, reviewed: &str) -> String {
+    serde_json::json!({
+        "slug": "test-fire", "name": "Test Fire Dispatch", "region": "US-OH",
+        "counties": ["franklin-county"], "systems": ["marcs-ip"], "category": "fire",
+        "provider": "Test provider", "stream_url": url, "status": "authorized",
+        "authorization_basis": "Test record", "eligibility_reviewed_at": reviewed,
+        "provenance": [{"source_id": "openradio-community", "observed_at": "2026-12-01"}]
+    })
+    .to_string()
+}
+fn store_from(files: &[(String, String)]) -> Result<Store, openradio_api::store::LoadError> {
+    let refs: Vec<(&str, &str)> = files
+        .iter()
+        .map(|(a, b)| (a.as_str(), b.as_str()))
+        .collect();
+    Store::from_files(&refs, TODAY, BASE)
+}
+
+#[tokio::test]
+async fn reviewed_feed_is_listed_and_playable() {
+    let files = seed_with(&[(
+        "feeds/test-fire.json",
+        feed_json("https://stream.example/f.mp3", "2026-12-01"),
+    )]);
+    let st = || store_from(&files).unwrap();
+    let (s, _, page) = get_with(st(), "/listen/").await;
+    assert_eq!(s, 200);
+    assert!(page.contains("Test Fire Dispatch") && page.contains("1 feed has passed review"));
+    let (s, _, page) = get_with(st(), "/listen/test-fire/").await;
+    assert_eq!(s, 200);
+    assert!(page.contains(r#"<source src="https://stream.example/f.mp3" type="audio/mpeg">"#));
+    let (_, _, page) = get_with(st(), "/countries/united-states/ohio/franklin-county/").await;
+    assert!(page.contains("Live audio (1)"));
+    let (_, _, page) = get_with(st(), "/systems/marcs-ip/").await;
+    assert!(page.contains("Live feeds: 1 reviewed."));
+    let (_, _, body) = get_with(st(), "/api/v1/feeds?region=US-OH").await;
+    let v: Value = serde_json::from_str(&body).unwrap();
+    assert_eq!(v["data"][0]["slug"], "test-fire");
+}
+
+#[test]
+fn unreviewed_or_insecure_feeds_fail_the_build() {
+    for (url, date) in [
+        ("http://stream.example/f.mp3", "2026-12-01"),
+        ("https://stream.example/f.mp3", "2027-01-01"),
+    ] {
+        let files = seed_with(&[("feeds/bad.json", feed_json(url, date))]);
+        assert!(store_from(&files).is_err(), "{url} {date}");
+    }
+}
+
+#[tokio::test]
+async fn no_feeds_means_an_honest_empty_directory() {
+    let (s, _, page) = get("/listen/").await;
+    assert_eq!(s, 200);
+    assert!(page.contains("No feed has passed review yet"));
+    let (s, _, page) = get("/favorites/").await;
+    assert_eq!(s, 200);
+    assert!(page.contains(r#"id="favs""#) && page.contains("noindex"));
+}
+
+#[tokio::test]
+async fn zip_city_and_state_search() {
+    let (_, _, page) = get("/search/?q=43215").await;
+    assert!(
+        page.contains("ZIP code 43215") && page.contains("Franklin County"),
+        "zip"
+    );
+    let (_, _, page) = get("/search/?q=Columbus%2C%20OH").await;
+    assert!(page.contains("Columbus city, OH"), "city");
+    assert!(!page.contains("Columbus city, GA"), "state filter");
+    let (_, _, page) = get("/search/?q=Ohio").await;
+    assert!(page.contains("<h2>State</h2>"), "state");
+}
+
+#[tokio::test]
+async fn geographic_maps_render() {
+    let (_, _, page) = get("/").await;
+    assert!(page.contains(r#"class="fp-map geo-map""#));
+    let (_, _, page) = get("/countries/united-states/ohio/").await;
+    assert!(
+        page.contains(r#"class="geo-map county-map""#)
+            && page.contains("/countries/united-states/ohio/franklin-county/")
+    );
+    let (_, _, page) = get("/countries/united-states/ohio/franklin-county/").await;
+    assert!(page.contains("c-focus"));
+}

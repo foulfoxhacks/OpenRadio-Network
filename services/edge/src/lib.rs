@@ -60,6 +60,11 @@ async fn fetch(
                 Arc::new(Data(SendWrapper::new(data))),
             ));
         }
+        if let Ok(data) = env.service("DATA") {
+            store = store.with_geo(openradio_api::geo::Geo::new(Arc::new(Data(
+                SendWrapper::new(data),
+            ))));
+        }
         let r = openradio_api::router(store);
         *slot = Some((today.clone(), r.clone()));
         Ok(r)

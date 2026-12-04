@@ -306,6 +306,82 @@ pub struct RadioSystem {
     pub license_holders: Vec<String>,
 }
 
+/// Publication state of a live audio feed. Drafts and feeds under review are never loaded.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum FeedStatus {
+    /// Review passed; the provider has not reported the stream online.
+    Authorized,
+    Live,
+    /// Withdrawn for now by the provider; the page stays, the player is hidden.
+    Paused,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum FeedCategory {
+    PublicSafety,
+    Law,
+    Fire,
+    Ems,
+    Aviation,
+    Rail,
+    Marine,
+    Weather,
+    Amateur,
+    Other,
+}
+impl FeedCategory {
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::PublicSafety => "Public safety (multiple services)",
+            Self::Law => "Law enforcement",
+            Self::Fire => "Fire",
+            Self::Ems => "EMS",
+            Self::Aviation => "Aviation",
+            Self::Rail => "Rail",
+            Self::Marine => "Marine",
+            Self::Weather => "Weather",
+            Self::Amateur => "Amateur radio",
+            Self::Other => "Other",
+        }
+    }
+}
+
+/// An audio stream run by an independent provider on their own receiver. Published only with a
+/// recorded authorization basis and eligibility review; OpenRadio links to the provider's stream
+/// and never relays third-party audio.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct LiveFeed {
+    pub slug: String,
+    pub name: String,
+    pub region: String,
+    /// County slugs (within `region`) the feed covers.
+    #[serde(default)]
+    pub counties: Vec<String>,
+    /// Slugs of radio systems monitored.
+    #[serde(default)]
+    pub systems: Vec<String>,
+    pub category: FeedCategory,
+    pub provider: String,
+    /// HTTPS stream URL played directly by the listener's browser.
+    pub stream_url: String,
+    /// MIME type of the stream, e.g. `audio/mpeg`.
+    #[serde(default = "default_feed_format")]
+    pub format: String,
+    pub status: FeedStatus,
+    /// Why the provider may publish this audio (e.g. own receiver, unencrypted, permitted by law).
+    pub authorization_basis: String,
+    /// YYYY-MM-DD of the eligibility review.
+    pub eligibility_reviewed_at: String,
+    #[serde(default)]
+    pub description: Option<String>,
+    pub provenance: Vec<Provenance>,
+}
+fn default_feed_format() -> String {
+    "audio/mpeg".into()
+}
+
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Site {
     pub id: String,

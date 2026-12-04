@@ -2,6 +2,7 @@
 //! self-referencing canonical URL, breadcrumbs, a JSON-LD graph that mirrors visible content, and
 //! `noindex` when it does not yet carry useful information (thin-page rule).
 mod coverage;
+pub(crate) mod listen;
 pub(crate) mod playlist_check;
 mod studio;
 
@@ -120,6 +121,7 @@ pub fn routes() -> Router<AppState> {
         .route("/licenses/{callsign}/", get(license))
         .merge(studio::routes())
         .merge(playlist_check::routes())
+        .merge(listen::routes())
         .route("/api/docs/", get(api_docs))
         .route("/about/sources/", get(sources))
         .route("/search/", get(search))
@@ -234,13 +236,13 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="bar-in"><a class="brand" href="/" aria-label="Open-Radio Network home">{logo}<span class="wm"><span class="wm1">OpenRadio</span><span class="wm1">Network</span></span></a><span class="tag">The open scanner radio &amp; frequency resource</span>
 <nav class="nav" aria-label="Primary">{menu}</nav>
-<form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="Search frequencies, systems…" aria-label="Search the directory"></form></div></header>
+<form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="ZIP, city, county or frequency…" aria-label="Search the directory"></form></div></header>
 <div class="page">{nav}
 <main id="main"{home_class}>{heading}
 {body}</main></div>
 <footer class="site-foot"><div class="foot-in"><div class="foot-brand"><a class="brand" href="/">{logo}<span class="wm"><span class="wm1">OpenRadio</span><span class="wm1">Network</span></span></a><p>A free, open, community-maintained scanner radio and frequency reference for the United States. Every record shows its source and verification status.</p><a class="foot-gh" href="{REPO_URL}">{gh} Open source on GitHub →</a></div>
-<div><h2>Database</h2><ul><li><a href="/systems/">Radio systems</a></li><li><a href="/countries/">Directory by state</a></li><li><a href="/coverage/">Coverage explorer</a></li><li><a href="/search/?q=155.475">Frequency search</a></li></ul></div>
-<div><h2>Tools</h2><ul><li><a href="/tools/sdrtrunk/">SDRTrunk Studio</a></li><li><a href="/tools/sdrtrunk/check/">Playlist checker</a></li><li><a href="/coverage/compare/">Compare counties</a></li></ul></div>
+<div><h2>Database</h2><ul><li><a href="/systems/">Radio systems</a></li><li><a href="/countries/">Directory by state</a></li><li><a href="/coverage/">Coverage explorer</a></li><li><a href="/listen/">Live audio</a></li><li><a href="/search/?q=43215">ZIP and city search</a></li></ul></div>
+<div><h2>Tools</h2><ul><li><a href="/tools/sdrtrunk/">SDRTrunk Studio</a></li><li><a href="/tools/sdrtrunk/check/">Playlist checker</a></li><li><a href="/coverage/compare/">Compare counties</a></li><li><a href="/favorites/">Favorites</a></li></ul></div>
 <div><h2>Developers</h2><ul><li><a href="/api/docs/">API documentation</a></li><li><a href="/api/v1/openapi.json">OpenAPI specification</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
 <div><h2>About</h2><ul><li><a href="/about/sources/">Sources &amp; policy</a></li><li><a href="{REPO_URL}/blob/main/ROADMAP.md">Roadmap</a></li><li><a href="{REPO_URL}/blob/main/LICENSE">License (AGPL-3.0)</a></li><li><a href="{REPO_URL}/issues/new?template=data-correction.yml" rel="nofollow">Report a correction</a></li></ul></div></div>
 <div class="foot-base"><p>Published by {PUBLISHER}. Not affiliated with any government agency; always confirm operational details with the agency concerned.</p></div></footer>
@@ -303,6 +305,11 @@ fn menu(path: &str) -> String {
             r#"<path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.5 5.5a9 9 0 0 0 0 13M18.5 5.5a9 9 0 0 1 0 13"/><circle cx="12" cy="12" r="1.6"/>"#,
         ),
         (
+            "/listen/",
+            "Listen",
+            r#"<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="6.5" rx="1.5"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.5"/>"#,
+        ),
+        (
             "/tools/sdrtrunk/",
             "SDRTrunk",
             r#"<path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v3h16v-3"/>"#,
@@ -338,7 +345,7 @@ pub fn missing() -> Response {
     let page = format!(
         r##"<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Not found · Open-Radio Network</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0B1B3D"><link rel="stylesheet" href="/assets/site.css?v={ver}"></head><body>
 <header class="bar"><div class="bar-in"><a class="brand" href="/" aria-label="Open-Radio Network home">{logo}<span class="wm"><span class="wm1">OpenRadio</span><span class="wm1">Network</span></span></a><nav class="nav" aria-label="Primary">{menu}</nav></div></header>
-<div class="page"><main id="main" class="solo"><h1>Page not found</h1><p class="lede">No page exists at this address. It may have moved, or the link may be mistyped.</p><form class="hero-q" action="/search/" role="search"><input type="search" name="q" placeholder="County, system, talkgroup or frequency" aria-label="Search the directory"><button type="submit">Search</button></form><p><a href="/">Go to the home page</a> · <a href="/countries/">Browse the directory</a></p></main></div>
+<div class="page"><main id="main" class="solo"><h1>Page not found</h1><p class="lede">No page exists at this address. It may have moved, or the link may be mistyped.</p><form class="hero-q" action="/search/" role="search"><input type="search" name="q" placeholder="ZIP, city, county, system, talkgroup or frequency" aria-label="Search the directory"><button type="submit">Search</button></form><p><a href="/">Go to the home page</a> · <a href="/countries/">Browse the directory</a></p></main></div>
 <footer class="site-foot"><div class="foot-base"><p>Published by {PUBLISHER}.</p></div></footer></body></html>"##,
         ver = b.ver,
         menu = menu(""),
@@ -824,7 +831,7 @@ const STATUSES: [(&str, &str); 3] = [
         "Statewide-system participation and independent systems have been checked, with a citation for each answer.",
     ),
 ];
-const SEARCH_FORM: &str = r#"<form class="hero-q" action="/search/" role="search"><input type="search" name="q" value="{q}" placeholder="County, system, talkgroup or frequency" aria-label="Search the directory" maxlength="80" required><button>Search</button></form>"#;
+const SEARCH_FORM: &str = r#"<form class="hero-q" action="/search/" role="search"><input type="search" name="q" value="{q}" placeholder="ZIP, city, county, system, talkgroup or frequency" aria-label="Search the directory" maxlength="80" required><button>Search</button></form>"#;
 
 const HOME_TITLE: &str = "Open radio communications directory";
 
@@ -861,7 +868,8 @@ async fn home(State(st): State<AppState>) -> Html<String> {
             ("STARCOM21", "STARCOM21"),
             ("155.475 MHz", "155.475"),
             ("WPKY337", "WPKY337"),
-            ("FIPS 39049", "39049"),
+            ("ZIP 43215", "43215"),
+            ("Columbus, OH", "Columbus, OH"),
         ]
         .iter()
         .map(|(label, q)| format!(r#"<a href="/search/?q={}">{}</a>"#, enc(q), esc(label)))
@@ -873,7 +881,10 @@ async fn home(State(st): State<AppState>) -> Html<String> {
         body,
         r#"<div class="fp-row fp-row-map"><section class="fp-card" aria-labelledby="map-title"><header class="fp-head"><h2 id="map-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>Browse by location</h2><p>Select a state for its counties, systems and FCC licences. Colour shows county research progress.</p></header>{}</section>
 <section class="fp-card" aria-labelledby="nets-title"><header class="fp-head"><h2 id="nets-title"><span class="fp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.5 5.5a9 9 0 0 0 0 13M18.5 5.5a9 9 0 0 1 0 13"/><circle cx="12" cy="12" r="1.6"/></svg></span>Statewide networks</h2><p>{} states with a shared public-safety radio network, each cited to the state agency behind it.</p></header><ul class="fp-nets">"#,
-        us_tile_map(&st),
+        match st.geo.us_map().await {
+            Some(m) => us_geo_map(&st, &m),
+            None => us_tile_map(&st),
+        },
         nets.len()
     );
     for (state, s) in &nets {
@@ -1057,6 +1068,128 @@ async fn home(State(st): State<AppState>) -> Html<String> {
     })
 }
 
+/// Research tier of a region for map shading: share of its counties researched or in progress.
+fn tier(st: &Store, code: &str) -> (&'static str, Stats) {
+    let s = stats(st, Some(code));
+    let pct = ((s.assessed + s.in_progress) * 100)
+        .checked_div(s.counties)
+        .unwrap_or(0);
+    let t = match pct {
+        0 => "t0",
+        1..=49 => "t1",
+        50..=99 => "t2",
+        _ => "t3",
+    };
+    (t, s)
+}
+
+/// Geographic US state map (Census outlines; Alaska, Hawaii and Puerto Rico inset), shaded by
+/// county research progress. Regions without an outline (small territories) follow as links.
+fn us_geo_map(st: &Store, m: &crate::geo::UsMap) -> String {
+    let Some(us) = st.countries.iter().find(|c| c.code == "US") else {
+        return String::new();
+    };
+    let mut out = format!(
+        r#"<svg class="fp-map geo-map" viewBox="{}" role="group" aria-label="Map of US states, shaded by county research progress">"#,
+        esc(&m.view_box)
+    );
+    let mut labels = String::new();
+    for r in &us.regions {
+        let code = r.code.trim_start_matches("US-");
+        let Some(shape) = m.states.get(code) else {
+            continue;
+        };
+        let (t, s) = tier(st, &r.code);
+        let _ = write!(
+            out,
+            r#"<a class="{t}" href="{}" aria-label="{}: {} of {} counties researched or in progress"><path d="{}"/><title>{}: {} of {} counties researched or in progress</title></a>"#,
+            Store::region_path(us, r),
+            esc(&r.name),
+            s.assessed + s.in_progress,
+            s.counties,
+            shape.d,
+            esc(&r.name),
+            s.assessed + s.in_progress,
+            s.counties,
+        );
+        if let Some([x, y]) = shape.label {
+            let _ = write!(
+                labels,
+                r#"<text class="{t}" x="{x}" y="{}">{code}</text>"#,
+                y + 4.0
+            );
+        }
+    }
+    let _ = write!(
+        out,
+        r#"<g class="map-labels" aria-hidden="true">{labels}</g></svg>"#
+    );
+    let rest: Vec<String> = us
+        .regions
+        .iter()
+        .filter(|r| !m.states.contains_key(r.code.trim_start_matches("US-")))
+        .map(|r| {
+            format!(
+                r#"<a class="{}" href="{}">{}</a>"#,
+                tier(st, &r.code).0,
+                Store::region_path(us, r),
+                esc(&r.name)
+            )
+        })
+        .collect();
+    if !rest.is_empty() {
+        let _ = write!(
+            out,
+            r#"<p class="map-extra"><span>Also:</span>{}</p>"#,
+            rest.join("")
+        );
+    }
+    out + r#"<p class="fp-map-key"><span class="sw t0"></span>Not started <span class="sw t1"></span>Under 50% <span class="sw t2"></span>50–99% <span class="sw t3"></span>All counties started</p>"#
+}
+
+/// County outlines of one state shaded by assessment status, each linked to its county page.
+/// `focus` highlights one county (locator map on county pages).
+fn county_map(st: &Store, m: &crate::geo::StateMap, focus: Option<&str>) -> String {
+    let mut out = format!(
+        r#"<svg class="geo-map county-map" viewBox="{}" role="group" aria-label="{}">"#,
+        esc(&m.view_box),
+        if focus.is_some() {
+            "Locator map"
+        } else {
+            "Map of counties, shaded by research status"
+        }
+    );
+    let mut top = String::new();
+    let by_fips: std::collections::HashMap<&str, &County> =
+        st.counties.iter().map(|k| (k.fips.as_str(), k)).collect();
+    for (fips, d) in &m.counties {
+        let Some(k) = by_fips.get(fips.as_str()) else {
+            let _ = write!(out, r#"<path class="c-none" d="{d}"/>"#);
+            continue;
+        };
+        let (class, label) = match k.assessment.status {
+            AssessmentStatus::Assessed => ("c-done", "assessed"),
+            AssessmentStatus::InProgress => ("c-prog", "research in progress"),
+            _ => ("c-none", "not started"),
+        };
+        let here = focus == Some(fips.as_str());
+        let link = format!(
+            r#"<a class="{}" href="{}" aria-label="{}: {label}"><path d="{d}"/><title>{}: {label}</title></a>"#,
+            if here { "c-focus" } else { class },
+            st.county_path(k),
+            esc(&k.display_name()),
+            esc(&k.display_name()),
+        );
+        // The focused county is drawn last so its outline is not covered by neighbours.
+        if here {
+            top = link
+        } else {
+            out.push_str(&link)
+        }
+    }
+    out + &top + "</svg>"
+}
+
 /// US tile-grid map (one square per state), shaded by county research progress.
 fn us_tile_map(st: &Store) -> String {
     const GRID: &[(&str, u8, u8)] = &[
@@ -1130,16 +1263,7 @@ fn us_tile_map(st: &Store) -> String {
         let Some(r) = us.regions.iter().find(|r| r.code == format!("US-{code}")) else {
             continue;
         };
-        let s = stats(st, Some(&r.code));
-        let pct = ((s.assessed + s.in_progress) * 100)
-            .checked_div(s.counties)
-            .unwrap_or(0);
-        let tier = match pct {
-            0 => "t0",
-            1..=49 => "t1",
-            50..=99 => "t2",
-            _ => "t3",
-        };
+        let (tier, s) = tier(st, &r.code);
         let (px, py) = (u32::from(*x) * (w + gap), u32::from(*y) * (w + gap));
         let _ = write!(
             out,
@@ -1282,7 +1406,9 @@ async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String
     let s = stats(&st, Some(&r.code));
     let counties: Vec<&County> = st.counties.iter().filter(|k| k.region == r.code).collect();
     let systems: Vec<&RadioSystem> = st.systems.iter().filter(|s| s.region == r.code).collect();
-    let mut body = format!(
+    let mut body = listen::fav_button(&Store::region_path(c, r), &r.name);
+    let _ = write!(
+        body,
         r#"<p class="lede">{name} has {n} counties in the Open-Radio Network inventory; {a} have been assessed so far. {ns} radio system record(s) are published for {name}. Unassessed counties are not claimed to have, or lack, any particular system.</p>{}{}<h2>Radio systems in {name}</h2>"#,
         tiles(&[
             (s.counties.to_string(), "Counties"),
@@ -1303,9 +1429,19 @@ async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String
     } else {
         body.push_str(&systems_table(&st, &systems, false));
     }
+    let feeds: Vec<&openradio_types::LiveFeed> =
+        st.feeds.iter().filter(|f| f.region == r.code).collect();
+    body.push_str(&listen::section(&st, &feeds, &r.name));
     let _ = write!(
         body,
-        r#"<h2>County inventory</h2><p><a href="/coverage/?region={}&amp;status=all#counties">Filter this region in the coverage explorer</a></p>{}<div class="scroll"><table id="counties"><thead><tr><th scope="col">County</th><th scope="col">FIPS</th><th scope="col">Assessment</th><th scope="col">Statewide system</th><th scope="col">Independent systems</th><th scope="col">FCC frequencies</th></tr></thead><tbody>"#,
+        r#"<h2>County inventory</h2>{}<p><a href="/coverage/?region={}&amp;status=all#counties">Filter this region in the coverage explorer</a></p>{}<div class="scroll"><table id="counties"><thead><tr><th scope="col">County</th><th scope="col">FIPS</th><th scope="col">Assessment</th><th scope="col">Statewide system</th><th scope="col">Independent systems</th><th scope="col">FCC frequencies</th></tr></thead><tbody>"#,
+        match st.geo.state_map(&r.code).await {
+            Some(m) => format!(
+                r#"<figure class="geo-fig">{}<figcaption class="fp-map-key"><span class="sw c-done"></span>Assessed <span class="sw c-prog"></span>In progress <span class="sw c-none"></span>Not started</figcaption></figure>"#,
+                county_map(&st, &m, None)
+            ),
+            None => String::new(),
+        },
         enc(&r.code),
         filter_box("counties", "Filter counties by name or FIPS")
     );
@@ -1375,7 +1511,8 @@ async fn county(
     };
     let lic = lic.as_ref();
     let mut body = format!(
-        r#"<p class="lede">{} is in {}, {} (FIPS {}). Open-Radio Network assessment status: {}.</p>{}"#,
+        r#"{}<p class="lede">{} is in {}, {} (FIPS {}). Open-Radio Network assessment status: {}.</p><div class="county-top">{}{}</div>"#,
+        listen::fav_button(&path, &format!("{name}, {}", r.name)),
         esc(&name),
         esc(&r.name),
         esc(&c.name),
@@ -1401,7 +1538,16 @@ async fn county(
                     .map(esc)
                     .unwrap_or_else(|| "never".into())
             ),
-        ])
+        ]),
+        match st.geo.state_map(&r.code).await {
+            Some(m) => format!(
+                r#"<figure class="geo-fig locator">{}<figcaption>{} within {}</figcaption></figure>"#,
+                county_map(&st, &m, Some(&k.fips)),
+                esc(&name),
+                esc(&r.name)
+            ),
+            None => String::new(),
+        }
     );
     if let Some(n) = &a.notes {
         let _ = write!(body, "<p>{}</p>", esc(n));
@@ -1463,6 +1609,12 @@ async fn county(
         }
         body.push_str("</ul>");
     }
+    let feeds: Vec<&openradio_types::LiveFeed> = st
+        .feeds
+        .iter()
+        .filter(|f| f.region == k.region && f.counties.contains(&k.slug))
+        .collect();
+    body.push_str(&listen::section(&st, &feeds, &name));
     if let (Some(l), Some(sm)) = (lic, &lsum) {
         body.push_str(&license_section(l, &name, sm, lp, &path));
     }
@@ -1592,7 +1744,7 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         .count();
     // Answer-first summary built only from stored facts.
     let mut body = format!(
-        r#"<p class="lede">{name} is a {scope} {proto} radio system in {region}, operated by {op}. Open-Radio Network documents {ns} site(s) and {nt} talkgroup(s) for it. Verification status: {v}. Last updated: {m}. Live feeds: none authorized yet.</p>"#,
+        r#"<p class="lede">{name} is a {scope} {proto} radio system in {region}, operated by {op}. Open-Radio Network documents {ns} site(s) and {nt} talkgroup(s) for it. Verification status: {v}. Last updated: {m}. {live}</p>"#,
         name = esc(&s.name),
         scope = esc(&s.scope),
         proto = s.protocol.label(),
@@ -1601,8 +1753,18 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         ns = s.sites.len(),
         nt = s.talkgroups.len(),
         v = badge(s.verification),
-        m = modified.as_deref().unwrap_or("unknown")
+        m = modified.as_deref().unwrap_or("unknown"),
+        live = match st
+            .feeds
+            .iter()
+            .filter(|f| f.systems.contains(&s.slug))
+            .count()
+        {
+            0 => "Live feeds: none authorized yet.".to_string(),
+            n => format!("Live feeds: {n} reviewed."),
+        }
     );
+    body.insert_str(0, &listen::fav_button(&path, &s.name));
     if let Some(d) = &s.description {
         let _ = write!(body, "<p>{}</p>", esc(d));
     }
@@ -1809,6 +1971,12 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         "url": url, "identifier": s.id, "creator": {"@id": format!("{}/#publisher", st.base_url)}, "dateModified": modified,
         "spatialCoverage": {"@type": "AdministrativeArea", "name": r.name}, "isAccessibleForFree": true,
         "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": format!("{}/api/v1/systems/{}", st.base_url, s.slug)}]});
+    let feeds: Vec<&openradio_types::LiveFeed> = st
+        .feeds
+        .iter()
+        .filter(|f| f.systems.contains(&s.slug))
+        .collect();
+    body.push_str(&listen::section(&st, &feeds, &s.name));
     render(
         &st,
         Page {
@@ -1833,6 +2001,105 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
     .into_response()
 }
 
+/// Region (state, district or territory) by name or postal code, e.g. `Ohio` or `OH`.
+fn region_named<'a>(st: &'a Store, s: &str) -> Option<(&'a Country, &'a Region)> {
+    let n = crate::geo::norm(s);
+    st.countries.iter().find_map(|c| {
+        c.regions
+            .iter()
+            .find(|r| {
+                crate::geo::norm(&r.name) == n
+                    || r.code
+                        .rsplit('-')
+                        .next()
+                        .is_some_and(|x| x.eq_ignore_ascii_case(s.trim()))
+            })
+            .map(|r| (c, r))
+    })
+}
+
+/// State, ZIP code and city/town results (Census-derived lookups). Returns the number of hits.
+async fn place_results(st: &Store, q: &str, body: &mut String) -> usize {
+    let mut hits = 0;
+    let by_fips = |f: &str| st.counties.iter().find(|k| k.fips == f);
+    let county_cell = |f: &str| match by_fips(f) {
+        Some(k) => {
+            let rn = st
+                .region(&k.region)
+                .map_or(k.region.as_str(), |(_, r)| r.name.as_str());
+            format!(
+                r#"<a href="{}">{}</a>, {} {}"#,
+                st.county_path(k),
+                esc(&k.display_name()),
+                esc(rn),
+                badge(k.assessment.status)
+            )
+        }
+        None => format!("County {f}"),
+    };
+    // State by name or postal code
+    if let Some((c, r)) = region_named(st, q) {
+        hits += 1;
+        let s = stats(st, Some(&r.code));
+        let _ = write!(
+            body,
+            r#"<h2>State</h2><div class="cards"><a class="card result-card" href="{}"><h3>{}</h3><p>{} counties · {} researched or in progress · {} radio systems</p></a></div>"#,
+            Store::region_path(c, r),
+            esc(&r.name),
+            num(s.counties),
+            num(s.assessed + s.in_progress),
+            s.systems
+        );
+    }
+    // ZIP code (ZIP+4 accepted)
+    let zip: String = q.trim().chars().take(5).collect();
+    let zip_like = q.trim().len() == 5 || (q.trim().len() == 10 && q.trim().as_bytes()[5] == b'-');
+    if zip_like && let Some(rows) = st.geo.zip(&zip).await {
+        hits += 1;
+        let _ = write!(
+            body,
+            r#"<h2>ZIP code {zip}</h2><p class="meta">Census ZIP Code Tabulation Area {zip}, which approximates the USPS ZIP code. Share is the part of its land area in each county.</p><table><thead><tr><th scope="col">County</th><th scope="col">Share of ZIP area</th></tr></thead><tbody>"#
+        );
+        for (f, pct) in rows {
+            let _ = write!(body, "<tr><td>{}</td><td>{pct}%</td></tr>", county_cell(&f));
+        }
+        body.push_str("</tbody></table>");
+    }
+    // City or town, optionally followed by a state: "Columbus, OH", "Columbus Ohio"
+    if q.chars().any(|c| c.is_alphabetic()) {
+        let (name, state) = match q.rsplit_once(',') {
+            Some((a, b)) => (a.trim(), region_named(st, b)),
+            None => match q.trim().rsplit_once(' ') {
+                Some((a, b)) if region_named(st, b).is_some() && b.len() == 2 => {
+                    (a.trim(), region_named(st, b))
+                }
+                _ => (q.trim(), None),
+            },
+        };
+        let code = state.map(|(_, r)| r.code.trim_start_matches("US-").to_string());
+        let places = st.geo.places(name, code.as_deref(), 50).await;
+        if !places.is_empty() {
+            hits += places.len();
+            let _ = write!(
+                body,
+                r#"<h2>Cities and towns ({})</h2><p class="meta">Census places. A place that spans counties is listed under the county holding its Census internal point.</p><table><thead><tr><th scope="col">Place</th><th scope="col">County</th></tr></thead><tbody>"#,
+                places.len()
+            );
+            for p in places {
+                let _ = write!(
+                    body,
+                    "<tr><td>{}, {}</td><td>{}</td></tr>",
+                    esc(&p.name),
+                    esc(&p.state),
+                    county_cell(&p.fips)
+                );
+            }
+            body.push_str("</tbody></table>");
+        }
+    }
+    hits
+}
+
 #[derive(serde::Deserialize)]
 struct SearchQuery {
     q: Option<String>,
@@ -1844,11 +2111,11 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
     let has = |s: &str| !n.is_empty() && s.to_lowercase().contains(&n);
     let mut body = SEARCH_FORM.replace("{q}", &esc(&q));
     if !n.is_empty() {
-        let mut hits = 0;
+        let mut hits = place_results(&st, &q, &mut body).await;
         let ks: Vec<&County> = st
             .counties
             .iter()
-            .filter(|k| has(&k.name) || k.fips == q)
+            .filter(|k| has(&k.name) || has(&k.display_name()) || k.fips == q)
             .take(50)
             .collect();
         if !ks.is_empty() {
@@ -1997,7 +2264,7 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
         if hits == 0 {
             let _ = write!(
                 body,
-                "<p>No records match “{}”. Counties match by name or five-digit FIPS code, systems by name or operator, talkgroups by decimal or 0x-prefixed hexadecimal ID, alpha tag, description or agency, frequencies by exact MHz or Hz, and FCC licences by callsign or exact frequency.</p>",
+                "<p>No records match “{}”. ZIP codes match by five digits, cities and towns by name (add a state, as in “Columbus, OH”), states by name or postal code, counties by name or five-digit FIPS code, systems by name or operator, talkgroups by decimal or 0x-prefixed hexadecimal ID, alpha tag, description or agency, frequencies by exact MHz or Hz, and FCC licences by callsign or exact frequency.</p>",
                 esc(&q)
             );
         }
@@ -2168,7 +2435,11 @@ async fn sources(State(st): State<AppState>) -> Html<String> {
 }
 
 /// Progressive enhancement for optional directory table filters.
-const JS: &str = r##"document.querySelectorAll("[data-filter]").forEach(i=>{i.hidden=false;const rows=[...document.querySelectorAll("#"+i.dataset.filter+" tbody tr")];i.addEventListener("input",()=>{const q=i.value.trim().toLowerCase();rows.forEach(r=>r.hidden=!!q&&!r.textContent.toLowerCase().includes(q))})});"##;
+const JS: &str = r##"const FK="openradio-favs",favs=()=>{try{return JSON.parse(localStorage.getItem(FK))||[]}catch(e){return[]}},keep=v=>{try{localStorage.setItem(FK,JSON.stringify(v))}catch(e){}};
+document.querySelectorAll("[data-fav]").forEach(b=>{const u=b.dataset.fav,show=()=>{const on=favs().some(f=>f.u===u);b.setAttribute("aria-pressed",on);b.textContent=on?"\u2605 Saved to favorites":"\u2606 Save to favorites"};b.hidden=false;show();b.addEventListener("click",()=>{const v=favs();keep(v.some(f=>f.u===u)?v.filter(f=>f.u!==u):[...v,{u,t:b.dataset.favTitle}]);show()})});
+const FL=document.getElementById("favs");if(FL){const none=document.getElementById("favs-empty"),sync=()=>{FL.hidden=!FL.children.length;if(none)none.hidden=!!FL.children.length};favs().forEach(f=>{if(typeof f.u!=="string"||!/^\/[a-z0-9\-\/]*$/.test(f.u))return;const li=document.createElement("li"),a=document.createElement("a"),x=document.createElement("button");a.href=f.u;a.textContent=f.t||f.u;x.type="button";x.className="link-btn";x.textContent="Remove";x.addEventListener("click",()=>{keep(favs().filter(g=>g.u!==f.u));li.remove();sync()});li.append(a," ",x);FL.append(li)});sync()}
+document.querySelectorAll("audio[data-player]").forEach(a=>{const s=document.getElementById(a.dataset.player),say=t=>{if(s)s.textContent=t};a.addEventListener("playing",()=>say("Playing live audio from the provider."));a.addEventListener("waiting",()=>say("Buffering\u2026"));a.addEventListener("error",()=>say("The stream did not respond. The provider may be offline."),true)});
+document.querySelectorAll("[data-filter]").forEach(i=>{i.hidden=false;const rows=[...document.querySelectorAll("#"+i.dataset.filter+" tbody tr")];i.addEventListener("input",()=>{const q=i.value.trim().toLowerCase();rows.forEach(r=>r.hidden=!!q&&!r.textContent.toLowerCase().includes(q))})});"##;
 
 /// Design tokens: dense, console-style layout; WCAG AA contrast in both schemes.
 const CSS: &str = concat!(
@@ -2226,6 +2497,7 @@ progress{appearance:none;width:100%;height:.5rem;border:0;border-radius:1rem;bac
 .checks,.todo,.dl{list-style:none;padding:0}.checks li,.todo li{padding:.3rem 0 .3rem 1.6rem;position:relative}.checks li::before,.todo li::before{position:absolute;left:0;font-weight:800}
 .checks .yes::before{content:"✓";color:var(--mint)}.checks .no{color:var(--muted)}.checks .no::before{content:"○";color:var(--warn-fg)}.todo li::before{content:"→";color:var(--blue)}.dl li{padding:.2rem 0}
 .filter{width:100%;max-width:26rem;margin:0 0 .8rem}.notice{border-left:3px solid #E0A526;background:var(--warn-bg);padding:.8rem 1.1rem;border-radius:0 var(--r) var(--r) 0;margin:1rem 0}
+.btn.ghost{background:var(--panel);color:var(--blue);border:1px solid var(--line2);box-shadow:none}.btn.ghost:hover,.btn.ghost[aria-pressed="true"]{background:#E7EFFC;color:var(--navy2);border-color:var(--blue)}.fav-row{margin:0 0 .4rem}.link-btn{border:0;background:none;color:var(--bad-fg);font:inherit;font-size:.85rem;cursor:pointer;text-decoration:underline}.fav-list{display:grid;gap:.5rem;padding:0;list-style:none}.fav-list li{background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .9rem}.player{margin:0 0 1.25rem}.player audio{width:100%}.listen-cards{margin-top:1.5rem}.listen-cards h2{margin-top:0}
 .pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:2rem 0 1rem;padding:1rem 0;border-top:1px solid var(--line)}
 .site-foot{background:var(--navy);color:#C2CFE6;margin-top:auto;font-size:.86rem}
 .foot-in{display:grid;grid-template-columns:minmax(14rem,1.4fr) repeat(4,minmax(8.5rem,1fr));gap:2rem;padding-top:2.5rem;padding-bottom:2rem}

@@ -1,0 +1,57 @@
+name: Feed provider application
+description: Apply to list a live audio feed you run on your own receiver.
+title: "[Feed]: "
+labels: ["feed-provider", "oaes"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feeds are listed only after review. Open-Radio Network links to your stream; it does not relay or record it.
+        The format and review steps are in documentation/feeds/PROVIDERS.md.
+  - type: input
+    id: name
+    attributes:
+      label: Feed name
+      placeholder: e.g. Franklin County Fire Dispatch
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: State and counties covered
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Public safety (multiple services), Law enforcement, Fire, EMS, Aviation, Rail, Marine, Weather, Amateur radio, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: monitored
+    attributes:
+      label: What the receiver monitors
+      description: Radio systems, talkgroups or frequencies.
+    validations:
+      required: true
+  - type: input
+    id: stream
+    attributes:
+      label: HTTPS stream URL
+      description: MP3 or AAC served over HTTPS from your own server or a host you choose.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Authorization
+      options:
+        - label: I operate the receiver and control this stream.
+          required: true
+        - label: The transmissions are not encrypted, and sharing them is permitted where I live.
+          required: true
+        - label: The stream is not relayed from another service (for example Broadcastify or a scanner app).
+          required: true
+        - label: I will pause or withdraw the feed if an agency or the law requires it.
+          required: true

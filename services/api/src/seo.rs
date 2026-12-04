@@ -67,6 +67,7 @@ pub fn eligible_urls(st: &Store) -> Vec<Eligible> {
         "/countries/",
         "/coverage/",
         "/systems/",
+        crate::web::listen::PATH,
         "/tools/sdrtrunk/",
         crate::web::playlist_check::PATH,
         "/api/docs/",

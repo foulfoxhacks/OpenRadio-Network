@@ -2,3 +2,5 @@
 *.local.*
 .env
 /oaes-worktrees
+.cache/
+__pycache__/

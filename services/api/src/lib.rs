@@ -2,6 +2,7 @@
 //! discoverability resources (sitemaps, llms.txt) and the release-blocking SEO audit.
 pub mod audit;
 mod coverage;
+pub mod geo;
 pub mod licenses;
 pub mod seo;
 pub mod sql;
@@ -80,7 +81,7 @@ async fn security_headers(req: Request, next: Next) -> Response {
         .is_some_and(|v| v.as_bytes().windows(3).any(|w| w == b"xml"));
     h.insert("content-security-policy", HeaderValue::from_static(if xml { "default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'" }
         else if playlist_check { "default-src 'none'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; font-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'" }
-        else { "default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'" }));
+        else { "default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; media-src https:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'" }));
     if api {
         h.insert("access-control-allow-origin", HeaderValue::from_static("*"));
     }
@@ -447,10 +448,24 @@ async fn agencies(State(st): State<AppState>, Query(f): Query<Filter>) -> Json<V
     )
 }
 async fn feeds(State(st): State<AppState>, Query(f): Query<Filter>) -> Json<Value> {
-    // No feeds are published until OpenRadio Live's authorization and eligibility review exists.
-    let mut v = page(&st, vec![], &f, &[]);
+    let rows: Vec<&openradio_types::LiveFeed> = st
+        .feeds
+        .iter()
+        .filter(|x| f.region_ok(&x.region))
+        .filter(|x| {
+            f.county.is_none()
+                || x.counties
+                    .iter()
+                    .any(|c| f.county_ok(&st, &x.region, Some(c)))
+        })
+        .collect();
+    let src: Vec<&str> = rows
+        .iter()
+        .flat_map(|x| x.provenance.iter().map(|p| p.source_id.as_str()))
+        .collect();
+    let mut v = page(&st, rows.iter().map(|x| json!(x)).collect(), &f, &src);
     v.0["meta"]["notice"] = json!(
-        "Feeds appear only after provider authorization and eligibility review. Open-Radio Network does not relay third-party streams."
+        "Feeds appear only after provider authorization and eligibility review. Streams are served by their providers; Open-Radio Network does not relay third-party audio."
     );
     v
 }

@@ -79,6 +79,7 @@ jobs:
           cargo run -q --release -p openradio-uls -- "$RUNNER_TEMP/uls" --state ALL --as-of "$as_of" --out "$RUNNER_TEMP/uls-out" 2> uls.log || { cat uls.log; exit 1; }
           tail -1 uls.log
           cargo run -q --release -p openradio-api --bin license-data -- "$RUNNER_TEMP/uls-out" "$RUNNER_TEMP/data"
+          cp -r data/geo "$RUNNER_TEMP/data/geo"  # ZIP, place and map files (tools/census/geo.py)
           echo "OPENRADIO_LICENSE_DATA=$RUNNER_TEMP/data" >> "$GITHUB_ENV"
       - name: Release audit gate
         if: steps.cfg.outputs.ready == 'true'

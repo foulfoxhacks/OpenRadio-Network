@@ -18,6 +18,8 @@ pub struct Store {
     pub countries: Vec<Country>,
     pub counties: Vec<County>,
     pub systems: Vec<RadioSystem>,
+    /// Reviewed live audio feeds (`data/seed/feeds/*.json`), see [`openradio_types::LiveFeed`].
+    pub feeds: Vec<openradio_types::LiveFeed>,
     pub registry: Registry,
     pub today: String,
     /// Absolute origin for canonical URLs and sitemaps (`OPENRADIO_BASE_URL`).
@@ -26,6 +28,8 @@ pub struct Store {
     pub withheld: usize,
     /// FCC ULS public-safety licences: counts in memory, detail read on demand (see `licenses`).
     pub lic: crate::licenses::Licences,
+    /// ZIP and place lookup and map outlines (`data/geo`), read on demand (see `geo`).
+    pub geo: crate::geo::Geo,
 }
 
 /// Licence file written by `tools/uls` for one county. Only fields the `fcc-uls` policy permits.
@@ -109,7 +113,12 @@ impl Store {
             .iter()
             .map(|(a, b)| (a.as_str(), b.as_str()))
             .collect();
-        let store = Self::from_files(&refs, today, base_url)?;
+        let mut store = Self::from_files(&refs, today, base_url)?;
+        // `data/geo` beside the seed directory, or `OPENRADIO_GEO` (a directory holding `geo/`).
+        let geo_root = std::env::var_os("OPENRADIO_GEO")
+            .map(PathBuf::from)
+            .unwrap_or_else(|| data.parent().unwrap_or(data).to_path_buf());
+        store.geo = crate::geo::Geo::new(std::sync::Arc::new(crate::licenses::Dir(geo_root)));
         // National licence files (`license-data` output) replace the seed's, when present.
         match std::env::var("OPENRADIO_LICENSE_DATA") {
             Ok(dir) if !dir.is_empty() => {
@@ -163,18 +172,28 @@ impl Store {
         let mut systems: Vec<RadioSystem> = under("systems/")
             .map(|(p, s)| parse(p, s))
             .collect::<Result<_, _>>()?;
+        let feeds: Vec<openradio_types::LiveFeed> = under("feeds/")
+            .map(|(p, s)| parse(p, s))
+            .collect::<Result<_, _>>()?;
 
         let mut store = Store {
             countries,
             counties,
             systems: Vec::new(),
+            feeds: Vec::new(),
             registry,
             today: today.into(),
             base_url: base_url.trim_end_matches('/').into(),
             withheld: 0,
             lic: Default::default(),
+            geo: Default::default(),
         };
         store.check_references(&systems)?;
+        store.check_feeds(&feeds, &systems)?;
+        store.feeds = feeds;
+        store
+            .feeds
+            .sort_by(|a, b| a.region.cmp(&b.region).then(a.name.cmp(&b.name)));
         for k in &store.counties {
             let a = &k.assessment;
             if let Some(p) = a
@@ -235,6 +254,11 @@ impl Store {
     }
 
     /// Replaces the licence data, e.g. with the national files built by `license-data`.
+    pub fn with_geo(mut self, geo: crate::geo::Geo) -> Self {
+        self.geo = geo;
+        self
+    }
+
     pub fn with_licences(mut self, lic: crate::licenses::Licences) -> Self {
         self.lic = lic;
         self
@@ -247,6 +271,65 @@ impl Store {
                 .get(&p.source_id)
                 .is_some_and(|s| s.publicly_exposable(&self.today))
         })
+    }
+
+    /// A feed is loaded only with a recorded authorization basis, a past eligibility review, an
+    /// HTTPS stream, known sources and references that resolve; anything else fails the build.
+    fn check_feeds(
+        &self,
+        feeds: &[openradio_types::LiveFeed],
+        systems: &[RadioSystem],
+    ) -> Result<(), LoadError> {
+        let mut errs = Vec::new();
+        let mut slugs = std::collections::BTreeSet::new();
+        for f in feeds {
+            let id = &f.slug;
+            if !slugs.insert(id.clone()) {
+                errs.push(format!("feed {id}: duplicate slug"))
+            }
+            if self.region(&f.region).is_none() {
+                errs.push(format!("feed {id}: unknown region `{}`", f.region))
+            }
+            if !f.stream_url.starts_with("https://") {
+                errs.push(format!("feed {id}: stream_url must be https"))
+            }
+            if f.authorization_basis.trim().is_empty() {
+                errs.push(format!("feed {id}: no authorization basis"))
+            }
+            let d = &f.eligibility_reviewed_at;
+            if d.len() != 10 || d.as_str() > self.today.as_str() {
+                errs.push(format!(
+                    "feed {id}: eligibility review date `{d}` missing or in the future"
+                ))
+            }
+            if f.provenance.is_empty() {
+                errs.push(format!("feed {id}: no provenance"))
+            }
+            for p in &f.provenance {
+                if self.registry.get(&p.source_id).is_none() {
+                    errs.push(format!("feed {id}: unknown source `{}`", p.source_id))
+                }
+            }
+            for c in &f.counties {
+                if !self
+                    .counties
+                    .iter()
+                    .any(|k| k.region == f.region && k.slug == *c)
+                {
+                    errs.push(format!("feed {id}: unknown county `{c}`"))
+                }
+            }
+            for s in &f.systems {
+                if !systems.iter().any(|x| x.slug == *s) {
+                    errs.push(format!("feed {id}: unknown system `{s}`"))
+                }
+            }
+        }
+        if errs.is_empty() {
+            Ok(())
+        } else {
+            Err(LoadError::Invalid(errs.join("; ")))
+        }
     }
 
     fn check_references(&self, systems: &[RadioSystem]) -> Result<(), LoadError> {

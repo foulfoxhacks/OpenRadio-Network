@@ -25,8 +25,10 @@ Updated 2026-12-04. A phase is done only when it has working code and test evide
 | 3 | Statewide and county playlist generation with automatic validation; configurable listening and autostart settings | planned (idea) |
 | 3 | Public programming API (frequencies, talkgroups, exports) | planned (idea; builds on the read-only API) |
 | 5 | Community-maintained frequency and talkgroup databases | planned (idea; needs contributions and moderation) |
+| UX | ZIP (Census ZCTA), city/town (Census places) and state search; geographic state map, county maps per state, county locator maps (`tools/census/geo.py`, Census public-domain files) | done |
 | UX | Front page: research progress (assessed and in progress), statewide-network grid, state grid with per-state progress | done |
-| 4 Live | Node agent, provider onboarding, eligibility review, audio gateway | planned (schema constraints exist) |
+| 4 Live | Reviewed provider feeds (`data/seed/feeds`, load-time validation), `/listen/` directory, per-feed player, Live audio sections on state, county and system pages, `/api/v1/feeds`, provider application form, browser-local favorites | done; no feed has passed review yet |
+| 4 Live | Node agent, audio gateway, call archives, alerts, listener counts | planned (schema constraints exist) |
 | 5 Community | Contributions, moderation, verification, reputation | planned (schema exists) |
 | 6 National | Every US state, DC and territory (3,234 county equivalents) with FCC licence pages nationwide (105,771 licence entries, weekly) | done; statewide systems recorded from official state pages for 27 states (MI, IN, MN, CO, IA, WV, MS, KS, AR, MO, DE, PA, LA, WY, UT, WI, IL, CT, TN, NJ, NE, MD, SC, NC, ND, AK, KY); 1,604 counties in progress. ND, AK and KY record the system only (under construction, or coverage by area not stated). Maine's official pages were not reachable; most other states have no single shared statewide network and need county-level research |
 | 6 National | Other countries | planned: data-only change |
