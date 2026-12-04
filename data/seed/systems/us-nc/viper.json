@@ -1,0 +1,25 @@
+{
+  "id": "us-nc-viper",
+  "slug": "viper",
+  "name": "VIPER (Voice Interoperability Plan for Emergency Responders)",
+  "region": "US-NC",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "North Carolina State Highway Patrol (VIPER Unit)",
+  "description": "North Carolina's statewide public safety communications network, providing digital voice communications to first responders and partner agencies across the state. State and federal agencies use it, as do local law enforcement, fire and EMS agencies in an increasing number of counties; adoption by local agencies varies by county. The air interface is not yet recorded from an official page read here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://ncshp.gov/our-organization/viper",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The NCSHP VIPER page describes VIPER as North Carolina's statewide public safety communications network, used by local agencies in an increasing number of counties."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

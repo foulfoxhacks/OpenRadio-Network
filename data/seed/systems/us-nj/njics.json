@@ -1,0 +1,34 @@
+{
+  "id": "us-nj-njics",
+  "slug": "njics",
+  "name": "NJICS (New Jersey Interoperability Communication System)",
+  "region": "US-NJ",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "New Jersey State Police",
+  "description": "A statewide 700/800 MHz P25 land mobile radio system for communication between local, state and federal agencies. The State Police say it is engineered for 95 percent in-street coverage from handheld or mobile radios, and that counties or municipalities with their own networks can link to it.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://njsp.njoag.gov/faqs-njics/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The NJSP NJICS FAQ describes a statewide 7/800 MHz P25 system engineered for 95 percent in-street coverage."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://njsp.njoag.gov/new-jersey-interoperability-communication-system-p25/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The NJSP NJICS overview describes linking county and municipal networks to the statewide network."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

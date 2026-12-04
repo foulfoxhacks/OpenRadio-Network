@@ -1,0 +1,34 @@
+{
+  "id": "us-tn-tacn",
+  "slug": "tacn",
+  "name": "TACN (Tennessee Advanced Communications Network)",
+  "region": "US-TN",
+  "scope": "statewide",
+  "protocol": "p25_phase2",
+  "counties": [],
+  "operator": "Tennessee Department of Safety and Homeland Security (TACN division)",
+  "description": "Tennessee's statewide radio system providing communication infrastructure for local, state and federal first responders, built from mobile and fixed transmission sites across the state with redundancy to keep statewide coverage if a site fails. TACN requires devices on the system to be Project 25 Phase II (TDMA) compliant.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.tn.gov/safety/tacn.html",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The TACN home page describes a statewide radio system run by a division of the Department of Safety and Homeland Security."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.tn.gov/safety/tacn/requirements.html",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "TACN Minimum Requirements: devices on the system must be Project 25 Phase II (TDMA) compliant."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

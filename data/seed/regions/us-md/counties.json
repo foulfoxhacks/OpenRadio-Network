@@ -9,9 +9,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -21,9 +34,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -33,9 +59,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -45,9 +84,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -57,9 +109,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -69,9 +134,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -81,9 +159,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -93,9 +184,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -105,9 +209,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -117,9 +234,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -129,9 +259,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -141,9 +284,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -153,9 +309,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -165,9 +334,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -177,9 +359,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -189,9 +384,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -201,9 +409,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -213,9 +434,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -225,9 +459,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -237,9 +484,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -249,9 +509,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -261,9 +534,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -273,9 +559,22 @@
    "region": "US-MD",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -285,9 +584,22 @@
    "region": "US-MD",
    "kind": "city",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Maryland FiRST as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   }
  ]

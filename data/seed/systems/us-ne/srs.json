@@ -1,0 +1,25 @@
+{
+  "id": "us-ne-srs",
+  "slug": "srs",
+  "name": "Nebraska Statewide Radio System (SRS)",
+  "region": "US-NE",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Nebraska Office of the Chief Information Officer, Public Safety Communications",
+  "description": "Nebraska's all-digital P25 trunked statewide radio system with statewide roaming. The OCIO reports 64 towers, coverage of more than 95 percent of the state, 40 agencies using it full time, and more than 97 percent of counties using it for interoperability through Regional Operations Common (ROC) radios at county dispatch centres.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://cio.nebraska.gov/ocio-services/publicsafety/statewideradio/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The OCIO SRS page states a P25 digital system with 64 towers, more than 95 percent state coverage and ROC radios in more than 97 percent of counties."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

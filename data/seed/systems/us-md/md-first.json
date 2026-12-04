@@ -1,0 +1,34 @@
+{
+  "id": "us-md-md-first",
+  "slug": "md-first",
+  "name": "Maryland FiRST",
+  "region": "US-MD",
+  "scope": "statewide",
+  "protocol": "p25_phase2",
+  "counties": [],
+  "operator": "Maryland Department of Information Technology; governed by the Statewide Interoperability Radio Control Board",
+  "description": "Maryland's Statewide Public Safety Interoperability Radio System, an APCO Project 25 Phase II 700 MHz trunked land mobile radio system with encryption capabilities for public safety. Its operation and maintenance are coordinated by the Statewide Interoperability Radio Control Board in the Department of Information Technology.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Pages/public_safty_radio_system_MDFirst.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT MD FiRST page describes a statewide P25 Phase II 700 MHz trunked LMR system."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.maryland.gov/About-DoIT/Offices/Office-of-Infrastructure/Radio-Control-Board/Pages/default.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The Radio Control Board page names the board as the governance body for Maryland FiRST."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

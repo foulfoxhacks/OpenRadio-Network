@@ -1,0 +1,25 @@
+{
+  "id": "us-sc-palmetto-800",
+  "slug": "palmetto-800",
+  "name": "Palmetto 800 (South Carolina Statewide 800 MHz Radio and Mobile Data System)",
+  "region": "US-SC",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "South Carolina Department of Administration; a cost-shared partnership of state and local government, power utilities and Motorola Solutions",
+  "description": "South Carolina's statewide public safety radio system, a Motorola P25 system built as a cost-shared public/private partnership between state government, local governments, power utilities and Motorola Solutions, with the goal of public-safety-grade statewide coverage.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://admin.sc.gov/services/technology-services/palmetto-800",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The Department of Administration Palmetto 800 page describes the statewide Motorola P25 system and its partnership structure."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}
