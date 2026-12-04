@@ -295,6 +295,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "openradio-sdrtrunk-browser"
+version = "0.1.0"
+dependencies = [
+ "openradio-sdrtrunk",
+ "serde_json",
+]
+
+[[package]]
 name = "openradio-types"
 version = "0.1.0"
 dependencies = [

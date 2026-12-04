@@ -15,3 +15,19 @@ inside the central safe area.
 
 Palette (brand sheet): Midnight `#101A33` (primary), Signal Cyan `#16C7E8`, Radio Blue `#2878E7`, Wave Violet
 `#7657D6`, Mint Signal `#49D6B0`, White `#F7FAFF`. Tagline: *Listen • Connect • Broadcast*.
+
+## Playlist checker
+
+`playlist-check.wasm` is the built browser adapter from `packages/sdrtrunk-browser`.
+It is embedded in the API and Worker so both serve the same checker without runtime
+compilation. After changing the adapter or playlist parser, rebuild with the committed lockfile:
+
+```sh
+rustup target add --toolchain 1.100.1 wasm32-unknown-unknown
+cargo +1.100.1 build --locked --release -p openradio-sdrtrunk-browser --target wasm32-unknown-unknown
+install -m 644 target/wasm32-unknown-unknown/release/openradio_sdrtrunk_browser.wasm services/api/assets/playlist-check.wasm
+```
+
+Verify the checker from `/tools/sdrtrunk/check/` in a WebAssembly-enabled browser.
+The checker reads the selected files locally in browser memory. It loads the WASM asset
+from OpenRadio and makes no requests with file contents.

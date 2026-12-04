@@ -2,6 +2,7 @@
 //! self-referencing canonical URL, breadcrumbs, a JSON-LD graph that mirrors visible content, and
 //! `noindex` when it does not yet carry useful information (thin-page rule).
 mod coverage;
+pub(crate) mod playlist_check;
 mod studio;
 
 use crate::{AppState, PUBLISHER, REPO_URL, Store};
@@ -110,6 +111,7 @@ pub fn routes() -> Router<AppState> {
         .route("/systems/", get(systems))
         .route("/systems/{slug}/", get(system))
         .merge(studio::routes())
+        .merge(playlist_check::routes())
         .route("/api/docs/", get(api_docs))
         .route("/about/sources/", get(sources))
         .route("/search/", get(search))

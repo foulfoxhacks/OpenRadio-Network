@@ -100,6 +100,7 @@ async fn catalog(State(st): State<AppState>) -> Html<String> {
 <p class="meta">Format checked against {}.</p></div>
 <dl class="studio-counts"><div><dt>Systems in directory</dt><dd>{}</dd></div><div><dt>Ready to export</dt><dd>{ready}</dd></div></dl>
 </div>
+<p class="directory-actions"><a class="btn" href="/tools/sdrtrunk/check/">Check or compare playlist files</a></p>
 <h2 id="studio-systems">Choose a system</h2>"#,
         openradio_sdrtrunk::VERIFIED_AGAINST,
         st.systems.len(),
