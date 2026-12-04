@@ -1,0 +1,25 @@
+{
+  "id": "us-ct-clmrn",
+  "slug": "clmrn",
+  "name": "CLMRN (Connecticut Land Mobile Radio Network)",
+  "region": "US-CT",
+  "scope": "statewide",
+  "protocol": "p25_phase2",
+  "counties": [],
+  "operator": "Connecticut Department of Emergency Services and Public Protection, Division of Statewide Emergency Telecommunications",
+  "description": "A trunked P25 Phase 1 (FDMA) and Phase 2 (TDMA) 700 and 800 MHz system providing 98 percent mobile coverage statewide, part of the Connecticut Telecommunications System. The CTS Unit manages over 65 sites, linked by microwave and fibre.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/cts/connecticut-telecommunications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

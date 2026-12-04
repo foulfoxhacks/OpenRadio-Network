@@ -1,0 +1,25 @@
+{
+  "id": "us-il-starcom21",
+  "slug": "starcom21",
+  "name": "STARCOM21",
+  "region": "US-IL",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Motorola Solutions (owner and operator), under a public/private partnership with the State of Illinois",
+  "description": "A statewide 700/800 MHz Project 25-compliant digital trunked voice radio network open to all public safety and public service agencies in Illinois. The Department of Innovation and Technology says the network is owned and operated by Motorola Solutions, serves more than 45,000 subscribers and has 240+ radio sites across the state.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://doit.illinois.gov/services/catalog/network/service.starcom21.html",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The Illinois DoIT STARCOM21 page describes a statewide 700/800 MHz P25 trunked network owned and operated by Motorola Solutions with 240+ sites."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

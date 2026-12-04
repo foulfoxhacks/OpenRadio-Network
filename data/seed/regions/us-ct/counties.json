@@ -9,9 +9,22 @@
    "region": "US-CT",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes CLMRN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/cts/connecticut-telecommunications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -21,9 +34,22 @@
    "region": "US-CT",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes CLMRN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/cts/connecticut-telecommunications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -33,9 +59,22 @@
    "region": "US-CT",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes CLMRN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/cts/connecticut-telecommunications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -45,9 +84,22 @@
    "region": "US-CT",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes CLMRN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/cts/connecticut-telecommunications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -57,9 +109,22 @@
    "region": "US-CT",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes CLMRN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/cts/connecticut-telecommunications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -69,9 +134,22 @@
    "region": "US-CT",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes CLMRN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/cts/connecticut-telecommunications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -81,9 +159,22 @@
    "region": "US-CT",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes CLMRN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/cts/connecticut-telecommunications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -93,9 +184,22 @@
    "region": "US-CT",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes CLMRN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/cts/connecticut-telecommunications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   }
  ]

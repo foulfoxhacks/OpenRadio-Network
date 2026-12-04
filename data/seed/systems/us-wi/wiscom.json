@@ -1,0 +1,25 @@
+{
+  "id": "us-wi-wiscom",
+  "slug": "wiscom",
+  "name": "WISCOM (Wisconsin Interoperable System for Communications)",
+  "region": "US-WI",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Wisconsin Department of Military Affairs, Office of Emergency Communications",
+  "description": "A shared statewide, interoperable land mobile radio system for public safety. The Office of Emergency Communications describes it as a VHF digital trunked P25 system of 150 RF sites, with some 800 MHz resources in major metropolitan areas, supporting over 52,000 subscriber radios for over 900 local, county, tribal, state and federal agencies. It was designed for 95 percent mobile coverage across the state; local systems remain under home rule.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://oec.wi.gov/wiscom/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The OEC WISCOM page describes a statewide VHF P25 trunked system with 150 RF sites, over 900 agencies and a 95 percent mobile coverage design."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

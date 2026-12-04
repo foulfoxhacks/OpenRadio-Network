@@ -1,0 +1,25 @@
+{
+  "id": "us-ky-ky-servs",
+  "slug": "ky-servs",
+  "name": "KY SERVS (Kentucky Statewide Emergency Responders Voice System)",
+  "region": "US-KY",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Kentucky State Police",
+  "description": "A statewide 700/800 MHz P25 digital, encrypted, trunked radio platform being constructed for first responders of all disciplines. The Kentucky Wireless Interoperability Executive Committee says KSP has completed the design of 169 repeater sites interlinked by microwave to the 16 KSP posts. Because the system is still being built, county-level coverage is not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://kwiec.ky.gov/interoperability/Pages/KY-SERVS.aspx",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The KWIEC KY SERVS page describes a 700 MHz P25 trunked statewide platform being constructed, with 169 designed repeater sites."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}
