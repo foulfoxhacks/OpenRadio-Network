@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["packages/radio-schema", "packages/sdrtrunk", "services/source-registry", "services/api", "tools/oaes"]
+members = ["packages/radio-schema", "packages/sdrtrunk", "services/source-registry", "services/api", "tools/oaes", "tools/uls"]
 exclude = ["services/edge"]
 
 [workspace.package]

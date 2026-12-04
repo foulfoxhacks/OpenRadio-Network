@@ -17,7 +17,7 @@
     "storage_permitted": true, "redistribution": "attribution_required",
     "retention_days": null, "attribution": "Source: FCC Universal Licensing System", "rate_limit_per_minute": null,
     "last_policy_review": "2026-12-03",
-    "notes": "Connector not built yet. Personal contact fields of individual licensees are deliberately excluded. Bulk file names and record layouts must be confirmed from fcc.gov before implementation (automated fetch was refused with HTTP 403 on 2026-12-03)."
+    "notes": "Importer: tools/uls (openradio-uls) reads the Land Mobile Private licence download l_LMpriv.zip from https://data.fcc.gov/download/pub/uls/complete/ using the column layouts in the FCC ULS Database Definitions SQL (effective 2025-04-17). Only active public-safety services are kept (PW, YW, GP, YP, GF, YF, SG, SY, SL, QM); licences held by individuals and all contact fields are excluded."
   },
   {
     "id": "oh-das-marcs", "name": "Ohio DAS MARCS official publications",
