@@ -326,6 +326,56 @@ impl Store {
             .iter()
             .find(|l| l.region == c.region && l.county == c.slug)
     }
+    /// One licence with its sites and frequencies merged across every county file it appears in.
+    pub fn license(&self, callsign: &str) -> Option<(License, Vec<&CountyLicenses>)> {
+        let mut out: Option<License> = None;
+        let mut files = Vec::new();
+        for c in &self.licenses {
+            let Some(l) = c.licenses.iter().find(|l| l.callsign == callsign) else {
+                continue;
+            };
+            files.push(c);
+            let m = out.get_or_insert_with(|| License {
+                locations: vec![],
+                frequencies: vec![],
+                ..l.clone()
+            });
+            for x in &l.locations {
+                if !m.locations.iter().any(|y| y.number == x.number) {
+                    m.locations.push(x.clone())
+                }
+            }
+            for f in &l.frequencies {
+                if !m
+                    .frequencies
+                    .iter()
+                    .any(|g| g.mhz == f.mhz && g.location == f.location && g.class == f.class)
+                {
+                    m.frequencies.push(f.clone())
+                }
+            }
+        }
+        let mut m = out?;
+        m.locations.sort_by_key(|x| x.number);
+        m.frequencies.sort_by(|a, b| {
+            a.mhz
+                .parse::<f64>()
+                .unwrap_or(0.0)
+                .total_cmp(&b.mhz.parse().unwrap_or(0.0))
+                .then(a.location.cmp(&b.location))
+        });
+        Some((m, files))
+    }
+    /// Distinct callsigns, sorted, with the region of their first county file.
+    pub fn callsigns(&self) -> std::collections::BTreeSet<&str> {
+        self.licenses
+            .iter()
+            .flat_map(|c| c.licenses.iter().map(|l| l.callsign.as_str()))
+            .collect()
+    }
+    pub fn license_path(callsign: &str) -> String {
+        format!("/licenses/{}/", callsign.to_lowercase())
+    }
     /// A system page is indexable once it has a description, sites or talkgroups.
     pub fn system_indexable(s: &RadioSystem) -> bool {
         s.description.is_some() || !s.sites.is_empty() || !s.talkgroups.is_empty()

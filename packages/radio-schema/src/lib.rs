@@ -296,6 +296,9 @@ pub struct RadioSystem {
     pub sites: Vec<Site>,
     #[serde(default)]
     pub talkgroups: Vec<Talkgroup>,
+    /// FCC licensee names (as written in ULS) whose trunked licences are shown as related authorisations.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub license_holders: Vec<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

@@ -110,6 +110,7 @@ pub fn routes() -> Router<AppState> {
         .route("/countries/{country}/{region}/{county}/", get(county))
         .route("/systems/", get(systems))
         .route("/systems/{slug}/", get(system))
+        .route("/licenses/{callsign}/", get(license))
         .merge(studio::routes())
         .merge(playlist_check::routes())
         .route("/api/docs/", get(api_docs))
@@ -398,7 +399,10 @@ fn crate_mhz(q: &str) -> Option<String> {
 
 /// FCC radio service codes used by public-safety land-mobile licences.
 fn service(code: &str) -> String {
-    let name = match code {
+    format!(r#"<abbr title="{}">{code}</abbr>"#, service_name(code))
+}
+fn service_name(code: &str) -> &'static str {
+    match code {
         "PW" => "Public Safety Pool",
         "YW" => "Public Safety Pool, trunked",
         "SG" => "700 MHz conventional",
@@ -410,8 +414,7 @@ fn service(code: &str) -> String {
         "YF" => "800 MHz NPSPAC trunked",
         "QM" => "220 MHz",
         _ => "",
-    };
-    format!(r#"<abbr title="{name}">{code}</abbr>"#)
+    }
 }
 
 /// FCC class station codes (ULS code definitions, 2024-07-18).
@@ -471,7 +474,7 @@ fn license_section(c: &crate::store::CountyLicenses, county: &str) -> String {
                     r#"<tr><td>{}</td><td>{}</td><td>{}</td><td>{}{}</td><td>{}</td><td>{}{}</td><td>{}</td></tr>"#,
                     esc(&f.mhz),
                     esc(&l.licensee),
-                    esc(&l.callsign),
+                    lic_link(&l.callsign),
                     service(&l.service),
                     if l.trunked { r#" <span class="badge neutral">trunked</span>"# } else { "" },
                     if class.is_empty() { esc(&f.class) } else { format!(r#"<abbr title="{class}">{}</abbr> {class}"#, esc(&f.class)) },
@@ -491,6 +494,215 @@ fn license_section(c: &crate::store::CountyLicenses, county: &str) -> String {
         filter = filter_box("lic", "Filter by frequency, licensee, callsign or mode"),
         rows = rows.into_iter().map(|r| r.1).collect::<String>()
     )
+}
+
+/// Per-callsign rollup for a system's related licences: county links, site cities, MHz, service.
+type Related<'a> = (
+    Vec<String>,
+    std::collections::BTreeSet<&'a str>,
+    std::collections::BTreeSet<&'a str>,
+    &'a str,
+);
+
+fn lic_link(callsign: &str) -> String {
+    format!(
+        r#"<a href="{}">{}</a>"#,
+        Store::license_path(callsign),
+        esc(callsign)
+    )
+}
+
+/// Frequency rows for one licence: MHz, station class, mode, site.
+fn license_rows(
+    l: &crate::store::License,
+    f: impl Fn(&crate::store::LicenseFrequency) -> bool,
+) -> (usize, String) {
+    let mut n = 0;
+    let mut out = String::new();
+    for x in l.frequencies.iter().filter(|x| f(x)) {
+        n += 1;
+        let site = l.locations.iter().find(|y| y.number == x.location);
+        let modes: std::collections::BTreeSet<&str> =
+            x.emission.iter().filter_map(|e| mode(e)).collect();
+        let class = station_class(&x.class);
+        let _ = write!(
+            out,
+            "<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{} {}</td></tr>",
+            esc(&x.mhz),
+            if class.is_empty() {
+                esc(&x.class)
+            } else {
+                format!(r#"<abbr title="{class}">{}</abbr> {class}"#, esc(&x.class))
+            },
+            modes.into_iter().collect::<Vec<_>>().join(", "),
+            esc(&x.emission.join(" ")),
+            x.location,
+            esc(site.and_then(|y| y.city.as_deref()).unwrap_or(""))
+        );
+    }
+    (n, out)
+}
+
+async fn license(State(st): State<AppState>, Path(cs): Path<String>) -> Response {
+    let up = cs.to_uppercase();
+    if cs != up.to_lowercase() {
+        return missing();
+    }
+    let Some((l, files)) = st.license(&up) else {
+        return missing();
+    };
+    let path = Store::license_path(&up);
+    let as_of = files
+        .iter()
+        .map(|c| c.as_of.as_str())
+        .max()
+        .unwrap_or("")
+        .to_string();
+    let counties: Vec<String> = files
+        .iter()
+        .filter_map(|c| st.county(&c.region, &c.county))
+        .map(|k| {
+            format!(
+                r#"<a href="{}#licences">{}</a>"#,
+                st.county_path(k),
+                esc(&k.display_name())
+            )
+        })
+        .collect();
+    let region = files.first().and_then(|c| st.region(&c.region));
+    let mhz: std::collections::BTreeSet<&str> =
+        l.frequencies.iter().map(|f| f.mhz.as_str()).collect();
+    let svc = service(&l.service);
+    let mut body = format!(
+        r#"<p class="lede">{cs} is an FCC {svc} licence held by {who}{trunk}. The FCC Universal Licensing System lists {nl} transmitter site(s) and {nf} frequency assignment(s) ({nd} distinct frequencies) for it{inr}. A licence authorises a frequency at a site; it does not show that the frequency is in use or what it carries.</p>"#,
+        cs = esc(&up),
+        who = esc(&l.licensee),
+        trunk = if l.trunked {
+            ", authorised for trunked operation"
+        } else {
+            ""
+        },
+        nl = l.locations.len(),
+        nf = l.frequencies.len(),
+        nd = mhz.len(),
+        inr = region
+            .map(|(_, r)| format!(" in {}", esc(&r.name)))
+            .unwrap_or_default(),
+    );
+    body.push_str(&facts(&[
+        ("Callsign", esc(&up)),
+        ("Licensee", esc(&l.licensee)),
+        ("Radio service", svc.clone()),
+        ("Trunked", if l.trunked { "yes" } else { "no" }.into()),
+        ("Granted", esc(l.granted.as_deref().unwrap_or("not listed"))),
+        ("Expires", esc(l.expires.as_deref().unwrap_or("not listed"))),
+        (
+            "Counties",
+            if counties.is_empty() {
+                "none".into()
+            } else {
+                counties.join(", ")
+            },
+        ),
+        (
+            "FCC file",
+            format!("l_LMpriv, weekly file of {}", esc(&as_of)),
+        ),
+    ]));
+    let _ = write!(
+        body,
+        r#"<h2>Transmitter sites ({})</h2><div class="scroll"><table><thead><tr><th scope="col">Location</th><th scope="col">City</th><th scope="col">Coordinates</th><th scope="col">Frequencies</th></tr></thead><tbody>"#,
+        l.locations.len()
+    );
+    for x in &l.locations {
+        let n = l
+            .frequencies
+            .iter()
+            .filter(|f| f.location == x.number)
+            .count();
+        let coord = match (x.lat, x.lon) {
+            (Some(a), Some(o)) => format!(
+                r#"<a href="https://www.openstreetmap.org/?mlat={a:.5}&amp;mlon={o:.5}#map=13/{a:.5}/{o:.5}">{a:.5}, {o:.5}</a>"#
+            ),
+            _ => "not listed".into(),
+        };
+        let _ = write!(
+            body,
+            "<tr><td>{}</td><td>{}</td><td>{coord}</td><td>{n}</td></tr>",
+            x.number,
+            esc(x.city.as_deref().unwrap_or(""))
+        );
+    }
+    body.push_str("</tbody></table></div>");
+    let (n, rows) = license_rows(&l, |_| true);
+    let _ = write!(
+        body,
+        r#"<h2>Frequencies ({n})</h2>{}<div class="scroll"><table id="freqs"><thead><tr><th scope="col">MHz</th><th scope="col">Station class</th><th scope="col">Mode</th><th scope="col">Emission</th><th scope="col">Location</th></tr></thead><tbody>{rows}</tbody></table></div>"#,
+        filter_box("freqs", "Filter by frequency, class or mode")
+    );
+    let others: Vec<&crate::store::License> = files
+        .iter()
+        .flat_map(|c| c.licenses.iter())
+        .filter(|o| o.licensee == l.licensee && o.callsign != l.callsign)
+        .collect();
+    let mut seen = std::collections::BTreeSet::new();
+    let others: Vec<String> = others
+        .into_iter()
+        .filter(|o| seen.insert(o.callsign.as_str()))
+        .map(|o| lic_link(&o.callsign))
+        .collect();
+    if !others.is_empty() {
+        let _ = write!(
+            body,
+            "<h2>Other licences held by {} in these counties</h2><p>{}</p>",
+            esc(&l.licensee),
+            others.join(", ")
+        );
+    }
+    let _ = write!(
+        body,
+        r#"<p class="meta">Source: FCC Universal Licensing System public access files (l_LMpriv, {}). Contact details are excluded. Search the FCC record by callsign at <a href="https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp">wireless2.fcc.gov</a>.</p>{}"#,
+        esc(&as_of),
+        contribute(
+            &st,
+            &path,
+            &format!("FCC licence {up}"),
+            "Report a correction"
+        )
+    );
+    let mut crumbs = vec![home_crumb()];
+    if let Some((c, r)) = region {
+        crumbs.push((c.name.clone(), Store::country_path(c)));
+        crumbs.push((r.name.clone(), Store::region_path(c, r)));
+    }
+    crumbs.push((up.clone(), path.clone()));
+    let title = format!("{up}: {} FCC licence", l.licensee);
+    let desc = format!(
+        "FCC {} licence {up} held by {}: {} site(s), {} frequencies{}.",
+        service_name(&l.service),
+        l.licensee,
+        l.locations.len(),
+        mhz.len(),
+        if mhz.is_empty() {
+            String::new()
+        } else {
+            format!(
+                " including {}",
+                mhz.iter().take(4).copied().collect::<Vec<_>>().join(", ")
+            )
+        }
+    );
+    render(&st, Page {
+        title,
+        desc,
+        path,
+        crumbs,
+        index: true,
+        body,
+        ld: vec![json!({"@type": "Dataset", "name": format!("FCC licence {up}"), "creator": {"@type": "GovernmentOrganization", "name": "Federal Communications Commission"}, "isBasedOn": "https://www.fcc.gov/uls/transactions/daily-weekly", "temporalCoverage": as_of})],
+        modified: Some(as_of),
+    })
+    .into_response()
 }
 
 const LEVELS: [(&str, &str, &str); 5] = [
@@ -1044,6 +1256,65 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         }
         body.push_str("</tbody></table>");
     }
+    if !s.license_holders.is_empty() {
+        // Group the holder's trunked licences by callsign; a callsign can span several county files.
+        let mut by: std::collections::BTreeMap<&str, Related> = Default::default();
+        for c in st.licenses.iter().filter(|c| c.region == s.region) {
+            for l in c
+                .licenses
+                .iter()
+                .filter(|l| l.trunked && s.license_holders.contains(&l.licensee))
+            {
+                let e = by.entry(l.callsign.as_str()).or_insert_with(|| {
+                    (
+                        vec![],
+                        Default::default(),
+                        Default::default(),
+                        l.service.as_str(),
+                    )
+                });
+                if let Some(k) = st.county(&c.region, &c.county) {
+                    e.0.push(format!(
+                        r#"<a href="{}#licences">{}</a>"#,
+                        st.county_path(k),
+                        esc(&k.name)
+                    ))
+                }
+                e.1.extend(l.locations.iter().filter_map(|x| x.city.as_deref()));
+                e.2.extend(l.frequencies.iter().map(|f| f.mhz.as_str()));
+            }
+        }
+        if !by.is_empty() {
+            let nf: std::collections::BTreeSet<&str> =
+                by.values().flat_map(|v| v.2.iter().copied()).collect();
+            let _ = write!(
+                body,
+                r#"<h2 id="licences">Related FCC trunked licences ({n})</h2><p>Trunked public-safety licences that the FCC Universal Licensing System lists for {who}: {n} callsign(s) covering {nf} distinct frequencies. The FCC record names the licensee, not the network, so these are shown as related authorisations, not as confirmed {name} sites or control channels.</p>{filter}<div class="scroll"><table id="rel"><thead><tr><th scope="col">Callsign</th><th scope="col">Service</th><th scope="col">Counties</th><th scope="col">Site cities</th><th scope="col">Frequencies</th></tr></thead><tbody>"#,
+                n = by.len(),
+                nf = nf.len(),
+                who = s
+                    .license_holders
+                    .iter()
+                    .map(|h| esc(h))
+                    .collect::<Vec<_>>()
+                    .join(" / "),
+                name = esc(&s.name),
+                filter = filter_box("rel", "Filter by callsign, county, city or frequency")
+            );
+            for (cs, (counties, cities, mhz, svc)) in &by {
+                let _ = write!(
+                    body,
+                    "<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>",
+                    lic_link(cs),
+                    service(svc),
+                    counties.join(", "),
+                    esc(&cities.iter().copied().collect::<Vec<_>>().join(", ")),
+                    mhz.iter().copied().collect::<Vec<_>>().join(", ")
+                );
+            }
+            body.push_str("</tbody></table></div>");
+        }
+    }
     let _ = write!(body, "<h2>Talkgroups ({})</h2>", s.talkgroups.len());
     if s.talkgroups.is_empty() {
         body.push_str("<p>No talkgroups have been verified and published yet.</p>")
@@ -1271,7 +1542,7 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
                 let _ = write!(
                     body,
                     r#"<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
-                    esc(&l.callsign),
+                    lic_link(&l.callsign),
                     esc(&l.licensee),
                     service(&l.service),
                     county

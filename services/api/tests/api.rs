@@ -359,6 +359,25 @@ async fn fcc_licences_are_served_with_attribution() {
 }
 
 #[tokio::test]
+async fn licence_pages_merge_counties_and_link_back() {
+    // WPKY337 has sites in five county files; the page merges them.
+    let (status, _, html) = get("/licenses/wpky337/").await;
+    assert_eq!(status, 200);
+    assert!(html.contains("<h1>WPKY337") && !html.contains("noindex"));
+    assert!(html.contains("Hancock County") && html.contains("Wyandot County"));
+    assert_eq!(
+        get("/licenses/WPKY337/").await.0,
+        404,
+        "one canonical, lower-case URL"
+    );
+    assert_eq!(get("/licenses/zz0000/").await.0, 404);
+    let (_, _, sm) = get("/sitemaps/licenses.xml").await;
+    assert!(sm.contains("/licenses/wpky337/"));
+    let (_, _, marcs) = get("/systems/marcs-ip/").await;
+    assert!(marcs.contains("Related FCC trunked licences") && marcs.contains("not as confirmed"));
+}
+
+#[tokio::test]
 async fn coverage_filters_pagination_and_canonical_policy() {
     let (_, _, base) = get("/coverage/").await;
     assert!(base.contains("Showing 1–25 of 88 counties"));
