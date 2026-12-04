@@ -279,7 +279,13 @@ async fn audit_detects_violations() {
 #[tokio::test]
 async fn system_detail_and_playlist_without_channels() {
     let v = json("/api/v1/systems/marcs-ip").await;
-    assert_eq!(v["verification"], "unverified");
+    assert_eq!(v["verification"], "official_source");
+    assert!(
+        v["provenance"][1]["source_ref"]
+            .as_str()
+            .unwrap()
+            .contains("MPP%2014")
+    );
     assert_eq!(v["attribution"][0]["source"], "oh-das-marcs");
     let (s, _, body) = get("/api/v1/systems/marcs-ip/sdrtrunk.xml").await;
     assert_eq!(s, 422, "no verified control channels yet: {body}");
@@ -350,4 +356,200 @@ async fn fcc_licences_are_served_with_attribution() {
         json("/api/v1/licenses?region=US-XX").await["meta"]["total"],
         0
     );
+}
+
+#[tokio::test]
+async fn coverage_filters_pagination_and_canonical_policy() {
+    let (_, _, base) = get("/coverage/").await;
+    assert!(base.contains("Showing 1–25 of 88 counties"));
+    assert!(!base.contains("noindex"));
+    let (status, _, filtered) = get("/coverage/?region=us-oh&q=39113&status=not_assessed").await;
+    assert_eq!(status, 200);
+    assert!(filtered.contains("Montgomery County, Ohio"));
+    assert!(filtered.contains("Showing 1–1 of 1 counties"));
+    assert!(filtered.contains("noindex,follow"));
+    let (_, _, page) = get("/coverage/?offset=9999").await;
+    assert!(page.contains("Showing 76–88 of 88 counties"));
+    let (_, _, no_match) = get("/coverage/?status=assessed").await;
+    assert!(no_match.contains("No counties match these filters."));
+    let results = json("/api/v1/coverage?region=US-OH&q=39113&status=not_assessed").await;
+    assert_eq!(results["meta"]["total"], 1);
+    assert_eq!(results["data"][0]["county"]["fips"], "39113");
+    assert_eq!(results["data"][0]["documented_systems"], 0);
+    assert_eq!(results["meta"]["attribution"][0]["source"], "census-tiger");
+    let (_, _, sitemap) = get("/sitemaps/pages.xml").await;
+    assert!(sitemap.contains("/coverage/</loc>"));
+    assert!(!sitemap.contains("/coverage/compare/"));
+}
+
+#[tokio::test]
+async fn comparison_requires_two_distinct_records() {
+    let path = "/coverage/compare/?left=US-OH%2Fmontgomery-county";
+    let (_, _, one) = get(path).await;
+    assert!(!one.contains("Choose two different counties"));
+    let (_, _, same) = get(&format!("{path}&right=US-OH%2Fmontgomery-county")).await;
+    assert!(same.contains("Choose two different counties"));
+    let (_, _, two) = get(&format!("{path}&right=US-OH%2Fgreene-county")).await;
+    assert!(two.contains("Comparison results"));
+    assert!(two.contains("39113") && two.contains("39057"));
+    assert!(two.contains("None documented") && two.contains("unknown"));
+    assert!(two.contains("noindex,follow"));
+}
+
+#[tokio::test]
+async fn search_matches_published_site_frequencies_and_hex_talkgroups() {
+    let fixture = format!(
+        r#"{{"id":"example","slug":"example","name":"Example System","region":"US-OH","scope":"county","protocol":"p25","provenance":{},
+             "sites":[{{"id":"site","name":"Example Test Site","control_channels":[851012500],"frequencies":[851012500],"provenance":{}}}],
+             "talkgroups":[{{"id":42,"alpha_tag":"Example TG","provenance":{}}}]}}"#,
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("openradio-community")
+    );
+    let dir = temp_data("frequency-search", &[("system.json", fixture)]);
+    for q in ["851.0125", "851.0125%20MHz", "851012500%20Hz"] {
+        let (_, _, body) = get_with(
+            Store::load(&dir, TODAY, BASE).unwrap(),
+            &format!("/search/?q={q}"),
+        )
+        .await;
+        assert!(body.contains("Frequencies (851.012500 MHz)"));
+        assert!(body.contains("Control channel"));
+        assert_eq!(body.matches("Example Test Site").count(), 1);
+    }
+    let (_, _, body) = get_with(Store::load(&dir, TODAY, BASE).unwrap(), "/search/?q=0x2A").await;
+    assert!(body.contains("Example TG"));
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+#[tokio::test]
+async fn studio_explains_missing_seed_data() {
+    let (_, _, catalog) = get("/tools/sdrtrunk/").await;
+    assert!(catalog.contains("SDRTrunk Studio"));
+    assert!(catalog.contains("Needs a documented control channel"));
+    assert!(catalog.contains("/tools/sdrtrunk/marcs-ip/"));
+    let (_, _, detail) = get("/tools/sdrtrunk/marcs-ip/").await;
+    assert!(detail.contains("noindex,follow"));
+    assert!(detail.contains("The directory needs a sourced P25 control channel"));
+    assert!(!detail.contains("Preview playlist"));
+}
+
+#[tokio::test]
+async fn studio_previews_and_downloads_the_selected_public_records() {
+    let fixture = format!(
+        r#"{{"id":"demo","slug":"demo","name":"Test P25","region":"US-OH","scope":"county","protocol":"p25","provenance":{},
+             "sites":[{{"id":"north","name":"North Site","control_channels":[851012500],"provenance":{}}},
+                      {{"id":"south","name":"South Site","control_channels":[852012500],"provenance":{}}}],
+             "talkgroups":[{{"id":42,"alpha_tag":"Test Dispatch","provenance":{}}},
+                           {{"id":43,"alpha_tag":"Test Encrypted","encrypted":true,"provenance":{}}},
+                           {{"id":44,"alpha_tag":"Test Private","provenance":{}}}]}}"#,
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("user-import")
+    );
+    let dir = temp_data("studio", &[("system.json", fixture)]);
+    let app = router(Store::load(&dir, TODAY, BASE).unwrap());
+    let post = |fields: String| {
+        app.clone().oneshot(
+            Request::post("/tools/sdrtrunk/demo/")
+                .header("content-type", "application/x-www-form-urlencoded")
+                .body(Body::from(fields))
+                .unwrap(),
+        )
+    };
+    let choices = "site%3Anorth=on&modulation=cqpsk&talkgroup_mode=selected&talkgroup%3A42=on&talkgroup%3A43=on&talkgroup%3A44=on";
+    let preview = post(format!("{choices}&action=preview")).await.unwrap();
+    assert_eq!(preview.status(), 200);
+    assert_eq!(preview.headers()["cache-control"], "no-store");
+    let preview = String::from_utf8(
+        preview
+            .into_body()
+            .collect()
+            .await
+            .unwrap()
+            .to_bytes()
+            .to_vec(),
+    )
+    .unwrap();
+    assert!(preview.contains("1 site channels · 1 aliases · CQPSK"));
+    assert!(preview.contains("851.012500 MHz"));
+    assert!(!preview.contains("Test Private"));
+    let download = post(format!("{choices}&action=download")).await.unwrap();
+    assert_eq!(download.status(), 200);
+    assert!(
+        download.headers()["content-disposition"]
+            .to_str()
+            .unwrap()
+            .contains("demo-sdrtrunk.xml")
+    );
+    let xml = String::from_utf8(
+        download
+            .into_body()
+            .collect()
+            .await
+            .unwrap()
+            .to_bytes()
+            .to_vec(),
+    )
+    .unwrap();
+    assert!(xml.contains("Test Dispatch") && !xml.contains("Test Encrypted"));
+    assert!(xml.contains("North Site") && !xml.contains("South Site"));
+    assert!(openradio_sdrtrunk::validate(&xml).ok());
+    let no_aliases =
+        post("site%3Anorth=on&modulation=c4fm&talkgroup_mode=none&action=download".into())
+            .await
+            .unwrap();
+    assert_eq!(no_aliases.status(), 200);
+    let xml = String::from_utf8(
+        no_aliases
+            .into_body()
+            .collect()
+            .await
+            .unwrap()
+            .to_bytes()
+            .to_vec(),
+    )
+    .unwrap();
+    let report = openradio_sdrtrunk::validate(&xml);
+    assert!(report.ok() && report.channels == 1 && report.aliases.is_empty());
+    let invalid =
+        post("site%3Aunknown=on&modulation=c4fm&talkgroup_mode=all&action=download".into())
+            .await
+            .unwrap();
+    assert_eq!(invalid.status(), 422);
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+#[tokio::test]
+async fn playlist_checker_serves_local_wasm_under_scoped_policy() {
+    let app = router(store());
+    for (uri, allows_wasm) in [
+        ("/tools/sdrtrunk/check/", true),
+        ("/tools/sdrtrunk/", false),
+    ] {
+        let response = app
+            .clone()
+            .oneshot(Request::get(uri).body(Body::empty()).unwrap())
+            .await
+            .unwrap();
+        assert_eq!(response.status(), 200);
+        let policy = response.headers()["content-security-policy"]
+            .to_str()
+            .unwrap();
+        assert_eq!(policy.contains("'wasm-unsafe-eval'"), allows_wasm);
+    }
+    let response = app
+        .oneshot(
+            Request::get("/assets/playlist-check.wasm")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(response.headers()["content-type"], "application/wasm");
+    let bytes = response.into_body().collect().await.unwrap().to_bytes();
+    assert!(bytes.starts_with(b"\0asm"));
 }

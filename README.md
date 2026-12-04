@@ -13,7 +13,7 @@
 
 ---
 
-**Discover. Listen. Understand. Contribute. Build.**
+[Open the directory](https://openradio.foulfoxhacks.dev/) · [Implementation status](ROADMAP.md)
 
 OpenRadio brings radio system directories, live community feeds, receiver infrastructure, geographic exploration, scanner programming, public APIs, and collaborative data stewardship together in one extensible ecosystem.
 

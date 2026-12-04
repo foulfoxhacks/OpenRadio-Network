@@ -8,7 +8,7 @@
   "counties": [],
   "operator": "Ohio Department of Administrative Services, Office of First Responder Communications Initiatives",
   "description": "Ohio's statewide 700/800 MHz digital trunked radio and data network for public safety and public service agencies. DAS reports coverage across Ohio and up to 10 miles beyond the state line, more than 140,000 voice radios and more than 3,000 local, state and federal agencies. Non-state agencies join through a MARCS Service Subscription Agreement.",
-  "verification": "unverified",
+  "verification": "official_source",
   "provenance": [
     {
       "source_id": "oh-das-marcs",
@@ -17,7 +17,16 @@
       "observed_at": "2026-12-03",
       "verified_at": "2026-12-03",
       "confidence": 80,
-      "notes": "Name, operator, statewide scope, 700/800 MHz trunked operation and subscriber figures confirmed on the DAS MARCS page. The page does not state the air-interface standard, so the P25 protocol entry still needs an official citation; sites and talkgroups are not yet published."
+      "notes": "The DAS MARCS page confirms the operator, statewide scope, 700/800 MHz trunked operation and subscriber figures."
+    },
+    {
+      "source_id": "oh-das-marcs",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/das.ohio.gov/technology-strategy/marcs/MPP%2014%20System%20Programming%20Keys%20-%201_11_2021.pdf#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-03",
+      "verified_at": "2026-12-03",
+      "confidence": 90,
+      "notes": "Ohio DAS MARCS policy MPP-14, section 3, identifies the network as Project 25 compliant."
     }
   ],
   "sites": [],

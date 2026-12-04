@@ -1,6 +1,7 @@
 //! OpenRadio public API (read-only, no key required), server-rendered directory pages,
 //! discoverability resources (sitemaps, llms.txt) and the release-blocking SEO audit.
 pub mod audit;
+mod coverage;
 pub mod seo;
 pub mod sql;
 pub mod store;
@@ -15,7 +16,7 @@ use axum::{
     routing::get,
 };
 use openradio_sdrtrunk::{ControlChannel, Modulation, PlaylistSpec, TalkgroupAlias};
-use openradio_types::{Provenance, RadioSystem};
+use openradio_types::{Provenance, RadioSystem, Site, Talkgroup};
 use serde::Deserialize;
 use serde_json::{Value, json};
 use std::sync::Arc;
@@ -28,6 +29,7 @@ pub const REPO_URL: &str = "https://github.com/foulfoxhacks/OpenRadio-Network";
 pub fn router(store: Store) -> Router {
     let api = Router::new()
         .route("/countries", get(countries))
+        .route("/coverage", get(coverage::api))
         .route("/regions", get(regions))
         .route("/regions/{code}/children", get(children))
         .route("/states", get(regions))
@@ -60,6 +62,7 @@ pub fn router(store: Store) -> Router {
 
 async fn security_headers(req: Request, next: Next) -> Response {
     let api = req.uri().path().starts_with("/api/");
+    let playlist_check = req.uri().path() == web::playlist_check::PATH;
     let mut res = next.run(req).await;
     let h = res.headers_mut();
     h.insert(
@@ -75,6 +78,7 @@ async fn security_headers(req: Request, next: Next) -> Response {
         .get(header::CONTENT_TYPE)
         .is_some_and(|v| v.as_bytes().windows(3).any(|w| w == b"xml"));
     h.insert("content-security-policy", HeaderValue::from_static(if xml { "default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'" }
+        else if playlist_check { "default-src 'none'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; font-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'" }
         else { "default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'" }));
     if api {
         h.insert("access-control-allow-origin", HeaderValue::from_static("*"));
@@ -472,16 +476,42 @@ async fn sdrtrunk_playlist(
     } else {
         Modulation::C4FM
     };
-    let spec = PlaylistSpec {
+    let spec = playlist_spec(
+        s,
+        modulation,
+        |site| sites.as_ref().is_none_or(|w| w.contains(&site.id)),
+        |tg| {
+            !(q.skip_encrypted.unwrap_or(true) && tg.encrypted)
+                && tgs
+                    .as_ref()
+                    .is_none_or(|w| w.contains(&tg.id.get().to_string()))
+        },
+    );
+    if spec.channels.is_empty() {
+        return (StatusCode::UNPROCESSABLE_ENTITY, Json(json!({"error": "no verified control channels are published for this system/site selection yet"}))).into_response();
+    }
+    match openradio_sdrtrunk::render(&spec) {
+        Ok(xml) => playlist_download(s, xml),
+        Err(e) => (
+            StatusCode::UNPROCESSABLE_ENTITY,
+            Json(json!({"errors": e.iter().map(|x| x.to_string()).collect::<Vec<_>>()})),
+        )
+            .into_response(),
+    }
+}
+
+fn playlist_spec(
+    s: &RadioSystem,
+    modulation: Modulation,
+    include_site: impl Fn(&Site) -> bool,
+    include_talkgroup: impl Fn(&Talkgroup) -> bool,
+) -> PlaylistSpec {
+    PlaylistSpec {
         alias_list: s.name.clone(),
         aliases: s
             .talkgroups
             .iter()
-            .filter(|t| !(q.skip_encrypted.unwrap_or(true) && t.encrypted))
-            .filter(|t| {
-                tgs.as_ref()
-                    .is_none_or(|w| w.contains(&t.id.get().to_string()))
-            })
+            .filter(|t| include_talkgroup(t))
             .map(|t| TalkgroupAlias {
                 talkgroup: t.id,
                 name: t.alpha_tag.clone(),
@@ -494,9 +524,7 @@ async fn sdrtrunk_playlist(
         channels: s
             .sites
             .iter()
-            .filter(|x| {
-                !x.control_channels.is_empty() && sites.as_ref().is_none_or(|w| w.contains(&x.id))
-            })
+            .filter(|x| !x.control_channels.is_empty() && include_site(x))
             .map(|x| ControlChannel {
                 system: s.name.clone(),
                 site: x.name.clone(),
@@ -507,31 +535,24 @@ async fn sdrtrunk_playlist(
                 traffic_channel_pool_size: None,
             })
             .collect(),
-    };
-    if spec.channels.is_empty() {
-        return (StatusCode::UNPROCESSABLE_ENTITY, Json(json!({"error": "no verified control channels are published for this system/site selection yet"}))).into_response();
     }
-    match openradio_sdrtrunk::render(&spec) {
-        Ok(xml) => (
-            [
-                (
-                    header::CONTENT_TYPE,
-                    "application/xml; charset=utf-8".to_string(),
-                ),
-                (
-                    header::CONTENT_DISPOSITION,
-                    format!("attachment; filename=\"{}-sdrtrunk.xml\"", s.slug),
-                ),
-            ],
-            xml,
-        )
-            .into_response(),
-        Err(e) => (
-            StatusCode::UNPROCESSABLE_ENTITY,
-            Json(json!({"errors": e.iter().map(|x| x.to_string()).collect::<Vec<_>>()})),
-        )
-            .into_response(),
-    }
+}
+
+fn playlist_download(s: &RadioSystem, xml: String) -> Response {
+    (
+        [
+            (
+                header::CONTENT_TYPE,
+                "application/xml; charset=utf-8".to_string(),
+            ),
+            (
+                header::CONTENT_DISPOSITION,
+                format!("attachment; filename=\"{}-sdrtrunk.xml\"", s.slug),
+            ),
+        ],
+        xml,
+    )
+        .into_response()
 }
 
 pub fn openapi() -> Value {
@@ -552,6 +573,7 @@ pub fn openapi() -> Value {
                  "contact": {"name": PUBLISHER, "url": REPO_URL}},
         "servers": [{"url": "/api/v1"}],
         "paths": {
+            "/coverage": op("County inventory and documented coverage, with assessment status", vec![pg(), vec![p("region", "ISO 3166-2 region code"), p("q", "County name or FIPS prefix"), p("status", "all, assessed, in_progress or not_assessed")]]),
             "/countries": op("List countries", vec![pg()]),
             "/regions": op("List first-level regions (states, provinces)", vec![pg(), vec![p("country", "ISO 3166-1 alpha-2")]]),
             "/regions/{code}/children": op("Counties of a region with assessment status", vec![pg(), vec![path("code")]]),

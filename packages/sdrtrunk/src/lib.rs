@@ -169,7 +169,9 @@ pub fn render(spec: &PlaylistSpec) -> Result<String, Vec<Issue>> {
             c.enabled,
             i + 1
         );
-        let _ = writeln!(x, "    <alias_list_name>{list}</alias_list_name>");
+        if !spec.aliases.is_empty() {
+            let _ = writeln!(x, "    <alias_list_name>{list}</alias_list_name>");
+        }
         let _ = write!(
             x,
             "    <decode_configuration type=\"decodeConfigP25Phase1\" modulation=\"{:?}\"",

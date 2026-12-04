@@ -42,8 +42,10 @@ pub fn eligible_urls(st: &Store) -> Vec<Eligible> {
     let mut v: Vec<Eligible> = [
         "/",
         "/countries/",
+        "/coverage/",
         "/systems/",
         "/tools/sdrtrunk/",
+        crate::web::playlist_check::PATH,
         "/api/docs/",
         "/about/sources/",
     ]
@@ -140,12 +142,17 @@ async fn llms(State(st): State<AppState>) -> impl IntoResponse {
         "# Open-Radio Network\n\n> Free, community-maintained directory of public radio systems, sites, frequencies and talkgroups, with a free read-only API and SDRTrunk playlist tools. Published by {PUBLISHER}. Every record carries its source and verification status.\n\n\
 Coverage starts with an Ohio (US) pilot. Records come only from openly reusable public sources, licensed sources and verified community contributions; restricted third-party directories are not copied. Unverified records are labeled as such.\n\n## Directory\n\n"
     );
+    let _ = writeln!(
+        t,
+        "- [Radio coverage explorer]({b}/coverage/): county assessment progress and documented systems."
+    );
     for u in eligible_urls(&st).iter().filter(|u| u.group != "pages") {
         let _ = writeln!(t, "- [{b}{}]({b}{})", u.path, u.path);
     }
     let _ = write!(
         t,
-        "\n## Developers\n\n- [API documentation]({b}/api/docs/): free, no key, JSON with attribution metadata\n- [OpenAPI specification]({b}/api/v1/openapi.json)\n- [SDRTrunk playlist builder]({b}/tools/sdrtrunk/)\n- [Source code]({REPO_URL})\n\n## Data provenance\n\n- [Source registry]({b}/about/sources/): which sources are used and which may be published\n\n## Optional\n\n- [Full text summary]({b}/llms-full.txt)\n"
+        "\n## Developers\n\n- [API documentation]({b}/api/docs/): free, no key, JSON with attribution metadata\n- [OpenAPI specification]({b}/api/v1/openapi.json)\n- [SDRTrunk playlist builder]({b}/tools/sdrtrunk/)\n- [SDRTrunk playlist checker]({b}{checker})\n- [Source code]({REPO_URL})\n\n## Data provenance\n\n- [Source registry]({b}/about/sources/): which sources are used and which may be published\n\n## Optional\n\n- [Full text summary]({b}/llms-full.txt)\n",
+        checker = crate::web::playlist_check::PATH
     );
     ([(header::CONTENT_TYPE, "text/plain; charset=utf-8")], t)
 }
