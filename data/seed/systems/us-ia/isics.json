@@ -1,0 +1,25 @@
+{
+  "id": "us-ia-isics",
+  "slug": "isics",
+  "name": "ISICS (Iowa Statewide Interoperable Communications System)",
+  "region": "US-IA",
+  "scope": "statewide",
+  "protocol": "p25_phase2",
+  "counties": [],
+  "operator": "Iowa Department of Public Safety; governed by the ISICS Board",
+  "description": "Iowa's statewide radio platform. The ISICS Board describes it as a two-zone 700/800 MHz trunked P25 TDMA Phase II digital system providing 95 percent mobile coverage border to border.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.iowa.gov/bureaus-iowa-department-public-safety/interoperability-communications/isicsb/isicsb",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The Iowa DPS ISICSB page describes ISICS as a two-zone 700/800 MHz P25 Phase II statewide platform with 95 percent mobile coverage."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "us-mi-mpscs",
+  "slug": "mpscs",
+  "name": "MPSCS (Michigan Public Safety Communications System)",
+  "region": "US-MI",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "State of Michigan (MPSCS)",
+  "description": "Michigan's statewide public safety two-way radio system. MPSCS describes itself as Project 25 compliant, with 97 percent mobile radio coverage and statewide infrastructure that lets members talk from the Ohio and Indiana borders to Lake Superior. Portable coverage is not guaranteed.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.michigan.gov/mpscs/inside/members/members-advantage",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The MPSCS Members Advantage page states P25 compliance, 97 percent mobile coverage and statewide infrastructure."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

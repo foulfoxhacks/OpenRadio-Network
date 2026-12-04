@@ -1,0 +1,25 @@
+{
+  "id": "us-ms-mswin",
+  "slug": "mswin",
+  "name": "MSWIN (Mississippi Wireless Information Network)",
+  "region": "US-MS",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Mississippi Wireless Communication Commission",
+  "description": "Mississippi's 700 MHz trunked voice and data network providing statewide interoperability to subscribers throughout Mississippi, with a 97 percent all-weather mobile radio coverage guarantee. Portable coverage is not guaranteed. The air interface is not yet recorded from an official source.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.wcc.ms.gov/faqs",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The Wireless Communication Commission FAQ describes MSWIN as a statewide 700 MHz trunked voice and data network with a 97 percent mobile coverage guarantee."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

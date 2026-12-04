@@ -1,0 +1,25 @@
+{
+  "id": "us-wv-sirn",
+  "slug": "sirn",
+  "name": "SIRN (West Virginia Statewide Interoperable Radio Network)",
+  "region": "US-WV",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "State of West Virginia; governed by the Statewide Interoperability Executive Committee (SIEC)",
+  "description": "West Virginia's statewide UHF (400 MHz range) Project 25 digital trunked system, which the state uses as the standard communication system throughout West Virginia.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://sirn.wv.gov/about-us",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The SIRN About Us page describes a statewide UHF P25 digital trunked system used as the standard throughout the State, governed by the SIEC."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

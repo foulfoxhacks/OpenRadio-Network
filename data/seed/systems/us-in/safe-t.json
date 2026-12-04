@@ -1,0 +1,25 @@
+{
+  "id": "us-in-safe-t",
+  "slug": "safe-t",
+  "name": "Project Hoosier SAFE-T",
+  "region": "US-IN",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Indiana Department of Homeland Security, Office of Emergency Communications",
+  "description": "Indiana's statewide interoperable wireless public safety communications system for local, state and federal first responders. The Office of Emergency Communications describes it as a P25 Motorola ASTRO 25 SmartZone 700/800 MHz trunked voice and data system with more than 175 communications sites and 95 percent portable on-street and mobile coverage.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.in.gov/dhs/office-of-emergency-communications/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The IDHS Office of Emergency Communications page describes SAFE-T as a statewide P25 700/800 MHz trunked system with more than 175 sites."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

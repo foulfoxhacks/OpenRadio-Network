@@ -23,7 +23,7 @@ Updated 2026-12-03. A phase is done only when it has working code and test evide
 | 3 | Saved profiles and compatibility tests against SDRTrunk binaries | planned |
 | 4 Live | Node agent, provider onboarding, eligibility review, audio gateway | planned (schema constraints exist) |
 | 5 Community | Contributions, moderation, verification, reputation | planned (schema exists) |
-| 6 National | Every US state, DC and territory (3,234 county equivalents) with FCC licence pages nationwide (105,771 licence entries, weekly) | done; assessments outside Ohio not started |
+| 6 National | Every US state, DC and territory (3,234 county equivalents) with FCC licence pages nationwide (105,771 licence entries, weekly) | done; statewide systems recorded from official state pages for MI, IN, MN, CO, IA, WV and MS (562 counties in progress); other states not started |
 | 6 National | Other countries | planned: data-only change |
 | SEO/AEO/GEO | SSR pages, JSON-LD, split sitemaps + XSL, robots, llms.txt, release-blocking audit | done |
 | SEO | IndexNow live (submitted on every deploy); Search Console / Bing verification, webhooks, Discoverability dashboard | Search Console / Bing need site verification by the maintainer |

@@ -120,6 +120,8 @@ pub enum Protocol {
     Nxdn,
     AnalogFm,
     Other,
+    /// The cited sources do not state the air interface.
+    Unknown,
 }
 impl Protocol {
     pub fn label(self) -> &'static str {
@@ -131,6 +133,7 @@ impl Protocol {
             Self::Nxdn => "NXDN",
             Self::AnalogFm => "analog FM",
             Self::Other => "other",
+            Self::Unknown => "not yet recorded",
         }
     }
 }
