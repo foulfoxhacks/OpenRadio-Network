@@ -1,21 +1,23 @@
 {
   "id": "us-oh-marcs-ip",
   "slug": "marcs-ip",
-  "name": "MARCS-IP (Multi-Agency Radio Communications System)",
+  "name": "MARCS (Multi-Agency Radio Communication System)",
   "region": "US-OH",
   "scope": "statewide",
   "protocol": "p25",
   "counties": [],
-  "operator": "Ohio Department of Administrative Services",
-  "description": "Ohio's statewide public-safety and public-service radio system. Sites, frequencies and talkgroups are added only from official publications, FCC records or verified community contributions.",
+  "operator": "Ohio Department of Administrative Services, Office of First Responder Communications Initiatives",
+  "description": "Ohio's statewide 700/800 MHz digital trunked radio and data network for public safety and public service agencies. DAS reports coverage across Ohio and up to 10 miles beyond the state line, more than 140,000 voice radios and more than 3,000 local, state and federal agencies. Non-state agencies join through a MARCS Service Subscription Agreement.",
   "verification": "unverified",
   "provenance": [
     {
       "source_id": "oh-das-marcs",
+      "source_ref": "https://das.ohio.gov/about/first-responder-comms-initiatives/07-marcs",
       "contributor": "openradio-maintainers",
       "observed_at": "2026-12-03",
-      "confidence": 60,
-      "notes": "Seed record. Citation needed: link the official Ohio DAS MARCS publication and verify protocol phase and bands before marking official_source."
+      "verified_at": "2026-12-03",
+      "confidence": 80,
+      "notes": "Name, operator, statewide scope, 700/800 MHz trunked operation and subscriber figures confirmed on the DAS MARCS page. The page does not state the air-interface standard, so the P25 protocol entry still needs an official citation; sites and talkgroups are not yet published."
     }
   ],
   "sites": [],
