@@ -9,9 +9,22 @@
    "region": "US-DE",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Delaware's statewide P25 radio system as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://news.delaware.gov/2025/09/23/delaware-radio-system-modernization/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "State of Delaware news release (Division of Communications, 2025-09-23): legacy 800 MHz system decommissioned; new statewide system is P25 compliant with TDMA."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -21,9 +34,22 @@
    "region": "US-DE",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Delaware's statewide P25 radio system as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://news.delaware.gov/2025/09/23/delaware-radio-system-modernization/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "State of Delaware news release (Division of Communications, 2025-09-23): legacy 800 MHz system decommissioned; new statewide system is P25 compliant with TDMA."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -33,9 +59,22 @@
    "region": "US-DE",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes Delaware's statewide P25 radio system as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://news.delaware.gov/2025/09/23/delaware-radio-system-modernization/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "State of Delaware news release (Division of Communications, 2025-09-23): legacy 800 MHz system decommissioned; new statewide system is P25 compliant with TDMA."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   }
  ]

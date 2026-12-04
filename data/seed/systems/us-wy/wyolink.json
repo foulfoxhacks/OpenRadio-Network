@@ -1,0 +1,25 @@
+{
+  "id": "us-wy-wyolink",
+  "slug": "wyolink",
+  "name": "WyoLink",
+  "region": "US-WY",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Wyoming Department of Transportation (WyoLink office)",
+  "description": "Wyoming's statewide public safety interoperable radio communications system. The air interface and site count are not yet recorded from an official source.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dot.state.wy.us/home/administration/wyolink.html",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 75,
+      "notes": "The WYDOT WyoLink page describes WyoLink as Wyoming's statewide public safety interoperable radio communications system."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

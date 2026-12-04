@@ -1,0 +1,25 @@
+{
+  "id": "us-ar-awin",
+  "slug": "awin",
+  "name": "AWIN (Arkansas Wireless Information Network)",
+  "region": "US-AR",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Arkansas Department of Public Safety, Division of Emergency Management",
+  "description": "Arkansas's statewide, multiple-site digital 700/800 MHz trunked system using the APCO Project 25 standard, providing statewide operations for public service entities within the system's coverage area. ADEM reports over 100 tower sites across the state.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.arkansas.gov/emergency-management/adem/awin/technology/technology/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The ADEM AWIN Technology page describes a statewide P25 700/800 MHz trunked system with over 100 tower sites. Parts of the page are dated (it mentions sites planned for 2012)."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "us-pa-pa-starnet",
+  "slug": "pa-starnet",
+  "name": "PA-STARNet (Pennsylvania Statewide Radio Network)",
+  "region": "US-PA",
+  "scope": "statewide",
+  "protocol": "p25_phase2",
+  "counties": [],
+  "operator": "Pennsylvania State Police",
+  "description": "The Commonwealth's wireless voice and data network for public safety and emergency response. The State Police describe a P25 Phase II TDMA system on VHF, UHF and 800 MHz with 150 towers and 288 microwave links, and mobile coverage above 95 percent in every county. Users include 22 Commonwealth agencies and federal, county and municipal agencies.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.pa.gov/agencies/psp/programs/pa-starnet",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The PSP PA-STARNet page states P25 Phase II TDMA, 150 towers and greater than 95 percent mobile coverage for all 67 counties."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

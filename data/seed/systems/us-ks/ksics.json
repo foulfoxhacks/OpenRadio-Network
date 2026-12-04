@@ -1,0 +1,25 @@
+{
+  "id": "us-ks-ksics",
+  "slug": "ksics",
+  "name": "KSICS (Kansas Statewide Interoperable Communication System)",
+  "region": "US-KS",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Kansas Department of Transportation",
+  "description": "Kansas's statewide interoperable radio system. KDOT says KSICS uses 76 towers across the state to provide local, regional and statewide radio communication for over 1,400 city, county, state and federal agencies divided into 14 radio zones, and describes it as a fully integrated voice and data P25 system.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.ksdot.gov/about/our-organization/divisions/field-operations/kansas-statewide-interoperable-communication-system-ksics",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The KDOT KSICS page states 76 towers, over 1,400 agencies, 14 radio zones and P25 integrated voice and data."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

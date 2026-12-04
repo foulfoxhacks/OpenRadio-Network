@@ -1,0 +1,25 @@
+{
+  "id": "us-nd-nd-sirn",
+  "slug": "nd-sirn",
+  "name": "SIRN (North Dakota Statewide Interoperable Radio Network)",
+  "region": "US-ND",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "North Dakota Information Technology",
+  "description": "North Dakota's statewide interoperable radio network, created through legislative action and adopting APCO Project 25. NDIT says the network is set for completion in 2027, so statewide coverage is not yet in place; county-level buildout is not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.ndit.nd.gov/statewide-interoperable-radio-network-sirn",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The NDIT SIRN page states the network adopted P25 in 2014 and is set for completion in 2027."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

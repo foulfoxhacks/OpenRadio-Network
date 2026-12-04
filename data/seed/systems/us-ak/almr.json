@@ -1,0 +1,25 @@
+{
+  "id": "us-ak-almr",
+  "slug": "almr",
+  "name": "ALMR (Alaska Land Mobile Radio)",
+  "region": "US-AK",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "State of Alaska, in cooperation with the US Department of Defense and other government entities",
+  "description": "A shared land mobile radio system operated by the State of Alaska with the US Department of Defense and other government entities, and one of the primary daily systems for DOT&PF crews, police and fire departments. Coverage by borough or census area is not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dot.alaska.gov/iways/proj-ALMR.shtml",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 75,
+      "notes": "The DOT&PF Iways ALMR page states the State of Alaska operates ALMR in cooperation with the US Department of Defense and other government entities."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

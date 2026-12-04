@@ -9,9 +9,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -21,9 +34,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -33,9 +59,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -45,9 +84,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -57,9 +109,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -69,9 +134,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -81,9 +159,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -93,9 +184,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -105,9 +209,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -117,9 +234,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -129,9 +259,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -141,9 +284,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -153,9 +309,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -165,9 +334,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -177,9 +359,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -189,9 +384,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -201,9 +409,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -213,9 +434,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -225,9 +459,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -237,9 +484,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -249,9 +509,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -261,9 +534,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -273,9 +559,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -285,9 +584,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -297,9 +609,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -309,9 +634,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -321,9 +659,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -333,9 +684,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -345,9 +709,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -357,9 +734,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -369,9 +759,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -381,9 +784,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -393,9 +809,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -405,9 +834,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -417,9 +859,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -429,9 +884,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -441,9 +909,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -453,9 +934,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -465,9 +959,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -477,9 +984,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -489,9 +1009,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -501,9 +1034,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -513,9 +1059,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -525,9 +1084,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -537,9 +1109,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -549,9 +1134,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -561,9 +1159,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -573,9 +1184,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -585,9 +1209,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -597,9 +1234,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -609,9 +1259,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -621,9 +1284,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -633,9 +1309,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -645,9 +1334,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -657,9 +1359,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -669,9 +1384,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -681,9 +1409,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -693,9 +1434,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -705,9 +1459,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -717,9 +1484,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -729,9 +1509,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -741,9 +1534,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -753,9 +1559,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -765,9 +1584,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -777,9 +1609,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -789,9 +1634,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -801,9 +1659,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -813,9 +1684,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -825,9 +1709,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -837,9 +1734,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -849,9 +1759,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -861,9 +1784,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -873,9 +1809,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -885,9 +1834,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -897,9 +1859,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -909,9 +1884,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -921,9 +1909,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -933,9 +1934,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -945,9 +1959,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -957,9 +1984,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -969,9 +2009,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -981,9 +2034,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -993,9 +2059,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1005,9 +2084,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1017,9 +2109,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1029,9 +2134,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1041,9 +2159,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1053,9 +2184,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1065,9 +2209,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1077,9 +2234,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1089,9 +2259,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1101,9 +2284,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1113,9 +2309,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1125,9 +2334,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1137,9 +2359,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1149,9 +2384,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1161,9 +2409,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1173,9 +2434,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1185,9 +2459,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1197,9 +2484,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1209,9 +2509,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1221,9 +2534,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1233,9 +2559,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1245,9 +2584,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1257,9 +2609,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1269,9 +2634,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1281,9 +2659,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1293,9 +2684,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1305,9 +2709,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1317,9 +2734,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1329,9 +2759,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1341,9 +2784,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1353,9 +2809,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1365,9 +2834,22 @@
    "region": "US-MO",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   },
   {
@@ -1377,9 +2859,22 @@
    "region": "US-MO",
    "kind": "city",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "The state describes MOSWIN as a statewide system covering the whole state. This records statewide infrastructure only: which agencies in this county use it, and any separate local systems, are not yet recorded.",
+    "sources": [
+     {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+     }
+    ],
+    "assessed_at": "2026-12-04"
    }
   }
  ]

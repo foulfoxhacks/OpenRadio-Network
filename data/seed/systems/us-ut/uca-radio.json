@@ -1,0 +1,34 @@
+{
+  "id": "us-ut-uca-radio",
+  "slug": "uca-radio",
+  "name": "Utah Communications Authority statewide radio network",
+  "region": "US-UT",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Utah Communications Authority",
+  "description": "The Utah Communications Authority's Radio Division maintains a statewide 800 MHz trunked radio network and a VHF network, with towers, backhaul and site equipment. UCA says it is upgrading the network to the Project 25 suite of standards; the current air interface is not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.uca911.org/radio",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 75,
+      "notes": "The UCA Radio Division page lists a statewide 800 MHz trunked radio network and VHF network."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.uca911.org/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 75,
+      "notes": "The UCA home page states UCA is upgrading the public safety radio network to comply with P25."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

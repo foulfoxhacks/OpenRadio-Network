@@ -1,0 +1,25 @@
+{
+  "id": "us-de-delaware-p25",
+  "slug": "delaware-p25",
+  "name": "Delaware statewide P25 radio system",
+  "region": "US-DE",
+  "scope": "statewide",
+  "protocol": "p25_phase2",
+  "counties": [],
+  "operator": "Delaware Department of Safety and Homeland Security, Division of Communications",
+  "description": "Delaware's statewide public safety land mobile radio system, managed by the Division of Communications. The state reports that an eight-year, $63 million modernization brought the system to full P25 compliance with TDMA operation across 700 and 800 MHz, and that the legacy 800 MHz system was decommissioned on September 22, 2025.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://news.delaware.gov/2025/09/23/delaware-radio-system-modernization/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "State of Delaware news release (Division of Communications, 2025-09-23): legacy 800 MHz system decommissioned; new statewide system is P25 compliant with TDMA."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

@@ -1,7 +1,7 @@
 # Roadmap
 
 Status labels: **done** (implemented and tested), **partial**, **planned**, **blocked** (external dependency).
-Updated 2026-12-03. A phase is done only when it has working code and test evidence.
+Updated 2026-12-04. A phase is done only when it has working code and test evidence.
 
 | Phase | Item | Status |
 |---|---|---|
@@ -21,9 +21,14 @@ Updated 2026-12-03. A phase is done only when it has working code and test evide
 | 3 | Server-rendered site and talkgroup selection, preview, and validated XML download | done |
 | 3 | Browser-local XML checking and P25 talkgroup alias comparison | done |
 | 3 | Saved profiles and compatibility tests against SDRTrunk binaries | planned |
+| 3 | More export formats: DSDPlus, Trunk Recorder JSON, Unitrunker-compatible | planned (idea) |
+| 3 | Statewide and county playlist generation with automatic validation; configurable listening and autostart settings | planned (idea) |
+| 3 | Public programming API (frequencies, talkgroups, exports) | planned (idea; builds on the read-only API) |
+| 5 | Community-maintained frequency and talkgroup databases | planned (idea; needs contributions and moderation) |
+| UX | Refine the front-page design | planned: once statewide data is in place |
 | 4 Live | Node agent, provider onboarding, eligibility review, audio gateway | planned (schema constraints exist) |
 | 5 Community | Contributions, moderation, verification, reputation | planned (schema exists) |
-| 6 National | Every US state, DC and territory (3,234 county equivalents) with FCC licence pages nationwide (105,771 licence entries, weekly) | done; statewide systems recorded from official state pages for MI, IN, MN, CO, IA, WV and MS (562 counties in progress); other states not started |
+| 6 National | Every US state, DC and territory (3,234 county equivalents) with FCC licence pages nationwide (105,771 licence entries, weekly) | done; statewide systems recorded from official state pages for 17 states (MI, IN, MN, CO, IA, WV, MS, KS, AR, MO, DE, PA, LA, WY, UT, ND, AK); 1,043 counties in progress. ND and AK record the system only (buildout or coverage by area not stated). TN, NC, SC, IL, NE, MD and others still to source |
 | 6 National | Other countries | planned: data-only change |
 | SEO/AEO/GEO | SSR pages, JSON-LD, split sitemaps + XSL, robots, llms.txt, release-blocking audit | done |
 | SEO | IndexNow live (submitted on every deploy); Search Console / Bing verification, webhooks, Discoverability dashboard | Search Console / Bing need site verification by the maintainer |

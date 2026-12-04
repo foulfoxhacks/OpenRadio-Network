@@ -1,0 +1,25 @@
+{
+  "id": "us-mo-moswin",
+  "slug": "moswin",
+  "name": "MOSWIN (Missouri Statewide Interoperability Network)",
+  "region": "US-MO",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Missouri Department of Public Safety, Missouri Interoperability Center",
+  "description": "Missouri's statewide interoperability network, managed by the Missouri Interoperability Center. DPS reports over 150 tower sites statewide serving more than 55,000 radios used by more than 1,500 agencies, operating in P25 trunked mode on a mix of 150 MHz, 700 MHz and 800 MHz public safety spectrum. It carries internal communications for state agencies and is an interoperability platform for local agencies.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.mo.gov/dir/programs/intercomm/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}
