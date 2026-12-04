@@ -1,6 +1,7 @@
 //! OpenRadio public API (read-only, no key required), server-rendered directory pages,
 //! discoverability resources (sitemaps, llms.txt) and the release-blocking SEO audit.
 pub mod audit;
+mod coverage;
 pub mod seo;
 pub mod sql;
 pub mod store;
@@ -28,6 +29,7 @@ pub const REPO_URL: &str = "https://github.com/foulfoxhacks/OpenRadio-Network";
 pub fn router(store: Store) -> Router {
     let api = Router::new()
         .route("/countries", get(countries))
+        .route("/coverage", get(coverage::api))
         .route("/regions", get(regions))
         .route("/regions/{code}/children", get(children))
         .route("/states", get(regions))
@@ -521,6 +523,7 @@ pub fn openapi() -> Value {
                  "contact": {"name": PUBLISHER, "url": REPO_URL}},
         "servers": [{"url": "/api/v1"}],
         "paths": {
+            "/coverage": op("County inventory and documented coverage, with assessment status", vec![pg(), vec![p("region", "ISO 3166-2 region code"), p("q", "County name or FIPS prefix"), p("status", "all, assessed, in_progress or not_assessed")]]),
             "/countries": op("List countries", vec![pg()]),
             "/regions": op("List first-level regions (states, provinces)", vec![pg(), vec![p("country", "ISO 3166-1 alpha-2")]]),
             "/regions/{code}/children": op("Counties of a region with assessment status", vec![pg(), vec![path("code")]]),
