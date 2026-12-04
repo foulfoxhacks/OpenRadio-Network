@@ -1,0 +1,25 @@
+{
+  "id": "us-fl-slers",
+  "slug": "slers",
+  "name": "SLERS (Statewide Law Enforcement Radio System)",
+  "region": "US-FL",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Florida Department of Management Services",
+  "description": "A single digital radio network shared by state law enforcement officers and other participating agencies. DMS describes it as an 800/700 MHz system of 200 microwave, RF multi-site and RF simulcast sites, covering over 60,000 square miles including 25 miles offshore with 98% mobile coverage, and serving over 20,500 radios. The air interface is not yet recorded from an official source.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.dms.myflorida.com/business_operations/telecommunications/public_safety_communications/radio_communications_services/statewide_law_enforcement_radio_system_slers",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The DMS SLERS page states the operator (under section 282.709, Florida Statutes), 800/700 MHz operation, 200 sites, coverage and over 20,500 radios."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

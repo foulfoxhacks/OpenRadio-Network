@@ -1,0 +1,25 @@
+{
+  "id": "us-ca-cris",
+  "slug": "cris",
+  "name": "CRIS (California Radio Interoperable System)",
+  "region": "US-CA",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "California Governor's Office of Emergency Services, Public Safety Communications",
+  "description": "A statewide Project 25 compliant trunked radio system built in phases from a P25 trunking core in Northern California, using 700 MHz trunked repeaters and VHF high-band repeater sites. The current site count is not yet recorded from an official source.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.caloes.ca.gov/office-of-the-director/operations/public-safety-communications/radio-communications-branch/california-radio-interoperable-system-cris/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The Cal OES Radio Communications Branch CRIS page states the P25 compliant trunked design, phased build-out and 700 MHz and VHF high-band sites."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

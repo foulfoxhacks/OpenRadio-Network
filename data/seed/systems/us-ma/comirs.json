@@ -1,0 +1,25 @@
+{
+  "id": "us-ma-comirs",
+  "slug": "comirs",
+  "name": "CoMIRS (Commonwealth of Massachusetts Interoperable Radio System)",
+  "region": "US-MA",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Executive Office of Technology Services and Security",
+  "description": "The Commonwealth's primary voice radio system, serving hundreds of state, local and county public safety agencies. EOTSS, with EOPSS, the State Police and the State 911 Department, is modernizing it in stages that run legacy CoMIRS subsystems alongside new P25 subsystems, so the air interface differs by subsystem during the build-out.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.mass.gov/commonwealth-of-massachusetts-interoperable-radio-system-comirs",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The EOTSS CoMIRS page states the statewide scope, users and the staged legacy-to-P25 modernization."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

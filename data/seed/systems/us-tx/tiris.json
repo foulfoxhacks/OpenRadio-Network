@@ -1,0 +1,25 @@
+{
+  "id": "us-tx-tiris",
+  "slug": "tiris",
+  "name": "TIRIS (Texas Interoperable Radio Interconnect System)",
+  "region": "US-TX",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Texas Statewide Interoperability Coordinator's Office, Texas Department of Public Safety",
+  "description": "Texas's system-of-systems approach to an interoperable statewide radio network. In 2025 it linked four trunked systems (GATRRS, LCRA, NTIRN and TxWARN) and three conventional sites, with further regional systems and conventional sites being added under 2024 grant funding.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.dps.texas.gov/IOD/interop/docs/interopRpt.pdf#page=10",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "Texas DPS 2026 Report on Interoperable Communications, TIRIS section: participating trunked systems and conventional sites in 2025."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "us-dc-citywide-radio",
+  "slug": "citywide-radio",
+  "name": "District of Columbia Citywide Radio System",
+  "region": "US-DC",
+  "scope": "regional",
+  "protocol": "unknown",
+  "counties": [
+    "district-of-columbia"
+  ],
+  "operator": "Office of Unified Communications",
+  "description": "The District's public safety radio system, serving the Metropolitan Police Department, DC Fire and EMS, 22 other District agencies and several regional and federal partners, with over 7,000 radios. The air interface is not yet recorded from an official source.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://ouc.dc.gov/page/ouc-information-technology",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 75,
+      "notes": "The OUC Information Technology page states OUC manages the Citywide Radio System and lists its users and radio count."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

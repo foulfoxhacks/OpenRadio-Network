@@ -1,0 +1,27 @@
+{
+  "id": "us-gu-govguam-lmr",
+  "slug": "govguam-lmr",
+  "name": "Government of Guam public safety radio system",
+  "region": "US-GU",
+  "scope": "regional",
+  "protocol": "unknown",
+  "counties": [
+    "guam"
+  ],
+  "operator": "Guam Police Department",
+  "description": "Guam's public safety land mobile radio system, first implemented in 1989. In January 2025 the Governor's office announced that the Guam Police Department and Motorola Solutions will design, build, deploy and maintain a Project 25 replacement, funded with $11.5 million in ARPA money. The current air interface is not recorded from an official source.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://governor.guam.gov/press_release/govguam-to-upgrade-public-safety-radio-communications-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 70,
+      "notes": "Governor of Guam press release (2025-01-17): 1989 system, GPD and Motorola P25 replacement, $11.5 million ARPA funding."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

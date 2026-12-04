@@ -1,0 +1,25 @@
+{
+  "id": "us-or-or-state-radio",
+  "slug": "or-state-radio",
+  "name": "Oregon State Radio System",
+  "region": "US-OR",
+  "scope": "statewide",
+  "protocol": "p25_phase2",
+  "counties": [],
+  "operator": "Oregon Department of Transportation",
+  "description": "The ODOT state radio system used by ODOT, the Oregon State Police and other state agencies. The Statewide Communications Interoperability Plan describes it as a P25 Phase 2 system of 49 radio sites, linked to several large local trunked systems through ISSI connections.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.oregon.gov/siec/Documents/SCIP/2025-SCIP-Rev-3_Appendix-C-and-D.pdf#page=16",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "Oregon SCIP (November 2025), State Radio System section: ODOT system is P25 Phase 2 with 49 radio sites and ISSI links. Operator stated on page 11."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

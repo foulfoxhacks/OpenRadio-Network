@@ -1,0 +1,25 @@
+{
+  "id": "us-va-stars",
+  "slug": "stars",
+  "name": "STARS (Statewide Agencies Radio System)",
+  "region": "US-VA",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Commonwealth of Virginia (STARS program, Virginia State Police)",
+  "description": "A multi-channel trunked digital voice and data network based on Project 25 technology, built to operate throughout the Commonwealth. The program page lists 23 state agencies covered by the contract.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://vsp.virginia.gov/sections-units-bureaus/bass/communications/statewide-agencies-radio-system-program-stars/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 80,
+      "notes": "The Virginia State Police STARS program page states the system is based on Project 25 technology, trunked digital voice and data, and lists 23 state agencies."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

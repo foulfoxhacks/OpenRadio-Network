@@ -1,0 +1,25 @@
+{
+  "id": "us-ri-riscon",
+  "slug": "riscon",
+  "name": "RISCON (Rhode Island Statewide Communications Network)",
+  "region": "US-RI",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Rhode Island Emergency Management Agency",
+  "description": "A statewide communications system providing voice and data services for emergency responders, government organizations and public safety agencies, and the communications foundation for Rhode Island's emergency operations centers. The air interface and band are not yet recorded from an official source.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://riema.ri.gov/operations-support-branch/rhode-island-communications-statewide-communications-network-riscon",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 75,
+      "notes": "The RIEMA Operations Support Branch RISCON page describes the statewide system and its role."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

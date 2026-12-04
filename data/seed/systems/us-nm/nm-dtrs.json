@@ -1,0 +1,25 @@
+{
+  "id": "us-nm-nm-dtrs",
+  "slug": "nm-dtrs",
+  "name": "DTRS (New Mexico Digital Trunked Radio System)",
+  "region": "US-NM",
+  "scope": "statewide",
+  "protocol": "p25_phase2",
+  "counties": [],
+  "operator": "New Mexico Department of Information Technology, Public Safety Communications Unit",
+  "description": "A 700 and 800 MHz Project 25 Phase II digital trunked radio system open to federal, state, local and tribal agencies. DoIT reports 101 sites online toward a goal of about 170, over 60 agencies, and about 1.8 million calls per month as of April 2026.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.doit.nm.gov/programs/public-safety-radio",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "confidence": 85,
+      "notes": "The DoIT Public Safety Radio Communications page states the operator, 700/800 MHz P25 Phase II, sites, agencies and call volume as of April 2026."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}
