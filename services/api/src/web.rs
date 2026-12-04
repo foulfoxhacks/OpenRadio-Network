@@ -295,6 +295,8 @@ struct Stats {
     systems: usize,
     sites: usize,
     talkgroups: usize,
+    licenses: usize,
+    frequencies: usize,
 }
 fn stats(st: &Store, region: Option<&str>) -> Stats {
     let inr = |r: &str| region.is_none_or(|x| x == r);
@@ -308,6 +310,19 @@ fn stats(st: &Store, region: Option<&str>) -> Stats {
         systems: ss.len(),
         sites: ss.iter().map(|s| s.sites.len()).sum(),
         talkgroups: ss.iter().map(|s| s.talkgroups.len()).sum(),
+        licenses: st
+            .licenses
+            .iter()
+            .filter(|l| inr(&l.region))
+            .map(|l| l.licenses.len())
+            .sum(),
+        frequencies: st
+            .licenses
+            .iter()
+            .filter(|l| inr(&l.region))
+            .flat_map(|l| &l.licenses)
+            .map(|l| l.frequencies.len())
+            .sum(),
     }
 }
 
@@ -347,6 +362,110 @@ fn label<T: serde::Serialize>(v: T) -> String {
         .ok()
         .and_then(|v| v.as_str().map(|s| s.replace('_', " ")))
         .unwrap_or_default()
+}
+
+/// `155.730` → `155.73`; None unless the query is a frequency.
+fn crate_mhz(q: &str) -> Option<String> {
+    let q = q.trim();
+    (q.contains('.') && q.parse::<f64>().is_ok())
+        .then(|| q.trim_end_matches('0').trim_end_matches('.').to_string())
+}
+
+/// FCC radio service codes used by public-safety land-mobile licences.
+fn service(code: &str) -> String {
+    let name = match code {
+        "PW" => "Public Safety Pool",
+        "YW" => "Public Safety Pool, trunked",
+        "SG" => "700 MHz conventional",
+        "SY" => "700 MHz trunked",
+        "SL" => "700 MHz state licence",
+        "GP" => "800 MHz conventional",
+        "YP" => "800 MHz trunked",
+        "GF" => "800 MHz NPSPAC conventional",
+        "YF" => "800 MHz NPSPAC trunked",
+        "QM" => "220 MHz",
+        _ => "",
+    };
+    format!(r#"<abbr title="{name}">{code}</abbr>"#)
+}
+
+/// FCC class station codes (ULS code definitions, 2024-07-18).
+fn station_class(code: &str) -> &'static str {
+    match code {
+        "FB" => "Base",
+        "FB2" => "Mobile relay (repeater)",
+        "FB2C" => "Mobile relay, interconnect",
+        "FB2S" => "Mobile relay, stand-by",
+        "FB2T" => "Mobile relay, temporary",
+        "FB4" => "Community repeater",
+        "FB8" => "Centralized trunk relay",
+        "FBS" => "Base, stand-by",
+        "FBT" => "Base, temporary",
+        "FX" => "Fixed",
+        "FX1" => "Control",
+        "FX2" => "Fixed relay",
+        "FX3" => "Secondary fixed",
+        "FXO" => "Operational fixed",
+        "MO" => "Mobile",
+        "MO3" => "Mobile/vehicular repeater",
+        "MO8" => "Centralized trunk mobile",
+        _ => "",
+    }
+}
+
+/// Voice mode implied by a common emission designator; None when it is not unambiguous.
+fn mode(emission: &str) -> Option<&'static str> {
+    match emission {
+        e if e.ends_with("F3E") => Some("analog FM"),
+        "8K10F1E" | "8K10F1D" | "8K10F1W" => Some("P25 Phase 1"),
+        "9K80D7W" => Some("P25 Phase 2"),
+        e if e.starts_with("7K60FX") => Some("DMR"),
+        e if e.starts_with("4K00F1") => Some("NXDN / dPMR"),
+        _ => None,
+    }
+}
+
+fn license_section(c: &crate::store::CountyLicenses, county: &str) -> String {
+    let mut rows: Vec<(f64, String)> = Vec::new();
+    let (mut nf, trunked) = (0, c.licenses.iter().filter(|l| l.trunked).count());
+    for l in &c.licenses {
+        for f in &l.frequencies {
+            nf += 1;
+            let site = l
+                .locations
+                .iter()
+                .find(|x| x.number == f.location)
+                .and_then(|x| x.city.as_deref())
+                .unwrap_or("");
+            let modes: std::collections::BTreeSet<&str> =
+                f.emission.iter().filter_map(|e| mode(e)).collect();
+            let class = station_class(&f.class);
+            rows.push((
+                f.mhz.parse().unwrap_or(0.0),
+                format!(
+                    r#"<tr><td>{}</td><td>{}</td><td>{}</td><td>{}{}</td><td>{}</td><td>{}{}</td><td>{}</td></tr>"#,
+                    esc(&f.mhz),
+                    esc(&l.licensee),
+                    esc(&l.callsign),
+                    service(&l.service),
+                    if l.trunked { r#" <span class="badge neutral">trunked</span>"# } else { "" },
+                    if class.is_empty() { esc(&f.class) } else { format!(r#"<abbr title="{class}">{}</abbr> {class}"#, esc(&f.class)) },
+                    modes.into_iter().collect::<Vec<_>>().join(", "),
+                    if f.emission.is_empty() { String::new() } else { format!(r#" <span class="meta">{}</span>"#, esc(&f.emission.join(" "))) },
+                    esc(site)
+                ),
+            ));
+        }
+    }
+    rows.sort_by(|a, b| a.0.total_cmp(&b.0));
+    format!(
+        r#"<h2 id="licences">FCC public-safety licences ({n})</h2><p>Active public-safety land-mobile licences in the FCC Universal Licensing System with a transmitter site in {county} (weekly file of {as_of}): {n} licence(s), {nf} frequency assignment(s), {trunked} trunked. A licence shows that a frequency is authorised at a site, not that it is in use or what it carries. Modes are read from the FCC emission designator where it is unambiguous.</p>{filter}<div class="scroll"><table id="lic"><thead><tr><th scope="col">MHz</th><th scope="col">Licensee</th><th scope="col">Callsign</th><th scope="col">Service</th><th scope="col">Station class</th><th scope="col">Mode / emission</th><th scope="col">Site</th></tr></thead><tbody>{rows}</tbody></table></div><p class="meta">Source: FCC Universal Licensing System public access files (l_LMpriv). Licences held by individuals and all contact details are excluded.</p>"#,
+        n = c.licenses.len(),
+        county = esc(county),
+        as_of = esc(&c.as_of),
+        filter = filter_box("lic", "Filter by frequency, licensee, callsign or mode"),
+        rows = rows.into_iter().map(|r| r.1).collect::<String>()
+    )
 }
 
 const LEVELS: [(&str, &str, &str); 5] = [
@@ -408,7 +527,8 @@ async fn home(State(st): State<AppState>) -> Html<String> {
             (all.counties.to_string(), "Counties tracked"),
             (all.assessed.to_string(), "Counties assessed"),
             (all.systems.to_string(), "Radio systems"),
-            (all.sites.to_string(), "Sites"),
+            (all.licenses.to_string(), "FCC licences"),
+            (all.frequencies.to_string(), "Licensed frequencies"),
             (all.talkgroups.to_string(), "Talkgroups"),
             (
                 format!("{cleared}/{}", st.registry.sources.len()),
@@ -422,13 +542,14 @@ async fn home(State(st): State<AppState>) -> Html<String> {
             let s = stats(&st, Some(&r.code));
             let _ = write!(
                 body,
-                r#"<article class="card"><h3><a href="{}">{}, {}</a></h3>{}<p class="meta">{} system record(s) · {} talkgroup(s)</p></article>"#,
+                r#"<article class="card"><h3><a href="{}">{}, {}</a></h3>{}<p class="meta">{} system record(s) · {} talkgroup(s) · {} FCC licence(s)</p></article>"#,
                 Store::region_path(c, r),
                 esc(&r.name),
                 esc(&c.name),
                 meter(s.assessed, s.counties, "Counties assessed"),
                 s.systems,
-                s.talkgroups
+                s.talkgroups,
+                s.licenses
             );
         }
     }
@@ -570,8 +691,8 @@ async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String
             (s.assessed.to_string(), "Assessed"),
             (s.in_progress.to_string(), "In progress"),
             (s.systems.to_string(), "Systems"),
-            (s.sites.to_string(), "Sites"),
             (s.talkgroups.to_string(), "Talkgroups"),
+            (s.frequencies.to_string(), "Licensed frequencies"),
         ]),
         meter(s.assessed, s.counties, "Counties assessed"),
         name = esc(&r.name),
@@ -586,19 +707,24 @@ async fn region(State(st): State<AppState>, Path((cs, rs)): Path<(String, String
     }
     let _ = write!(
         body,
-        r#"<h2>County inventory</h2>{}<div class="scroll"><table id="counties"><thead><tr><th scope="col">County</th><th scope="col">FIPS</th><th scope="col">Assessment</th><th scope="col">Statewide system</th><th scope="col">Independent systems</th></tr></thead><tbody>"#,
+        r#"<h2>County inventory</h2>{}<div class="scroll"><table id="counties"><thead><tr><th scope="col">County</th><th scope="col">FIPS</th><th scope="col">Assessment</th><th scope="col">Statewide system</th><th scope="col">Independent systems</th><th scope="col">FCC frequencies</th></tr></thead><tbody>"#,
         filter_box("counties", "Filter counties by name or FIPS")
     );
     for k in &counties {
         let _ = write!(
             body,
-            r#"<tr><td><a href="{}">{}</a></td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
+            r#"<tr><td><a href="{}">{}</a></td><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
             st.county_path(k),
             esc(&k.display_name()),
             k.fips,
             badge(k.assessment.status),
             badge(k.assessment.statewide_system_presence),
-            badge(k.assessment.independent_systems)
+            badge(k.assessment.independent_systems),
+            st.licenses_in(k).map_or(0, |l| l
+                .licenses
+                .iter()
+                .map(|x| x.frequencies.len())
+                .sum::<usize>())
         );
     }
     body.push_str(r#"</tbody></table></div><p class="meta">County names and FIPS codes: US Census Bureau. What each status means: <a href="/about/sources/#assessment">county assessment</a>.</p>"#);
@@ -635,6 +761,7 @@ async fn county(
         .count();
     let name = k.display_name();
     let path = st.county_path(k);
+    let lic = st.licenses_in(k).filter(|l| !l.licenses.is_empty());
     let mut body = format!(
         r#"<p class="lede">{} is in {}, {} (FIPS {}). Open-Radio Network assessment status: {}.</p>{}"#,
         esc(&name),
@@ -651,6 +778,10 @@ async fn county(
             ("Statewide system", badge(a.statewide_system_presence)),
             ("Independent systems", badge(a.independent_systems)),
             ("Talkgroups recorded", tgs.to_string()),
+            (
+                "FCC licences",
+                lic.map_or(0, |l| l.licenses.len()).to_string()
+            ),
             (
                 "Last assessed",
                 a.assessed_at
@@ -698,6 +829,9 @@ async fn county(
         }
         body.push_str("</ul>");
     }
+    if let Some(l) = lic {
+        body.push_str(&license_section(l, &name));
+    }
     let mut needs = Vec::new();
     if a.status != AssessmentStatus::Assessed {
         needs.push(format!("A county assessment citing official publications or FCC licence records (currently {}).", label(a.status)));
@@ -716,7 +850,10 @@ async fn county(
         ));
     }
     if a.independent_systems == Presence::Unknown {
-        needs.push(format!("Whether county or municipal agencies in {} run their own radio systems or conventional channels.", esc(&name)));
+        needs.push(match lic {
+            Some(l) => format!("Which of the {} FCC licences below are in active use, and whether any form a trunked or conventional system run by agencies in {}.", l.licenses.len(), esc(&name)),
+            None => format!("Whether county or municipal agencies in {} run their own radio systems or conventional channels.", esc(&name)),
+        });
     }
     if local.is_empty() {
         needs.push(
@@ -1084,10 +1221,56 @@ async fn search(State(st): State<AppState>, Query(sq): Query<SearchQuery>) -> Ht
             }
             body.push_str("</tbody></table>");
         }
+        let up = q.to_uppercase();
+        let m = crate_mhz(&q);
+        let ls: Vec<(&crate::store::CountyLicenses, &crate::store::License)> = st
+            .licenses
+            .iter()
+            .flat_map(|c| c.licenses.iter().map(move |l| (c, l)))
+            .filter(|(_, l)| {
+                l.callsign == up
+                    || (up.len() > 3 && l.licensee.contains(&up))
+                    || l.frequencies.iter().any(|f| Some(&f.mhz) == m.as_ref())
+            })
+            .take(100)
+            .collect();
+        if !ls.is_empty() {
+            hits += ls.len();
+            let _ = write!(
+                body,
+                r#"<h2>FCC licences ({})</h2><table><thead><tr><th scope="col">Callsign</th><th scope="col">Licensee</th><th scope="col">Service</th><th scope="col">County</th><th scope="col">Frequencies</th></tr></thead><tbody>"#,
+                ls.len()
+            );
+            for (c, l) in ls {
+                let county = st.county(&c.region, &c.county);
+                let _ = write!(
+                    body,
+                    r#"<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>"#,
+                    esc(&l.callsign),
+                    esc(&l.licensee),
+                    service(&l.service),
+                    county
+                        .map(|k| format!(
+                            r#"<a href="{}#licences">{}</a>"#,
+                            st.county_path(k),
+                            esc(&k.display_name())
+                        ))
+                        .unwrap_or_default(),
+                    l.frequencies
+                        .iter()
+                        .map(|f| f.mhz.as_str())
+                        .collect::<std::collections::BTreeSet<_>>()
+                        .into_iter()
+                        .collect::<Vec<_>>()
+                        .join(", ")
+                );
+            }
+            body.push_str("</tbody></table>");
+        }
         if hits == 0 {
             let _ = write!(
                 body,
-                "<p>No records match “{}”. Counties match by name or five-digit FIPS code, systems by name or operator, and talkgroups by decimal ID, alpha tag, description or agency.</p>",
+                "<p>No records match “{}”. Counties match by name or five-digit FIPS code, systems by name or operator, talkgroups by decimal ID, alpha tag, description or agency, and FCC licences by callsign, licensee or exact frequency in MHz.</p>",
                 esc(&q)
             );
         }

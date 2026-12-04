@@ -44,6 +44,7 @@ pub fn router(store: Store) -> Router {
         .route("/agencies", get(agencies))
         .route("/feeds", get(feeds))
         .route("/feeds/{id}/status", get(|| async { not_found("feed") }))
+        .route("/licenses", get(licenses))
         .route("/sources", get(sources))
         .route("/sources/{id}", get(source))
         .route("/openapi.json", get(|| async { Json(openapi()) }))
@@ -108,6 +109,36 @@ impl Filter {
 }
 
 pub const MAX_LIMIT: usize = 1000;
+
+async fn licenses(State(st): State<AppState>, Query(f): Query<Filter>) -> Json<Value> {
+    let q = f.q.as_deref().map(str::to_uppercase);
+    let mhz = f.mhz.as_deref().map(|m| {
+        m.trim()
+            .trim_end_matches('0')
+            .trim_end_matches('.')
+            .to_string()
+    });
+    let mut rows = Vec::new();
+    for c in st
+        .licenses
+        .iter()
+        .filter(|c| f.region_ok(&c.region) && f.county_ok(&st, &c.region, Some(&c.county)))
+    {
+        for l in &c.licenses {
+            let qok = q
+                .as_deref()
+                .is_none_or(|q| l.callsign == q || l.licensee.contains(q));
+            if qok
+                && mhz
+                    .as_deref()
+                    .is_none_or(|m| l.frequencies.iter().any(|x| x.mhz == m))
+            {
+                rows.push(json!({"region": c.region, "county": c.county, "fips": c.fips, "as_of": c.as_of, "license": l}));
+            }
+        }
+    }
+    page(&st, rows, &f, &["fcc-uls"])
+}
 
 /// Standard envelope: paginated data plus attribution/licensing for every source represented.
 fn page(st: &Store, items: Vec<Value>, f: &Filter, sources: &[&str]) -> Json<Value> {
@@ -535,6 +566,7 @@ pub fn openapi() -> Value {
             "/frequencies": op("Search frequencies", vec![pg(), geo(), vec![p("mhz", "e.g. 851.0125")]]),
             "/agencies": op("Agencies", vec![pg(), geo()]),
             "/feeds": op("Authorized live feeds", vec![pg(), geo()]),
+            "/licenses": op("FCC ULS public-safety licences by county (active licences, sites in the county only)", vec![pg(), geo(), vec![p("q", "callsign or licensee name"), p("mhz", "e.g. 155.73")]]),
             "/sources": op("Source registry with policy status", vec![pg()]),
             "/sources/{id}": op("One source's policy", vec![vec![path("id")]])
         }

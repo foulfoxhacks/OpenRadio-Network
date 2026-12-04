@@ -204,8 +204,16 @@ async fn pages_are_crawlable_and_thin_pages_noindexed() {
     assert!(!html.contains("noindex"));
     let (_, _, county) = get("/countries/united-states/ohio/montgomery-county/").await;
     assert!(
+        !county.contains("noindex") && county.contains(r#"id="licences""#),
+        "county with FCC licence records is indexable"
+    );
+    // Thin-page rule: the same county without any records falls back to noindex.
+    let mut thin = store();
+    thin.licenses.retain(|l| l.county != "montgomery-county");
+    let (_, _, county) = get_with(thin, "/countries/united-states/ohio/montgomery-county/").await;
+    assert!(
         county.contains(r#"content="noindex,follow""#),
-        "unassessed county must be noindex"
+        "unassessed county without records must be noindex"
     );
     let (_, ct, idx) = get("/sitemap.xml").await;
     assert!(
@@ -217,7 +225,7 @@ async fn pages_are_crawlable_and_thin_pages_noindexed() {
     let (_, _, regions) = get("/sitemaps/regions.xml").await;
     assert!(
         regions.contains("/countries/united-states/ohio/</loc>")
-            && !regions.contains("montgomery-county")
+            && regions.contains("montgomery-county")
     );
     assert_eq!(get("/sitemaps/bogus.xml").await.0, 404);
     assert_eq!(get("/countries/united-states/ohio/atlantis/").await.0, 404);
@@ -329,4 +337,17 @@ fn seed_sql_loads_only_admitted_sources_and_is_idempotent_shaped() {
     assert!(sql.contains("observation->>'origin' = 'seed'"));
     // Quotes in data are escaped.
     assert!(!sql.contains("O'") || sql.contains("O''"));
+}
+
+#[tokio::test]
+async fn fcc_licences_are_served_with_attribution() {
+    let v = json("/api/v1/licenses?region=US-OH&county=Montgomery&limit=1").await;
+    assert!(v["meta"]["total"].as_u64().unwrap() > 0);
+    assert_eq!(v["meta"]["attribution"][0]["source"], "fcc-uls");
+    let lic = &v["data"][0]["license"];
+    assert!(lic["callsign"].is_string() && lic["frequencies"].is_array());
+    assert_eq!(
+        json("/api/v1/licenses?region=US-XX").await["meta"]["total"],
+        0
+    );
 }

@@ -24,6 +24,49 @@ pub struct Store {
     pub base_url: String,
     /// Records removed by policy at load time (count only; never served).
     pub withheld: usize,
+    /// FCC ULS public-safety licences by county (`data/seed/licenses/<region>/<county>.json`).
+    pub licenses: Vec<CountyLicenses>,
+}
+
+/// Licence file written by `tools/uls` for one county. Only fields the `fcc-uls` policy permits.
+#[derive(Debug, Clone, serde::Deserialize, serde::Serialize)]
+pub struct CountyLicenses {
+    pub source_id: String,
+    pub dataset: String,
+    pub as_of: String,
+    pub county: String,
+    pub fips: String,
+    pub licenses: Vec<License>,
+    /// Region code, from the file's directory (`us-oh` → `US-OH`).
+    #[serde(default)]
+    pub region: String,
+}
+#[derive(Debug, Clone, serde::Deserialize, serde::Serialize)]
+pub struct License {
+    pub callsign: String,
+    pub licensee: String,
+    pub service: String,
+    pub trunked: bool,
+    pub granted: Option<String>,
+    pub expires: Option<String>,
+    pub locations: Vec<LicenseLocation>,
+    pub frequencies: Vec<LicenseFrequency>,
+}
+#[derive(Debug, Clone, serde::Deserialize, serde::Serialize)]
+pub struct LicenseLocation {
+    pub number: u32,
+    pub city: Option<String>,
+    pub lat: Option<f64>,
+    pub lon: Option<f64>,
+}
+#[derive(Debug, Clone, serde::Deserialize, serde::Serialize)]
+pub struct LicenseFrequency {
+    pub mhz: String,
+    pub location: u32,
+    #[serde(default)]
+    pub class: String,
+    #[serde(default)]
+    pub emission: Vec<String>,
 }
 
 fn json_files(dir: &Path) -> Vec<PathBuf> {
@@ -113,6 +156,7 @@ impl Store {
             today: today.into(),
             base_url: base_url.trim_end_matches('/').into(),
             withheld: 0,
+            licenses: Vec::new(),
         };
         store.check_references(&systems)?;
         for s in &mut systems {
@@ -125,6 +169,25 @@ impl Store {
         systems.retain(|s| store.exposable(&s.provenance));
         store.withheld += n - systems.len();
         store.systems = systems;
+        for (p, s) in under("licenses/") {
+            let mut f: CountyLicenses = parse(p, s)?;
+            f.region = p.split('/').nth(1).unwrap_or("").to_uppercase();
+            if store.county(&f.region, &f.county).is_none() {
+                return Err(LoadError::Invalid(format!(
+                    "{p}: unknown county `{}`",
+                    f.county
+                )));
+            }
+            if store
+                .registry
+                .get(&f.source_id)
+                .is_some_and(|s| s.publicly_exposable(today))
+            {
+                store.licenses.push(f)
+            } else {
+                store.withheld += f.licenses.len()
+            }
+        }
         Ok(store)
     }
 
@@ -256,6 +319,12 @@ impl Store {
     pub fn county_indexable(&self, c: &County) -> bool {
         c.assessment.status != AssessmentStatus::NotAssessed
             || self.systems_in_county(c).next().is_some()
+            || self.licenses_in(c).is_some_and(|l| !l.licenses.is_empty())
+    }
+    pub fn licenses_in(&self, c: &County) -> Option<&CountyLicenses> {
+        self.licenses
+            .iter()
+            .find(|l| l.region == c.region && l.county == c.slug)
     }
     /// A system page is indexable once it has a description, sites or talkgroups.
     pub fn system_indexable(s: &RadioSystem) -> bool {
