@@ -17,7 +17,8 @@ Updated 2026-12-03. A phase is done only when it has working code and test evide
 | 2 | Search by exact frequency or hexadecimal talkgroup ID | done |
 | 2 | MARCS-IP sites/talkgroups, independent systems | planned: needs permitted sources |
 | 3 Studio | SDRTrunk v4 render / validate / CSV import / diff, API download | done |
-| 3 | Selection UI, saved profiles, compatibility tests against SDRTrunk binaries | planned |
+| 3 | Server-rendered site and talkgroup selection, preview, and validated XML download | done |
+| 3 | Saved profiles and compatibility tests against SDRTrunk binaries | planned |
 | 4 Live | Node agent, provider onboarding, eligibility review, audio gateway | planned (schema constraints exist) |
 | 5 Community | Contributions, moderation, verification, reputation | planned (schema exists) |
 | 6 National | More states and countries | planned: data-only change |

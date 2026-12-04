@@ -394,3 +394,104 @@ async fn search_matches_published_site_frequencies_and_hex_talkgroups() {
     assert!(body.contains("Example TG"));
     let _ = std::fs::remove_dir_all(&dir);
 }
+
+#[tokio::test]
+async fn studio_explains_missing_seed_data() {
+    let (_, _, catalog) = get("/tools/sdrtrunk/").await;
+    assert!(catalog.contains("SDRTrunk Studio"));
+    assert!(catalog.contains("Needs a documented control channel"));
+    assert!(catalog.contains("/tools/sdrtrunk/marcs-ip/"));
+    let (_, _, detail) = get("/tools/sdrtrunk/marcs-ip/").await;
+    assert!(detail.contains("noindex,follow"));
+    assert!(detail.contains("The directory needs a sourced P25 control channel"));
+    assert!(!detail.contains("Preview playlist"));
+}
+
+#[tokio::test]
+async fn studio_previews_and_downloads_the_selected_public_records() {
+    let fixture = format!(
+        r#"{{"id":"demo","slug":"demo","name":"Test P25","region":"US-OH","scope":"county","protocol":"p25","provenance":{},
+             "sites":[{{"id":"north","name":"North Site","control_channels":[851012500],"provenance":{}}},
+                      {{"id":"south","name":"South Site","control_channels":[852012500],"provenance":{}}}],
+             "talkgroups":[{{"id":42,"alpha_tag":"Test Dispatch","provenance":{}}},
+                           {{"id":43,"alpha_tag":"Test Encrypted","encrypted":true,"provenance":{}}},
+                           {{"id":44,"alpha_tag":"Test Private","provenance":{}}}]}}"#,
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("openradio-community"),
+        prov("user-import")
+    );
+    let dir = temp_data("studio", &[("system.json", fixture)]);
+    let app = router(Store::load(&dir, TODAY, BASE).unwrap());
+    let post = |fields: String| {
+        app.clone().oneshot(
+            Request::post("/tools/sdrtrunk/demo/")
+                .header("content-type", "application/x-www-form-urlencoded")
+                .body(Body::from(fields))
+                .unwrap(),
+        )
+    };
+    let choices = "site%3Anorth=on&modulation=cqpsk&talkgroup_mode=selected&talkgroup%3A42=on&talkgroup%3A43=on&talkgroup%3A44=on";
+    let preview = post(format!("{choices}&action=preview")).await.unwrap();
+    assert_eq!(preview.status(), 200);
+    assert_eq!(preview.headers()["cache-control"], "no-store");
+    let preview = String::from_utf8(
+        preview
+            .into_body()
+            .collect()
+            .await
+            .unwrap()
+            .to_bytes()
+            .to_vec(),
+    )
+    .unwrap();
+    assert!(preview.contains("1 site channels · 1 aliases · CQPSK"));
+    assert!(preview.contains("851.012500 MHz"));
+    assert!(!preview.contains("Test Private"));
+    let download = post(format!("{choices}&action=download")).await.unwrap();
+    assert_eq!(download.status(), 200);
+    assert!(
+        download.headers()["content-disposition"]
+            .to_str()
+            .unwrap()
+            .contains("demo-sdrtrunk.xml")
+    );
+    let xml = String::from_utf8(
+        download
+            .into_body()
+            .collect()
+            .await
+            .unwrap()
+            .to_bytes()
+            .to_vec(),
+    )
+    .unwrap();
+    assert!(xml.contains("Test Dispatch") && !xml.contains("Test Encrypted"));
+    assert!(xml.contains("North Site") && !xml.contains("South Site"));
+    assert!(openradio_sdrtrunk::validate(&xml).ok());
+    let no_aliases =
+        post("site%3Anorth=on&modulation=c4fm&talkgroup_mode=none&action=download".into())
+            .await
+            .unwrap();
+    assert_eq!(no_aliases.status(), 200);
+    let xml = String::from_utf8(
+        no_aliases
+            .into_body()
+            .collect()
+            .await
+            .unwrap()
+            .to_bytes()
+            .to_vec(),
+    )
+    .unwrap();
+    let report = openradio_sdrtrunk::validate(&xml);
+    assert!(report.ok() && report.channels == 1 && report.aliases.is_empty());
+    let invalid =
+        post("site%3Aunknown=on&modulation=c4fm&talkgroup_mode=all&action=download".into())
+            .await
+            .unwrap();
+    assert_eq!(invalid.status(), 422);
+    let _ = std::fs::remove_dir_all(&dir);
+}

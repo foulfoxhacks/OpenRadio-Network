@@ -16,7 +16,7 @@ use axum::{
     routing::get,
 };
 use openradio_sdrtrunk::{ControlChannel, Modulation, PlaylistSpec, TalkgroupAlias};
-use openradio_types::{Provenance, RadioSystem};
+use openradio_types::{Provenance, RadioSystem, Site, Talkgroup};
 use serde::Deserialize;
 use serde_json::{Value, json};
 use std::sync::Arc;
@@ -443,16 +443,42 @@ async fn sdrtrunk_playlist(
     } else {
         Modulation::C4FM
     };
-    let spec = PlaylistSpec {
+    let spec = playlist_spec(
+        s,
+        modulation,
+        |site| sites.as_ref().is_none_or(|w| w.contains(&site.id)),
+        |tg| {
+            !(q.skip_encrypted.unwrap_or(true) && tg.encrypted)
+                && tgs
+                    .as_ref()
+                    .is_none_or(|w| w.contains(&tg.id.get().to_string()))
+        },
+    );
+    if spec.channels.is_empty() {
+        return (StatusCode::UNPROCESSABLE_ENTITY, Json(json!({"error": "no verified control channels are published for this system/site selection yet"}))).into_response();
+    }
+    match openradio_sdrtrunk::render(&spec) {
+        Ok(xml) => playlist_download(s, xml),
+        Err(e) => (
+            StatusCode::UNPROCESSABLE_ENTITY,
+            Json(json!({"errors": e.iter().map(|x| x.to_string()).collect::<Vec<_>>()})),
+        )
+            .into_response(),
+    }
+}
+
+fn playlist_spec(
+    s: &RadioSystem,
+    modulation: Modulation,
+    include_site: impl Fn(&Site) -> bool,
+    include_talkgroup: impl Fn(&Talkgroup) -> bool,
+) -> PlaylistSpec {
+    PlaylistSpec {
         alias_list: s.name.clone(),
         aliases: s
             .talkgroups
             .iter()
-            .filter(|t| !(q.skip_encrypted.unwrap_or(true) && t.encrypted))
-            .filter(|t| {
-                tgs.as_ref()
-                    .is_none_or(|w| w.contains(&t.id.get().to_string()))
-            })
+            .filter(|t| include_talkgroup(t))
             .map(|t| TalkgroupAlias {
                 talkgroup: t.id,
                 name: t.alpha_tag.clone(),
@@ -465,9 +491,7 @@ async fn sdrtrunk_playlist(
         channels: s
             .sites
             .iter()
-            .filter(|x| {
-                !x.control_channels.is_empty() && sites.as_ref().is_none_or(|w| w.contains(&x.id))
-            })
+            .filter(|x| !x.control_channels.is_empty() && include_site(x))
             .map(|x| ControlChannel {
                 system: s.name.clone(),
                 site: x.name.clone(),
@@ -478,31 +502,24 @@ async fn sdrtrunk_playlist(
                 traffic_channel_pool_size: None,
             })
             .collect(),
-    };
-    if spec.channels.is_empty() {
-        return (StatusCode::UNPROCESSABLE_ENTITY, Json(json!({"error": "no verified control channels are published for this system/site selection yet"}))).into_response();
     }
-    match openradio_sdrtrunk::render(&spec) {
-        Ok(xml) => (
-            [
-                (
-                    header::CONTENT_TYPE,
-                    "application/xml; charset=utf-8".to_string(),
-                ),
-                (
-                    header::CONTENT_DISPOSITION,
-                    format!("attachment; filename=\"{}-sdrtrunk.xml\"", s.slug),
-                ),
-            ],
-            xml,
-        )
-            .into_response(),
-        Err(e) => (
-            StatusCode::UNPROCESSABLE_ENTITY,
-            Json(json!({"errors": e.iter().map(|x| x.to_string()).collect::<Vec<_>>()})),
-        )
-            .into_response(),
-    }
+}
+
+fn playlist_download(s: &RadioSystem, xml: String) -> Response {
+    (
+        [
+            (
+                header::CONTENT_TYPE,
+                "application/xml; charset=utf-8".to_string(),
+            ),
+            (
+                header::CONTENT_DISPOSITION,
+                format!("attachment; filename=\"{}-sdrtrunk.xml\"", s.slug),
+            ),
+        ],
+        xml,
+    )
+        .into_response()
 }
 
 pub fn openapi() -> Value {
