@@ -1,7 +1,7 @@
 # Builds the Cloudflare Worker (services/edge) and deploys it to openradio.foulfoxhacks.dev, then
 # notifies IndexNow of every indexable URL. Runs on pushes to main that change the site or data, on
 # demand, and from uls-refresh. Needs the CLOUDFLARE_API_TOKEN secret (Workers Scripts: Edit,
-# Workers Routes / custom domains on the zone) and the CLOUDFLARE_ACCOUNT_ID variable; without them
+# Workers Routes / custom domains on the zone) and CLOUDFLARE_ACCOUNT_ID (secret or variable); without them
 # the job reports that deployment is not configured and succeeds without deploying.
 name: deploy
 on:
@@ -12,6 +12,8 @@ on:
   workflow_call:
     secrets:
       CLOUDFLARE_API_TOKEN:
+        required: false
+      CLOUDFLARE_ACCOUNT_ID:
         required: false
 permissions:
   contents: read
@@ -24,14 +26,14 @@ jobs:
     environment: production
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || vars.CLOUDFLARE_ACCOUNT_ID }}
       OPENRADIO_BASE_URL: https://openradio.foulfoxhacks.dev
     steps:
       - name: Check configuration
         id: cfg
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
-            echo "::warning::Deployment not configured: add the CLOUDFLARE_API_TOKEN secret and CLOUDFLARE_ACCOUNT_ID variable to the production environment."
+            echo "::warning::Deployment not configured: add the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID repository secrets."
             echo "ready=false" >> "$GITHUB_OUTPUT"
           else
             echo "ready=true" >> "$GITHUB_OUTPUT"

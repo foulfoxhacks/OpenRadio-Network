@@ -39,11 +39,12 @@ steps above.
 
 `.github/workflows/deploy.yml` builds and deploys on every push to `main` that changes the site or
 data, on demand, and after a weekly data refresh. It runs the release audit first, smoke-tests the
-live site afterwards, and then notifies IndexNow. It needs, in the `production` environment:
+live site afterwards, and then notifies IndexNow. It needs two repository (or `production`
+environment) secrets:
 
-- secret `CLOUDFLARE_API_TOKEN`: an API token with Workers Scripts Edit and Workers Routes Edit on
-  the `foulfoxhacks.dev` zone;
-- variable `CLOUDFLARE_ACCOUNT_ID`.
+- `CLOUDFLARE_API_TOKEN`: an API token with Workers Scripts Edit and Workers Routes Edit on the
+  `foulfoxhacks.dev` zone;
+- `CLOUDFLARE_ACCOUNT_ID` (a variable of the same name also works).
 
 Until both exist the job warns and skips deployment.
 
