@@ -2,6 +2,7 @@
 //! self-referencing canonical URL, breadcrumbs, a JSON-LD graph that mirrors visible content, and
 //! `noindex` when it does not yet carry useful information (thin-page rule).
 mod coverage;
+mod studio;
 
 use crate::{AppState, PUBLISHER, REPO_URL, Store};
 use axum::{
@@ -108,7 +109,7 @@ pub fn routes() -> Router<AppState> {
         .route("/countries/{country}/{region}/{county}/", get(county))
         .route("/systems/", get(systems))
         .route("/systems/{slug}/", get(system))
-        .route("/tools/sdrtrunk/", get(sdrtrunk_tool))
+        .merge(studio::routes())
         .route("/api/docs/", get(api_docs))
         .route("/about/sources/", get(sources))
         .route("/search/", get(search))
@@ -221,7 +222,7 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 <link rel="stylesheet" href="/assets/site.css"><link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
 <script type="application/ld+json">{ld}</script><script src="/assets/site.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="bar"><nav aria-label="Primary"><a class="brand" href="/" aria-label="Open-Radio Network home">{mark}<span class="wm"><span class="wm1">OPEN-RADIO</span><span class="wm2">NETWORK</span></span></a><a href="/countries/">Directory</a><a href="/coverage/">Coverage</a><a href="/systems/">Systems</a><a href="/tools/sdrtrunk/">Playlist Builder</a><a href="/api/docs/">API</a><a href="/about/sources/">Sources</a><form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the directory"></form></nav></header>
+<header class="bar"><nav aria-label="Primary"><a class="brand" href="/" aria-label="Open-Radio Network home">{mark}<span class="wm"><span class="wm1">OPEN-RADIO</span><span class="wm2">NETWORK</span></span></a><a href="/countries/">Directory</a><a href="/coverage/">Coverage</a><a href="/systems/">Systems</a><a href="/tools/sdrtrunk/">SDRTrunk Studio</a><a href="/api/docs/">API</a><a href="/about/sources/">Sources</a><form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the directory"></form></nav></header>
 {nav}
 <main id="main"{home_class}>{heading}
 {body}</main>
@@ -441,7 +442,7 @@ async fn home(State(st): State<AppState>) -> Html<String> {
     }
     body.push_str(r#"</section><section aria-labelledby="tools-title"><h2 id="tools-title">Work with the directory</h2><div class="directory-tools">
 <article><h3><a href="/coverage/compare/">Compare two counties</a></h3><p>Check assessment status and see which published systems are tied to each county. Share a direct link to your comparison.</p></article>
-<article><h3><a href="/tools/sdrtrunk/">Build an SDRTrunk playlist</a></h3><p>Download XML for systems with documented control channels and see what each system still needs.</p></article>
+<article><h3><a href="/tools/sdrtrunk/">Build an SDRTrunk playlist</a></h3><p>Choose published sites and talkgroups, preview the selection, and download SDRTrunk XML.</p></article>
 <article><h3><a href="/api/docs/">Use the open API</a></h3><p>Get coverage and radio records as JSON with source attribution. Access is free and needs no API key.</p></article>
 <article><h3><a href="/about/sources/">Check the sources</a></h3><p>See where the records came from, what the verification labels mean, and which sources are cleared to publish.</p></article>
 </div></section>"#);
@@ -957,7 +958,11 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         body,
         r#"</tbody></table><h2>Download</h2><ul class="dl"><li><a href="/api/v1/systems/{0}">System record (JSON)</a></li><li><a href="/api/v1/systems/{0}/sites">Sites (JSON)</a></li><li><a href="/api/v1/systems/{0}/talkgroups">Talkgroups (JSON)</a></li><li>{xml}</li></ul><p>{1}</p>"#,
         s.slug,
-        contribute(&st, &path, &s.name, "Report a correction or add a source")
+        format_args!(
+            r#"<a class="btn" href="{}">Open in SDRTrunk Studio</a> {}"#,
+            studio::system_path(s),
+            contribute(&st, &path, &s.name, "Report a correction or add a source")
+        )
     );
     let url = format!("{}{path}", st.base_url);
     let ld = json!({"@type": "Dataset", "@id": format!("{url}#dataset"), "name": s.name, "description": s.description.clone().unwrap_or_else(|| format!("Radio system record for {}", s.name)),
@@ -1169,65 +1174,6 @@ fn frequency_matches(
         .collect()
 }
 
-async fn sdrtrunk_tool(State(st): State<AppState>) -> Html<String> {
-    let ready: Vec<&RadioSystem> = st
-        .systems
-        .iter()
-        .filter(|s| s.sites.iter().any(|x| !x.control_channels.is_empty()))
-        .collect();
-    let mut body = format!(
-        r#"<p class="lede">Build an SDRTrunk playlist (version 4 XML) from verified system data. The output format is checked against {}. In SDRTrunk, add the downloaded file as a playlist from the playlist editor.</p><h2>Build a playlist</h2>"#,
-        openradio_sdrtrunk::VERIFIED_AGAINST
-    );
-    if ready.is_empty() {
-        body.push_str(r#"<p class="notice">No system has a site with a verified control channel yet, so no playlist can be generated. A playlist needs at least one site whose control-channel frequency comes from a cited source; talkgroups are optional.</p>"#);
-    } else {
-        body.push_str(r#"<form class="builder" id="playlist" method="get" data-action="/api/v1/systems/{slug}/sdrtrunk.xml"><label>System<select name="system" required>"#);
-        for s in &ready {
-            let _ = write!(
-                body,
-                r#"<option value="{}">{}</option>"#,
-                s.slug,
-                esc(&s.name)
-            );
-        }
-        body.push_str(r#"</select></label><label>Talkgroups (decimal IDs, comma-separated; empty for all)<input name="talkgroups" inputmode="numeric" pattern="[0-9, ]*"></label><label>Sites (site IDs, comma-separated; empty for all)<input name="sites"></label><label>Modulation<select name="modulation"><option value="">SDRTrunk default</option><option value="c4fm">C4FM</option><option value="cqpsk">CQPSK (LSM / simulcast)</option></select></label><label class="check"><input type="checkbox" name="skip_encrypted" value="false"> Include encrypted talkgroups</label><button>Download playlist</button></form>"#);
-    }
-    body.push_str(r#"<h2>Systems</h2><table><thead><tr><th scope="col">System</th><th scope="col">Sites with control channels</th><th scope="col">Talkgroups</th><th scope="col">Playlist</th></tr></thead><tbody>"#);
-    for s in &st.systems {
-        let n = s
-            .sites
-            .iter()
-            .filter(|x| !x.control_channels.is_empty())
-            .count();
-        let link = if n == 0 {
-            "needs a verified control channel".to_string()
-        } else {
-            format!(
-                r#"<a href="/api/v1/systems/{}/sdrtrunk.xml" rel="nofollow">Download XML</a>"#,
-                s.slug
-            )
-        };
-        let _ = write!(
-            body,
-            r#"<tr><td><a href="{}">{}</a></td><td>{n}</td><td>{}</td><td>{link}</td></tr>"#,
-            Store::system_path(s),
-            esc(&s.name),
-            s.talkgroups.len()
-        );
-    }
-    body.push_str(r#"</tbody></table><h2>Direct URL</h2><p>Scripts can fetch <code>/api/v1/systems/{id}/sdrtrunk.xml</code> with these optional parameters:</p><table><thead><tr><th scope="col">Parameter</th><th scope="col">Values</th><th scope="col">Default</th></tr></thead><tbody>
-<tr><td><code>talkgroups</code></td><td>Comma-separated decimal talkgroup IDs</td><td>All published talkgroups</td></tr>
-<tr><td><code>sites</code></td><td>Comma-separated site IDs</td><td>Every site with a control channel</td></tr>
-<tr><td><code>modulation</code></td><td><code>c4fm</code> or <code>cqpsk</code></td><td>SDRTrunk's default</td></tr>
-<tr><td><code>skip_encrypted</code></td><td><code>true</code> or <code>false</code></td><td><code>true</code></td></tr></tbody></table>
-<p class="meta">A system without a verified control channel returns HTTP 422 with an explanation instead of an empty playlist.</p>"#);
-    render(&st, Page { title: "SDRTrunk playlist builder".into(), desc: "Generate validated SDRTrunk v4 playlists from verified Open-Radio Network system data, filtered by site, talkgroup and modulation.".into(),
-        path: "/tools/sdrtrunk/".into(), crumbs: vec![home_crumb(), ("SDRTrunk playlist builder".into(), "/tools/sdrtrunk/".into())], index: true, body,
-        ld: vec![json!({"@type": "SoftwareApplication", "name": "Open-Radio Network SDRTrunk playlist builder", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}})],
-        modified: None })
-}
-
 async fn api_docs(State(st): State<AppState>) -> Html<String> {
     let spec = crate::openapi();
     let base = &st.base_url;
@@ -1334,9 +1280,8 @@ async fn sources(State(st): State<AppState>) -> Html<String> {
         path: "/about/sources/".into(), crumbs: vec![home_crumb(), ("Sources".into(), "/about/sources/".into())], index: true, body, ld: vec![], modified: None })
 }
 
-/// Progressive enhancement only: table filters and the playlist form; every page works without it.
-const JS: &str = r##"document.querySelectorAll("[data-filter]").forEach(i=>{i.hidden=false;const rows=[...document.querySelectorAll("#"+i.dataset.filter+" tbody tr")];i.addEventListener("input",()=>{const q=i.value.trim().toLowerCase();rows.forEach(r=>r.hidden=!!q&&!r.textContent.toLowerCase().includes(q))})});
-const f=document.getElementById("playlist");if(f)f.addEventListener("submit",e=>{e.preventDefault();const d=new FormData(f),p=new URLSearchParams();for(const[k,v]of d)if(k!=="system"&&v)p.set(k,v);location.href=f.dataset.action.replace("{slug}",encodeURIComponent(d.get("system")))+(p.size?"?"+p:"")});"##;
+/// Progressive enhancement for optional directory table filters.
+const JS: &str = r##"document.querySelectorAll("[data-filter]").forEach(i=>{i.hidden=false;const rows=[...document.querySelectorAll("#"+i.dataset.filter+" tbody tr")];i.addEventListener("input",()=>{const q=i.value.trim().toLowerCase();rows.forEach(r=>r.hidden=!!q&&!r.textContent.toLowerCase().includes(q))})});"##;
 
 /// Design tokens: dense, console-style layout; WCAG AA contrast in both schemes.
 const CSS: &str = concat!(
@@ -1371,7 +1316,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
 .ok{background:var(--ok-bg);color:var(--ok-fg)}.warn{background:var(--warn-bg);color:var(--warn-fg)}.bad{background:var(--bad-bg);color:var(--bad-fg)}
 .live{background:var(--violet);color:var(--white)}.live::before{content:"●";margin-right:.35em;font-size:.7em}
 footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
-.btn,.hero-q button,.builder button{display:inline-block;font:700 .85rem var(--font);color:var(--midnight);background:var(--grad);border:0;border-radius:2rem;padding:.5rem 1.1rem;text-decoration:none;cursor:pointer}.btn:hover,.hero-q button:hover{color:var(--midnight);filter:brightness(1.12)}
+.btn,.hero-q button{display:inline-block;font:700 .85rem var(--font);color:var(--midnight);background:var(--grad);border:0;border-radius:2rem;padding:.5rem 1.1rem;text-decoration:none;cursor:pointer}.btn:hover,.hero-q button:hover{color:var(--midnight);filter:brightness(1.12)}
 input,select{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.45rem .7rem}input:focus,select:focus{outline:2px solid var(--cyan);outline-offset:1px}
 .bar .q input{width:11rem;padding:.3rem .7rem;border-radius:2rem;font-size:.85rem}
 .hero-q{display:flex;gap:.5rem;max-width:40rem;margin:1rem 0}.hero-q input{flex:1;padding:.65rem 1rem;border-radius:2rem}
@@ -1387,8 +1332,8 @@ progress{appearance:none;width:100%;height:.5rem;border:0;border-radius:1rem;bac
 .checks .yes::before{content:"✓";color:var(--mint)}.checks .no{color:var(--muted)}.checks .no::before{content:"○";color:var(--warn-fg)}.todo li::before{content:"→";color:var(--cyan)}.dl li{padding:.2rem 0}
 .filter{width:100%;max-width:26rem;margin:0 0 .7rem}.notice{border-left:3px solid var(--warn-fg);background:var(--warn-bg);padding:.7rem 1rem;border-radius:0 var(--r) var(--r) 0}
 .pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:2rem 0 1rem;padding:.8rem 0;border-top:1px solid var(--line)}
-.builder{display:grid;gap:.8rem;max-width:34rem}.builder label{display:grid;gap:.3rem;font-size:.85rem;color:var(--muted)}.builder .check{display:flex;align-items:center;gap:.5rem}.builder button{justify-self:start}
 @media (max-width:40rem){.bar .q{order:9;width:100%}.bar .q input{width:100%}.facts div{flex-direction:column;gap:0}.facts dd{text-align:left}}
 @media (prefers-reduced-motion:no-preference){a,.bar nav a{transition:color .15s}}"#,
-    include_str!("web/directory.css")
+    include_str!("web/directory.css"),
+    include_str!("web/studio.css")
 );

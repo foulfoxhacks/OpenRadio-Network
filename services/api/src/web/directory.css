@@ -76,7 +76,7 @@
 th[scope="row"] { position: static; text-transform: none; letter-spacing: normal; font-size: inherit; }
 td ul { margin: 0; }
 .hero-q input { min-width: 0; }
-.btn, .hero-q button, .builder button { background: var(--cyan); border-radius: .45rem; }
+.btn, .hero-q button { background: var(--cyan); border-radius: .45rem; }
 :where(button, .scroll):focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 @media (max-width: 48rem) {
     .home-console, .coverage-summary { grid-template-columns: minmax(0, 1fr); }
