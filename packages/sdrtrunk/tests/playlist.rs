@@ -99,3 +99,32 @@ fn csv_import_and_diff() {
     let d = diff(&old, &validate(&render(&s).unwrap()).aliases);
     assert_eq!((d.added.len(), d.removed.len(), d.renamed.len()), (1, 1, 1));
 }
+
+/// Fictional channels: conventional analog FM rendering round-trips through the validator.
+#[test]
+fn conventional_fm_channels_render_and_validate() {
+    let ch = |n: u32, hz: u64, bw| FmChannel {
+        system: "Example County".into(),
+        site: "FCC licences".into(),
+        name: format!("Ch {n} & co"),
+        frequency: openradio_types::Frequency::from_hz(hz).unwrap(),
+        bandwidth: bw,
+        talkgroup: n,
+    };
+    let xml = render_conventional(&[
+        ch(1, 155_475_000, FmBandwidth::Bw12_5),
+        ch(2, 460_025_000, FmBandwidth::Bw25_0),
+    ])
+    .unwrap();
+    assert!(xml.contains(
+        r#"<decode_configuration type="decodeConfigNBFM" bandwidth="BW_12_5" talkgroup="1"/>"#
+    ));
+    assert!(xml.contains("<frequency>460025000</frequency>"));
+    assert!(xml.contains(r#"name="Ch 1 &amp; co" enabled="false""#));
+    let r = validate(&xml);
+    assert!(r.ok(), "{:?}", r.errors);
+    assert_eq!(r.channels, 2);
+    assert!(render_conventional(&[ch(0, 155_475_000, FmBandwidth::Bw12_5)]).is_err());
+    assert_eq!(FmBandwidth::for_khz(11.2), FmBandwidth::Bw12_5);
+    assert_eq!(FmBandwidth::for_khz(16.0), FmBandwidth::Bw25_0);
+}

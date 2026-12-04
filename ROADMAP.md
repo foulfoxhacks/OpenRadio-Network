@@ -21,7 +21,8 @@ Updated 2026-12-04. A phase is done only when it has working code and test evide
 | 3 | Server-rendered site and talkgroup selection, preview, and validated XML download | done |
 | 3 | Browser-local XML checking and P25 talkgroup alias comparison | done |
 | 3 | Saved profiles and compatibility tests against SDRTrunk binaries | planned |
-| 3 | More export formats: DSDPlus, Trunk Recorder JSON, Unitrunker-compatible | planned (idea) |
+| 3 | Trunk Recorder exports (talkgroupsFile CSV, P25 `systems` entry, conventional channelFile CSV per county) and SDRTrunk conventional analog FM playlists per county from FCC base/repeater licences | done (formats checked against Trunk Recorder docs/CONFIGURE.md and SDRTrunk source) |
+| 3 | DSDPlus and Unitrunker exports | blocked: DSDPlus formats are documented only inside its download; Unitrunker publishes no import format |
 | 3 | Statewide and county playlist generation with automatic validation; configurable listening and autostart settings | planned (idea) |
 | 3 | Public programming API (frequencies, talkgroups, exports) | planned (idea; builds on the read-only API) |
 | 5 | Community-maintained frequency and talkgroup databases | planned (idea; needs contributions and moderation) |

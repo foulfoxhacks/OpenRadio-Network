@@ -1617,6 +1617,22 @@ async fn county(
     body.push_str(&listen::section(&st, &feeds, &name));
     if let (Some(l), Some(sm)) = (lic, &lsum) {
         body.push_str(&license_section(l, &name, sm, lp, &path));
+        let n = match crate::exports::county_licences(&st, k).await {
+            Some(all) => crate::exports::conventional_channels(&all).len(),
+            None => 0,
+        };
+        if n > 0 {
+            let base = format!(
+                "/api/v1/exports/counties/{}/{}",
+                k.region.to_lowercase(),
+                k.slug
+            );
+            let _ = write!(
+                body,
+                r#"<h2 id="program">Program a scanner</h2><p>{n} analog FM base and repeater frequencies are licensed in {}, one channel per frequency, from the FCC records above (trunked licences excluded). FCC records carry no CTCSS tones, so none are set. In the SDRTrunk playlist every channel starts switched off, so you choose what to monitor.</p><p class="directory-actions"><a class="btn" href="{base}/sdrtrunk.xml" rel="nofollow">SDRTrunk playlist (XML)</a><a class="btn ghost" href="{base}/trunk-recorder.csv" rel="nofollow">Trunk Recorder channel file (CSV)</a></p><p class="meta">For Trunk Recorder, set a system with <code>"type": "conventional"</code>, <code>"channelFile"</code> naming this file, and a <code>"squelch"</code> suited to your receiver.</p>"#,
+                esc(&name)
+            );
+        }
     }
     let mut needs = Vec::new();
     if a.status != AssessmentStatus::Assessed {
@@ -1956,9 +1972,20 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
     } else {
         "SDRTrunk playlist: available once a site has a verified control channel".into()
     };
+    let tr = match (cc > 0, s.talkgroups.is_empty()) {
+        (true, false) => format!(
+            r#"Trunk Recorder: <a href="/api/v1/systems/{0}/trunk-recorder.json" rel="nofollow">system entry (JSON)</a> and <a href="/api/v1/systems/{0}/trunk-recorder-talkgroups.csv" rel="nofollow">talkgroups file (CSV)</a>"#,
+            s.slug
+        ),
+        (true, true) => format!(
+            r#"Trunk Recorder: <a href="/api/v1/systems/{}/trunk-recorder.json" rel="nofollow">system entry (JSON)</a>; talkgroups file once talkgroups are published"#,
+            s.slug
+        ),
+        _ => "Trunk Recorder files: available once a site has a verified control channel".into(),
+    };
     let _ = write!(
         body,
-        r#"</tbody></table><h2>Download</h2><ul class="dl"><li><a href="/api/v1/systems/{0}">System record (JSON)</a></li><li><a href="/api/v1/systems/{0}/sites">Sites (JSON)</a></li><li><a href="/api/v1/systems/{0}/talkgroups">Talkgroups (JSON)</a></li><li>{xml}</li></ul><p>{1}</p>"#,
+        r#"</tbody></table><h2>Download</h2><ul class="dl"><li><a href="/api/v1/systems/{0}">System record (JSON)</a></li><li><a href="/api/v1/systems/{0}/sites">Sites (JSON)</a></li><li><a href="/api/v1/systems/{0}/talkgroups">Talkgroups (JSON)</a></li><li>{xml}</li><li>{tr}</li></ul><p>{1}</p>"#,
         s.slug,
         format_args!(
             r#"<a class="btn" href="{}">Open in SDRTrunk Studio</a> {}"#,
@@ -2358,7 +2385,11 @@ curl '{base}/api/v1/talkgroups?region=US-OH&amp;county=39113'</code></pre>
             st.systems.first().map_or("", |s| s.slug.as_str())
         };
         let example = path.replace("{code}", "US-OH").replace("{id}", id);
-        let try_it = if path.ends_with(".xml") {
+        // File downloads need a real selection (and may be empty until data exists): no sample link.
+        let try_it = if path.ends_with(".xml")
+            || path.ends_with(".csv")
+            || path.contains("trunk-recorder")
+        {
             String::new()
         } else {
             format!(

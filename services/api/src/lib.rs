@@ -2,6 +2,7 @@
 //! discoverability resources (sitemaps, llms.txt) and the release-blocking SEO audit.
 pub mod audit;
 mod coverage;
+pub mod exports;
 pub mod geo;
 pub mod licenses;
 pub mod seo;
@@ -41,6 +42,22 @@ pub fn router(store: Store) -> Router {
         .route("/systems/{id}/sites", get(system_sites))
         .route("/systems/{id}/talkgroups", get(system_talkgroups))
         .route("/systems/{id}/sdrtrunk.xml", get(sdrtrunk_playlist))
+        .route(
+            "/systems/{id}/trunk-recorder-talkgroups.csv",
+            get(trunk_recorder_talkgroups),
+        )
+        .route(
+            "/systems/{id}/trunk-recorder.json",
+            get(trunk_recorder_system),
+        )
+        .route(
+            "/exports/counties/{region}/{county}/trunk-recorder.csv",
+            get(county_trunk_recorder),
+        )
+        .route(
+            "/exports/counties/{region}/{county}/sdrtrunk.xml",
+            get(county_sdrtrunk),
+        )
         .route("/playlists/sdrtrunk/{id}", get(sdrtrunk_playlist))
         .route("/sites", get(sites))
         .route("/talkgroups", get(talkgroups))
@@ -594,6 +611,139 @@ fn playlist_spec(
     }
 }
 
+fn unprocessable(msg: &str) -> Response {
+    (
+        StatusCode::UNPROCESSABLE_ENTITY,
+        Json(json!({"error": msg})),
+    )
+        .into_response()
+}
+
+fn download(content_type: &str, filename: &str, body: String) -> Response {
+    (
+        [
+            (header::CONTENT_TYPE, content_type.to_string()),
+            (
+                header::CONTENT_DISPOSITION,
+                format!("attachment; filename=\"{filename}\""),
+            ),
+        ],
+        body,
+    )
+        .into_response()
+}
+
+async fn trunk_recorder_talkgroups(State(st): State<AppState>, Path(id): Path<String>) -> Response {
+    let Some(s) = st.system(&id) else {
+        return not_found("system");
+    };
+    if s.talkgroups.is_empty() {
+        return unprocessable("no talkgroups are published for this system yet");
+    }
+    download(
+        "text/csv; charset=utf-8",
+        &format!("{}-talkgroups.csv", s.slug),
+        exports::trunk_recorder_talkgroups(s),
+    )
+}
+
+async fn trunk_recorder_system(
+    State(st): State<AppState>,
+    Path(id): Path<String>,
+    Query(q): Query<PlaylistQuery>,
+) -> Response {
+    let Some(s) = st.system(&id) else {
+        return not_found("system");
+    };
+    let sites: Option<Vec<String>> = q
+        .sites
+        .as_deref()
+        .map(|x| x.split(',').map(|v| v.trim().to_string()).collect());
+    let control: Vec<openradio_types::Frequency> = s
+        .sites
+        .iter()
+        .filter(|x| sites.as_ref().is_none_or(|w| w.contains(&x.id)))
+        .flat_map(|x| x.control_channels.iter().copied())
+        .collect();
+    if control.is_empty() {
+        return unprocessable(
+            "no verified control channels are published for this system/site selection yet",
+        );
+    }
+    let fsk4 = !q
+        .modulation
+        .as_deref()
+        .is_some_and(|m| m.eq_ignore_ascii_case("cqpsk") || m.eq_ignore_ascii_case("qpsk"));
+    download(
+        "application/json",
+        &format!("{}-trunk-recorder.json", s.slug),
+        serde_json::to_string_pretty(&exports::trunk_recorder_system(s, &control, fsk4))
+            .unwrap_or_default(),
+    )
+}
+
+/// County conventional channels from FCC licences, or the reason there are none.
+async fn county_channels(
+    st: &Store,
+    region: &str,
+    county: &str,
+) -> Result<(String, String, Vec<exports::ConvChannel>), Response> {
+    let region = region.to_uppercase();
+    let Some(k) = st.county(&region, county) else {
+        return Err(not_found("county"));
+    };
+    let name = k.display_name();
+    let Some(lic) = exports::county_licences(st, k).await else {
+        return Err(unprocessable(
+            "no FCC licence data is loaded for this county",
+        ));
+    };
+    let ch = exports::conventional_channels(&lic);
+    if ch.is_empty() {
+        return Err(unprocessable(
+            "no analog FM base or repeater frequencies are licensed in this county",
+        ));
+    }
+    Ok((k.slug.clone(), name, ch))
+}
+
+async fn county_trunk_recorder(
+    State(st): State<AppState>,
+    Path((region, county)): Path<(String, String)>,
+) -> Response {
+    match county_channels(&st, &region, &county).await {
+        Ok((slug, name, ch)) => download(
+            "text/csv; charset=utf-8",
+            &format!("{}-{slug}-channels.csv", region.to_lowercase()),
+            exports::trunk_recorder_channels(&name, &ch),
+        ),
+        Err(r) => r,
+    }
+}
+
+async fn county_sdrtrunk(
+    State(st): State<AppState>,
+    Path((region, county)): Path<(String, String)>,
+) -> Response {
+    match county_channels(&st, &region, &county).await {
+        Ok((slug, name, ch)) => {
+            match openradio_sdrtrunk::render_conventional(&exports::sdrtrunk_channels(&name, &ch)) {
+                Ok(xml) => download(
+                    "application/xml; charset=utf-8",
+                    &format!("{}-{slug}-sdrtrunk.xml", region.to_lowercase()),
+                    xml,
+                ),
+                Err(e) => (
+                    StatusCode::UNPROCESSABLE_ENTITY,
+                    Json(json!({"errors": e.iter().map(|x| x.to_string()).collect::<Vec<_>>()})),
+                )
+                    .into_response(),
+            }
+        }
+        Err(r) => r,
+    }
+}
+
 fn playlist_download(s: &RadioSystem, xml: String) -> Response {
     (
         [
@@ -638,6 +788,10 @@ pub fn openapi() -> Value {
             "/systems/{id}": op("System detail with provenance", vec![vec![path("id")]]),
             "/systems/{id}/sites": op("Sites of a system", vec![pg(), vec![path("id")]]),
             "/systems/{id}/talkgroups": op("Talkgroups of a system", vec![pg(), vec![path("id"), p("id", "talkgroup decimal ID")]]),
+            "/systems/{id}/trunk-recorder-talkgroups.csv": op("Trunk Recorder talkgroupsFile CSV for a system", vec![vec![path("id")]]),
+            "/systems/{id}/trunk-recorder.json": op("Trunk Recorder config.json systems entry (P25 control channels)", vec![vec![path("id"), p("sites", "comma-separated site IDs"), p("modulation", "c4fm (fsk4, default) | cqpsk (qpsk)")]]),
+            "/exports/counties/{region}/{county}/trunk-recorder.csv": op("Trunk Recorder conventional channelFile CSV from a county's FCC analog FM base and repeater licences", vec![vec![path("region"), path("county")]]),
+            "/exports/counties/{region}/{county}/sdrtrunk.xml": op("SDRTrunk playlist of conventional analog FM channels from a county's FCC base and repeater licences", vec![vec![path("region"), path("county")]]),
             "/systems/{id}/sdrtrunk.xml": op("Generate an SDRTrunk v4 playlist", vec![vec![path("id"), p("talkgroups", "comma-separated IDs"), p("sites", "comma-separated site IDs"), p("modulation", "c4fm|cqpsk"), p("skip_encrypted", "default true")]]),
             "/sites": op("Sites", vec![pg(), geo()]),
             "/talkgroups": op("Search talkgroups", vec![pg(), geo(), vec![p("id", "decimal ID")]]),

@@ -190,6 +190,86 @@ pub fn render(spec: &PlaylistSpec) -> Result<String, Vec<Issue>> {
     Ok(x)
 }
 
+/// Channel bandwidths SDRTrunk's NBFM decoder accepts (`DecodeConfigAnalog.Bandwidth`,
+/// limited to `FM_BANDWIDTHS`).
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub enum FmBandwidth {
+    Bw7_5,
+    Bw12_5,
+    Bw25_0,
+}
+impl FmBandwidth {
+    fn xml(self) -> &'static str {
+        match self {
+            Self::Bw7_5 => "BW_7_5",
+            Self::Bw12_5 => "BW_12_5",
+            Self::Bw25_0 => "BW_25_0",
+        }
+    }
+    /// Narrowest SDRTrunk bandwidth that holds an emission's necessary bandwidth in kHz.
+    pub fn for_khz(khz: f64) -> Self {
+        if khz <= 7.5 {
+            Self::Bw7_5
+        } else if khz <= 12.5 {
+            Self::Bw12_5
+        } else {
+            Self::Bw25_0
+        }
+    }
+}
+
+/// A conventional analog FM channel (SDRTrunk `decodeConfigNBFM`).
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct FmChannel {
+    pub system: String,
+    pub site: String,
+    pub name: String,
+    pub frequency: Frequency,
+    pub bandwidth: FmBandwidth,
+    /// Decoder talkgroup that SDRTrunk assigns to calls on this channel: 1..=65535.
+    pub talkgroup: u32,
+}
+
+/// Render conventional analog FM channels. Channels are written with auto-start off
+/// (`enabled="false"`), so nothing starts until the listener picks channels in SDRTrunk.
+/// The source is the multiple-frequency tuner source with one frequency, as for P25 channels.
+pub fn render_conventional(channels: &[FmChannel]) -> Result<String, Vec<Issue>> {
+    let issues: Vec<Issue> = channels
+        .iter()
+        .filter(|c| !(1..=65_535).contains(&c.talkgroup))
+        .map(|c| Issue::BadTalkgroup(c.name.clone(), c.talkgroup.to_string()))
+        .collect();
+    if !issues.is_empty() {
+        return Err(issues);
+    }
+    let mut x = format!(
+        "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<playlist version=\"{PLAYLIST_VERSION}\">\n"
+    );
+    for (i, c) in channels.iter().enumerate() {
+        let _ = writeln!(
+            x,
+            "  <channel system=\"{}\" site=\"{}\" name=\"{}\" enabled=\"false\" order=\"{}\">",
+            esc(&c.system),
+            esc(&c.site),
+            esc(&c.name),
+            i + 1
+        );
+        let _ = writeln!(
+            x,
+            "    <decode_configuration type=\"decodeConfigNBFM\" bandwidth=\"{}\" talkgroup=\"{}\"/>",
+            c.bandwidth.xml(),
+            c.talkgroup
+        );
+        let _ = writeln!(
+            x,
+            "    <source_configuration type=\"sourceConfigTunerMultipleFrequency\" source_type=\"TUNER_MULTIPLE_FREQUENCIES\" frequency_rotation_delay=\"500\">\n      <frequency>{}</frequency>\n    </source_configuration>\n  </channel>",
+            c.frequency.hz()
+        );
+    }
+    x.push_str("</playlist>\n");
+    Ok(x)
+}
+
 /// Alias read back from any SDRTrunk playlist.
 #[derive(Debug, Clone, PartialEq, Eq, PartialOrd, Ord)]
 pub struct ParsedAlias {
