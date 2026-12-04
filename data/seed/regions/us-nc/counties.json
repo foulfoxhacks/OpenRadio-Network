@@ -1,0 +1,1206 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "37001",
+   "name": "Alamance",
+   "slug": "alamance-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37003",
+   "name": "Alexander",
+   "slug": "alexander-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37005",
+   "name": "Alleghany",
+   "slug": "alleghany-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37007",
+   "name": "Anson",
+   "slug": "anson-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37009",
+   "name": "Ashe",
+   "slug": "ashe-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37011",
+   "name": "Avery",
+   "slug": "avery-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37013",
+   "name": "Beaufort",
+   "slug": "beaufort-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37015",
+   "name": "Bertie",
+   "slug": "bertie-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37017",
+   "name": "Bladen",
+   "slug": "bladen-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37019",
+   "name": "Brunswick",
+   "slug": "brunswick-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37021",
+   "name": "Buncombe",
+   "slug": "buncombe-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37023",
+   "name": "Burke",
+   "slug": "burke-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37025",
+   "name": "Cabarrus",
+   "slug": "cabarrus-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37027",
+   "name": "Caldwell",
+   "slug": "caldwell-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37029",
+   "name": "Camden",
+   "slug": "camden-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37031",
+   "name": "Carteret",
+   "slug": "carteret-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37033",
+   "name": "Caswell",
+   "slug": "caswell-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37035",
+   "name": "Catawba",
+   "slug": "catawba-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37037",
+   "name": "Chatham",
+   "slug": "chatham-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37039",
+   "name": "Cherokee",
+   "slug": "cherokee-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37041",
+   "name": "Chowan",
+   "slug": "chowan-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37043",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37045",
+   "name": "Cleveland",
+   "slug": "cleveland-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37047",
+   "name": "Columbus",
+   "slug": "columbus-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37049",
+   "name": "Craven",
+   "slug": "craven-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37051",
+   "name": "Cumberland",
+   "slug": "cumberland-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37053",
+   "name": "Currituck",
+   "slug": "currituck-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37055",
+   "name": "Dare",
+   "slug": "dare-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37057",
+   "name": "Davidson",
+   "slug": "davidson-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37059",
+   "name": "Davie",
+   "slug": "davie-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37061",
+   "name": "Duplin",
+   "slug": "duplin-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37063",
+   "name": "Durham",
+   "slug": "durham-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37065",
+   "name": "Edgecombe",
+   "slug": "edgecombe-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37067",
+   "name": "Forsyth",
+   "slug": "forsyth-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37069",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37071",
+   "name": "Gaston",
+   "slug": "gaston-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37073",
+   "name": "Gates",
+   "slug": "gates-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37075",
+   "name": "Graham",
+   "slug": "graham-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37077",
+   "name": "Granville",
+   "slug": "granville-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37079",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37081",
+   "name": "Guilford",
+   "slug": "guilford-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37083",
+   "name": "Halifax",
+   "slug": "halifax-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37085",
+   "name": "Harnett",
+   "slug": "harnett-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37087",
+   "name": "Haywood",
+   "slug": "haywood-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37089",
+   "name": "Henderson",
+   "slug": "henderson-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37091",
+   "name": "Hertford",
+   "slug": "hertford-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37093",
+   "name": "Hoke",
+   "slug": "hoke-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37095",
+   "name": "Hyde",
+   "slug": "hyde-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37097",
+   "name": "Iredell",
+   "slug": "iredell-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37099",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37101",
+   "name": "Johnston",
+   "slug": "johnston-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37103",
+   "name": "Jones",
+   "slug": "jones-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37105",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37107",
+   "name": "Lenoir",
+   "slug": "lenoir-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37109",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37111",
+   "name": "McDowell",
+   "slug": "mcdowell-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37113",
+   "name": "Macon",
+   "slug": "macon-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37115",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37117",
+   "name": "Martin",
+   "slug": "martin-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37119",
+   "name": "Mecklenburg",
+   "slug": "mecklenburg-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37121",
+   "name": "Mitchell",
+   "slug": "mitchell-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37123",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37125",
+   "name": "Moore",
+   "slug": "moore-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37127",
+   "name": "Nash",
+   "slug": "nash-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37129",
+   "name": "New Hanover",
+   "slug": "new-hanover-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37131",
+   "name": "Northampton",
+   "slug": "northampton-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37133",
+   "name": "Onslow",
+   "slug": "onslow-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37135",
+   "name": "Orange",
+   "slug": "orange-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37137",
+   "name": "Pamlico",
+   "slug": "pamlico-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37139",
+   "name": "Pasquotank",
+   "slug": "pasquotank-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37141",
+   "name": "Pender",
+   "slug": "pender-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37143",
+   "name": "Perquimans",
+   "slug": "perquimans-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37145",
+   "name": "Person",
+   "slug": "person-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37147",
+   "name": "Pitt",
+   "slug": "pitt-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37149",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37151",
+   "name": "Randolph",
+   "slug": "randolph-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37153",
+   "name": "Richmond",
+   "slug": "richmond-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37155",
+   "name": "Robeson",
+   "slug": "robeson-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37157",
+   "name": "Rockingham",
+   "slug": "rockingham-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37159",
+   "name": "Rowan",
+   "slug": "rowan-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37161",
+   "name": "Rutherford",
+   "slug": "rutherford-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37163",
+   "name": "Sampson",
+   "slug": "sampson-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37165",
+   "name": "Scotland",
+   "slug": "scotland-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37167",
+   "name": "Stanly",
+   "slug": "stanly-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37169",
+   "name": "Stokes",
+   "slug": "stokes-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37171",
+   "name": "Surry",
+   "slug": "surry-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37173",
+   "name": "Swain",
+   "slug": "swain-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37175",
+   "name": "Transylvania",
+   "slug": "transylvania-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37177",
+   "name": "Tyrrell",
+   "slug": "tyrrell-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37179",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37181",
+   "name": "Vance",
+   "slug": "vance-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37183",
+   "name": "Wake",
+   "slug": "wake-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37185",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37187",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37189",
+   "name": "Watauga",
+   "slug": "watauga-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37191",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37193",
+   "name": "Wilkes",
+   "slug": "wilkes-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37195",
+   "name": "Wilson",
+   "slug": "wilson-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37197",
+   "name": "Yadkin",
+   "slug": "yadkin-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "37199",
+   "name": "Yancey",
+   "slug": "yancey-county",
+   "region": "US-NC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

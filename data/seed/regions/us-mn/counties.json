@@ -1,0 +1,1050 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "27001",
+   "name": "Aitkin",
+   "slug": "aitkin-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27003",
+   "name": "Anoka",
+   "slug": "anoka-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27005",
+   "name": "Becker",
+   "slug": "becker-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27007",
+   "name": "Beltrami",
+   "slug": "beltrami-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27009",
+   "name": "Benton",
+   "slug": "benton-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27011",
+   "name": "Big Stone",
+   "slug": "big-stone-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27013",
+   "name": "Blue Earth",
+   "slug": "blue-earth-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27015",
+   "name": "Brown",
+   "slug": "brown-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27017",
+   "name": "Carlton",
+   "slug": "carlton-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27019",
+   "name": "Carver",
+   "slug": "carver-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27021",
+   "name": "Cass",
+   "slug": "cass-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27023",
+   "name": "Chippewa",
+   "slug": "chippewa-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27025",
+   "name": "Chisago",
+   "slug": "chisago-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27027",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27029",
+   "name": "Clearwater",
+   "slug": "clearwater-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27031",
+   "name": "Cook",
+   "slug": "cook-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27033",
+   "name": "Cottonwood",
+   "slug": "cottonwood-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27035",
+   "name": "Crow Wing",
+   "slug": "crow-wing-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27037",
+   "name": "Dakota",
+   "slug": "dakota-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27039",
+   "name": "Dodge",
+   "slug": "dodge-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27041",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27043",
+   "name": "Faribault",
+   "slug": "faribault-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27045",
+   "name": "Fillmore",
+   "slug": "fillmore-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27047",
+   "name": "Freeborn",
+   "slug": "freeborn-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27049",
+   "name": "Goodhue",
+   "slug": "goodhue-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27051",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27053",
+   "name": "Hennepin",
+   "slug": "hennepin-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27055",
+   "name": "Houston",
+   "slug": "houston-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27057",
+   "name": "Hubbard",
+   "slug": "hubbard-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27059",
+   "name": "Isanti",
+   "slug": "isanti-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27061",
+   "name": "Itasca",
+   "slug": "itasca-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27063",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27065",
+   "name": "Kanabec",
+   "slug": "kanabec-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27067",
+   "name": "Kandiyohi",
+   "slug": "kandiyohi-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27069",
+   "name": "Kittson",
+   "slug": "kittson-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27071",
+   "name": "Koochiching",
+   "slug": "koochiching-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27073",
+   "name": "Lac qui Parle",
+   "slug": "lac-qui-parle-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27075",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27077",
+   "name": "Lake of the Woods",
+   "slug": "lake-of-the-woods-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27079",
+   "name": "Le Sueur",
+   "slug": "le-sueur-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27081",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27083",
+   "name": "Lyon",
+   "slug": "lyon-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27085",
+   "name": "McLeod",
+   "slug": "mcleod-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27087",
+   "name": "Mahnomen",
+   "slug": "mahnomen-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27089",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27091",
+   "name": "Martin",
+   "slug": "martin-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27093",
+   "name": "Meeker",
+   "slug": "meeker-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27095",
+   "name": "Mille Lacs",
+   "slug": "mille-lacs-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27097",
+   "name": "Morrison",
+   "slug": "morrison-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27099",
+   "name": "Mower",
+   "slug": "mower-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27101",
+   "name": "Murray",
+   "slug": "murray-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27103",
+   "name": "Nicollet",
+   "slug": "nicollet-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27105",
+   "name": "Nobles",
+   "slug": "nobles-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27107",
+   "name": "Norman",
+   "slug": "norman-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27109",
+   "name": "Olmsted",
+   "slug": "olmsted-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27111",
+   "name": "Otter Tail",
+   "slug": "otter-tail-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27113",
+   "name": "Pennington",
+   "slug": "pennington-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27115",
+   "name": "Pine",
+   "slug": "pine-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27117",
+   "name": "Pipestone",
+   "slug": "pipestone-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27119",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27121",
+   "name": "Pope",
+   "slug": "pope-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27123",
+   "name": "Ramsey",
+   "slug": "ramsey-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27125",
+   "name": "Red Lake",
+   "slug": "red-lake-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27127",
+   "name": "Redwood",
+   "slug": "redwood-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27129",
+   "name": "Renville",
+   "slug": "renville-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27131",
+   "name": "Rice",
+   "slug": "rice-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27133",
+   "name": "Rock",
+   "slug": "rock-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27135",
+   "name": "Roseau",
+   "slug": "roseau-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27137",
+   "name": "St. Louis",
+   "slug": "st-louis-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27139",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27141",
+   "name": "Sherburne",
+   "slug": "sherburne-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27143",
+   "name": "Sibley",
+   "slug": "sibley-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27145",
+   "name": "Stearns",
+   "slug": "stearns-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27147",
+   "name": "Steele",
+   "slug": "steele-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27149",
+   "name": "Stevens",
+   "slug": "stevens-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27151",
+   "name": "Swift",
+   "slug": "swift-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27153",
+   "name": "Todd",
+   "slug": "todd-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27155",
+   "name": "Traverse",
+   "slug": "traverse-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27157",
+   "name": "Wabasha",
+   "slug": "wabasha-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27159",
+   "name": "Wadena",
+   "slug": "wadena-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27161",
+   "name": "Waseca",
+   "slug": "waseca-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27163",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27165",
+   "name": "Watonwan",
+   "slug": "watonwan-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27167",
+   "name": "Wilkin",
+   "slug": "wilkin-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27169",
+   "name": "Winona",
+   "slug": "winona-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27171",
+   "name": "Wright",
+   "slug": "wright-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "27173",
+   "name": "Yellow Medicine",
+   "slug": "yellow-medicine-county",
+   "region": "US-MN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

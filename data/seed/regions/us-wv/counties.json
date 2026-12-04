@@ -1,0 +1,666 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "54001",
+   "name": "Barbour",
+   "slug": "barbour-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54003",
+   "name": "Berkeley",
+   "slug": "berkeley-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54005",
+   "name": "Boone",
+   "slug": "boone-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54007",
+   "name": "Braxton",
+   "slug": "braxton-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54009",
+   "name": "Brooke",
+   "slug": "brooke-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54011",
+   "name": "Cabell",
+   "slug": "cabell-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54013",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54015",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54017",
+   "name": "Doddridge",
+   "slug": "doddridge-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54019",
+   "name": "Fayette",
+   "slug": "fayette-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54021",
+   "name": "Gilmer",
+   "slug": "gilmer-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54023",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54025",
+   "name": "Greenbrier",
+   "slug": "greenbrier-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54027",
+   "name": "Hampshire",
+   "slug": "hampshire-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54029",
+   "name": "Hancock",
+   "slug": "hancock-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54031",
+   "name": "Hardy",
+   "slug": "hardy-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54033",
+   "name": "Harrison",
+   "slug": "harrison-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54035",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54037",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54039",
+   "name": "Kanawha",
+   "slug": "kanawha-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54041",
+   "name": "Lewis",
+   "slug": "lewis-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54043",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54045",
+   "name": "Logan",
+   "slug": "logan-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54047",
+   "name": "McDowell",
+   "slug": "mcdowell-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54049",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54051",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54053",
+   "name": "Mason",
+   "slug": "mason-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54055",
+   "name": "Mercer",
+   "slug": "mercer-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54057",
+   "name": "Mineral",
+   "slug": "mineral-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54059",
+   "name": "Mingo",
+   "slug": "mingo-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54061",
+   "name": "Monongalia",
+   "slug": "monongalia-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54063",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54065",
+   "name": "Morgan",
+   "slug": "morgan-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54067",
+   "name": "Nicholas",
+   "slug": "nicholas-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54069",
+   "name": "Ohio",
+   "slug": "ohio-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54071",
+   "name": "Pendleton",
+   "slug": "pendleton-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54073",
+   "name": "Pleasants",
+   "slug": "pleasants-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54075",
+   "name": "Pocahontas",
+   "slug": "pocahontas-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54077",
+   "name": "Preston",
+   "slug": "preston-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54079",
+   "name": "Putnam",
+   "slug": "putnam-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54081",
+   "name": "Raleigh",
+   "slug": "raleigh-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54083",
+   "name": "Randolph",
+   "slug": "randolph-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54085",
+   "name": "Ritchie",
+   "slug": "ritchie-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54087",
+   "name": "Roane",
+   "slug": "roane-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54089",
+   "name": "Summers",
+   "slug": "summers-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54091",
+   "name": "Taylor",
+   "slug": "taylor-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54093",
+   "name": "Tucker",
+   "slug": "tucker-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54095",
+   "name": "Tyler",
+   "slug": "tyler-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54097",
+   "name": "Upshur",
+   "slug": "upshur-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54099",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54101",
+   "name": "Webster",
+   "slug": "webster-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54103",
+   "name": "Wetzel",
+   "slug": "wetzel-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54105",
+   "name": "Wirt",
+   "slug": "wirt-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54107",
+   "name": "Wood",
+   "slug": "wood-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "54109",
+   "name": "Wyoming",
+   "slug": "wyoming-county",
+   "region": "US-WV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "72001",
+   "name": "Adjuntas",
+   "slug": "adjuntas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72003",
+   "name": "Aguada",
+   "slug": "aguada-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72005",
+   "name": "Aguadilla",
+   "slug": "aguadilla-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72007",
+   "name": "Aguas Buenas",
+   "slug": "aguas-buenas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72009",
+   "name": "Aibonito",
+   "slug": "aibonito-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72011",
+   "name": "Añasco",
+   "slug": "a-asco-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72013",
+   "name": "Arecibo",
+   "slug": "arecibo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72015",
+   "name": "Arroyo",
+   "slug": "arroyo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72017",
+   "name": "Barceloneta",
+   "slug": "barceloneta-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72019",
+   "name": "Barranquitas",
+   "slug": "barranquitas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72021",
+   "name": "Bayamón",
+   "slug": "bayam-n-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72023",
+   "name": "Cabo Rojo",
+   "slug": "cabo-rojo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72025",
+   "name": "Caguas",
+   "slug": "caguas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72027",
+   "name": "Camuy",
+   "slug": "camuy-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72029",
+   "name": "Canóvanas",
+   "slug": "can-vanas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72031",
+   "name": "Carolina",
+   "slug": "carolina-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72033",
+   "name": "Cataño",
+   "slug": "cata-o-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72035",
+   "name": "Cayey",
+   "slug": "cayey-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72037",
+   "name": "Ceiba",
+   "slug": "ceiba-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72039",
+   "name": "Ciales",
+   "slug": "ciales-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72041",
+   "name": "Cidra",
+   "slug": "cidra-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72043",
+   "name": "Coamo",
+   "slug": "coamo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72045",
+   "name": "Comerío",
+   "slug": "comer-o-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72047",
+   "name": "Corozal",
+   "slug": "corozal-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72049",
+   "name": "Culebra",
+   "slug": "culebra-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72051",
+   "name": "Dorado",
+   "slug": "dorado-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72053",
+   "name": "Fajardo",
+   "slug": "fajardo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72054",
+   "name": "Florida",
+   "slug": "florida-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72055",
+   "name": "Guánica",
+   "slug": "gu-nica-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72057",
+   "name": "Guayama",
+   "slug": "guayama-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72059",
+   "name": "Guayanilla",
+   "slug": "guayanilla-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72061",
+   "name": "Guaynabo",
+   "slug": "guaynabo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72063",
+   "name": "Gurabo",
+   "slug": "gurabo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72065",
+   "name": "Hatillo",
+   "slug": "hatillo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72067",
+   "name": "Hormigueros",
+   "slug": "hormigueros-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72069",
+   "name": "Humacao",
+   "slug": "humacao-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72071",
+   "name": "Isabela",
+   "slug": "isabela-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72073",
+   "name": "Jayuya",
+   "slug": "jayuya-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72075",
+   "name": "Juana Díaz",
+   "slug": "juana-d-az-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72077",
+   "name": "Juncos",
+   "slug": "juncos-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72079",
+   "name": "Lajas",
+   "slug": "lajas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72081",
+   "name": "Lares",
+   "slug": "lares-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72083",
+   "name": "Las Marías",
+   "slug": "las-mar-as-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72085",
+   "name": "Las Piedras",
+   "slug": "las-piedras-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72087",
+   "name": "Loíza",
+   "slug": "lo-za-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72089",
+   "name": "Luquillo",
+   "slug": "luquillo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72091",
+   "name": "Manatí",
+   "slug": "manat-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72093",
+   "name": "Maricao",
+   "slug": "maricao-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72095",
+   "name": "Maunabo",
+   "slug": "maunabo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72097",
+   "name": "Mayagüez",
+   "slug": "mayag-ez-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72099",
+   "name": "Moca",
+   "slug": "moca-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72101",
+   "name": "Morovis",
+   "slug": "morovis-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72103",
+   "name": "Naguabo",
+   "slug": "naguabo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72105",
+   "name": "Naranjito",
+   "slug": "naranjito-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72107",
+   "name": "Orocovis",
+   "slug": "orocovis-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72109",
+   "name": "Patillas",
+   "slug": "patillas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72111",
+   "name": "Peñuelas",
+   "slug": "pe-uelas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72113",
+   "name": "Ponce",
+   "slug": "ponce-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72115",
+   "name": "Quebradillas",
+   "slug": "quebradillas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72117",
+   "name": "Rincón",
+   "slug": "rinc-n-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72119",
+   "name": "Río Grande",
+   "slug": "r-o-grande-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72121",
+   "name": "Sabana Grande",
+   "slug": "sabana-grande-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72123",
+   "name": "Salinas",
+   "slug": "salinas-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72125",
+   "name": "San Germán",
+   "slug": "san-germ-n-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72127",
+   "name": "San Juan",
+   "slug": "san-juan-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72129",
+   "name": "San Lorenzo",
+   "slug": "san-lorenzo-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72131",
+   "name": "San Sebastián",
+   "slug": "san-sebasti-n-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72133",
+   "name": "Santa Isabel",
+   "slug": "santa-isabel-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72135",
+   "name": "Toa Alta",
+   "slug": "toa-alta-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72137",
+   "name": "Toa Baja",
+   "slug": "toa-baja-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72139",
+   "name": "Trujillo Alto",
+   "slug": "trujillo-alto-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72141",
+   "name": "Utuado",
+   "slug": "utuado-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72143",
+   "name": "Vega Alta",
+   "slug": "vega-alta-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72145",
+   "name": "Vega Baja",
+   "slug": "vega-baja-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72147",
+   "name": "Vieques",
+   "slug": "vieques-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72149",
+   "name": "Villalba",
+   "slug": "villalba-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72151",
+   "name": "Yabucoa",
+   "slug": "yabucoa-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "72153",
+   "name": "Yauco",
+   "slug": "yauco-municipio",
+   "region": "US-PR",
+   "kind": "municipio",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

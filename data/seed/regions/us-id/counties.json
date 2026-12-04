@@ -1,0 +1,534 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "16001",
+   "name": "Ada",
+   "slug": "ada-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16003",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16005",
+   "name": "Bannock",
+   "slug": "bannock-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16007",
+   "name": "Bear Lake",
+   "slug": "bear-lake-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16009",
+   "name": "Benewah",
+   "slug": "benewah-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16011",
+   "name": "Bingham",
+   "slug": "bingham-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16013",
+   "name": "Blaine",
+   "slug": "blaine-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16015",
+   "name": "Boise",
+   "slug": "boise-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16017",
+   "name": "Bonner",
+   "slug": "bonner-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16019",
+   "name": "Bonneville",
+   "slug": "bonneville-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16021",
+   "name": "Boundary",
+   "slug": "boundary-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16023",
+   "name": "Butte",
+   "slug": "butte-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16025",
+   "name": "Camas",
+   "slug": "camas-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16027",
+   "name": "Canyon",
+   "slug": "canyon-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16029",
+   "name": "Caribou",
+   "slug": "caribou-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16031",
+   "name": "Cassia",
+   "slug": "cassia-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16033",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16035",
+   "name": "Clearwater",
+   "slug": "clearwater-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16037",
+   "name": "Custer",
+   "slug": "custer-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16039",
+   "name": "Elmore",
+   "slug": "elmore-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16041",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16043",
+   "name": "Fremont",
+   "slug": "fremont-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16045",
+   "name": "Gem",
+   "slug": "gem-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16047",
+   "name": "Gooding",
+   "slug": "gooding-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16049",
+   "name": "Idaho",
+   "slug": "idaho-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16051",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16053",
+   "name": "Jerome",
+   "slug": "jerome-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16055",
+   "name": "Kootenai",
+   "slug": "kootenai-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16057",
+   "name": "Latah",
+   "slug": "latah-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16059",
+   "name": "Lemhi",
+   "slug": "lemhi-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16061",
+   "name": "Lewis",
+   "slug": "lewis-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16063",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16065",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16067",
+   "name": "Minidoka",
+   "slug": "minidoka-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16069",
+   "name": "Nez Perce",
+   "slug": "nez-perce-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16071",
+   "name": "Oneida",
+   "slug": "oneida-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16073",
+   "name": "Owyhee",
+   "slug": "owyhee-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16075",
+   "name": "Payette",
+   "slug": "payette-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16077",
+   "name": "Power",
+   "slug": "power-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16079",
+   "name": "Shoshone",
+   "slug": "shoshone-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16081",
+   "name": "Teton",
+   "slug": "teton-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16083",
+   "name": "Twin Falls",
+   "slug": "twin-falls-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16085",
+   "name": "Valley",
+   "slug": "valley-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "16087",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-ID",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

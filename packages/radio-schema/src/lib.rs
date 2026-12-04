@@ -263,11 +263,10 @@ impl County {
             || slugify(&self.name) == q
     }
     pub fn display_name(&self) -> String {
-        format!(
-            "{} {}",
-            self.name,
-            title(self.kind.as_deref().unwrap_or("county"))
-        )
+        match self.kind.as_deref().unwrap_or("county") {
+            "" => self.name.clone(),
+            k => format!("{} {}", self.name, title(k)),
+        }
     }
 }
 fn title(s: &str) -> String {

@@ -1,0 +1,102 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "09001",
+   "name": "Fairfield",
+   "slug": "fairfield-county",
+   "region": "US-CT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "09003",
+   "name": "Hartford",
+   "slug": "hartford-county",
+   "region": "US-CT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "09005",
+   "name": "Litchfield",
+   "slug": "litchfield-county",
+   "region": "US-CT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "09007",
+   "name": "Middlesex",
+   "slug": "middlesex-county",
+   "region": "US-CT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "09009",
+   "name": "New Haven",
+   "slug": "new-haven-county",
+   "region": "US-CT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "09011",
+   "name": "New London",
+   "slug": "new-london-county",
+   "region": "US-CT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "09013",
+   "name": "Tolland",
+   "slug": "tolland-county",
+   "region": "US-CT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "09015",
+   "name": "Windham",
+   "slug": "windham-county",
+   "region": "US-CT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

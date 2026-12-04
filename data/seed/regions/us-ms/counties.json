@@ -1,0 +1,990 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "28001",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28003",
+   "name": "Alcorn",
+   "slug": "alcorn-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28005",
+   "name": "Amite",
+   "slug": "amite-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28007",
+   "name": "Attala",
+   "slug": "attala-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28009",
+   "name": "Benton",
+   "slug": "benton-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28011",
+   "name": "Bolivar",
+   "slug": "bolivar-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28013",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28015",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28017",
+   "name": "Chickasaw",
+   "slug": "chickasaw-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28019",
+   "name": "Choctaw",
+   "slug": "choctaw-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28021",
+   "name": "Claiborne",
+   "slug": "claiborne-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28023",
+   "name": "Clarke",
+   "slug": "clarke-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28025",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28027",
+   "name": "Coahoma",
+   "slug": "coahoma-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28029",
+   "name": "Copiah",
+   "slug": "copiah-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28031",
+   "name": "Covington",
+   "slug": "covington-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28033",
+   "name": "DeSoto",
+   "slug": "desoto-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28035",
+   "name": "Forrest",
+   "slug": "forrest-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28037",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28039",
+   "name": "George",
+   "slug": "george-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28041",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28043",
+   "name": "Grenada",
+   "slug": "grenada-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28045",
+   "name": "Hancock",
+   "slug": "hancock-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28047",
+   "name": "Harrison",
+   "slug": "harrison-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28049",
+   "name": "Hinds",
+   "slug": "hinds-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28051",
+   "name": "Holmes",
+   "slug": "holmes-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28053",
+   "name": "Humphreys",
+   "slug": "humphreys-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28055",
+   "name": "Issaquena",
+   "slug": "issaquena-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28057",
+   "name": "Itawamba",
+   "slug": "itawamba-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28059",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28061",
+   "name": "Jasper",
+   "slug": "jasper-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28063",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28065",
+   "name": "Jefferson Davis",
+   "slug": "jefferson-davis-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28067",
+   "name": "Jones",
+   "slug": "jones-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28069",
+   "name": "Kemper",
+   "slug": "kemper-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28071",
+   "name": "Lafayette",
+   "slug": "lafayette-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28073",
+   "name": "Lamar",
+   "slug": "lamar-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28075",
+   "name": "Lauderdale",
+   "slug": "lauderdale-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28077",
+   "name": "Lawrence",
+   "slug": "lawrence-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28079",
+   "name": "Leake",
+   "slug": "leake-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28081",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28083",
+   "name": "Leflore",
+   "slug": "leflore-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28085",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28087",
+   "name": "Lowndes",
+   "slug": "lowndes-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28089",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28091",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28093",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28095",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28097",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28099",
+   "name": "Neshoba",
+   "slug": "neshoba-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28101",
+   "name": "Newton",
+   "slug": "newton-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28103",
+   "name": "Noxubee",
+   "slug": "noxubee-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28105",
+   "name": "Oktibbeha",
+   "slug": "oktibbeha-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28107",
+   "name": "Panola",
+   "slug": "panola-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28109",
+   "name": "Pearl River",
+   "slug": "pearl-river-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28111",
+   "name": "Perry",
+   "slug": "perry-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28113",
+   "name": "Pike",
+   "slug": "pike-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28115",
+   "name": "Pontotoc",
+   "slug": "pontotoc-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28117",
+   "name": "Prentiss",
+   "slug": "prentiss-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28119",
+   "name": "Quitman",
+   "slug": "quitman-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28121",
+   "name": "Rankin",
+   "slug": "rankin-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28123",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28125",
+   "name": "Sharkey",
+   "slug": "sharkey-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28127",
+   "name": "Simpson",
+   "slug": "simpson-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28129",
+   "name": "Smith",
+   "slug": "smith-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28131",
+   "name": "Stone",
+   "slug": "stone-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28133",
+   "name": "Sunflower",
+   "slug": "sunflower-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28135",
+   "name": "Tallahatchie",
+   "slug": "tallahatchie-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28137",
+   "name": "Tate",
+   "slug": "tate-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28139",
+   "name": "Tippah",
+   "slug": "tippah-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28141",
+   "name": "Tishomingo",
+   "slug": "tishomingo-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28143",
+   "name": "Tunica",
+   "slug": "tunica-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28145",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28147",
+   "name": "Walthall",
+   "slug": "walthall-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28149",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28151",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28153",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28155",
+   "name": "Webster",
+   "slug": "webster-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28157",
+   "name": "Wilkinson",
+   "slug": "wilkinson-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28159",
+   "name": "Winston",
+   "slug": "winston-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28161",
+   "name": "Yalobusha",
+   "slug": "yalobusha-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "28163",
+   "name": "Yazoo",
+   "slug": "yazoo-county",
+   "region": "US-MS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "25001",
+   "name": "Barnstable",
+   "slug": "barnstable-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25003",
+   "name": "Berkshire",
+   "slug": "berkshire-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25005",
+   "name": "Bristol",
+   "slug": "bristol-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25007",
+   "name": "Dukes",
+   "slug": "dukes-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25009",
+   "name": "Essex",
+   "slug": "essex-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25011",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25013",
+   "name": "Hampden",
+   "slug": "hampden-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25015",
+   "name": "Hampshire",
+   "slug": "hampshire-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25017",
+   "name": "Middlesex",
+   "slug": "middlesex-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25019",
+   "name": "Nantucket",
+   "slug": "nantucket-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25021",
+   "name": "Norfolk",
+   "slug": "norfolk-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25023",
+   "name": "Plymouth",
+   "slug": "plymouth-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25025",
+   "name": "Suffolk",
+   "slug": "suffolk-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "25027",
+   "name": "Worcester",
+   "slug": "worcester-county",
+   "region": "US-MA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

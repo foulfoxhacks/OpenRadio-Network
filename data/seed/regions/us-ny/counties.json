@@ -1,0 +1,750 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "36001",
+   "name": "Albany",
+   "slug": "albany-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36003",
+   "name": "Allegany",
+   "slug": "allegany-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36005",
+   "name": "Bronx",
+   "slug": "bronx-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36007",
+   "name": "Broome",
+   "slug": "broome-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36009",
+   "name": "Cattaraugus",
+   "slug": "cattaraugus-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36011",
+   "name": "Cayuga",
+   "slug": "cayuga-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36013",
+   "name": "Chautauqua",
+   "slug": "chautauqua-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36015",
+   "name": "Chemung",
+   "slug": "chemung-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36017",
+   "name": "Chenango",
+   "slug": "chenango-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36019",
+   "name": "Clinton",
+   "slug": "clinton-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36021",
+   "name": "Columbia",
+   "slug": "columbia-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36023",
+   "name": "Cortland",
+   "slug": "cortland-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36025",
+   "name": "Delaware",
+   "slug": "delaware-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36027",
+   "name": "Dutchess",
+   "slug": "dutchess-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36029",
+   "name": "Erie",
+   "slug": "erie-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36031",
+   "name": "Essex",
+   "slug": "essex-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36033",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36035",
+   "name": "Fulton",
+   "slug": "fulton-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36037",
+   "name": "Genesee",
+   "slug": "genesee-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36039",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36041",
+   "name": "Hamilton",
+   "slug": "hamilton-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36043",
+   "name": "Herkimer",
+   "slug": "herkimer-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36045",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36047",
+   "name": "Kings",
+   "slug": "kings-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36049",
+   "name": "Lewis",
+   "slug": "lewis-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36051",
+   "name": "Livingston",
+   "slug": "livingston-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36053",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36055",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36057",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36059",
+   "name": "Nassau",
+   "slug": "nassau-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36061",
+   "name": "New York",
+   "slug": "new-york-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36063",
+   "name": "Niagara",
+   "slug": "niagara-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36065",
+   "name": "Oneida",
+   "slug": "oneida-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36067",
+   "name": "Onondaga",
+   "slug": "onondaga-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36069",
+   "name": "Ontario",
+   "slug": "ontario-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36071",
+   "name": "Orange",
+   "slug": "orange-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36073",
+   "name": "Orleans",
+   "slug": "orleans-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36075",
+   "name": "Oswego",
+   "slug": "oswego-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36077",
+   "name": "Otsego",
+   "slug": "otsego-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36079",
+   "name": "Putnam",
+   "slug": "putnam-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36081",
+   "name": "Queens",
+   "slug": "queens-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36083",
+   "name": "Rensselaer",
+   "slug": "rensselaer-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36085",
+   "name": "Richmond",
+   "slug": "richmond-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36087",
+   "name": "Rockland",
+   "slug": "rockland-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36089",
+   "name": "St. Lawrence",
+   "slug": "st-lawrence-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36091",
+   "name": "Saratoga",
+   "slug": "saratoga-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36093",
+   "name": "Schenectady",
+   "slug": "schenectady-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36095",
+   "name": "Schoharie",
+   "slug": "schoharie-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36097",
+   "name": "Schuyler",
+   "slug": "schuyler-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36099",
+   "name": "Seneca",
+   "slug": "seneca-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36101",
+   "name": "Steuben",
+   "slug": "steuben-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36103",
+   "name": "Suffolk",
+   "slug": "suffolk-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36105",
+   "name": "Sullivan",
+   "slug": "sullivan-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36107",
+   "name": "Tioga",
+   "slug": "tioga-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36109",
+   "name": "Tompkins",
+   "slug": "tompkins-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36111",
+   "name": "Ulster",
+   "slug": "ulster-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36113",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36115",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36117",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36119",
+   "name": "Westchester",
+   "slug": "westchester-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36121",
+   "name": "Wyoming",
+   "slug": "wyoming-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "36123",
+   "name": "Yates",
+   "slug": "yates-county",
+   "region": "US-NY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

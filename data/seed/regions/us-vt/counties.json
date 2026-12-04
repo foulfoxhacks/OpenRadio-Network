@@ -1,0 +1,174 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "50001",
+   "name": "Addison",
+   "slug": "addison-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50003",
+   "name": "Bennington",
+   "slug": "bennington-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50005",
+   "name": "Caledonia",
+   "slug": "caledonia-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50007",
+   "name": "Chittenden",
+   "slug": "chittenden-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50009",
+   "name": "Essex",
+   "slug": "essex-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50011",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50013",
+   "name": "Grand Isle",
+   "slug": "grand-isle-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50015",
+   "name": "Lamoille",
+   "slug": "lamoille-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50017",
+   "name": "Orange",
+   "slug": "orange-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50019",
+   "name": "Orleans",
+   "slug": "orleans-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50021",
+   "name": "Rutland",
+   "slug": "rutland-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50023",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50025",
+   "name": "Windham",
+   "slug": "windham-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "50027",
+   "name": "Windsor",
+   "slug": "windsor-county",
+   "region": "US-VT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "49001",
+   "name": "Beaver",
+   "slug": "beaver-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49003",
+   "name": "Box Elder",
+   "slug": "box-elder-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49005",
+   "name": "Cache",
+   "slug": "cache-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49007",
+   "name": "Carbon",
+   "slug": "carbon-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49009",
+   "name": "Daggett",
+   "slug": "daggett-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49011",
+   "name": "Davis",
+   "slug": "davis-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49013",
+   "name": "Duchesne",
+   "slug": "duchesne-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49015",
+   "name": "Emery",
+   "slug": "emery-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49017",
+   "name": "Garfield",
+   "slug": "garfield-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49019",
+   "name": "Grand",
+   "slug": "grand-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49021",
+   "name": "Iron",
+   "slug": "iron-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49023",
+   "name": "Juab",
+   "slug": "juab-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49025",
+   "name": "Kane",
+   "slug": "kane-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49027",
+   "name": "Millard",
+   "slug": "millard-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49029",
+   "name": "Morgan",
+   "slug": "morgan-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49031",
+   "name": "Piute",
+   "slug": "piute-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49033",
+   "name": "Rich",
+   "slug": "rich-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49035",
+   "name": "Salt Lake",
+   "slug": "salt-lake-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49037",
+   "name": "San Juan",
+   "slug": "san-juan-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49039",
+   "name": "Sanpete",
+   "slug": "sanpete-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49041",
+   "name": "Sevier",
+   "slug": "sevier-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49043",
+   "name": "Summit",
+   "slug": "summit-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49045",
+   "name": "Tooele",
+   "slug": "tooele-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49047",
+   "name": "Uintah",
+   "slug": "uintah-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49049",
+   "name": "Utah",
+   "slug": "utah-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49051",
+   "name": "Wasatch",
+   "slug": "wasatch-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49053",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49055",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "49057",
+   "name": "Weber",
+   "slug": "weber-county",
+   "region": "US-UT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

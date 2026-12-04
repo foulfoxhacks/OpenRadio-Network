@@ -1,0 +1,3054 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "48001",
+   "name": "Anderson",
+   "slug": "anderson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48003",
+   "name": "Andrews",
+   "slug": "andrews-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48005",
+   "name": "Angelina",
+   "slug": "angelina-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48007",
+   "name": "Aransas",
+   "slug": "aransas-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48009",
+   "name": "Archer",
+   "slug": "archer-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48011",
+   "name": "Armstrong",
+   "slug": "armstrong-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48013",
+   "name": "Atascosa",
+   "slug": "atascosa-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48015",
+   "name": "Austin",
+   "slug": "austin-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48017",
+   "name": "Bailey",
+   "slug": "bailey-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48019",
+   "name": "Bandera",
+   "slug": "bandera-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48021",
+   "name": "Bastrop",
+   "slug": "bastrop-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48023",
+   "name": "Baylor",
+   "slug": "baylor-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48025",
+   "name": "Bee",
+   "slug": "bee-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48027",
+   "name": "Bell",
+   "slug": "bell-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48029",
+   "name": "Bexar",
+   "slug": "bexar-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48031",
+   "name": "Blanco",
+   "slug": "blanco-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48033",
+   "name": "Borden",
+   "slug": "borden-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48035",
+   "name": "Bosque",
+   "slug": "bosque-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48037",
+   "name": "Bowie",
+   "slug": "bowie-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48039",
+   "name": "Brazoria",
+   "slug": "brazoria-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48041",
+   "name": "Brazos",
+   "slug": "brazos-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48043",
+   "name": "Brewster",
+   "slug": "brewster-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48045",
+   "name": "Briscoe",
+   "slug": "briscoe-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48047",
+   "name": "Brooks",
+   "slug": "brooks-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48049",
+   "name": "Brown",
+   "slug": "brown-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48051",
+   "name": "Burleson",
+   "slug": "burleson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48053",
+   "name": "Burnet",
+   "slug": "burnet-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48055",
+   "name": "Caldwell",
+   "slug": "caldwell-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48057",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48059",
+   "name": "Callahan",
+   "slug": "callahan-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48061",
+   "name": "Cameron",
+   "slug": "cameron-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48063",
+   "name": "Camp",
+   "slug": "camp-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48065",
+   "name": "Carson",
+   "slug": "carson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48067",
+   "name": "Cass",
+   "slug": "cass-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48069",
+   "name": "Castro",
+   "slug": "castro-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48071",
+   "name": "Chambers",
+   "slug": "chambers-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48073",
+   "name": "Cherokee",
+   "slug": "cherokee-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48075",
+   "name": "Childress",
+   "slug": "childress-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48077",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48079",
+   "name": "Cochran",
+   "slug": "cochran-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48081",
+   "name": "Coke",
+   "slug": "coke-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48083",
+   "name": "Coleman",
+   "slug": "coleman-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48085",
+   "name": "Collin",
+   "slug": "collin-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48087",
+   "name": "Collingsworth",
+   "slug": "collingsworth-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48089",
+   "name": "Colorado",
+   "slug": "colorado-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48091",
+   "name": "Comal",
+   "slug": "comal-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48093",
+   "name": "Comanche",
+   "slug": "comanche-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48095",
+   "name": "Concho",
+   "slug": "concho-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48097",
+   "name": "Cooke",
+   "slug": "cooke-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48099",
+   "name": "Coryell",
+   "slug": "coryell-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48101",
+   "name": "Cottle",
+   "slug": "cottle-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48103",
+   "name": "Crane",
+   "slug": "crane-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48105",
+   "name": "Crockett",
+   "slug": "crockett-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48107",
+   "name": "Crosby",
+   "slug": "crosby-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48109",
+   "name": "Culberson",
+   "slug": "culberson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48111",
+   "name": "Dallam",
+   "slug": "dallam-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48113",
+   "name": "Dallas",
+   "slug": "dallas-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48115",
+   "name": "Dawson",
+   "slug": "dawson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48117",
+   "name": "Deaf Smith",
+   "slug": "deaf-smith-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48119",
+   "name": "Delta",
+   "slug": "delta-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48121",
+   "name": "Denton",
+   "slug": "denton-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48123",
+   "name": "DeWitt",
+   "slug": "dewitt-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48125",
+   "name": "Dickens",
+   "slug": "dickens-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48127",
+   "name": "Dimmit",
+   "slug": "dimmit-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48129",
+   "name": "Donley",
+   "slug": "donley-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48131",
+   "name": "Duval",
+   "slug": "duval-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48133",
+   "name": "Eastland",
+   "slug": "eastland-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48135",
+   "name": "Ector",
+   "slug": "ector-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48137",
+   "name": "Edwards",
+   "slug": "edwards-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48139",
+   "name": "Ellis",
+   "slug": "ellis-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48141",
+   "name": "El Paso",
+   "slug": "el-paso-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48143",
+   "name": "Erath",
+   "slug": "erath-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48145",
+   "name": "Falls",
+   "slug": "falls-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48147",
+   "name": "Fannin",
+   "slug": "fannin-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48149",
+   "name": "Fayette",
+   "slug": "fayette-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48151",
+   "name": "Fisher",
+   "slug": "fisher-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48153",
+   "name": "Floyd",
+   "slug": "floyd-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48155",
+   "name": "Foard",
+   "slug": "foard-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48157",
+   "name": "Fort Bend",
+   "slug": "fort-bend-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48159",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48161",
+   "name": "Freestone",
+   "slug": "freestone-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48163",
+   "name": "Frio",
+   "slug": "frio-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48165",
+   "name": "Gaines",
+   "slug": "gaines-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48167",
+   "name": "Galveston",
+   "slug": "galveston-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48169",
+   "name": "Garza",
+   "slug": "garza-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48171",
+   "name": "Gillespie",
+   "slug": "gillespie-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48173",
+   "name": "Glasscock",
+   "slug": "glasscock-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48175",
+   "name": "Goliad",
+   "slug": "goliad-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48177",
+   "name": "Gonzales",
+   "slug": "gonzales-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48179",
+   "name": "Gray",
+   "slug": "gray-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48181",
+   "name": "Grayson",
+   "slug": "grayson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48183",
+   "name": "Gregg",
+   "slug": "gregg-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48185",
+   "name": "Grimes",
+   "slug": "grimes-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48187",
+   "name": "Guadalupe",
+   "slug": "guadalupe-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48189",
+   "name": "Hale",
+   "slug": "hale-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48191",
+   "name": "Hall",
+   "slug": "hall-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48193",
+   "name": "Hamilton",
+   "slug": "hamilton-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48195",
+   "name": "Hansford",
+   "slug": "hansford-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48197",
+   "name": "Hardeman",
+   "slug": "hardeman-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48199",
+   "name": "Hardin",
+   "slug": "hardin-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48201",
+   "name": "Harris",
+   "slug": "harris-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48203",
+   "name": "Harrison",
+   "slug": "harrison-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48205",
+   "name": "Hartley",
+   "slug": "hartley-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48207",
+   "name": "Haskell",
+   "slug": "haskell-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48209",
+   "name": "Hays",
+   "slug": "hays-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48211",
+   "name": "Hemphill",
+   "slug": "hemphill-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48213",
+   "name": "Henderson",
+   "slug": "henderson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48215",
+   "name": "Hidalgo",
+   "slug": "hidalgo-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48217",
+   "name": "Hill",
+   "slug": "hill-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48219",
+   "name": "Hockley",
+   "slug": "hockley-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48221",
+   "name": "Hood",
+   "slug": "hood-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48223",
+   "name": "Hopkins",
+   "slug": "hopkins-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48225",
+   "name": "Houston",
+   "slug": "houston-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48227",
+   "name": "Howard",
+   "slug": "howard-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48229",
+   "name": "Hudspeth",
+   "slug": "hudspeth-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48231",
+   "name": "Hunt",
+   "slug": "hunt-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48233",
+   "name": "Hutchinson",
+   "slug": "hutchinson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48235",
+   "name": "Irion",
+   "slug": "irion-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48237",
+   "name": "Jack",
+   "slug": "jack-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48239",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48241",
+   "name": "Jasper",
+   "slug": "jasper-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48243",
+   "name": "Jeff Davis",
+   "slug": "jeff-davis-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48245",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48247",
+   "name": "Jim Hogg",
+   "slug": "jim-hogg-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48249",
+   "name": "Jim Wells",
+   "slug": "jim-wells-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48251",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48253",
+   "name": "Jones",
+   "slug": "jones-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48255",
+   "name": "Karnes",
+   "slug": "karnes-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48257",
+   "name": "Kaufman",
+   "slug": "kaufman-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48259",
+   "name": "Kendall",
+   "slug": "kendall-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48261",
+   "name": "Kenedy",
+   "slug": "kenedy-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48263",
+   "name": "Kent",
+   "slug": "kent-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48265",
+   "name": "Kerr",
+   "slug": "kerr-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48267",
+   "name": "Kimble",
+   "slug": "kimble-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48269",
+   "name": "King",
+   "slug": "king-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48271",
+   "name": "Kinney",
+   "slug": "kinney-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48273",
+   "name": "Kleberg",
+   "slug": "kleberg-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48275",
+   "name": "Knox",
+   "slug": "knox-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48277",
+   "name": "Lamar",
+   "slug": "lamar-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48279",
+   "name": "Lamb",
+   "slug": "lamb-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48281",
+   "name": "Lampasas",
+   "slug": "lampasas-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48283",
+   "name": "La Salle",
+   "slug": "la-salle-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48285",
+   "name": "Lavaca",
+   "slug": "lavaca-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48287",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48289",
+   "name": "Leon",
+   "slug": "leon-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48291",
+   "name": "Liberty",
+   "slug": "liberty-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48293",
+   "name": "Limestone",
+   "slug": "limestone-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48295",
+   "name": "Lipscomb",
+   "slug": "lipscomb-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48297",
+   "name": "Live Oak",
+   "slug": "live-oak-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48299",
+   "name": "Llano",
+   "slug": "llano-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48301",
+   "name": "Loving",
+   "slug": "loving-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48303",
+   "name": "Lubbock",
+   "slug": "lubbock-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48305",
+   "name": "Lynn",
+   "slug": "lynn-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48307",
+   "name": "McCulloch",
+   "slug": "mcculloch-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48309",
+   "name": "McLennan",
+   "slug": "mclennan-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48311",
+   "name": "McMullen",
+   "slug": "mcmullen-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48313",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48315",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48317",
+   "name": "Martin",
+   "slug": "martin-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48319",
+   "name": "Mason",
+   "slug": "mason-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48321",
+   "name": "Matagorda",
+   "slug": "matagorda-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48323",
+   "name": "Maverick",
+   "slug": "maverick-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48325",
+   "name": "Medina",
+   "slug": "medina-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48327",
+   "name": "Menard",
+   "slug": "menard-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48329",
+   "name": "Midland",
+   "slug": "midland-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48331",
+   "name": "Milam",
+   "slug": "milam-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48333",
+   "name": "Mills",
+   "slug": "mills-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48335",
+   "name": "Mitchell",
+   "slug": "mitchell-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48337",
+   "name": "Montague",
+   "slug": "montague-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48339",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48341",
+   "name": "Moore",
+   "slug": "moore-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48343",
+   "name": "Morris",
+   "slug": "morris-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48345",
+   "name": "Motley",
+   "slug": "motley-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48347",
+   "name": "Nacogdoches",
+   "slug": "nacogdoches-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48349",
+   "name": "Navarro",
+   "slug": "navarro-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48351",
+   "name": "Newton",
+   "slug": "newton-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48353",
+   "name": "Nolan",
+   "slug": "nolan-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48355",
+   "name": "Nueces",
+   "slug": "nueces-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48357",
+   "name": "Ochiltree",
+   "slug": "ochiltree-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48359",
+   "name": "Oldham",
+   "slug": "oldham-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48361",
+   "name": "Orange",
+   "slug": "orange-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48363",
+   "name": "Palo Pinto",
+   "slug": "palo-pinto-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48365",
+   "name": "Panola",
+   "slug": "panola-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48367",
+   "name": "Parker",
+   "slug": "parker-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48369",
+   "name": "Parmer",
+   "slug": "parmer-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48371",
+   "name": "Pecos",
+   "slug": "pecos-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48373",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48375",
+   "name": "Potter",
+   "slug": "potter-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48377",
+   "name": "Presidio",
+   "slug": "presidio-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48379",
+   "name": "Rains",
+   "slug": "rains-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48381",
+   "name": "Randall",
+   "slug": "randall-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48383",
+   "name": "Reagan",
+   "slug": "reagan-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48385",
+   "name": "Real",
+   "slug": "real-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48387",
+   "name": "Red River",
+   "slug": "red-river-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48389",
+   "name": "Reeves",
+   "slug": "reeves-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48391",
+   "name": "Refugio",
+   "slug": "refugio-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48393",
+   "name": "Roberts",
+   "slug": "roberts-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48395",
+   "name": "Robertson",
+   "slug": "robertson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48397",
+   "name": "Rockwall",
+   "slug": "rockwall-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48399",
+   "name": "Runnels",
+   "slug": "runnels-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48401",
+   "name": "Rusk",
+   "slug": "rusk-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48403",
+   "name": "Sabine",
+   "slug": "sabine-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48405",
+   "name": "San Augustine",
+   "slug": "san-augustine-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48407",
+   "name": "San Jacinto",
+   "slug": "san-jacinto-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48409",
+   "name": "San Patricio",
+   "slug": "san-patricio-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48411",
+   "name": "San Saba",
+   "slug": "san-saba-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48413",
+   "name": "Schleicher",
+   "slug": "schleicher-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48415",
+   "name": "Scurry",
+   "slug": "scurry-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48417",
+   "name": "Shackelford",
+   "slug": "shackelford-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48419",
+   "name": "Shelby",
+   "slug": "shelby-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48421",
+   "name": "Sherman",
+   "slug": "sherman-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48423",
+   "name": "Smith",
+   "slug": "smith-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48425",
+   "name": "Somervell",
+   "slug": "somervell-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48427",
+   "name": "Starr",
+   "slug": "starr-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48429",
+   "name": "Stephens",
+   "slug": "stephens-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48431",
+   "name": "Sterling",
+   "slug": "sterling-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48433",
+   "name": "Stonewall",
+   "slug": "stonewall-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48435",
+   "name": "Sutton",
+   "slug": "sutton-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48437",
+   "name": "Swisher",
+   "slug": "swisher-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48439",
+   "name": "Tarrant",
+   "slug": "tarrant-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48441",
+   "name": "Taylor",
+   "slug": "taylor-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48443",
+   "name": "Terrell",
+   "slug": "terrell-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48445",
+   "name": "Terry",
+   "slug": "terry-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48447",
+   "name": "Throckmorton",
+   "slug": "throckmorton-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48449",
+   "name": "Titus",
+   "slug": "titus-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48451",
+   "name": "Tom Green",
+   "slug": "tom-green-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48453",
+   "name": "Travis",
+   "slug": "travis-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48455",
+   "name": "Trinity",
+   "slug": "trinity-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48457",
+   "name": "Tyler",
+   "slug": "tyler-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48459",
+   "name": "Upshur",
+   "slug": "upshur-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48461",
+   "name": "Upton",
+   "slug": "upton-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48463",
+   "name": "Uvalde",
+   "slug": "uvalde-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48465",
+   "name": "Val Verde",
+   "slug": "val-verde-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48467",
+   "name": "Van Zandt",
+   "slug": "van-zandt-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48469",
+   "name": "Victoria",
+   "slug": "victoria-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48471",
+   "name": "Walker",
+   "slug": "walker-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48473",
+   "name": "Waller",
+   "slug": "waller-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48475",
+   "name": "Ward",
+   "slug": "ward-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48477",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48479",
+   "name": "Webb",
+   "slug": "webb-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48481",
+   "name": "Wharton",
+   "slug": "wharton-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48483",
+   "name": "Wheeler",
+   "slug": "wheeler-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48485",
+   "name": "Wichita",
+   "slug": "wichita-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48487",
+   "name": "Wilbarger",
+   "slug": "wilbarger-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48489",
+   "name": "Willacy",
+   "slug": "willacy-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48491",
+   "name": "Williamson",
+   "slug": "williamson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48493",
+   "name": "Wilson",
+   "slug": "wilson-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48495",
+   "name": "Winkler",
+   "slug": "winkler-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48497",
+   "name": "Wise",
+   "slug": "wise-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48499",
+   "name": "Wood",
+   "slug": "wood-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48501",
+   "name": "Yoakum",
+   "slug": "yoakum-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48503",
+   "name": "Young",
+   "slug": "young-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48505",
+   "name": "Zapata",
+   "slug": "zapata-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "48507",
+   "name": "Zavala",
+   "slug": "zavala-county",
+   "region": "US-TX",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

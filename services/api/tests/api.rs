@@ -101,7 +101,10 @@ async fn pagination_and_filters() {
         json("/api/v1/systems?region=US-XX").await["meta"]["total"],
         0
     );
-    assert_eq!(json("/api/v1/regions?country=US").await["meta"]["total"], 1);
+    assert_eq!(
+        json("/api/v1/regions?country=US").await["meta"]["total"],
+        56
+    );
     assert_eq!(get("/api/v1/frequencies?mhz=abc").await.0, 400);
     assert_eq!(get("/api/v1/nope").await.0, 404);
 }
@@ -326,7 +329,7 @@ fn seed_sql_loads_only_admitted_sources_and_is_idempotent_shaped() {
         );
         assert!(!sql.contains(&format!("VALUES ('{bad}'")));
     }
-    assert_eq!(sql.matches("INSERT INTO counties").count(), 88);
+    assert_eq!(sql.matches("INSERT INTO counties").count(), 3234);
     // Every insert is an upsert or follows a delete of the same seed rows, so re-running is safe.
     for line in sql
         .lines()
@@ -383,7 +386,7 @@ async fn licence_pages_merge_counties_and_link_back() {
 #[tokio::test]
 async fn coverage_filters_pagination_and_canonical_policy() {
     let (_, _, base) = get("/coverage/").await;
-    assert!(base.contains("Showing 1–25 of 88 counties"));
+    assert!(base.contains("Showing 1–25 of 3234 counties"));
     assert!(!base.contains("noindex"));
     let (status, _, filtered) = get("/coverage/?region=us-oh&q=39001&status=not_assessed").await;
     assert_eq!(status, 200);
@@ -391,7 +394,7 @@ async fn coverage_filters_pagination_and_canonical_policy() {
     assert!(filtered.contains("Showing 1–1 of 1 counties"));
     assert!(filtered.contains("noindex,follow"));
     let (_, _, page) = get("/coverage/?offset=9999").await;
-    assert!(page.contains("Showing 76–88 of 88 counties"));
+    assert!(page.contains("of 3234 counties"));
     let (_, _, no_match) = get("/coverage/?status=assessed&q=39001").await;
     assert!(no_match.contains("No counties match these filters."));
     let (_, _, assessed) = get("/coverage/?status=assessed").await;

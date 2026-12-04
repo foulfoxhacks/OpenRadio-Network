@@ -1,0 +1,366 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "02013",
+   "name": "Aleutians East",
+   "slug": "aleutians-east-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02016",
+   "name": "Aleutians West",
+   "slug": "aleutians-west-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02020",
+   "name": "Anchorage",
+   "slug": "anchorage-municipality",
+   "region": "US-AK",
+   "kind": "municipality",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02050",
+   "name": "Bethel",
+   "slug": "bethel-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02060",
+   "name": "Bristol Bay",
+   "slug": "bristol-bay-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02063",
+   "name": "Chugach",
+   "slug": "chugach-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02066",
+   "name": "Copper River",
+   "slug": "copper-river-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02068",
+   "name": "Denali",
+   "slug": "denali-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02070",
+   "name": "Dillingham",
+   "slug": "dillingham-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02090",
+   "name": "Fairbanks North Star",
+   "slug": "fairbanks-north-star-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02100",
+   "name": "Haines",
+   "slug": "haines-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02105",
+   "name": "Hoonah-Angoon",
+   "slug": "hoonah-angoon-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02110",
+   "name": "Juneau",
+   "slug": "juneau-city-and-borough",
+   "region": "US-AK",
+   "kind": "City and Borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02122",
+   "name": "Kenai Peninsula",
+   "slug": "kenai-peninsula-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02130",
+   "name": "Ketchikan Gateway",
+   "slug": "ketchikan-gateway-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02150",
+   "name": "Kodiak Island",
+   "slug": "kodiak-island-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02158",
+   "name": "Kusilvak",
+   "slug": "kusilvak-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02164",
+   "name": "Lake and Peninsula",
+   "slug": "lake-and-peninsula-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02170",
+   "name": "Matanuska-Susitna",
+   "slug": "matanuska-susitna-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02180",
+   "name": "Nome",
+   "slug": "nome-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02185",
+   "name": "North Slope",
+   "slug": "north-slope-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02188",
+   "name": "Northwest Arctic",
+   "slug": "northwest-arctic-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02195",
+   "name": "Petersburg",
+   "slug": "petersburg-borough",
+   "region": "US-AK",
+   "kind": "borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02198",
+   "name": "Prince of Wales-Hyder",
+   "slug": "prince-of-wales-hyder-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02220",
+   "name": "Sitka",
+   "slug": "sitka-city-and-borough",
+   "region": "US-AK",
+   "kind": "City and Borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02230",
+   "name": "Skagway",
+   "slug": "skagway-municipality",
+   "region": "US-AK",
+   "kind": "municipality",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02240",
+   "name": "Southeast Fairbanks",
+   "slug": "southeast-fairbanks-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02275",
+   "name": "Wrangell",
+   "slug": "wrangell-city-and-borough",
+   "region": "US-AK",
+   "kind": "City and Borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02282",
+   "name": "Yakutat",
+   "slug": "yakutat-city-and-borough",
+   "region": "US-AK",
+   "kind": "City and Borough",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "02290",
+   "name": "Yukon-Koyukuk",
+   "slug": "yukon-koyukuk-census-area",
+   "region": "US-AK",
+   "kind": "Census Area",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

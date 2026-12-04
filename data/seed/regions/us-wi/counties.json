@@ -1,0 +1,870 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "55001",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55003",
+   "name": "Ashland",
+   "slug": "ashland-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55005",
+   "name": "Barron",
+   "slug": "barron-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55007",
+   "name": "Bayfield",
+   "slug": "bayfield-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55009",
+   "name": "Brown",
+   "slug": "brown-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55011",
+   "name": "Buffalo",
+   "slug": "buffalo-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55013",
+   "name": "Burnett",
+   "slug": "burnett-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55015",
+   "name": "Calumet",
+   "slug": "calumet-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55017",
+   "name": "Chippewa",
+   "slug": "chippewa-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55019",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55021",
+   "name": "Columbia",
+   "slug": "columbia-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55023",
+   "name": "Crawford",
+   "slug": "crawford-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55025",
+   "name": "Dane",
+   "slug": "dane-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55027",
+   "name": "Dodge",
+   "slug": "dodge-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55029",
+   "name": "Door",
+   "slug": "door-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55031",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55033",
+   "name": "Dunn",
+   "slug": "dunn-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55035",
+   "name": "Eau Claire",
+   "slug": "eau-claire-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55037",
+   "name": "Florence",
+   "slug": "florence-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55039",
+   "name": "Fond du Lac",
+   "slug": "fond-du-lac-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55041",
+   "name": "Forest",
+   "slug": "forest-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55043",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55045",
+   "name": "Green",
+   "slug": "green-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55047",
+   "name": "Green Lake",
+   "slug": "green-lake-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55049",
+   "name": "Iowa",
+   "slug": "iowa-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55051",
+   "name": "Iron",
+   "slug": "iron-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55053",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55055",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55057",
+   "name": "Juneau",
+   "slug": "juneau-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55059",
+   "name": "Kenosha",
+   "slug": "kenosha-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55061",
+   "name": "Kewaunee",
+   "slug": "kewaunee-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55063",
+   "name": "La Crosse",
+   "slug": "la-crosse-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55065",
+   "name": "Lafayette",
+   "slug": "lafayette-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55067",
+   "name": "Langlade",
+   "slug": "langlade-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55069",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55071",
+   "name": "Manitowoc",
+   "slug": "manitowoc-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55073",
+   "name": "Marathon",
+   "slug": "marathon-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55075",
+   "name": "Marinette",
+   "slug": "marinette-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55077",
+   "name": "Marquette",
+   "slug": "marquette-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55078",
+   "name": "Menominee",
+   "slug": "menominee-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55079",
+   "name": "Milwaukee",
+   "slug": "milwaukee-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55081",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55083",
+   "name": "Oconto",
+   "slug": "oconto-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55085",
+   "name": "Oneida",
+   "slug": "oneida-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55087",
+   "name": "Outagamie",
+   "slug": "outagamie-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55089",
+   "name": "Ozaukee",
+   "slug": "ozaukee-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55091",
+   "name": "Pepin",
+   "slug": "pepin-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55093",
+   "name": "Pierce",
+   "slug": "pierce-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55095",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55097",
+   "name": "Portage",
+   "slug": "portage-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55099",
+   "name": "Price",
+   "slug": "price-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55101",
+   "name": "Racine",
+   "slug": "racine-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55103",
+   "name": "Richland",
+   "slug": "richland-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55105",
+   "name": "Rock",
+   "slug": "rock-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55107",
+   "name": "Rusk",
+   "slug": "rusk-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55109",
+   "name": "St. Croix",
+   "slug": "st-croix-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55111",
+   "name": "Sauk",
+   "slug": "sauk-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55113",
+   "name": "Sawyer",
+   "slug": "sawyer-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55115",
+   "name": "Shawano",
+   "slug": "shawano-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55117",
+   "name": "Sheboygan",
+   "slug": "sheboygan-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55119",
+   "name": "Taylor",
+   "slug": "taylor-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55121",
+   "name": "Trempealeau",
+   "slug": "trempealeau-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55123",
+   "name": "Vernon",
+   "slug": "vernon-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55125",
+   "name": "Vilas",
+   "slug": "vilas-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55127",
+   "name": "Walworth",
+   "slug": "walworth-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55129",
+   "name": "Washburn",
+   "slug": "washburn-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55131",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55133",
+   "name": "Waukesha",
+   "slug": "waukesha-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55135",
+   "name": "Waupaca",
+   "slug": "waupaca-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55137",
+   "name": "Waushara",
+   "slug": "waushara-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55139",
+   "name": "Winnebago",
+   "slug": "winnebago-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "55141",
+   "name": "Wood",
+   "slug": "wood-county",
+   "region": "US-WI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

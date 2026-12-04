@@ -1,0 +1,774 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "08001",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08003",
+   "name": "Alamosa",
+   "slug": "alamosa-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08005",
+   "name": "Arapahoe",
+   "slug": "arapahoe-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08007",
+   "name": "Archuleta",
+   "slug": "archuleta-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08009",
+   "name": "Baca",
+   "slug": "baca-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08011",
+   "name": "Bent",
+   "slug": "bent-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08013",
+   "name": "Boulder",
+   "slug": "boulder-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08014",
+   "name": "Broomfield",
+   "slug": "broomfield-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08015",
+   "name": "Chaffee",
+   "slug": "chaffee-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08017",
+   "name": "Cheyenne",
+   "slug": "cheyenne-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08019",
+   "name": "Clear Creek",
+   "slug": "clear-creek-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08021",
+   "name": "Conejos",
+   "slug": "conejos-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08023",
+   "name": "Costilla",
+   "slug": "costilla-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08025",
+   "name": "Crowley",
+   "slug": "crowley-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08027",
+   "name": "Custer",
+   "slug": "custer-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08029",
+   "name": "Delta",
+   "slug": "delta-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08031",
+   "name": "Denver",
+   "slug": "denver-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08033",
+   "name": "Dolores",
+   "slug": "dolores-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08035",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08037",
+   "name": "Eagle",
+   "slug": "eagle-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08039",
+   "name": "Elbert",
+   "slug": "elbert-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08041",
+   "name": "El Paso",
+   "slug": "el-paso-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08043",
+   "name": "Fremont",
+   "slug": "fremont-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08045",
+   "name": "Garfield",
+   "slug": "garfield-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08047",
+   "name": "Gilpin",
+   "slug": "gilpin-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08049",
+   "name": "Grand",
+   "slug": "grand-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08051",
+   "name": "Gunnison",
+   "slug": "gunnison-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08053",
+   "name": "Hinsdale",
+   "slug": "hinsdale-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08055",
+   "name": "Huerfano",
+   "slug": "huerfano-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08057",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08059",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08061",
+   "name": "Kiowa",
+   "slug": "kiowa-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08063",
+   "name": "Kit Carson",
+   "slug": "kit-carson-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08065",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08067",
+   "name": "La Plata",
+   "slug": "la-plata-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08069",
+   "name": "Larimer",
+   "slug": "larimer-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08071",
+   "name": "Las Animas",
+   "slug": "las-animas-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08073",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08075",
+   "name": "Logan",
+   "slug": "logan-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08077",
+   "name": "Mesa",
+   "slug": "mesa-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08079",
+   "name": "Mineral",
+   "slug": "mineral-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08081",
+   "name": "Moffat",
+   "slug": "moffat-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08083",
+   "name": "Montezuma",
+   "slug": "montezuma-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08085",
+   "name": "Montrose",
+   "slug": "montrose-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08087",
+   "name": "Morgan",
+   "slug": "morgan-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08089",
+   "name": "Otero",
+   "slug": "otero-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08091",
+   "name": "Ouray",
+   "slug": "ouray-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08093",
+   "name": "Park",
+   "slug": "park-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08095",
+   "name": "Phillips",
+   "slug": "phillips-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08097",
+   "name": "Pitkin",
+   "slug": "pitkin-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08099",
+   "name": "Prowers",
+   "slug": "prowers-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08101",
+   "name": "Pueblo",
+   "slug": "pueblo-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08103",
+   "name": "Rio Blanco",
+   "slug": "rio-blanco-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08105",
+   "name": "Rio Grande",
+   "slug": "rio-grande-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08107",
+   "name": "Routt",
+   "slug": "routt-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08109",
+   "name": "Saguache",
+   "slug": "saguache-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08111",
+   "name": "San Juan",
+   "slug": "san-juan-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08113",
+   "name": "San Miguel",
+   "slug": "san-miguel-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08115",
+   "name": "Sedgwick",
+   "slug": "sedgwick-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08117",
+   "name": "Summit",
+   "slug": "summit-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08119",
+   "name": "Teller",
+   "slug": "teller-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08121",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08123",
+   "name": "Weld",
+   "slug": "weld-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "08125",
+   "name": "Yuma",
+   "slug": "yuma-county",
+   "region": "US-CO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

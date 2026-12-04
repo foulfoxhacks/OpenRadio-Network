@@ -1,0 +1,642 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "38001",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38003",
+   "name": "Barnes",
+   "slug": "barnes-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38005",
+   "name": "Benson",
+   "slug": "benson-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38007",
+   "name": "Billings",
+   "slug": "billings-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38009",
+   "name": "Bottineau",
+   "slug": "bottineau-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38011",
+   "name": "Bowman",
+   "slug": "bowman-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38013",
+   "name": "Burke",
+   "slug": "burke-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38015",
+   "name": "Burleigh",
+   "slug": "burleigh-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38017",
+   "name": "Cass",
+   "slug": "cass-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38019",
+   "name": "Cavalier",
+   "slug": "cavalier-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38021",
+   "name": "Dickey",
+   "slug": "dickey-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38023",
+   "name": "Divide",
+   "slug": "divide-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38025",
+   "name": "Dunn",
+   "slug": "dunn-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38027",
+   "name": "Eddy",
+   "slug": "eddy-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38029",
+   "name": "Emmons",
+   "slug": "emmons-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38031",
+   "name": "Foster",
+   "slug": "foster-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38033",
+   "name": "Golden Valley",
+   "slug": "golden-valley-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38035",
+   "name": "Grand Forks",
+   "slug": "grand-forks-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38037",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38039",
+   "name": "Griggs",
+   "slug": "griggs-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38041",
+   "name": "Hettinger",
+   "slug": "hettinger-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38043",
+   "name": "Kidder",
+   "slug": "kidder-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38045",
+   "name": "LaMoure",
+   "slug": "lamoure-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38047",
+   "name": "Logan",
+   "slug": "logan-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38049",
+   "name": "McHenry",
+   "slug": "mchenry-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38051",
+   "name": "McIntosh",
+   "slug": "mcintosh-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38053",
+   "name": "McKenzie",
+   "slug": "mckenzie-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38055",
+   "name": "McLean",
+   "slug": "mclean-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38057",
+   "name": "Mercer",
+   "slug": "mercer-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38059",
+   "name": "Morton",
+   "slug": "morton-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38061",
+   "name": "Mountrail",
+   "slug": "mountrail-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38063",
+   "name": "Nelson",
+   "slug": "nelson-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38065",
+   "name": "Oliver",
+   "slug": "oliver-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38067",
+   "name": "Pembina",
+   "slug": "pembina-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38069",
+   "name": "Pierce",
+   "slug": "pierce-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38071",
+   "name": "Ramsey",
+   "slug": "ramsey-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38073",
+   "name": "Ransom",
+   "slug": "ransom-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38075",
+   "name": "Renville",
+   "slug": "renville-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38077",
+   "name": "Richland",
+   "slug": "richland-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38079",
+   "name": "Rolette",
+   "slug": "rolette-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38081",
+   "name": "Sargent",
+   "slug": "sargent-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38083",
+   "name": "Sheridan",
+   "slug": "sheridan-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38085",
+   "name": "Sioux",
+   "slug": "sioux-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38087",
+   "name": "Slope",
+   "slug": "slope-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38089",
+   "name": "Stark",
+   "slug": "stark-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38091",
+   "name": "Steele",
+   "slug": "steele-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38093",
+   "name": "Stutsman",
+   "slug": "stutsman-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38095",
+   "name": "Towner",
+   "slug": "towner-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38097",
+   "name": "Traill",
+   "slug": "traill-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38099",
+   "name": "Walsh",
+   "slug": "walsh-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38101",
+   "name": "Ward",
+   "slug": "ward-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38103",
+   "name": "Wells",
+   "slug": "wells-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "38105",
+   "name": "Williams",
+   "slug": "williams-county",
+   "region": "US-ND",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

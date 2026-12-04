@@ -1,0 +1,810 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "01001",
+   "name": "Autauga",
+   "slug": "autauga-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01003",
+   "name": "Baldwin",
+   "slug": "baldwin-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01005",
+   "name": "Barbour",
+   "slug": "barbour-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01007",
+   "name": "Bibb",
+   "slug": "bibb-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01009",
+   "name": "Blount",
+   "slug": "blount-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01011",
+   "name": "Bullock",
+   "slug": "bullock-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01013",
+   "name": "Butler",
+   "slug": "butler-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01015",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01017",
+   "name": "Chambers",
+   "slug": "chambers-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01019",
+   "name": "Cherokee",
+   "slug": "cherokee-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01021",
+   "name": "Chilton",
+   "slug": "chilton-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01023",
+   "name": "Choctaw",
+   "slug": "choctaw-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01025",
+   "name": "Clarke",
+   "slug": "clarke-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01027",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01029",
+   "name": "Cleburne",
+   "slug": "cleburne-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01031",
+   "name": "Coffee",
+   "slug": "coffee-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01033",
+   "name": "Colbert",
+   "slug": "colbert-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01035",
+   "name": "Conecuh",
+   "slug": "conecuh-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01037",
+   "name": "Coosa",
+   "slug": "coosa-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01039",
+   "name": "Covington",
+   "slug": "covington-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01041",
+   "name": "Crenshaw",
+   "slug": "crenshaw-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01043",
+   "name": "Cullman",
+   "slug": "cullman-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01045",
+   "name": "Dale",
+   "slug": "dale-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01047",
+   "name": "Dallas",
+   "slug": "dallas-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01049",
+   "name": "DeKalb",
+   "slug": "dekalb-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01051",
+   "name": "Elmore",
+   "slug": "elmore-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01053",
+   "name": "Escambia",
+   "slug": "escambia-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01055",
+   "name": "Etowah",
+   "slug": "etowah-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01057",
+   "name": "Fayette",
+   "slug": "fayette-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01059",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01061",
+   "name": "Geneva",
+   "slug": "geneva-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01063",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01065",
+   "name": "Hale",
+   "slug": "hale-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01067",
+   "name": "Henry",
+   "slug": "henry-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01069",
+   "name": "Houston",
+   "slug": "houston-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01071",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01073",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01075",
+   "name": "Lamar",
+   "slug": "lamar-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01077",
+   "name": "Lauderdale",
+   "slug": "lauderdale-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01079",
+   "name": "Lawrence",
+   "slug": "lawrence-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01081",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01083",
+   "name": "Limestone",
+   "slug": "limestone-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01085",
+   "name": "Lowndes",
+   "slug": "lowndes-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01087",
+   "name": "Macon",
+   "slug": "macon-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01089",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01091",
+   "name": "Marengo",
+   "slug": "marengo-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01093",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01095",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01097",
+   "name": "Mobile",
+   "slug": "mobile-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01099",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01101",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01103",
+   "name": "Morgan",
+   "slug": "morgan-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01105",
+   "name": "Perry",
+   "slug": "perry-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01107",
+   "name": "Pickens",
+   "slug": "pickens-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01109",
+   "name": "Pike",
+   "slug": "pike-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01111",
+   "name": "Randolph",
+   "slug": "randolph-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01113",
+   "name": "Russell",
+   "slug": "russell-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01115",
+   "name": "St. Clair",
+   "slug": "st-clair-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01117",
+   "name": "Shelby",
+   "slug": "shelby-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01119",
+   "name": "Sumter",
+   "slug": "sumter-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01121",
+   "name": "Talladega",
+   "slug": "talladega-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01123",
+   "name": "Tallapoosa",
+   "slug": "tallapoosa-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01125",
+   "name": "Tuscaloosa",
+   "slug": "tuscaloosa-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01127",
+   "name": "Walker",
+   "slug": "walker-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01129",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01131",
+   "name": "Wilcox",
+   "slug": "wilcox-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "01133",
+   "name": "Winston",
+   "slug": "winston-county",
+   "region": "US-AL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

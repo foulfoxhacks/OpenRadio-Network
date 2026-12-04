@@ -1,0 +1,1002 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "26001",
+   "name": "Alcona",
+   "slug": "alcona-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26003",
+   "name": "Alger",
+   "slug": "alger-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26005",
+   "name": "Allegan",
+   "slug": "allegan-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26007",
+   "name": "Alpena",
+   "slug": "alpena-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26009",
+   "name": "Antrim",
+   "slug": "antrim-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26011",
+   "name": "Arenac",
+   "slug": "arenac-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26013",
+   "name": "Baraga",
+   "slug": "baraga-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26015",
+   "name": "Barry",
+   "slug": "barry-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26017",
+   "name": "Bay",
+   "slug": "bay-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26019",
+   "name": "Benzie",
+   "slug": "benzie-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26021",
+   "name": "Berrien",
+   "slug": "berrien-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26023",
+   "name": "Branch",
+   "slug": "branch-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26025",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26027",
+   "name": "Cass",
+   "slug": "cass-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26029",
+   "name": "Charlevoix",
+   "slug": "charlevoix-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26031",
+   "name": "Cheboygan",
+   "slug": "cheboygan-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26033",
+   "name": "Chippewa",
+   "slug": "chippewa-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26035",
+   "name": "Clare",
+   "slug": "clare-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26037",
+   "name": "Clinton",
+   "slug": "clinton-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26039",
+   "name": "Crawford",
+   "slug": "crawford-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26041",
+   "name": "Delta",
+   "slug": "delta-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26043",
+   "name": "Dickinson",
+   "slug": "dickinson-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26045",
+   "name": "Eaton",
+   "slug": "eaton-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26047",
+   "name": "Emmet",
+   "slug": "emmet-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26049",
+   "name": "Genesee",
+   "slug": "genesee-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26051",
+   "name": "Gladwin",
+   "slug": "gladwin-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26053",
+   "name": "Gogebic",
+   "slug": "gogebic-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26055",
+   "name": "Grand Traverse",
+   "slug": "grand-traverse-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26057",
+   "name": "Gratiot",
+   "slug": "gratiot-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26059",
+   "name": "Hillsdale",
+   "slug": "hillsdale-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26061",
+   "name": "Houghton",
+   "slug": "houghton-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26063",
+   "name": "Huron",
+   "slug": "huron-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26065",
+   "name": "Ingham",
+   "slug": "ingham-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26067",
+   "name": "Ionia",
+   "slug": "ionia-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26069",
+   "name": "Iosco",
+   "slug": "iosco-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26071",
+   "name": "Iron",
+   "slug": "iron-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26073",
+   "name": "Isabella",
+   "slug": "isabella-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26075",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26077",
+   "name": "Kalamazoo",
+   "slug": "kalamazoo-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26079",
+   "name": "Kalkaska",
+   "slug": "kalkaska-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26081",
+   "name": "Kent",
+   "slug": "kent-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26083",
+   "name": "Keweenaw",
+   "slug": "keweenaw-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26085",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26087",
+   "name": "Lapeer",
+   "slug": "lapeer-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26089",
+   "name": "Leelanau",
+   "slug": "leelanau-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26091",
+   "name": "Lenawee",
+   "slug": "lenawee-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26093",
+   "name": "Livingston",
+   "slug": "livingston-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26095",
+   "name": "Luce",
+   "slug": "luce-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26097",
+   "name": "Mackinac",
+   "slug": "mackinac-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26099",
+   "name": "Macomb",
+   "slug": "macomb-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26101",
+   "name": "Manistee",
+   "slug": "manistee-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26103",
+   "name": "Marquette",
+   "slug": "marquette-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26105",
+   "name": "Mason",
+   "slug": "mason-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26107",
+   "name": "Mecosta",
+   "slug": "mecosta-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26109",
+   "name": "Menominee",
+   "slug": "menominee-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26111",
+   "name": "Midland",
+   "slug": "midland-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26113",
+   "name": "Missaukee",
+   "slug": "missaukee-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26115",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26117",
+   "name": "Montcalm",
+   "slug": "montcalm-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26119",
+   "name": "Montmorency",
+   "slug": "montmorency-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26121",
+   "name": "Muskegon",
+   "slug": "muskegon-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26123",
+   "name": "Newaygo",
+   "slug": "newaygo-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26125",
+   "name": "Oakland",
+   "slug": "oakland-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26127",
+   "name": "Oceana",
+   "slug": "oceana-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26129",
+   "name": "Ogemaw",
+   "slug": "ogemaw-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26131",
+   "name": "Ontonagon",
+   "slug": "ontonagon-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26133",
+   "name": "Osceola",
+   "slug": "osceola-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26135",
+   "name": "Oscoda",
+   "slug": "oscoda-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26137",
+   "name": "Otsego",
+   "slug": "otsego-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26139",
+   "name": "Ottawa",
+   "slug": "ottawa-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26141",
+   "name": "Presque Isle",
+   "slug": "presque-isle-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26143",
+   "name": "Roscommon",
+   "slug": "roscommon-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26145",
+   "name": "Saginaw",
+   "slug": "saginaw-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26147",
+   "name": "St. Clair",
+   "slug": "st-clair-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26149",
+   "name": "St. Joseph",
+   "slug": "st-joseph-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26151",
+   "name": "Sanilac",
+   "slug": "sanilac-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26153",
+   "name": "Schoolcraft",
+   "slug": "schoolcraft-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26155",
+   "name": "Shiawassee",
+   "slug": "shiawassee-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26157",
+   "name": "Tuscola",
+   "slug": "tuscola-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26159",
+   "name": "Van Buren",
+   "slug": "van-buren-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26161",
+   "name": "Washtenaw",
+   "slug": "washtenaw-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26163",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "26165",
+   "name": "Wexford",
+   "slug": "wexford-county",
+   "region": "US-MI",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

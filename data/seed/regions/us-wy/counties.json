@@ -1,0 +1,282 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "56001",
+   "name": "Albany",
+   "slug": "albany-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56003",
+   "name": "Big Horn",
+   "slug": "big-horn-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56005",
+   "name": "Campbell",
+   "slug": "campbell-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56007",
+   "name": "Carbon",
+   "slug": "carbon-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56009",
+   "name": "Converse",
+   "slug": "converse-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56011",
+   "name": "Crook",
+   "slug": "crook-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56013",
+   "name": "Fremont",
+   "slug": "fremont-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56015",
+   "name": "Goshen",
+   "slug": "goshen-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56017",
+   "name": "Hot Springs",
+   "slug": "hot-springs-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56019",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56021",
+   "name": "Laramie",
+   "slug": "laramie-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56023",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56025",
+   "name": "Natrona",
+   "slug": "natrona-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56027",
+   "name": "Niobrara",
+   "slug": "niobrara-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56029",
+   "name": "Park",
+   "slug": "park-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56031",
+   "name": "Platte",
+   "slug": "platte-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56033",
+   "name": "Sheridan",
+   "slug": "sheridan-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56035",
+   "name": "Sublette",
+   "slug": "sublette-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56037",
+   "name": "Sweetwater",
+   "slug": "sweetwater-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56039",
+   "name": "Teton",
+   "slug": "teton-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56041",
+   "name": "Uinta",
+   "slug": "uinta-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56043",
+   "name": "Washakie",
+   "slug": "washakie-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "56045",
+   "name": "Weston",
+   "slug": "weston-county",
+   "region": "US-WY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

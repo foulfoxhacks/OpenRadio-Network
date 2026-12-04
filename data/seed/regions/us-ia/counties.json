@@ -1,0 +1,1194 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "19001",
+   "name": "Adair",
+   "slug": "adair-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19003",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19005",
+   "name": "Allamakee",
+   "slug": "allamakee-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19007",
+   "name": "Appanoose",
+   "slug": "appanoose-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19009",
+   "name": "Audubon",
+   "slug": "audubon-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19011",
+   "name": "Benton",
+   "slug": "benton-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19013",
+   "name": "Black Hawk",
+   "slug": "black-hawk-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19015",
+   "name": "Boone",
+   "slug": "boone-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19017",
+   "name": "Bremer",
+   "slug": "bremer-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19019",
+   "name": "Buchanan",
+   "slug": "buchanan-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19021",
+   "name": "Buena Vista",
+   "slug": "buena-vista-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19023",
+   "name": "Butler",
+   "slug": "butler-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19025",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19027",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19029",
+   "name": "Cass",
+   "slug": "cass-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19031",
+   "name": "Cedar",
+   "slug": "cedar-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19033",
+   "name": "Cerro Gordo",
+   "slug": "cerro-gordo-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19035",
+   "name": "Cherokee",
+   "slug": "cherokee-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19037",
+   "name": "Chickasaw",
+   "slug": "chickasaw-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19039",
+   "name": "Clarke",
+   "slug": "clarke-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19041",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19043",
+   "name": "Clayton",
+   "slug": "clayton-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19045",
+   "name": "Clinton",
+   "slug": "clinton-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19047",
+   "name": "Crawford",
+   "slug": "crawford-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19049",
+   "name": "Dallas",
+   "slug": "dallas-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19051",
+   "name": "Davis",
+   "slug": "davis-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19053",
+   "name": "Decatur",
+   "slug": "decatur-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19055",
+   "name": "Delaware",
+   "slug": "delaware-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19057",
+   "name": "Des Moines",
+   "slug": "des-moines-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19059",
+   "name": "Dickinson",
+   "slug": "dickinson-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19061",
+   "name": "Dubuque",
+   "slug": "dubuque-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19063",
+   "name": "Emmet",
+   "slug": "emmet-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19065",
+   "name": "Fayette",
+   "slug": "fayette-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19067",
+   "name": "Floyd",
+   "slug": "floyd-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19069",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19071",
+   "name": "Fremont",
+   "slug": "fremont-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19073",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19075",
+   "name": "Grundy",
+   "slug": "grundy-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19077",
+   "name": "Guthrie",
+   "slug": "guthrie-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19079",
+   "name": "Hamilton",
+   "slug": "hamilton-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19081",
+   "name": "Hancock",
+   "slug": "hancock-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19083",
+   "name": "Hardin",
+   "slug": "hardin-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19085",
+   "name": "Harrison",
+   "slug": "harrison-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19087",
+   "name": "Henry",
+   "slug": "henry-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19089",
+   "name": "Howard",
+   "slug": "howard-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19091",
+   "name": "Humboldt",
+   "slug": "humboldt-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19093",
+   "name": "Ida",
+   "slug": "ida-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19095",
+   "name": "Iowa",
+   "slug": "iowa-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19097",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19099",
+   "name": "Jasper",
+   "slug": "jasper-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19101",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19103",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19105",
+   "name": "Jones",
+   "slug": "jones-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19107",
+   "name": "Keokuk",
+   "slug": "keokuk-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19109",
+   "name": "Kossuth",
+   "slug": "kossuth-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19111",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19113",
+   "name": "Linn",
+   "slug": "linn-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19115",
+   "name": "Louisa",
+   "slug": "louisa-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19117",
+   "name": "Lucas",
+   "slug": "lucas-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19119",
+   "name": "Lyon",
+   "slug": "lyon-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19121",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19123",
+   "name": "Mahaska",
+   "slug": "mahaska-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19125",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19127",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19129",
+   "name": "Mills",
+   "slug": "mills-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19131",
+   "name": "Mitchell",
+   "slug": "mitchell-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19133",
+   "name": "Monona",
+   "slug": "monona-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19135",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19137",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19139",
+   "name": "Muscatine",
+   "slug": "muscatine-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19141",
+   "name": "O'Brien",
+   "slug": "o-brien-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19143",
+   "name": "Osceola",
+   "slug": "osceola-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19145",
+   "name": "Page",
+   "slug": "page-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19147",
+   "name": "Palo Alto",
+   "slug": "palo-alto-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19149",
+   "name": "Plymouth",
+   "slug": "plymouth-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19151",
+   "name": "Pocahontas",
+   "slug": "pocahontas-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19153",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19155",
+   "name": "Pottawattamie",
+   "slug": "pottawattamie-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19157",
+   "name": "Poweshiek",
+   "slug": "poweshiek-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19159",
+   "name": "Ringgold",
+   "slug": "ringgold-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19161",
+   "name": "Sac",
+   "slug": "sac-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19163",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19165",
+   "name": "Shelby",
+   "slug": "shelby-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19167",
+   "name": "Sioux",
+   "slug": "sioux-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19169",
+   "name": "Story",
+   "slug": "story-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19171",
+   "name": "Tama",
+   "slug": "tama-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19173",
+   "name": "Taylor",
+   "slug": "taylor-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19175",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19177",
+   "name": "Van Buren",
+   "slug": "van-buren-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19179",
+   "name": "Wapello",
+   "slug": "wapello-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19181",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19183",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19185",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19187",
+   "name": "Webster",
+   "slug": "webster-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19189",
+   "name": "Winnebago",
+   "slug": "winnebago-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19191",
+   "name": "Winneshiek",
+   "slug": "winneshiek-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19193",
+   "name": "Woodbury",
+   "slug": "woodbury-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19195",
+   "name": "Worth",
+   "slug": "worth-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "19197",
+   "name": "Wright",
+   "slug": "wright-county",
+   "region": "US-IA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

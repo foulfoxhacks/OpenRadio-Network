@@ -1,0 +1,126 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "33001",
+   "name": "Belknap",
+   "slug": "belknap-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "33003",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "33005",
+   "name": "Cheshire",
+   "slug": "cheshire-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "33007",
+   "name": "Coos",
+   "slug": "coos-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "33009",
+   "name": "Grafton",
+   "slug": "grafton-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "33011",
+   "name": "Hillsborough",
+   "slug": "hillsborough-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "33013",
+   "name": "Merrimack",
+   "slug": "merrimack-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "33015",
+   "name": "Rockingham",
+   "slug": "rockingham-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "33017",
+   "name": "Strafford",
+   "slug": "strafford-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "33019",
+   "name": "Sullivan",
+   "slug": "sullivan-county",
+   "region": "US-NH",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

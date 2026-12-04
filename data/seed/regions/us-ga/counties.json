@@ -1,0 +1,1914 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "13001",
+   "name": "Appling",
+   "slug": "appling-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13003",
+   "name": "Atkinson",
+   "slug": "atkinson-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13005",
+   "name": "Bacon",
+   "slug": "bacon-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13007",
+   "name": "Baker",
+   "slug": "baker-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13009",
+   "name": "Baldwin",
+   "slug": "baldwin-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13011",
+   "name": "Banks",
+   "slug": "banks-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13013",
+   "name": "Barrow",
+   "slug": "barrow-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13015",
+   "name": "Bartow",
+   "slug": "bartow-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13017",
+   "name": "Ben Hill",
+   "slug": "ben-hill-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13019",
+   "name": "Berrien",
+   "slug": "berrien-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13021",
+   "name": "Bibb",
+   "slug": "bibb-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13023",
+   "name": "Bleckley",
+   "slug": "bleckley-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13025",
+   "name": "Brantley",
+   "slug": "brantley-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13027",
+   "name": "Brooks",
+   "slug": "brooks-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13029",
+   "name": "Bryan",
+   "slug": "bryan-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13031",
+   "name": "Bulloch",
+   "slug": "bulloch-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13033",
+   "name": "Burke",
+   "slug": "burke-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13035",
+   "name": "Butts",
+   "slug": "butts-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13037",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13039",
+   "name": "Camden",
+   "slug": "camden-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13043",
+   "name": "Candler",
+   "slug": "candler-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13045",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13047",
+   "name": "Catoosa",
+   "slug": "catoosa-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13049",
+   "name": "Charlton",
+   "slug": "charlton-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13051",
+   "name": "Chatham",
+   "slug": "chatham-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13053",
+   "name": "Chattahoochee",
+   "slug": "chattahoochee-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13055",
+   "name": "Chattooga",
+   "slug": "chattooga-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13057",
+   "name": "Cherokee",
+   "slug": "cherokee-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13059",
+   "name": "Clarke",
+   "slug": "clarke-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13061",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13063",
+   "name": "Clayton",
+   "slug": "clayton-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13065",
+   "name": "Clinch",
+   "slug": "clinch-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13067",
+   "name": "Cobb",
+   "slug": "cobb-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13069",
+   "name": "Coffee",
+   "slug": "coffee-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13071",
+   "name": "Colquitt",
+   "slug": "colquitt-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13073",
+   "name": "Columbia",
+   "slug": "columbia-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13075",
+   "name": "Cook",
+   "slug": "cook-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13077",
+   "name": "Coweta",
+   "slug": "coweta-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13079",
+   "name": "Crawford",
+   "slug": "crawford-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13081",
+   "name": "Crisp",
+   "slug": "crisp-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13083",
+   "name": "Dade",
+   "slug": "dade-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13085",
+   "name": "Dawson",
+   "slug": "dawson-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13087",
+   "name": "Decatur",
+   "slug": "decatur-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13089",
+   "name": "DeKalb",
+   "slug": "dekalb-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13091",
+   "name": "Dodge",
+   "slug": "dodge-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13093",
+   "name": "Dooly",
+   "slug": "dooly-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13095",
+   "name": "Dougherty",
+   "slug": "dougherty-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13097",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13099",
+   "name": "Early",
+   "slug": "early-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13101",
+   "name": "Echols",
+   "slug": "echols-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13103",
+   "name": "Effingham",
+   "slug": "effingham-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13105",
+   "name": "Elbert",
+   "slug": "elbert-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13107",
+   "name": "Emanuel",
+   "slug": "emanuel-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13109",
+   "name": "Evans",
+   "slug": "evans-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13111",
+   "name": "Fannin",
+   "slug": "fannin-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13113",
+   "name": "Fayette",
+   "slug": "fayette-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13115",
+   "name": "Floyd",
+   "slug": "floyd-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13117",
+   "name": "Forsyth",
+   "slug": "forsyth-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13119",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13121",
+   "name": "Fulton",
+   "slug": "fulton-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13123",
+   "name": "Gilmer",
+   "slug": "gilmer-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13125",
+   "name": "Glascock",
+   "slug": "glascock-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13127",
+   "name": "Glynn",
+   "slug": "glynn-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13129",
+   "name": "Gordon",
+   "slug": "gordon-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13131",
+   "name": "Grady",
+   "slug": "grady-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13133",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13135",
+   "name": "Gwinnett",
+   "slug": "gwinnett-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13137",
+   "name": "Habersham",
+   "slug": "habersham-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13139",
+   "name": "Hall",
+   "slug": "hall-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13141",
+   "name": "Hancock",
+   "slug": "hancock-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13143",
+   "name": "Haralson",
+   "slug": "haralson-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13145",
+   "name": "Harris",
+   "slug": "harris-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13147",
+   "name": "Hart",
+   "slug": "hart-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13149",
+   "name": "Heard",
+   "slug": "heard-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13151",
+   "name": "Henry",
+   "slug": "henry-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13153",
+   "name": "Houston",
+   "slug": "houston-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13155",
+   "name": "Irwin",
+   "slug": "irwin-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13157",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13159",
+   "name": "Jasper",
+   "slug": "jasper-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13161",
+   "name": "Jeff Davis",
+   "slug": "jeff-davis-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13163",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13165",
+   "name": "Jenkins",
+   "slug": "jenkins-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13167",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13169",
+   "name": "Jones",
+   "slug": "jones-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13171",
+   "name": "Lamar",
+   "slug": "lamar-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13173",
+   "name": "Lanier",
+   "slug": "lanier-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13175",
+   "name": "Laurens",
+   "slug": "laurens-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13177",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13179",
+   "name": "Liberty",
+   "slug": "liberty-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13181",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13183",
+   "name": "Long",
+   "slug": "long-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13185",
+   "name": "Lowndes",
+   "slug": "lowndes-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13187",
+   "name": "Lumpkin",
+   "slug": "lumpkin-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13189",
+   "name": "McDuffie",
+   "slug": "mcduffie-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13191",
+   "name": "McIntosh",
+   "slug": "mcintosh-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13193",
+   "name": "Macon",
+   "slug": "macon-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13195",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13197",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13199",
+   "name": "Meriwether",
+   "slug": "meriwether-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13201",
+   "name": "Miller",
+   "slug": "miller-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13205",
+   "name": "Mitchell",
+   "slug": "mitchell-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13207",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13209",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13211",
+   "name": "Morgan",
+   "slug": "morgan-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13213",
+   "name": "Murray",
+   "slug": "murray-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13215",
+   "name": "Muscogee",
+   "slug": "muscogee-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13217",
+   "name": "Newton",
+   "slug": "newton-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13219",
+   "name": "Oconee",
+   "slug": "oconee-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13221",
+   "name": "Oglethorpe",
+   "slug": "oglethorpe-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13223",
+   "name": "Paulding",
+   "slug": "paulding-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13225",
+   "name": "Peach",
+   "slug": "peach-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13227",
+   "name": "Pickens",
+   "slug": "pickens-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13229",
+   "name": "Pierce",
+   "slug": "pierce-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13231",
+   "name": "Pike",
+   "slug": "pike-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13233",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13235",
+   "name": "Pulaski",
+   "slug": "pulaski-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13237",
+   "name": "Putnam",
+   "slug": "putnam-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13239",
+   "name": "Quitman",
+   "slug": "quitman-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13241",
+   "name": "Rabun",
+   "slug": "rabun-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13243",
+   "name": "Randolph",
+   "slug": "randolph-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13245",
+   "name": "Richmond",
+   "slug": "richmond-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13247",
+   "name": "Rockdale",
+   "slug": "rockdale-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13249",
+   "name": "Schley",
+   "slug": "schley-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13251",
+   "name": "Screven",
+   "slug": "screven-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13253",
+   "name": "Seminole",
+   "slug": "seminole-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13255",
+   "name": "Spalding",
+   "slug": "spalding-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13257",
+   "name": "Stephens",
+   "slug": "stephens-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13259",
+   "name": "Stewart",
+   "slug": "stewart-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13261",
+   "name": "Sumter",
+   "slug": "sumter-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13263",
+   "name": "Talbot",
+   "slug": "talbot-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13265",
+   "name": "Taliaferro",
+   "slug": "taliaferro-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13267",
+   "name": "Tattnall",
+   "slug": "tattnall-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13269",
+   "name": "Taylor",
+   "slug": "taylor-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13271",
+   "name": "Telfair",
+   "slug": "telfair-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13273",
+   "name": "Terrell",
+   "slug": "terrell-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13275",
+   "name": "Thomas",
+   "slug": "thomas-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13277",
+   "name": "Tift",
+   "slug": "tift-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13279",
+   "name": "Toombs",
+   "slug": "toombs-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13281",
+   "name": "Towns",
+   "slug": "towns-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13283",
+   "name": "Treutlen",
+   "slug": "treutlen-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13285",
+   "name": "Troup",
+   "slug": "troup-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13287",
+   "name": "Turner",
+   "slug": "turner-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13289",
+   "name": "Twiggs",
+   "slug": "twiggs-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13291",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13293",
+   "name": "Upson",
+   "slug": "upson-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13295",
+   "name": "Walker",
+   "slug": "walker-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13297",
+   "name": "Walton",
+   "slug": "walton-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13299",
+   "name": "Ware",
+   "slug": "ware-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13301",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13303",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13305",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13307",
+   "name": "Webster",
+   "slug": "webster-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13309",
+   "name": "Wheeler",
+   "slug": "wheeler-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13311",
+   "name": "White",
+   "slug": "white-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13313",
+   "name": "Whitfield",
+   "slug": "whitfield-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13315",
+   "name": "Wilcox",
+   "slug": "wilcox-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13317",
+   "name": "Wilkes",
+   "slug": "wilkes-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13319",
+   "name": "Wilkinson",
+   "slug": "wilkinson-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "13321",
+   "name": "Worth",
+   "slug": "worth-county",
+   "region": "US-GA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

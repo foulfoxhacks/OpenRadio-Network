@@ -1,0 +1,930 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "40001",
+   "name": "Adair",
+   "slug": "adair-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40003",
+   "name": "Alfalfa",
+   "slug": "alfalfa-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40005",
+   "name": "Atoka",
+   "slug": "atoka-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40007",
+   "name": "Beaver",
+   "slug": "beaver-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40009",
+   "name": "Beckham",
+   "slug": "beckham-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40011",
+   "name": "Blaine",
+   "slug": "blaine-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40013",
+   "name": "Bryan",
+   "slug": "bryan-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40015",
+   "name": "Caddo",
+   "slug": "caddo-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40017",
+   "name": "Canadian",
+   "slug": "canadian-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40019",
+   "name": "Carter",
+   "slug": "carter-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40021",
+   "name": "Cherokee",
+   "slug": "cherokee-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40023",
+   "name": "Choctaw",
+   "slug": "choctaw-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40025",
+   "name": "Cimarron",
+   "slug": "cimarron-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40027",
+   "name": "Cleveland",
+   "slug": "cleveland-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40029",
+   "name": "Coal",
+   "slug": "coal-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40031",
+   "name": "Comanche",
+   "slug": "comanche-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40033",
+   "name": "Cotton",
+   "slug": "cotton-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40035",
+   "name": "Craig",
+   "slug": "craig-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40037",
+   "name": "Creek",
+   "slug": "creek-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40039",
+   "name": "Custer",
+   "slug": "custer-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40041",
+   "name": "Delaware",
+   "slug": "delaware-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40043",
+   "name": "Dewey",
+   "slug": "dewey-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40045",
+   "name": "Ellis",
+   "slug": "ellis-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40047",
+   "name": "Garfield",
+   "slug": "garfield-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40049",
+   "name": "Garvin",
+   "slug": "garvin-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40051",
+   "name": "Grady",
+   "slug": "grady-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40053",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40055",
+   "name": "Greer",
+   "slug": "greer-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40057",
+   "name": "Harmon",
+   "slug": "harmon-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40059",
+   "name": "Harper",
+   "slug": "harper-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40061",
+   "name": "Haskell",
+   "slug": "haskell-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40063",
+   "name": "Hughes",
+   "slug": "hughes-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40065",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40067",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40069",
+   "name": "Johnston",
+   "slug": "johnston-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40071",
+   "name": "Kay",
+   "slug": "kay-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40073",
+   "name": "Kingfisher",
+   "slug": "kingfisher-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40075",
+   "name": "Kiowa",
+   "slug": "kiowa-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40077",
+   "name": "Latimer",
+   "slug": "latimer-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40079",
+   "name": "Le Flore",
+   "slug": "le-flore-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40081",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40083",
+   "name": "Logan",
+   "slug": "logan-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40085",
+   "name": "Love",
+   "slug": "love-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40087",
+   "name": "McClain",
+   "slug": "mcclain-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40089",
+   "name": "McCurtain",
+   "slug": "mccurtain-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40091",
+   "name": "McIntosh",
+   "slug": "mcintosh-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40093",
+   "name": "Major",
+   "slug": "major-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40095",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40097",
+   "name": "Mayes",
+   "slug": "mayes-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40099",
+   "name": "Murray",
+   "slug": "murray-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40101",
+   "name": "Muskogee",
+   "slug": "muskogee-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40103",
+   "name": "Noble",
+   "slug": "noble-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40105",
+   "name": "Nowata",
+   "slug": "nowata-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40107",
+   "name": "Okfuskee",
+   "slug": "okfuskee-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40109",
+   "name": "Oklahoma",
+   "slug": "oklahoma-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40111",
+   "name": "Okmulgee",
+   "slug": "okmulgee-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40113",
+   "name": "Osage",
+   "slug": "osage-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40115",
+   "name": "Ottawa",
+   "slug": "ottawa-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40117",
+   "name": "Pawnee",
+   "slug": "pawnee-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40119",
+   "name": "Payne",
+   "slug": "payne-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40121",
+   "name": "Pittsburg",
+   "slug": "pittsburg-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40123",
+   "name": "Pontotoc",
+   "slug": "pontotoc-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40125",
+   "name": "Pottawatomie",
+   "slug": "pottawatomie-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40127",
+   "name": "Pushmataha",
+   "slug": "pushmataha-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40129",
+   "name": "Roger Mills",
+   "slug": "roger-mills-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40131",
+   "name": "Rogers",
+   "slug": "rogers-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40133",
+   "name": "Seminole",
+   "slug": "seminole-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40135",
+   "name": "Sequoyah",
+   "slug": "sequoyah-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40137",
+   "name": "Stephens",
+   "slug": "stephens-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40139",
+   "name": "Texas",
+   "slug": "texas-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40141",
+   "name": "Tillman",
+   "slug": "tillman-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40143",
+   "name": "Tulsa",
+   "slug": "tulsa-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40145",
+   "name": "Wagoner",
+   "slug": "wagoner-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40147",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40149",
+   "name": "Washita",
+   "slug": "washita-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40151",
+   "name": "Woods",
+   "slug": "woods-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "40153",
+   "name": "Woodward",
+   "slug": "woodward-county",
+   "region": "US-OK",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

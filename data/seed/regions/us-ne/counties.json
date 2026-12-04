@@ -1,0 +1,1122 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "31001",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31003",
+   "name": "Antelope",
+   "slug": "antelope-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31005",
+   "name": "Arthur",
+   "slug": "arthur-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31007",
+   "name": "Banner",
+   "slug": "banner-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31009",
+   "name": "Blaine",
+   "slug": "blaine-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31011",
+   "name": "Boone",
+   "slug": "boone-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31013",
+   "name": "Box Butte",
+   "slug": "box-butte-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31015",
+   "name": "Boyd",
+   "slug": "boyd-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31017",
+   "name": "Brown",
+   "slug": "brown-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31019",
+   "name": "Buffalo",
+   "slug": "buffalo-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31021",
+   "name": "Burt",
+   "slug": "burt-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31023",
+   "name": "Butler",
+   "slug": "butler-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31025",
+   "name": "Cass",
+   "slug": "cass-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31027",
+   "name": "Cedar",
+   "slug": "cedar-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31029",
+   "name": "Chase",
+   "slug": "chase-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31031",
+   "name": "Cherry",
+   "slug": "cherry-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31033",
+   "name": "Cheyenne",
+   "slug": "cheyenne-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31035",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31037",
+   "name": "Colfax",
+   "slug": "colfax-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31039",
+   "name": "Cuming",
+   "slug": "cuming-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31041",
+   "name": "Custer",
+   "slug": "custer-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31043",
+   "name": "Dakota",
+   "slug": "dakota-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31045",
+   "name": "Dawes",
+   "slug": "dawes-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31047",
+   "name": "Dawson",
+   "slug": "dawson-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31049",
+   "name": "Deuel",
+   "slug": "deuel-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31051",
+   "name": "Dixon",
+   "slug": "dixon-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31053",
+   "name": "Dodge",
+   "slug": "dodge-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31055",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31057",
+   "name": "Dundy",
+   "slug": "dundy-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31059",
+   "name": "Fillmore",
+   "slug": "fillmore-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31061",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31063",
+   "name": "Frontier",
+   "slug": "frontier-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31065",
+   "name": "Furnas",
+   "slug": "furnas-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31067",
+   "name": "Gage",
+   "slug": "gage-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31069",
+   "name": "Garden",
+   "slug": "garden-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31071",
+   "name": "Garfield",
+   "slug": "garfield-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31073",
+   "name": "Gosper",
+   "slug": "gosper-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31075",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31077",
+   "name": "Greeley",
+   "slug": "greeley-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31079",
+   "name": "Hall",
+   "slug": "hall-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31081",
+   "name": "Hamilton",
+   "slug": "hamilton-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31083",
+   "name": "Harlan",
+   "slug": "harlan-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31085",
+   "name": "Hayes",
+   "slug": "hayes-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31087",
+   "name": "Hitchcock",
+   "slug": "hitchcock-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31089",
+   "name": "Holt",
+   "slug": "holt-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31091",
+   "name": "Hooker",
+   "slug": "hooker-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31093",
+   "name": "Howard",
+   "slug": "howard-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31095",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31097",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31099",
+   "name": "Kearney",
+   "slug": "kearney-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31101",
+   "name": "Keith",
+   "slug": "keith-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31103",
+   "name": "Keya Paha",
+   "slug": "keya-paha-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31105",
+   "name": "Kimball",
+   "slug": "kimball-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31107",
+   "name": "Knox",
+   "slug": "knox-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31109",
+   "name": "Lancaster",
+   "slug": "lancaster-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31111",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31113",
+   "name": "Logan",
+   "slug": "logan-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31115",
+   "name": "Loup",
+   "slug": "loup-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31117",
+   "name": "McPherson",
+   "slug": "mcpherson-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31119",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31121",
+   "name": "Merrick",
+   "slug": "merrick-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31123",
+   "name": "Morrill",
+   "slug": "morrill-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31125",
+   "name": "Nance",
+   "slug": "nance-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31127",
+   "name": "Nemaha",
+   "slug": "nemaha-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31129",
+   "name": "Nuckolls",
+   "slug": "nuckolls-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31131",
+   "name": "Otoe",
+   "slug": "otoe-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31133",
+   "name": "Pawnee",
+   "slug": "pawnee-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31135",
+   "name": "Perkins",
+   "slug": "perkins-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31137",
+   "name": "Phelps",
+   "slug": "phelps-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31139",
+   "name": "Pierce",
+   "slug": "pierce-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31141",
+   "name": "Platte",
+   "slug": "platte-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31143",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31145",
+   "name": "Red Willow",
+   "slug": "red-willow-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31147",
+   "name": "Richardson",
+   "slug": "richardson-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31149",
+   "name": "Rock",
+   "slug": "rock-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31151",
+   "name": "Saline",
+   "slug": "saline-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31153",
+   "name": "Sarpy",
+   "slug": "sarpy-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31155",
+   "name": "Saunders",
+   "slug": "saunders-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31157",
+   "name": "Scotts Bluff",
+   "slug": "scotts-bluff-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31159",
+   "name": "Seward",
+   "slug": "seward-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31161",
+   "name": "Sheridan",
+   "slug": "sheridan-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31163",
+   "name": "Sherman",
+   "slug": "sherman-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31165",
+   "name": "Sioux",
+   "slug": "sioux-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31167",
+   "name": "Stanton",
+   "slug": "stanton-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31169",
+   "name": "Thayer",
+   "slug": "thayer-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31171",
+   "name": "Thomas",
+   "slug": "thomas-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31173",
+   "name": "Thurston",
+   "slug": "thurston-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31175",
+   "name": "Valley",
+   "slug": "valley-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31177",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31179",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31181",
+   "name": "Webster",
+   "slug": "webster-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31183",
+   "name": "Wheeler",
+   "slug": "wheeler-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "31185",
+   "name": "York",
+   "slug": "york-county",
+   "region": "US-NE",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

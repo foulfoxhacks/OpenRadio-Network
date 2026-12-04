@@ -1,0 +1,1446 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "21001",
+   "name": "Adair",
+   "slug": "adair-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21003",
+   "name": "Allen",
+   "slug": "allen-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21005",
+   "name": "Anderson",
+   "slug": "anderson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21007",
+   "name": "Ballard",
+   "slug": "ballard-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21009",
+   "name": "Barren",
+   "slug": "barren-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21011",
+   "name": "Bath",
+   "slug": "bath-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21013",
+   "name": "Bell",
+   "slug": "bell-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21015",
+   "name": "Boone",
+   "slug": "boone-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21017",
+   "name": "Bourbon",
+   "slug": "bourbon-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21019",
+   "name": "Boyd",
+   "slug": "boyd-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21021",
+   "name": "Boyle",
+   "slug": "boyle-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21023",
+   "name": "Bracken",
+   "slug": "bracken-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21025",
+   "name": "Breathitt",
+   "slug": "breathitt-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21027",
+   "name": "Breckinridge",
+   "slug": "breckinridge-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21029",
+   "name": "Bullitt",
+   "slug": "bullitt-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21031",
+   "name": "Butler",
+   "slug": "butler-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21033",
+   "name": "Caldwell",
+   "slug": "caldwell-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21035",
+   "name": "Calloway",
+   "slug": "calloway-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21037",
+   "name": "Campbell",
+   "slug": "campbell-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21039",
+   "name": "Carlisle",
+   "slug": "carlisle-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21041",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21043",
+   "name": "Carter",
+   "slug": "carter-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21045",
+   "name": "Casey",
+   "slug": "casey-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21047",
+   "name": "Christian",
+   "slug": "christian-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21049",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21051",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21053",
+   "name": "Clinton",
+   "slug": "clinton-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21055",
+   "name": "Crittenden",
+   "slug": "crittenden-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21057",
+   "name": "Cumberland",
+   "slug": "cumberland-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21059",
+   "name": "Daviess",
+   "slug": "daviess-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21061",
+   "name": "Edmonson",
+   "slug": "edmonson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21063",
+   "name": "Elliott",
+   "slug": "elliott-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21065",
+   "name": "Estill",
+   "slug": "estill-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21067",
+   "name": "Fayette",
+   "slug": "fayette-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21069",
+   "name": "Fleming",
+   "slug": "fleming-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21071",
+   "name": "Floyd",
+   "slug": "floyd-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21073",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21075",
+   "name": "Fulton",
+   "slug": "fulton-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21077",
+   "name": "Gallatin",
+   "slug": "gallatin-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21079",
+   "name": "Garrard",
+   "slug": "garrard-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21081",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21083",
+   "name": "Graves",
+   "slug": "graves-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21085",
+   "name": "Grayson",
+   "slug": "grayson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21087",
+   "name": "Green",
+   "slug": "green-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21089",
+   "name": "Greenup",
+   "slug": "greenup-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21091",
+   "name": "Hancock",
+   "slug": "hancock-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21093",
+   "name": "Hardin",
+   "slug": "hardin-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21095",
+   "name": "Harlan",
+   "slug": "harlan-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21097",
+   "name": "Harrison",
+   "slug": "harrison-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21099",
+   "name": "Hart",
+   "slug": "hart-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21101",
+   "name": "Henderson",
+   "slug": "henderson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21103",
+   "name": "Henry",
+   "slug": "henry-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21105",
+   "name": "Hickman",
+   "slug": "hickman-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21107",
+   "name": "Hopkins",
+   "slug": "hopkins-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21109",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21111",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21113",
+   "name": "Jessamine",
+   "slug": "jessamine-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21115",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21117",
+   "name": "Kenton",
+   "slug": "kenton-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21119",
+   "name": "Knott",
+   "slug": "knott-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21121",
+   "name": "Knox",
+   "slug": "knox-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21123",
+   "name": "Larue",
+   "slug": "larue-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21125",
+   "name": "Laurel",
+   "slug": "laurel-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21127",
+   "name": "Lawrence",
+   "slug": "lawrence-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21129",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21131",
+   "name": "Leslie",
+   "slug": "leslie-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21133",
+   "name": "Letcher",
+   "slug": "letcher-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21135",
+   "name": "Lewis",
+   "slug": "lewis-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21137",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21139",
+   "name": "Livingston",
+   "slug": "livingston-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21141",
+   "name": "Logan",
+   "slug": "logan-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21143",
+   "name": "Lyon",
+   "slug": "lyon-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21145",
+   "name": "McCracken",
+   "slug": "mccracken-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21147",
+   "name": "McCreary",
+   "slug": "mccreary-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21149",
+   "name": "McLean",
+   "slug": "mclean-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21151",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21153",
+   "name": "Magoffin",
+   "slug": "magoffin-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21155",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21157",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21159",
+   "name": "Martin",
+   "slug": "martin-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21161",
+   "name": "Mason",
+   "slug": "mason-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21163",
+   "name": "Meade",
+   "slug": "meade-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21165",
+   "name": "Menifee",
+   "slug": "menifee-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21167",
+   "name": "Mercer",
+   "slug": "mercer-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21169",
+   "name": "Metcalfe",
+   "slug": "metcalfe-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21171",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21173",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21175",
+   "name": "Morgan",
+   "slug": "morgan-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21177",
+   "name": "Muhlenberg",
+   "slug": "muhlenberg-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21179",
+   "name": "Nelson",
+   "slug": "nelson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21181",
+   "name": "Nicholas",
+   "slug": "nicholas-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21183",
+   "name": "Ohio",
+   "slug": "ohio-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21185",
+   "name": "Oldham",
+   "slug": "oldham-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21187",
+   "name": "Owen",
+   "slug": "owen-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21189",
+   "name": "Owsley",
+   "slug": "owsley-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21191",
+   "name": "Pendleton",
+   "slug": "pendleton-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21193",
+   "name": "Perry",
+   "slug": "perry-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21195",
+   "name": "Pike",
+   "slug": "pike-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21197",
+   "name": "Powell",
+   "slug": "powell-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21199",
+   "name": "Pulaski",
+   "slug": "pulaski-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21201",
+   "name": "Robertson",
+   "slug": "robertson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21203",
+   "name": "Rockcastle",
+   "slug": "rockcastle-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21205",
+   "name": "Rowan",
+   "slug": "rowan-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21207",
+   "name": "Russell",
+   "slug": "russell-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21209",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21211",
+   "name": "Shelby",
+   "slug": "shelby-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21213",
+   "name": "Simpson",
+   "slug": "simpson-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21215",
+   "name": "Spencer",
+   "slug": "spencer-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21217",
+   "name": "Taylor",
+   "slug": "taylor-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21219",
+   "name": "Todd",
+   "slug": "todd-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21221",
+   "name": "Trigg",
+   "slug": "trigg-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21223",
+   "name": "Trimble",
+   "slug": "trimble-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21225",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21227",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21229",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21231",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21233",
+   "name": "Webster",
+   "slug": "webster-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21235",
+   "name": "Whitley",
+   "slug": "whitley-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21237",
+   "name": "Wolfe",
+   "slug": "wolfe-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "21239",
+   "name": "Woodford",
+   "slug": "woodford-county",
+   "region": "US-KY",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

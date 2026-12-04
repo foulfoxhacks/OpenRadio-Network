@@ -1,2 +1,399 @@
-{ "code": "US", "name": "United States", "slug": "united-states",
-  "regions": [ { "code": "US-OH", "name": "Ohio", "slug": "ohio", "kind": "state", "fips": "39" } ] }
+{
+ "code": "US",
+ "name": "United States",
+ "slug": "united-states",
+ "regions": [
+  {
+   "code": "US-AL",
+   "name": "Alabama",
+   "slug": "alabama",
+   "kind": "state",
+   "fips": "01"
+  },
+  {
+   "code": "US-AK",
+   "name": "Alaska",
+   "slug": "alaska",
+   "kind": "state",
+   "fips": "02"
+  },
+  {
+   "code": "US-AZ",
+   "name": "Arizona",
+   "slug": "arizona",
+   "kind": "state",
+   "fips": "04"
+  },
+  {
+   "code": "US-AR",
+   "name": "Arkansas",
+   "slug": "arkansas",
+   "kind": "state",
+   "fips": "05"
+  },
+  {
+   "code": "US-CA",
+   "name": "California",
+   "slug": "california",
+   "kind": "state",
+   "fips": "06"
+  },
+  {
+   "code": "US-CO",
+   "name": "Colorado",
+   "slug": "colorado",
+   "kind": "state",
+   "fips": "08"
+  },
+  {
+   "code": "US-CT",
+   "name": "Connecticut",
+   "slug": "connecticut",
+   "kind": "state",
+   "fips": "09"
+  },
+  {
+   "code": "US-DE",
+   "name": "Delaware",
+   "slug": "delaware",
+   "kind": "state",
+   "fips": "10"
+  },
+  {
+   "code": "US-DC",
+   "name": "District of Columbia",
+   "slug": "district-of-columbia",
+   "kind": "district",
+   "fips": "11"
+  },
+  {
+   "code": "US-FL",
+   "name": "Florida",
+   "slug": "florida",
+   "kind": "state",
+   "fips": "12"
+  },
+  {
+   "code": "US-GA",
+   "name": "Georgia",
+   "slug": "georgia",
+   "kind": "state",
+   "fips": "13"
+  },
+  {
+   "code": "US-HI",
+   "name": "Hawaii",
+   "slug": "hawaii",
+   "kind": "state",
+   "fips": "15"
+  },
+  {
+   "code": "US-ID",
+   "name": "Idaho",
+   "slug": "idaho",
+   "kind": "state",
+   "fips": "16"
+  },
+  {
+   "code": "US-IL",
+   "name": "Illinois",
+   "slug": "illinois",
+   "kind": "state",
+   "fips": "17"
+  },
+  {
+   "code": "US-IN",
+   "name": "Indiana",
+   "slug": "indiana",
+   "kind": "state",
+   "fips": "18"
+  },
+  {
+   "code": "US-IA",
+   "name": "Iowa",
+   "slug": "iowa",
+   "kind": "state",
+   "fips": "19"
+  },
+  {
+   "code": "US-KS",
+   "name": "Kansas",
+   "slug": "kansas",
+   "kind": "state",
+   "fips": "20"
+  },
+  {
+   "code": "US-KY",
+   "name": "Kentucky",
+   "slug": "kentucky",
+   "kind": "state",
+   "fips": "21"
+  },
+  {
+   "code": "US-LA",
+   "name": "Louisiana",
+   "slug": "louisiana",
+   "kind": "state",
+   "fips": "22"
+  },
+  {
+   "code": "US-ME",
+   "name": "Maine",
+   "slug": "maine",
+   "kind": "state",
+   "fips": "23"
+  },
+  {
+   "code": "US-MD",
+   "name": "Maryland",
+   "slug": "maryland",
+   "kind": "state",
+   "fips": "24"
+  },
+  {
+   "code": "US-MA",
+   "name": "Massachusetts",
+   "slug": "massachusetts",
+   "kind": "state",
+   "fips": "25"
+  },
+  {
+   "code": "US-MI",
+   "name": "Michigan",
+   "slug": "michigan",
+   "kind": "state",
+   "fips": "26"
+  },
+  {
+   "code": "US-MN",
+   "name": "Minnesota",
+   "slug": "minnesota",
+   "kind": "state",
+   "fips": "27"
+  },
+  {
+   "code": "US-MS",
+   "name": "Mississippi",
+   "slug": "mississippi",
+   "kind": "state",
+   "fips": "28"
+  },
+  {
+   "code": "US-MO",
+   "name": "Missouri",
+   "slug": "missouri",
+   "kind": "state",
+   "fips": "29"
+  },
+  {
+   "code": "US-MT",
+   "name": "Montana",
+   "slug": "montana",
+   "kind": "state",
+   "fips": "30"
+  },
+  {
+   "code": "US-NE",
+   "name": "Nebraska",
+   "slug": "nebraska",
+   "kind": "state",
+   "fips": "31"
+  },
+  {
+   "code": "US-NV",
+   "name": "Nevada",
+   "slug": "nevada",
+   "kind": "state",
+   "fips": "32"
+  },
+  {
+   "code": "US-NH",
+   "name": "New Hampshire",
+   "slug": "new-hampshire",
+   "kind": "state",
+   "fips": "33"
+  },
+  {
+   "code": "US-NJ",
+   "name": "New Jersey",
+   "slug": "new-jersey",
+   "kind": "state",
+   "fips": "34"
+  },
+  {
+   "code": "US-NM",
+   "name": "New Mexico",
+   "slug": "new-mexico",
+   "kind": "state",
+   "fips": "35"
+  },
+  {
+   "code": "US-NY",
+   "name": "New York",
+   "slug": "new-york",
+   "kind": "state",
+   "fips": "36"
+  },
+  {
+   "code": "US-NC",
+   "name": "North Carolina",
+   "slug": "north-carolina",
+   "kind": "state",
+   "fips": "37"
+  },
+  {
+   "code": "US-ND",
+   "name": "North Dakota",
+   "slug": "north-dakota",
+   "kind": "state",
+   "fips": "38"
+  },
+  {
+   "code": "US-OH",
+   "name": "Ohio",
+   "slug": "ohio",
+   "kind": "state",
+   "fips": "39"
+  },
+  {
+   "code": "US-OK",
+   "name": "Oklahoma",
+   "slug": "oklahoma",
+   "kind": "state",
+   "fips": "40"
+  },
+  {
+   "code": "US-OR",
+   "name": "Oregon",
+   "slug": "oregon",
+   "kind": "state",
+   "fips": "41"
+  },
+  {
+   "code": "US-PA",
+   "name": "Pennsylvania",
+   "slug": "pennsylvania",
+   "kind": "state",
+   "fips": "42"
+  },
+  {
+   "code": "US-RI",
+   "name": "Rhode Island",
+   "slug": "rhode-island",
+   "kind": "state",
+   "fips": "44"
+  },
+  {
+   "code": "US-SC",
+   "name": "South Carolina",
+   "slug": "south-carolina",
+   "kind": "state",
+   "fips": "45"
+  },
+  {
+   "code": "US-SD",
+   "name": "South Dakota",
+   "slug": "south-dakota",
+   "kind": "state",
+   "fips": "46"
+  },
+  {
+   "code": "US-TN",
+   "name": "Tennessee",
+   "slug": "tennessee",
+   "kind": "state",
+   "fips": "47"
+  },
+  {
+   "code": "US-TX",
+   "name": "Texas",
+   "slug": "texas",
+   "kind": "state",
+   "fips": "48"
+  },
+  {
+   "code": "US-UT",
+   "name": "Utah",
+   "slug": "utah",
+   "kind": "state",
+   "fips": "49"
+  },
+  {
+   "code": "US-VT",
+   "name": "Vermont",
+   "slug": "vermont",
+   "kind": "state",
+   "fips": "50"
+  },
+  {
+   "code": "US-VA",
+   "name": "Virginia",
+   "slug": "virginia",
+   "kind": "state",
+   "fips": "51"
+  },
+  {
+   "code": "US-WA",
+   "name": "Washington",
+   "slug": "washington",
+   "kind": "state",
+   "fips": "53"
+  },
+  {
+   "code": "US-WV",
+   "name": "West Virginia",
+   "slug": "west-virginia",
+   "kind": "state",
+   "fips": "54"
+  },
+  {
+   "code": "US-WI",
+   "name": "Wisconsin",
+   "slug": "wisconsin",
+   "kind": "state",
+   "fips": "55"
+  },
+  {
+   "code": "US-WY",
+   "name": "Wyoming",
+   "slug": "wyoming",
+   "kind": "state",
+   "fips": "56"
+  },
+  {
+   "code": "US-AS",
+   "name": "American Samoa",
+   "slug": "american-samoa",
+   "kind": "territory",
+   "fips": "60"
+  },
+  {
+   "code": "US-GU",
+   "name": "Guam",
+   "slug": "guam",
+   "kind": "territory",
+   "fips": "66"
+  },
+  {
+   "code": "US-MP",
+   "name": "Commonwealth of the Northern Mariana Islands",
+   "slug": "commonwealth-of-the-northern-mariana-islands",
+   "kind": "territory",
+   "fips": "69"
+  },
+  {
+   "code": "US-PR",
+   "name": "Puerto Rico",
+   "slug": "puerto-rico",
+   "kind": "territory",
+   "fips": "72"
+  },
+  {
+   "code": "US-VI",
+   "name": "United States Virgin Islands",
+   "slug": "united-states-virgin-islands",
+   "kind": "territory",
+   "fips": "78"
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "34001",
+   "name": "Atlantic",
+   "slug": "atlantic-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34003",
+   "name": "Bergen",
+   "slug": "bergen-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34005",
+   "name": "Burlington",
+   "slug": "burlington-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34007",
+   "name": "Camden",
+   "slug": "camden-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34009",
+   "name": "Cape May",
+   "slug": "cape-may-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34011",
+   "name": "Cumberland",
+   "slug": "cumberland-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34013",
+   "name": "Essex",
+   "slug": "essex-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34015",
+   "name": "Gloucester",
+   "slug": "gloucester-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34017",
+   "name": "Hudson",
+   "slug": "hudson-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34019",
+   "name": "Hunterdon",
+   "slug": "hunterdon-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34021",
+   "name": "Mercer",
+   "slug": "mercer-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34023",
+   "name": "Middlesex",
+   "slug": "middlesex-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34025",
+   "name": "Monmouth",
+   "slug": "monmouth-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34027",
+   "name": "Morris",
+   "slug": "morris-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34029",
+   "name": "Ocean",
+   "slug": "ocean-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34031",
+   "name": "Passaic",
+   "slug": "passaic-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34033",
+   "name": "Salem",
+   "slug": "salem-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34035",
+   "name": "Somerset",
+   "slug": "somerset-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34037",
+   "name": "Sussex",
+   "slug": "sussex-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34039",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "34041",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-NJ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

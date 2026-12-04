@@ -1,0 +1,474 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "53001",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53003",
+   "name": "Asotin",
+   "slug": "asotin-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53005",
+   "name": "Benton",
+   "slug": "benton-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53007",
+   "name": "Chelan",
+   "slug": "chelan-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53009",
+   "name": "Clallam",
+   "slug": "clallam-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53011",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53013",
+   "name": "Columbia",
+   "slug": "columbia-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53015",
+   "name": "Cowlitz",
+   "slug": "cowlitz-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53017",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53019",
+   "name": "Ferry",
+   "slug": "ferry-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53021",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53023",
+   "name": "Garfield",
+   "slug": "garfield-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53025",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53027",
+   "name": "Grays Harbor",
+   "slug": "grays-harbor-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53029",
+   "name": "Island",
+   "slug": "island-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53031",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53033",
+   "name": "King",
+   "slug": "king-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53035",
+   "name": "Kitsap",
+   "slug": "kitsap-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53037",
+   "name": "Kittitas",
+   "slug": "kittitas-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53039",
+   "name": "Klickitat",
+   "slug": "klickitat-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53041",
+   "name": "Lewis",
+   "slug": "lewis-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53043",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53045",
+   "name": "Mason",
+   "slug": "mason-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53047",
+   "name": "Okanogan",
+   "slug": "okanogan-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53049",
+   "name": "Pacific",
+   "slug": "pacific-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53051",
+   "name": "Pend Oreille",
+   "slug": "pend-oreille-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53053",
+   "name": "Pierce",
+   "slug": "pierce-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53055",
+   "name": "San Juan",
+   "slug": "san-juan-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53057",
+   "name": "Skagit",
+   "slug": "skagit-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53059",
+   "name": "Skamania",
+   "slug": "skamania-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53061",
+   "name": "Snohomish",
+   "slug": "snohomish-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53063",
+   "name": "Spokane",
+   "slug": "spokane-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53065",
+   "name": "Stevens",
+   "slug": "stevens-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53067",
+   "name": "Thurston",
+   "slug": "thurston-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53069",
+   "name": "Wahkiakum",
+   "slug": "wahkiakum-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53071",
+   "name": "Walla Walla",
+   "slug": "walla-walla-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53073",
+   "name": "Whatcom",
+   "slug": "whatcom-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53075",
+   "name": "Whitman",
+   "slug": "whitman-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "53077",
+   "name": "Yakima",
+   "slug": "yakima-county",
+   "region": "US-WA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

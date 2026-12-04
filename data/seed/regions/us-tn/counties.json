@@ -1,0 +1,1146 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "47001",
+   "name": "Anderson",
+   "slug": "anderson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47003",
+   "name": "Bedford",
+   "slug": "bedford-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47005",
+   "name": "Benton",
+   "slug": "benton-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47007",
+   "name": "Bledsoe",
+   "slug": "bledsoe-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47009",
+   "name": "Blount",
+   "slug": "blount-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47011",
+   "name": "Bradley",
+   "slug": "bradley-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47013",
+   "name": "Campbell",
+   "slug": "campbell-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47015",
+   "name": "Cannon",
+   "slug": "cannon-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47017",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47019",
+   "name": "Carter",
+   "slug": "carter-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47021",
+   "name": "Cheatham",
+   "slug": "cheatham-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47023",
+   "name": "Chester",
+   "slug": "chester-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47025",
+   "name": "Claiborne",
+   "slug": "claiborne-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47027",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47029",
+   "name": "Cocke",
+   "slug": "cocke-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47031",
+   "name": "Coffee",
+   "slug": "coffee-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47033",
+   "name": "Crockett",
+   "slug": "crockett-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47035",
+   "name": "Cumberland",
+   "slug": "cumberland-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47037",
+   "name": "Davidson",
+   "slug": "davidson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47039",
+   "name": "Decatur",
+   "slug": "decatur-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47041",
+   "name": "DeKalb",
+   "slug": "dekalb-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47043",
+   "name": "Dickson",
+   "slug": "dickson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47045",
+   "name": "Dyer",
+   "slug": "dyer-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47047",
+   "name": "Fayette",
+   "slug": "fayette-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47049",
+   "name": "Fentress",
+   "slug": "fentress-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47051",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47053",
+   "name": "Gibson",
+   "slug": "gibson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47055",
+   "name": "Giles",
+   "slug": "giles-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47057",
+   "name": "Grainger",
+   "slug": "grainger-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47059",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47061",
+   "name": "Grundy",
+   "slug": "grundy-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47063",
+   "name": "Hamblen",
+   "slug": "hamblen-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47065",
+   "name": "Hamilton",
+   "slug": "hamilton-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47067",
+   "name": "Hancock",
+   "slug": "hancock-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47069",
+   "name": "Hardeman",
+   "slug": "hardeman-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47071",
+   "name": "Hardin",
+   "slug": "hardin-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47073",
+   "name": "Hawkins",
+   "slug": "hawkins-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47075",
+   "name": "Haywood",
+   "slug": "haywood-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47077",
+   "name": "Henderson",
+   "slug": "henderson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47079",
+   "name": "Henry",
+   "slug": "henry-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47081",
+   "name": "Hickman",
+   "slug": "hickman-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47083",
+   "name": "Houston",
+   "slug": "houston-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47085",
+   "name": "Humphreys",
+   "slug": "humphreys-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47087",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47089",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47091",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47093",
+   "name": "Knox",
+   "slug": "knox-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47095",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47097",
+   "name": "Lauderdale",
+   "slug": "lauderdale-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47099",
+   "name": "Lawrence",
+   "slug": "lawrence-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47101",
+   "name": "Lewis",
+   "slug": "lewis-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47103",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47105",
+   "name": "Loudon",
+   "slug": "loudon-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47107",
+   "name": "McMinn",
+   "slug": "mcminn-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47109",
+   "name": "McNairy",
+   "slug": "mcnairy-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47111",
+   "name": "Macon",
+   "slug": "macon-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47113",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47115",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47117",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47119",
+   "name": "Maury",
+   "slug": "maury-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47121",
+   "name": "Meigs",
+   "slug": "meigs-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47123",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47125",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47127",
+   "name": "Moore",
+   "slug": "moore-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47129",
+   "name": "Morgan",
+   "slug": "morgan-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47131",
+   "name": "Obion",
+   "slug": "obion-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47133",
+   "name": "Overton",
+   "slug": "overton-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47135",
+   "name": "Perry",
+   "slug": "perry-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47137",
+   "name": "Pickett",
+   "slug": "pickett-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47139",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47141",
+   "name": "Putnam",
+   "slug": "putnam-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47143",
+   "name": "Rhea",
+   "slug": "rhea-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47145",
+   "name": "Roane",
+   "slug": "roane-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47147",
+   "name": "Robertson",
+   "slug": "robertson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47149",
+   "name": "Rutherford",
+   "slug": "rutherford-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47151",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47153",
+   "name": "Sequatchie",
+   "slug": "sequatchie-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47155",
+   "name": "Sevier",
+   "slug": "sevier-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47157",
+   "name": "Shelby",
+   "slug": "shelby-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47159",
+   "name": "Smith",
+   "slug": "smith-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47161",
+   "name": "Stewart",
+   "slug": "stewart-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47163",
+   "name": "Sullivan",
+   "slug": "sullivan-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47165",
+   "name": "Sumner",
+   "slug": "sumner-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47167",
+   "name": "Tipton",
+   "slug": "tipton-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47169",
+   "name": "Trousdale",
+   "slug": "trousdale-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47171",
+   "name": "Unicoi",
+   "slug": "unicoi-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47173",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47175",
+   "name": "Van Buren",
+   "slug": "van-buren-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47177",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47179",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47181",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47183",
+   "name": "Weakley",
+   "slug": "weakley-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47185",
+   "name": "White",
+   "slug": "white-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47187",
+   "name": "Williamson",
+   "slug": "williamson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "47189",
+   "name": "Wilson",
+   "slug": "wilson-county",
+   "region": "US-TN",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

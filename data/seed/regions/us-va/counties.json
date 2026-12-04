@@ -1,0 +1,1602 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "51001",
+   "name": "Accomack",
+   "slug": "accomack-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51003",
+   "name": "Albemarle",
+   "slug": "albemarle-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51005",
+   "name": "Alleghany",
+   "slug": "alleghany-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51007",
+   "name": "Amelia",
+   "slug": "amelia-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51009",
+   "name": "Amherst",
+   "slug": "amherst-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51011",
+   "name": "Appomattox",
+   "slug": "appomattox-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51013",
+   "name": "Arlington",
+   "slug": "arlington-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51015",
+   "name": "Augusta",
+   "slug": "augusta-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51017",
+   "name": "Bath",
+   "slug": "bath-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51019",
+   "name": "Bedford",
+   "slug": "bedford-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51021",
+   "name": "Bland",
+   "slug": "bland-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51023",
+   "name": "Botetourt",
+   "slug": "botetourt-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51025",
+   "name": "Brunswick",
+   "slug": "brunswick-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51027",
+   "name": "Buchanan",
+   "slug": "buchanan-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51029",
+   "name": "Buckingham",
+   "slug": "buckingham-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51031",
+   "name": "Campbell",
+   "slug": "campbell-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51033",
+   "name": "Caroline",
+   "slug": "caroline-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51035",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51036",
+   "name": "Charles City",
+   "slug": "charles-city-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51037",
+   "name": "Charlotte",
+   "slug": "charlotte-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51041",
+   "name": "Chesterfield",
+   "slug": "chesterfield-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51043",
+   "name": "Clarke",
+   "slug": "clarke-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51045",
+   "name": "Craig",
+   "slug": "craig-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51047",
+   "name": "Culpeper",
+   "slug": "culpeper-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51049",
+   "name": "Cumberland",
+   "slug": "cumberland-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51051",
+   "name": "Dickenson",
+   "slug": "dickenson-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51053",
+   "name": "Dinwiddie",
+   "slug": "dinwiddie-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51057",
+   "name": "Essex",
+   "slug": "essex-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51059",
+   "name": "Fairfax",
+   "slug": "fairfax-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51061",
+   "name": "Fauquier",
+   "slug": "fauquier-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51063",
+   "name": "Floyd",
+   "slug": "floyd-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51065",
+   "name": "Fluvanna",
+   "slug": "fluvanna-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51067",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51069",
+   "name": "Frederick",
+   "slug": "frederick-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51071",
+   "name": "Giles",
+   "slug": "giles-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51073",
+   "name": "Gloucester",
+   "slug": "gloucester-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51075",
+   "name": "Goochland",
+   "slug": "goochland-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51077",
+   "name": "Grayson",
+   "slug": "grayson-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51079",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51081",
+   "name": "Greensville",
+   "slug": "greensville-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51083",
+   "name": "Halifax",
+   "slug": "halifax-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51085",
+   "name": "Hanover",
+   "slug": "hanover-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51087",
+   "name": "Henrico",
+   "slug": "henrico-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51089",
+   "name": "Henry",
+   "slug": "henry-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51091",
+   "name": "Highland",
+   "slug": "highland-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51093",
+   "name": "Isle of Wight",
+   "slug": "isle-of-wight-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51095",
+   "name": "James City",
+   "slug": "james-city-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51097",
+   "name": "King and Queen",
+   "slug": "king-and-queen-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51099",
+   "name": "King George",
+   "slug": "king-george-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51101",
+   "name": "King William",
+   "slug": "king-william-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51103",
+   "name": "Lancaster",
+   "slug": "lancaster-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51105",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51107",
+   "name": "Loudoun",
+   "slug": "loudoun-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51109",
+   "name": "Louisa",
+   "slug": "louisa-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51111",
+   "name": "Lunenburg",
+   "slug": "lunenburg-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51113",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51115",
+   "name": "Mathews",
+   "slug": "mathews-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51117",
+   "name": "Mecklenburg",
+   "slug": "mecklenburg-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51119",
+   "name": "Middlesex",
+   "slug": "middlesex-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51121",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51125",
+   "name": "Nelson",
+   "slug": "nelson-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51127",
+   "name": "New Kent",
+   "slug": "new-kent-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51131",
+   "name": "Northampton",
+   "slug": "northampton-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51133",
+   "name": "Northumberland",
+   "slug": "northumberland-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51135",
+   "name": "Nottoway",
+   "slug": "nottoway-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51137",
+   "name": "Orange",
+   "slug": "orange-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51139",
+   "name": "Page",
+   "slug": "page-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51141",
+   "name": "Patrick",
+   "slug": "patrick-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51143",
+   "name": "Pittsylvania",
+   "slug": "pittsylvania-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51145",
+   "name": "Powhatan",
+   "slug": "powhatan-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51147",
+   "name": "Prince Edward",
+   "slug": "prince-edward-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51149",
+   "name": "Prince George",
+   "slug": "prince-george-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51153",
+   "name": "Prince William",
+   "slug": "prince-william-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51155",
+   "name": "Pulaski",
+   "slug": "pulaski-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51157",
+   "name": "Rappahannock",
+   "slug": "rappahannock-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51159",
+   "name": "Richmond",
+   "slug": "richmond-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51161",
+   "name": "Roanoke",
+   "slug": "roanoke-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51163",
+   "name": "Rockbridge",
+   "slug": "rockbridge-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51165",
+   "name": "Rockingham",
+   "slug": "rockingham-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51167",
+   "name": "Russell",
+   "slug": "russell-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51169",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51171",
+   "name": "Shenandoah",
+   "slug": "shenandoah-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51173",
+   "name": "Smyth",
+   "slug": "smyth-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51175",
+   "name": "Southampton",
+   "slug": "southampton-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51177",
+   "name": "Spotsylvania",
+   "slug": "spotsylvania-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51179",
+   "name": "Stafford",
+   "slug": "stafford-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51181",
+   "name": "Surry",
+   "slug": "surry-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51183",
+   "name": "Sussex",
+   "slug": "sussex-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51185",
+   "name": "Tazewell",
+   "slug": "tazewell-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51187",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51191",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51193",
+   "name": "Westmoreland",
+   "slug": "westmoreland-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51195",
+   "name": "Wise",
+   "slug": "wise-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51197",
+   "name": "Wythe",
+   "slug": "wythe-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51199",
+   "name": "York",
+   "slug": "york-county",
+   "region": "US-VA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51510",
+   "name": "Alexandria",
+   "slug": "alexandria-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51520",
+   "name": "Bristol",
+   "slug": "bristol-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51530",
+   "name": "Buena Vista",
+   "slug": "buena-vista-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51540",
+   "name": "Charlottesville",
+   "slug": "charlottesville-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51550",
+   "name": "Chesapeake",
+   "slug": "chesapeake-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51570",
+   "name": "Colonial Heights",
+   "slug": "colonial-heights-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51580",
+   "name": "Covington",
+   "slug": "covington-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51590",
+   "name": "Danville",
+   "slug": "danville-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51595",
+   "name": "Emporia",
+   "slug": "emporia-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51600",
+   "name": "Fairfax",
+   "slug": "fairfax-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51610",
+   "name": "Falls Church",
+   "slug": "falls-church-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51620",
+   "name": "Franklin",
+   "slug": "franklin-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51630",
+   "name": "Fredericksburg",
+   "slug": "fredericksburg-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51640",
+   "name": "Galax",
+   "slug": "galax-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51650",
+   "name": "Hampton",
+   "slug": "hampton-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51660",
+   "name": "Harrisonburg",
+   "slug": "harrisonburg-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51670",
+   "name": "Hopewell",
+   "slug": "hopewell-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51678",
+   "name": "Lexington",
+   "slug": "lexington-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51680",
+   "name": "Lynchburg",
+   "slug": "lynchburg-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51683",
+   "name": "Manassas",
+   "slug": "manassas-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51685",
+   "name": "Manassas Park",
+   "slug": "manassas-park-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51690",
+   "name": "Martinsville",
+   "slug": "martinsville-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51700",
+   "name": "Newport News",
+   "slug": "newport-news-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51710",
+   "name": "Norfolk",
+   "slug": "norfolk-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51720",
+   "name": "Norton",
+   "slug": "norton-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51730",
+   "name": "Petersburg",
+   "slug": "petersburg-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51735",
+   "name": "Poquoson",
+   "slug": "poquoson-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51740",
+   "name": "Portsmouth",
+   "slug": "portsmouth-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51750",
+   "name": "Radford",
+   "slug": "radford-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51760",
+   "name": "Richmond",
+   "slug": "richmond-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51770",
+   "name": "Roanoke",
+   "slug": "roanoke-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51775",
+   "name": "Salem",
+   "slug": "salem-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51790",
+   "name": "Staunton",
+   "slug": "staunton-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51800",
+   "name": "Suffolk",
+   "slug": "suffolk-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51810",
+   "name": "Virginia Beach",
+   "slug": "virginia-beach-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51820",
+   "name": "Waynesboro",
+   "slug": "waynesboro-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51830",
+   "name": "Williamsburg",
+   "slug": "williamsburg-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "51840",
+   "name": "Winchester",
+   "slug": "winchester-city",
+   "region": "US-VA",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

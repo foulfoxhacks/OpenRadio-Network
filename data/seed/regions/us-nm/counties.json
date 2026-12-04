@@ -1,0 +1,402 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "35001",
+   "name": "Bernalillo",
+   "slug": "bernalillo-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35003",
+   "name": "Catron",
+   "slug": "catron-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35005",
+   "name": "Chaves",
+   "slug": "chaves-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35006",
+   "name": "Cibola",
+   "slug": "cibola-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35007",
+   "name": "Colfax",
+   "slug": "colfax-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35009",
+   "name": "Curry",
+   "slug": "curry-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35011",
+   "name": "De Baca",
+   "slug": "de-baca-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35013",
+   "name": "Doña Ana",
+   "slug": "do-a-ana-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35015",
+   "name": "Eddy",
+   "slug": "eddy-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35017",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35019",
+   "name": "Guadalupe",
+   "slug": "guadalupe-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35021",
+   "name": "Harding",
+   "slug": "harding-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35023",
+   "name": "Hidalgo",
+   "slug": "hidalgo-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35025",
+   "name": "Lea",
+   "slug": "lea-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35027",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35028",
+   "name": "Los Alamos",
+   "slug": "los-alamos-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35029",
+   "name": "Luna",
+   "slug": "luna-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35031",
+   "name": "McKinley",
+   "slug": "mckinley-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35033",
+   "name": "Mora",
+   "slug": "mora-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35035",
+   "name": "Otero",
+   "slug": "otero-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35037",
+   "name": "Quay",
+   "slug": "quay-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35039",
+   "name": "Rio Arriba",
+   "slug": "rio-arriba-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35041",
+   "name": "Roosevelt",
+   "slug": "roosevelt-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35043",
+   "name": "Sandoval",
+   "slug": "sandoval-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35045",
+   "name": "San Juan",
+   "slug": "san-juan-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35047",
+   "name": "San Miguel",
+   "slug": "san-miguel-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35049",
+   "name": "Santa Fe",
+   "slug": "santa-fe-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35051",
+   "name": "Sierra",
+   "slug": "sierra-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35053",
+   "name": "Socorro",
+   "slug": "socorro-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35055",
+   "name": "Taos",
+   "slug": "taos-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35057",
+   "name": "Torrance",
+   "slug": "torrance-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35059",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "35061",
+   "name": "Valencia",
+   "slug": "valencia-county",
+   "region": "US-NM",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

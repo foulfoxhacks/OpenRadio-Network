@@ -1,0 +1,1266 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "20001",
+   "name": "Allen",
+   "slug": "allen-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20003",
+   "name": "Anderson",
+   "slug": "anderson-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20005",
+   "name": "Atchison",
+   "slug": "atchison-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20007",
+   "name": "Barber",
+   "slug": "barber-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20009",
+   "name": "Barton",
+   "slug": "barton-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20011",
+   "name": "Bourbon",
+   "slug": "bourbon-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20013",
+   "name": "Brown",
+   "slug": "brown-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20015",
+   "name": "Butler",
+   "slug": "butler-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20017",
+   "name": "Chase",
+   "slug": "chase-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20019",
+   "name": "Chautauqua",
+   "slug": "chautauqua-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20021",
+   "name": "Cherokee",
+   "slug": "cherokee-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20023",
+   "name": "Cheyenne",
+   "slug": "cheyenne-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20025",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20027",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20029",
+   "name": "Cloud",
+   "slug": "cloud-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20031",
+   "name": "Coffey",
+   "slug": "coffey-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20033",
+   "name": "Comanche",
+   "slug": "comanche-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20035",
+   "name": "Cowley",
+   "slug": "cowley-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20037",
+   "name": "Crawford",
+   "slug": "crawford-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20039",
+   "name": "Decatur",
+   "slug": "decatur-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20041",
+   "name": "Dickinson",
+   "slug": "dickinson-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20043",
+   "name": "Doniphan",
+   "slug": "doniphan-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20045",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20047",
+   "name": "Edwards",
+   "slug": "edwards-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20049",
+   "name": "Elk",
+   "slug": "elk-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20051",
+   "name": "Ellis",
+   "slug": "ellis-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20053",
+   "name": "Ellsworth",
+   "slug": "ellsworth-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20055",
+   "name": "Finney",
+   "slug": "finney-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20057",
+   "name": "Ford",
+   "slug": "ford-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20059",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20061",
+   "name": "Geary",
+   "slug": "geary-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20063",
+   "name": "Gove",
+   "slug": "gove-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20065",
+   "name": "Graham",
+   "slug": "graham-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20067",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20069",
+   "name": "Gray",
+   "slug": "gray-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20071",
+   "name": "Greeley",
+   "slug": "greeley-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20073",
+   "name": "Greenwood",
+   "slug": "greenwood-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20075",
+   "name": "Hamilton",
+   "slug": "hamilton-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20077",
+   "name": "Harper",
+   "slug": "harper-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20079",
+   "name": "Harvey",
+   "slug": "harvey-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20081",
+   "name": "Haskell",
+   "slug": "haskell-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20083",
+   "name": "Hodgeman",
+   "slug": "hodgeman-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20085",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20087",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20089",
+   "name": "Jewell",
+   "slug": "jewell-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20091",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20093",
+   "name": "Kearny",
+   "slug": "kearny-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20095",
+   "name": "Kingman",
+   "slug": "kingman-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20097",
+   "name": "Kiowa",
+   "slug": "kiowa-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20099",
+   "name": "Labette",
+   "slug": "labette-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20101",
+   "name": "Lane",
+   "slug": "lane-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20103",
+   "name": "Leavenworth",
+   "slug": "leavenworth-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20105",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20107",
+   "name": "Linn",
+   "slug": "linn-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20109",
+   "name": "Logan",
+   "slug": "logan-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20111",
+   "name": "Lyon",
+   "slug": "lyon-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20113",
+   "name": "McPherson",
+   "slug": "mcpherson-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20115",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20117",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20119",
+   "name": "Meade",
+   "slug": "meade-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20121",
+   "name": "Miami",
+   "slug": "miami-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20123",
+   "name": "Mitchell",
+   "slug": "mitchell-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20125",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20127",
+   "name": "Morris",
+   "slug": "morris-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20129",
+   "name": "Morton",
+   "slug": "morton-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20131",
+   "name": "Nemaha",
+   "slug": "nemaha-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20133",
+   "name": "Neosho",
+   "slug": "neosho-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20135",
+   "name": "Ness",
+   "slug": "ness-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20137",
+   "name": "Norton",
+   "slug": "norton-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20139",
+   "name": "Osage",
+   "slug": "osage-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20141",
+   "name": "Osborne",
+   "slug": "osborne-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20143",
+   "name": "Ottawa",
+   "slug": "ottawa-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20145",
+   "name": "Pawnee",
+   "slug": "pawnee-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20147",
+   "name": "Phillips",
+   "slug": "phillips-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20149",
+   "name": "Pottawatomie",
+   "slug": "pottawatomie-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20151",
+   "name": "Pratt",
+   "slug": "pratt-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20153",
+   "name": "Rawlins",
+   "slug": "rawlins-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20155",
+   "name": "Reno",
+   "slug": "reno-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20157",
+   "name": "Republic",
+   "slug": "republic-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20159",
+   "name": "Rice",
+   "slug": "rice-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20161",
+   "name": "Riley",
+   "slug": "riley-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20163",
+   "name": "Rooks",
+   "slug": "rooks-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20165",
+   "name": "Rush",
+   "slug": "rush-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20167",
+   "name": "Russell",
+   "slug": "russell-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20169",
+   "name": "Saline",
+   "slug": "saline-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20171",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20173",
+   "name": "Sedgwick",
+   "slug": "sedgwick-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20175",
+   "name": "Seward",
+   "slug": "seward-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20177",
+   "name": "Shawnee",
+   "slug": "shawnee-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20179",
+   "name": "Sheridan",
+   "slug": "sheridan-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20181",
+   "name": "Sherman",
+   "slug": "sherman-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20183",
+   "name": "Smith",
+   "slug": "smith-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20185",
+   "name": "Stafford",
+   "slug": "stafford-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20187",
+   "name": "Stanton",
+   "slug": "stanton-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20189",
+   "name": "Stevens",
+   "slug": "stevens-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20191",
+   "name": "Sumner",
+   "slug": "sumner-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20193",
+   "name": "Thomas",
+   "slug": "thomas-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20195",
+   "name": "Trego",
+   "slug": "trego-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20197",
+   "name": "Wabaunsee",
+   "slug": "wabaunsee-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20199",
+   "name": "Wallace",
+   "slug": "wallace-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20201",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20203",
+   "name": "Wichita",
+   "slug": "wichita-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20205",
+   "name": "Wilson",
+   "slug": "wilson-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20207",
+   "name": "Woodson",
+   "slug": "woodson-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "20209",
+   "name": "Wyandotte",
+   "slug": "wyandotte-county",
+   "region": "US-KS",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

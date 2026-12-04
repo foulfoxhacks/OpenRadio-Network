@@ -1,0 +1,906 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "05001",
+   "name": "Arkansas",
+   "slug": "arkansas-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05003",
+   "name": "Ashley",
+   "slug": "ashley-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05005",
+   "name": "Baxter",
+   "slug": "baxter-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05007",
+   "name": "Benton",
+   "slug": "benton-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05009",
+   "name": "Boone",
+   "slug": "boone-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05011",
+   "name": "Bradley",
+   "slug": "bradley-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05013",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05015",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05017",
+   "name": "Chicot",
+   "slug": "chicot-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05019",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05021",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05023",
+   "name": "Cleburne",
+   "slug": "cleburne-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05025",
+   "name": "Cleveland",
+   "slug": "cleveland-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05027",
+   "name": "Columbia",
+   "slug": "columbia-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05029",
+   "name": "Conway",
+   "slug": "conway-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05031",
+   "name": "Craighead",
+   "slug": "craighead-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05033",
+   "name": "Crawford",
+   "slug": "crawford-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05035",
+   "name": "Crittenden",
+   "slug": "crittenden-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05037",
+   "name": "Cross",
+   "slug": "cross-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05039",
+   "name": "Dallas",
+   "slug": "dallas-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05041",
+   "name": "Desha",
+   "slug": "desha-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05043",
+   "name": "Drew",
+   "slug": "drew-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05045",
+   "name": "Faulkner",
+   "slug": "faulkner-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05047",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05049",
+   "name": "Fulton",
+   "slug": "fulton-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05051",
+   "name": "Garland",
+   "slug": "garland-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05053",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05055",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05057",
+   "name": "Hempstead",
+   "slug": "hempstead-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05059",
+   "name": "Hot Spring",
+   "slug": "hot-spring-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05061",
+   "name": "Howard",
+   "slug": "howard-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05063",
+   "name": "Independence",
+   "slug": "independence-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05065",
+   "name": "Izard",
+   "slug": "izard-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05067",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05069",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05071",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05073",
+   "name": "Lafayette",
+   "slug": "lafayette-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05075",
+   "name": "Lawrence",
+   "slug": "lawrence-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05077",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05079",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05081",
+   "name": "Little River",
+   "slug": "little-river-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05083",
+   "name": "Logan",
+   "slug": "logan-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05085",
+   "name": "Lonoke",
+   "slug": "lonoke-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05087",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05089",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05091",
+   "name": "Miller",
+   "slug": "miller-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05093",
+   "name": "Mississippi",
+   "slug": "mississippi-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05095",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05097",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05099",
+   "name": "Nevada",
+   "slug": "nevada-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05101",
+   "name": "Newton",
+   "slug": "newton-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05103",
+   "name": "Ouachita",
+   "slug": "ouachita-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05105",
+   "name": "Perry",
+   "slug": "perry-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05107",
+   "name": "Phillips",
+   "slug": "phillips-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05109",
+   "name": "Pike",
+   "slug": "pike-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05111",
+   "name": "Poinsett",
+   "slug": "poinsett-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05113",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05115",
+   "name": "Pope",
+   "slug": "pope-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05117",
+   "name": "Prairie",
+   "slug": "prairie-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05119",
+   "name": "Pulaski",
+   "slug": "pulaski-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05121",
+   "name": "Randolph",
+   "slug": "randolph-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05123",
+   "name": "St. Francis",
+   "slug": "st-francis-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05125",
+   "name": "Saline",
+   "slug": "saline-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05127",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05129",
+   "name": "Searcy",
+   "slug": "searcy-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05131",
+   "name": "Sebastian",
+   "slug": "sebastian-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05133",
+   "name": "Sevier",
+   "slug": "sevier-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05135",
+   "name": "Sharp",
+   "slug": "sharp-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05137",
+   "name": "Stone",
+   "slug": "stone-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05139",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05141",
+   "name": "Van Buren",
+   "slug": "van-buren-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05143",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05145",
+   "name": "White",
+   "slug": "white-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05147",
+   "name": "Woodruff",
+   "slug": "woodruff-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "05149",
+   "name": "Yell",
+   "slug": "yell-county",
+   "region": "US-AR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

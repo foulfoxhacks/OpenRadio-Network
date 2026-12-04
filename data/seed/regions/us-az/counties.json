@@ -1,0 +1,186 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "04001",
+   "name": "Apache",
+   "slug": "apache-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04003",
+   "name": "Cochise",
+   "slug": "cochise-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04005",
+   "name": "Coconino",
+   "slug": "coconino-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04007",
+   "name": "Gila",
+   "slug": "gila-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04009",
+   "name": "Graham",
+   "slug": "graham-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04011",
+   "name": "Greenlee",
+   "slug": "greenlee-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04012",
+   "name": "La Paz",
+   "slug": "la-paz-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04013",
+   "name": "Maricopa",
+   "slug": "maricopa-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04015",
+   "name": "Mohave",
+   "slug": "mohave-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04017",
+   "name": "Navajo",
+   "slug": "navajo-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04019",
+   "name": "Pima",
+   "slug": "pima-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04021",
+   "name": "Pinal",
+   "slug": "pinal-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04023",
+   "name": "Santa Cruz",
+   "slug": "santa-cruz-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04025",
+   "name": "Yavapai",
+   "slug": "yavapai-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "04027",
+   "name": "Yuma",
+   "slug": "yuma-county",
+   "region": "US-AZ",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

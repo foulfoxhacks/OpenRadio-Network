@@ -1,0 +1,294 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "24001",
+   "name": "Allegany",
+   "slug": "allegany-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24003",
+   "name": "Anne Arundel",
+   "slug": "anne-arundel-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24005",
+   "name": "Baltimore",
+   "slug": "baltimore-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24009",
+   "name": "Calvert",
+   "slug": "calvert-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24011",
+   "name": "Caroline",
+   "slug": "caroline-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24013",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24015",
+   "name": "Cecil",
+   "slug": "cecil-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24017",
+   "name": "Charles",
+   "slug": "charles-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24019",
+   "name": "Dorchester",
+   "slug": "dorchester-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24021",
+   "name": "Frederick",
+   "slug": "frederick-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24023",
+   "name": "Garrett",
+   "slug": "garrett-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24025",
+   "name": "Harford",
+   "slug": "harford-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24027",
+   "name": "Howard",
+   "slug": "howard-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24029",
+   "name": "Kent",
+   "slug": "kent-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24031",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24033",
+   "name": "Prince George's",
+   "slug": "prince-george-s-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24035",
+   "name": "Queen Anne's",
+   "slug": "queen-anne-s-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24037",
+   "name": "St. Mary's",
+   "slug": "st-mary-s-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24039",
+   "name": "Somerset",
+   "slug": "somerset-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24041",
+   "name": "Talbot",
+   "slug": "talbot-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24043",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24045",
+   "name": "Wicomico",
+   "slug": "wicomico-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24047",
+   "name": "Worcester",
+   "slug": "worcester-county",
+   "region": "US-MD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "24510",
+   "name": "Baltimore",
+   "slug": "baltimore-city",
+   "region": "US-MD",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

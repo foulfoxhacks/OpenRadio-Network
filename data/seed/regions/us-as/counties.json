@@ -1,0 +1,66 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "60010",
+   "name": "Eastern",
+   "slug": "eastern-district",
+   "region": "US-AS",
+   "kind": "district",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "60020",
+   "name": "Manu'a",
+   "slug": "manu-a-district",
+   "region": "US-AS",
+   "kind": "district",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "60030",
+   "name": "Rose Island",
+   "slug": "rose-island",
+   "region": "US-AS",
+   "kind": "",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "60040",
+   "name": "Swains Island",
+   "slug": "swains-island",
+   "region": "US-AS",
+   "kind": "",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "60050",
+   "name": "Western",
+   "slug": "western-district",
+   "region": "US-AS",
+   "kind": "district",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

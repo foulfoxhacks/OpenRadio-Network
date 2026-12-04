@@ -1,0 +1,702 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "06001",
+   "name": "Alameda",
+   "slug": "alameda-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06003",
+   "name": "Alpine",
+   "slug": "alpine-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06005",
+   "name": "Amador",
+   "slug": "amador-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06007",
+   "name": "Butte",
+   "slug": "butte-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06009",
+   "name": "Calaveras",
+   "slug": "calaveras-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06011",
+   "name": "Colusa",
+   "slug": "colusa-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06013",
+   "name": "Contra Costa",
+   "slug": "contra-costa-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06015",
+   "name": "Del Norte",
+   "slug": "del-norte-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06017",
+   "name": "El Dorado",
+   "slug": "el-dorado-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06019",
+   "name": "Fresno",
+   "slug": "fresno-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06021",
+   "name": "Glenn",
+   "slug": "glenn-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06023",
+   "name": "Humboldt",
+   "slug": "humboldt-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06025",
+   "name": "Imperial",
+   "slug": "imperial-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06027",
+   "name": "Inyo",
+   "slug": "inyo-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06029",
+   "name": "Kern",
+   "slug": "kern-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06031",
+   "name": "Kings",
+   "slug": "kings-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06033",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06035",
+   "name": "Lassen",
+   "slug": "lassen-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06037",
+   "name": "Los Angeles",
+   "slug": "los-angeles-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06039",
+   "name": "Madera",
+   "slug": "madera-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06041",
+   "name": "Marin",
+   "slug": "marin-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06043",
+   "name": "Mariposa",
+   "slug": "mariposa-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06045",
+   "name": "Mendocino",
+   "slug": "mendocino-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06047",
+   "name": "Merced",
+   "slug": "merced-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06049",
+   "name": "Modoc",
+   "slug": "modoc-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06051",
+   "name": "Mono",
+   "slug": "mono-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06053",
+   "name": "Monterey",
+   "slug": "monterey-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06055",
+   "name": "Napa",
+   "slug": "napa-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06057",
+   "name": "Nevada",
+   "slug": "nevada-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06059",
+   "name": "Orange",
+   "slug": "orange-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06061",
+   "name": "Placer",
+   "slug": "placer-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06063",
+   "name": "Plumas",
+   "slug": "plumas-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06065",
+   "name": "Riverside",
+   "slug": "riverside-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06067",
+   "name": "Sacramento",
+   "slug": "sacramento-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06069",
+   "name": "San Benito",
+   "slug": "san-benito-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06071",
+   "name": "San Bernardino",
+   "slug": "san-bernardino-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06073",
+   "name": "San Diego",
+   "slug": "san-diego-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06075",
+   "name": "San Francisco",
+   "slug": "san-francisco-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06077",
+   "name": "San Joaquin",
+   "slug": "san-joaquin-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06079",
+   "name": "San Luis Obispo",
+   "slug": "san-luis-obispo-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06081",
+   "name": "San Mateo",
+   "slug": "san-mateo-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06083",
+   "name": "Santa Barbara",
+   "slug": "santa-barbara-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06085",
+   "name": "Santa Clara",
+   "slug": "santa-clara-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06087",
+   "name": "Santa Cruz",
+   "slug": "santa-cruz-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06089",
+   "name": "Shasta",
+   "slug": "shasta-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06091",
+   "name": "Sierra",
+   "slug": "sierra-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06093",
+   "name": "Siskiyou",
+   "slug": "siskiyou-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06095",
+   "name": "Solano",
+   "slug": "solano-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06097",
+   "name": "Sonoma",
+   "slug": "sonoma-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06099",
+   "name": "Stanislaus",
+   "slug": "stanislaus-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06101",
+   "name": "Sutter",
+   "slug": "sutter-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06103",
+   "name": "Tehama",
+   "slug": "tehama-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06105",
+   "name": "Trinity",
+   "slug": "trinity-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06107",
+   "name": "Tulare",
+   "slug": "tulare-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06109",
+   "name": "Tuolumne",
+   "slug": "tuolumne-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06111",
+   "name": "Ventura",
+   "slug": "ventura-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06113",
+   "name": "Yolo",
+   "slug": "yolo-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "06115",
+   "name": "Yuba",
+   "slug": "yuba-county",
+   "region": "US-CA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

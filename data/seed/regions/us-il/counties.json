@@ -1,0 +1,1230 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "17001",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17003",
+   "name": "Alexander",
+   "slug": "alexander-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17005",
+   "name": "Bond",
+   "slug": "bond-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17007",
+   "name": "Boone",
+   "slug": "boone-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17009",
+   "name": "Brown",
+   "slug": "brown-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17011",
+   "name": "Bureau",
+   "slug": "bureau-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17013",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17015",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17017",
+   "name": "Cass",
+   "slug": "cass-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17019",
+   "name": "Champaign",
+   "slug": "champaign-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17021",
+   "name": "Christian",
+   "slug": "christian-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17023",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17025",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17027",
+   "name": "Clinton",
+   "slug": "clinton-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17029",
+   "name": "Coles",
+   "slug": "coles-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17031",
+   "name": "Cook",
+   "slug": "cook-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17033",
+   "name": "Crawford",
+   "slug": "crawford-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17035",
+   "name": "Cumberland",
+   "slug": "cumberland-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17037",
+   "name": "DeKalb",
+   "slug": "dekalb-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17039",
+   "name": "De Witt",
+   "slug": "de-witt-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17041",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17043",
+   "name": "DuPage",
+   "slug": "dupage-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17045",
+   "name": "Edgar",
+   "slug": "edgar-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17047",
+   "name": "Edwards",
+   "slug": "edwards-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17049",
+   "name": "Effingham",
+   "slug": "effingham-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17051",
+   "name": "Fayette",
+   "slug": "fayette-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17053",
+   "name": "Ford",
+   "slug": "ford-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17055",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17057",
+   "name": "Fulton",
+   "slug": "fulton-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17059",
+   "name": "Gallatin",
+   "slug": "gallatin-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17061",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17063",
+   "name": "Grundy",
+   "slug": "grundy-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17065",
+   "name": "Hamilton",
+   "slug": "hamilton-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17067",
+   "name": "Hancock",
+   "slug": "hancock-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17069",
+   "name": "Hardin",
+   "slug": "hardin-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17071",
+   "name": "Henderson",
+   "slug": "henderson-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17073",
+   "name": "Henry",
+   "slug": "henry-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17075",
+   "name": "Iroquois",
+   "slug": "iroquois-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17077",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17079",
+   "name": "Jasper",
+   "slug": "jasper-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17081",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17083",
+   "name": "Jersey",
+   "slug": "jersey-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17085",
+   "name": "Jo Daviess",
+   "slug": "jo-daviess-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17087",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17089",
+   "name": "Kane",
+   "slug": "kane-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17091",
+   "name": "Kankakee",
+   "slug": "kankakee-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17093",
+   "name": "Kendall",
+   "slug": "kendall-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17095",
+   "name": "Knox",
+   "slug": "knox-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17097",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17099",
+   "name": "LaSalle",
+   "slug": "lasalle-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17101",
+   "name": "Lawrence",
+   "slug": "lawrence-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17103",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17105",
+   "name": "Livingston",
+   "slug": "livingston-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17107",
+   "name": "Logan",
+   "slug": "logan-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17109",
+   "name": "McDonough",
+   "slug": "mcdonough-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17111",
+   "name": "McHenry",
+   "slug": "mchenry-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17113",
+   "name": "McLean",
+   "slug": "mclean-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17115",
+   "name": "Macon",
+   "slug": "macon-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17117",
+   "name": "Macoupin",
+   "slug": "macoupin-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17119",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17121",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17123",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17125",
+   "name": "Mason",
+   "slug": "mason-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17127",
+   "name": "Massac",
+   "slug": "massac-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17129",
+   "name": "Menard",
+   "slug": "menard-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17131",
+   "name": "Mercer",
+   "slug": "mercer-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17133",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17135",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17137",
+   "name": "Morgan",
+   "slug": "morgan-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17139",
+   "name": "Moultrie",
+   "slug": "moultrie-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17141",
+   "name": "Ogle",
+   "slug": "ogle-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17143",
+   "name": "Peoria",
+   "slug": "peoria-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17145",
+   "name": "Perry",
+   "slug": "perry-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17147",
+   "name": "Piatt",
+   "slug": "piatt-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17149",
+   "name": "Pike",
+   "slug": "pike-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17151",
+   "name": "Pope",
+   "slug": "pope-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17153",
+   "name": "Pulaski",
+   "slug": "pulaski-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17155",
+   "name": "Putnam",
+   "slug": "putnam-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17157",
+   "name": "Randolph",
+   "slug": "randolph-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17159",
+   "name": "Richland",
+   "slug": "richland-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17161",
+   "name": "Rock Island",
+   "slug": "rock-island-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17163",
+   "name": "St. Clair",
+   "slug": "st-clair-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17165",
+   "name": "Saline",
+   "slug": "saline-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17167",
+   "name": "Sangamon",
+   "slug": "sangamon-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17169",
+   "name": "Schuyler",
+   "slug": "schuyler-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17171",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17173",
+   "name": "Shelby",
+   "slug": "shelby-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17175",
+   "name": "Stark",
+   "slug": "stark-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17177",
+   "name": "Stephenson",
+   "slug": "stephenson-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17179",
+   "name": "Tazewell",
+   "slug": "tazewell-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17181",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17183",
+   "name": "Vermilion",
+   "slug": "vermilion-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17185",
+   "name": "Wabash",
+   "slug": "wabash-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17187",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17189",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17191",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17193",
+   "name": "White",
+   "slug": "white-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17195",
+   "name": "Whiteside",
+   "slug": "whiteside-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17197",
+   "name": "Will",
+   "slug": "will-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17199",
+   "name": "Williamson",
+   "slug": "williamson-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17201",
+   "name": "Winnebago",
+   "slug": "winnebago-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "17203",
+   "name": "Woodford",
+   "slug": "woodford-county",
+   "region": "US-IL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

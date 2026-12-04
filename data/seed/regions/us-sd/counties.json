@@ -1,0 +1,798 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "46003",
+   "name": "Aurora",
+   "slug": "aurora-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46005",
+   "name": "Beadle",
+   "slug": "beadle-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46007",
+   "name": "Bennett",
+   "slug": "bennett-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46009",
+   "name": "Bon Homme",
+   "slug": "bon-homme-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46011",
+   "name": "Brookings",
+   "slug": "brookings-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46013",
+   "name": "Brown",
+   "slug": "brown-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46015",
+   "name": "Brule",
+   "slug": "brule-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46017",
+   "name": "Buffalo",
+   "slug": "buffalo-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46019",
+   "name": "Butte",
+   "slug": "butte-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46021",
+   "name": "Campbell",
+   "slug": "campbell-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46023",
+   "name": "Charles Mix",
+   "slug": "charles-mix-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46025",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46027",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46029",
+   "name": "Codington",
+   "slug": "codington-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46031",
+   "name": "Corson",
+   "slug": "corson-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46033",
+   "name": "Custer",
+   "slug": "custer-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46035",
+   "name": "Davison",
+   "slug": "davison-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46037",
+   "name": "Day",
+   "slug": "day-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46039",
+   "name": "Deuel",
+   "slug": "deuel-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46041",
+   "name": "Dewey",
+   "slug": "dewey-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46043",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46045",
+   "name": "Edmunds",
+   "slug": "edmunds-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46047",
+   "name": "Fall River",
+   "slug": "fall-river-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46049",
+   "name": "Faulk",
+   "slug": "faulk-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46051",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46053",
+   "name": "Gregory",
+   "slug": "gregory-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46055",
+   "name": "Haakon",
+   "slug": "haakon-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46057",
+   "name": "Hamlin",
+   "slug": "hamlin-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46059",
+   "name": "Hand",
+   "slug": "hand-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46061",
+   "name": "Hanson",
+   "slug": "hanson-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46063",
+   "name": "Harding",
+   "slug": "harding-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46065",
+   "name": "Hughes",
+   "slug": "hughes-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46067",
+   "name": "Hutchinson",
+   "slug": "hutchinson-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46069",
+   "name": "Hyde",
+   "slug": "hyde-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46071",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46073",
+   "name": "Jerauld",
+   "slug": "jerauld-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46075",
+   "name": "Jones",
+   "slug": "jones-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46077",
+   "name": "Kingsbury",
+   "slug": "kingsbury-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46079",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46081",
+   "name": "Lawrence",
+   "slug": "lawrence-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46083",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46085",
+   "name": "Lyman",
+   "slug": "lyman-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46087",
+   "name": "McCook",
+   "slug": "mccook-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46089",
+   "name": "McPherson",
+   "slug": "mcpherson-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46091",
+   "name": "Marshall",
+   "slug": "marshall-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46093",
+   "name": "Meade",
+   "slug": "meade-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46095",
+   "name": "Mellette",
+   "slug": "mellette-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46097",
+   "name": "Miner",
+   "slug": "miner-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46099",
+   "name": "Minnehaha",
+   "slug": "minnehaha-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46101",
+   "name": "Moody",
+   "slug": "moody-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46102",
+   "name": "Oglala Lakota",
+   "slug": "oglala-lakota-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46103",
+   "name": "Pennington",
+   "slug": "pennington-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46105",
+   "name": "Perkins",
+   "slug": "perkins-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46107",
+   "name": "Potter",
+   "slug": "potter-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46109",
+   "name": "Roberts",
+   "slug": "roberts-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46111",
+   "name": "Sanborn",
+   "slug": "sanborn-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46115",
+   "name": "Spink",
+   "slug": "spink-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46117",
+   "name": "Stanley",
+   "slug": "stanley-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46119",
+   "name": "Sully",
+   "slug": "sully-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46121",
+   "name": "Todd",
+   "slug": "todd-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46123",
+   "name": "Tripp",
+   "slug": "tripp-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46125",
+   "name": "Turner",
+   "slug": "turner-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46127",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46129",
+   "name": "Walworth",
+   "slug": "walworth-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46135",
+   "name": "Yankton",
+   "slug": "yankton-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "46137",
+   "name": "Ziebach",
+   "slug": "ziebach-county",
+   "region": "US-SD",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

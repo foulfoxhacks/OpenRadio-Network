@@ -1,0 +1,1386 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "29001",
+   "name": "Adair",
+   "slug": "adair-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29003",
+   "name": "Andrew",
+   "slug": "andrew-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29005",
+   "name": "Atchison",
+   "slug": "atchison-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29007",
+   "name": "Audrain",
+   "slug": "audrain-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29009",
+   "name": "Barry",
+   "slug": "barry-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29011",
+   "name": "Barton",
+   "slug": "barton-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29013",
+   "name": "Bates",
+   "slug": "bates-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29015",
+   "name": "Benton",
+   "slug": "benton-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29017",
+   "name": "Bollinger",
+   "slug": "bollinger-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29019",
+   "name": "Boone",
+   "slug": "boone-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29021",
+   "name": "Buchanan",
+   "slug": "buchanan-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29023",
+   "name": "Butler",
+   "slug": "butler-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29025",
+   "name": "Caldwell",
+   "slug": "caldwell-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29027",
+   "name": "Callaway",
+   "slug": "callaway-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29029",
+   "name": "Camden",
+   "slug": "camden-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29031",
+   "name": "Cape Girardeau",
+   "slug": "cape-girardeau-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29033",
+   "name": "Carroll",
+   "slug": "carroll-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29035",
+   "name": "Carter",
+   "slug": "carter-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29037",
+   "name": "Cass",
+   "slug": "cass-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29039",
+   "name": "Cedar",
+   "slug": "cedar-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29041",
+   "name": "Chariton",
+   "slug": "chariton-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29043",
+   "name": "Christian",
+   "slug": "christian-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29045",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29047",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29049",
+   "name": "Clinton",
+   "slug": "clinton-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29051",
+   "name": "Cole",
+   "slug": "cole-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29053",
+   "name": "Cooper",
+   "slug": "cooper-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29055",
+   "name": "Crawford",
+   "slug": "crawford-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29057",
+   "name": "Dade",
+   "slug": "dade-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29059",
+   "name": "Dallas",
+   "slug": "dallas-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29061",
+   "name": "Daviess",
+   "slug": "daviess-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29063",
+   "name": "DeKalb",
+   "slug": "dekalb-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29065",
+   "name": "Dent",
+   "slug": "dent-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29067",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29069",
+   "name": "Dunklin",
+   "slug": "dunklin-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29071",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29073",
+   "name": "Gasconade",
+   "slug": "gasconade-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29075",
+   "name": "Gentry",
+   "slug": "gentry-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29077",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29079",
+   "name": "Grundy",
+   "slug": "grundy-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29081",
+   "name": "Harrison",
+   "slug": "harrison-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29083",
+   "name": "Henry",
+   "slug": "henry-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29085",
+   "name": "Hickory",
+   "slug": "hickory-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29087",
+   "name": "Holt",
+   "slug": "holt-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29089",
+   "name": "Howard",
+   "slug": "howard-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29091",
+   "name": "Howell",
+   "slug": "howell-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29093",
+   "name": "Iron",
+   "slug": "iron-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29095",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29097",
+   "name": "Jasper",
+   "slug": "jasper-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29099",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29101",
+   "name": "Johnson",
+   "slug": "johnson-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29103",
+   "name": "Knox",
+   "slug": "knox-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29105",
+   "name": "Laclede",
+   "slug": "laclede-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29107",
+   "name": "Lafayette",
+   "slug": "lafayette-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29109",
+   "name": "Lawrence",
+   "slug": "lawrence-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29111",
+   "name": "Lewis",
+   "slug": "lewis-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29113",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29115",
+   "name": "Linn",
+   "slug": "linn-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29117",
+   "name": "Livingston",
+   "slug": "livingston-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29119",
+   "name": "McDonald",
+   "slug": "mcdonald-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29121",
+   "name": "Macon",
+   "slug": "macon-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29123",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29125",
+   "name": "Maries",
+   "slug": "maries-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29127",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29129",
+   "name": "Mercer",
+   "slug": "mercer-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29131",
+   "name": "Miller",
+   "slug": "miller-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29133",
+   "name": "Mississippi",
+   "slug": "mississippi-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29135",
+   "name": "Moniteau",
+   "slug": "moniteau-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29137",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29139",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29141",
+   "name": "Morgan",
+   "slug": "morgan-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29143",
+   "name": "New Madrid",
+   "slug": "new-madrid-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29145",
+   "name": "Newton",
+   "slug": "newton-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29147",
+   "name": "Nodaway",
+   "slug": "nodaway-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29149",
+   "name": "Oregon",
+   "slug": "oregon-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29151",
+   "name": "Osage",
+   "slug": "osage-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29153",
+   "name": "Ozark",
+   "slug": "ozark-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29155",
+   "name": "Pemiscot",
+   "slug": "pemiscot-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29157",
+   "name": "Perry",
+   "slug": "perry-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29159",
+   "name": "Pettis",
+   "slug": "pettis-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29161",
+   "name": "Phelps",
+   "slug": "phelps-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29163",
+   "name": "Pike",
+   "slug": "pike-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29165",
+   "name": "Platte",
+   "slug": "platte-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29167",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29169",
+   "name": "Pulaski",
+   "slug": "pulaski-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29171",
+   "name": "Putnam",
+   "slug": "putnam-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29173",
+   "name": "Ralls",
+   "slug": "ralls-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29175",
+   "name": "Randolph",
+   "slug": "randolph-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29177",
+   "name": "Ray",
+   "slug": "ray-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29179",
+   "name": "Reynolds",
+   "slug": "reynolds-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29181",
+   "name": "Ripley",
+   "slug": "ripley-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29183",
+   "name": "St. Charles",
+   "slug": "st-charles-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29185",
+   "name": "St. Clair",
+   "slug": "st-clair-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29186",
+   "name": "Ste. Genevieve",
+   "slug": "ste-genevieve-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29187",
+   "name": "St. Francois",
+   "slug": "st-francois-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29189",
+   "name": "St. Louis",
+   "slug": "st-louis-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29195",
+   "name": "Saline",
+   "slug": "saline-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29197",
+   "name": "Schuyler",
+   "slug": "schuyler-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29199",
+   "name": "Scotland",
+   "slug": "scotland-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29201",
+   "name": "Scott",
+   "slug": "scott-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29203",
+   "name": "Shannon",
+   "slug": "shannon-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29205",
+   "name": "Shelby",
+   "slug": "shelby-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29207",
+   "name": "Stoddard",
+   "slug": "stoddard-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29209",
+   "name": "Stone",
+   "slug": "stone-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29211",
+   "name": "Sullivan",
+   "slug": "sullivan-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29213",
+   "name": "Taney",
+   "slug": "taney-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29215",
+   "name": "Texas",
+   "slug": "texas-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29217",
+   "name": "Vernon",
+   "slug": "vernon-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29219",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29221",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29223",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29225",
+   "name": "Webster",
+   "slug": "webster-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29227",
+   "name": "Worth",
+   "slug": "worth-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29229",
+   "name": "Wright",
+   "slug": "wright-county",
+   "region": "US-MO",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "29510",
+   "name": "St. Louis",
+   "slug": "st-louis-city",
+   "region": "US-MO",
+   "kind": "city",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

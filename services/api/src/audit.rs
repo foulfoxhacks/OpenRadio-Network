@@ -29,7 +29,21 @@ pub struct Report {
     pub indexable_pages: usize,
     pub sitemap_urls: usize,
     pub links_checked: usize,
+    /// URLs skipped because their template family already reached its sample size.
+    pub sampled_out: usize,
     pub findings: Vec<Finding>,
+}
+
+/// Template families with thousands of near-identical URLs are sampled so the audit stays fast as
+/// coverage grows nationwide; every other page is crawled in full.
+fn sample_cap(path: &str) -> Option<(&'static str, usize)> {
+    [
+        ("/api/", 1_000),
+        ("/licenses/", 3_000),
+        ("/countries/", 6_000),
+    ]
+    .into_iter()
+    .find(|(p, _)| path.starts_with(p))
 }
 impl Report {
     pub fn blockers(&self) -> usize {
@@ -40,12 +54,13 @@ impl Report {
     }
     pub fn to_markdown(&self) -> String {
         let mut s = format!(
-            "# SEO / AEO / GEO audit\n\n| Metric | Value |\n|---|---|\n| URLs fetched | {} |\n| HTML pages | {} |\n| Indexable pages | {} |\n| Sitemap URLs | {} |\n| Links checked | {} |\n| Blocking findings | {} |\n| Warnings | {} |\n\n",
+            "# SEO / AEO / GEO audit\n\n| Metric | Value |\n|---|---|\n| URLs fetched | {} |\n| HTML pages | {} |\n| Indexable pages | {} |\n| Sitemap URLs | {} |\n| Links checked | {} |\n| Sampled out | {} |\n| Blocking findings | {} |\n| Warnings | {} |\n\n",
             self.pages_crawled,
             self.html_pages,
             self.indexable_pages,
             self.sitemap_urls,
             self.links_checked,
+            self.sampled_out,
             self.blockers(),
             self.findings.len() - self.blockers()
         );
@@ -264,8 +279,17 @@ pub async fn run(app: Router, base_url: &str, eligible: &[String]) -> Report {
     let mut linked_from: BTreeMap<String, String> = BTreeMap::new();
     let (mut titles, mut canonicals): (BTreeMap<String, String>, BTreeMap<String, String>) =
         Default::default();
+    let mut per_family: BTreeMap<&str, usize> = BTreeMap::new();
     while let Some(path) = queue.pop_front() {
-        if r.pages_crawled >= 10_000 {
+        if let Some((fam, cap)) = sample_cap(&path) {
+            let n = per_family.entry(fam).or_default();
+            if *n >= cap {
+                r.sampled_out += 1;
+                continue;
+            }
+            *n += 1;
+        }
+        if r.pages_crawled >= 20_000 {
             add(
                 &mut r,
                 Severity::Warn,

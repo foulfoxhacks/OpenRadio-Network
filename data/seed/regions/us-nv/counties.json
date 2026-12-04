@@ -1,0 +1,210 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "32001",
+   "name": "Churchill",
+   "slug": "churchill-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32003",
+   "name": "Clark",
+   "slug": "clark-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32005",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32007",
+   "name": "Elko",
+   "slug": "elko-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32009",
+   "name": "Esmeralda",
+   "slug": "esmeralda-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32011",
+   "name": "Eureka",
+   "slug": "eureka-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32013",
+   "name": "Humboldt",
+   "slug": "humboldt-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32015",
+   "name": "Lander",
+   "slug": "lander-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32017",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32019",
+   "name": "Lyon",
+   "slug": "lyon-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32021",
+   "name": "Mineral",
+   "slug": "mineral-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32023",
+   "name": "Nye",
+   "slug": "nye-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32027",
+   "name": "Pershing",
+   "slug": "pershing-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32029",
+   "name": "Storey",
+   "slug": "storey-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32031",
+   "name": "Washoe",
+   "slug": "washoe-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32033",
+   "name": "White Pine",
+   "slug": "white-pine-county",
+   "region": "US-NV",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "32510",
+   "name": "Carson City",
+   "slug": "carson-city",
+   "region": "US-NV",
+   "kind": "",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

@@ -1,0 +1,774 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "22001",
+   "name": "Acadia",
+   "slug": "acadia-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22003",
+   "name": "Allen",
+   "slug": "allen-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22005",
+   "name": "Ascension",
+   "slug": "ascension-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22007",
+   "name": "Assumption",
+   "slug": "assumption-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22009",
+   "name": "Avoyelles",
+   "slug": "avoyelles-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22011",
+   "name": "Beauregard",
+   "slug": "beauregard-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22013",
+   "name": "Bienville",
+   "slug": "bienville-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22015",
+   "name": "Bossier",
+   "slug": "bossier-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22017",
+   "name": "Caddo",
+   "slug": "caddo-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22019",
+   "name": "Calcasieu",
+   "slug": "calcasieu-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22021",
+   "name": "Caldwell",
+   "slug": "caldwell-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22023",
+   "name": "Cameron",
+   "slug": "cameron-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22025",
+   "name": "Catahoula",
+   "slug": "catahoula-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22027",
+   "name": "Claiborne",
+   "slug": "claiborne-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22029",
+   "name": "Concordia",
+   "slug": "concordia-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22031",
+   "name": "De Soto",
+   "slug": "de-soto-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22033",
+   "name": "East Baton Rouge",
+   "slug": "east-baton-rouge-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22035",
+   "name": "East Carroll",
+   "slug": "east-carroll-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22037",
+   "name": "East Feliciana",
+   "slug": "east-feliciana-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22039",
+   "name": "Evangeline",
+   "slug": "evangeline-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22041",
+   "name": "Franklin",
+   "slug": "franklin-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22043",
+   "name": "Grant",
+   "slug": "grant-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22045",
+   "name": "Iberia",
+   "slug": "iberia-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22047",
+   "name": "Iberville",
+   "slug": "iberville-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22049",
+   "name": "Jackson",
+   "slug": "jackson-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22051",
+   "name": "Jefferson",
+   "slug": "jefferson-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22053",
+   "name": "Jefferson Davis",
+   "slug": "jefferson-davis-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22055",
+   "name": "Lafayette",
+   "slug": "lafayette-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22057",
+   "name": "Lafourche",
+   "slug": "lafourche-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22059",
+   "name": "LaSalle",
+   "slug": "lasalle-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22061",
+   "name": "Lincoln",
+   "slug": "lincoln-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22063",
+   "name": "Livingston",
+   "slug": "livingston-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22065",
+   "name": "Madison",
+   "slug": "madison-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22067",
+   "name": "Morehouse",
+   "slug": "morehouse-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22069",
+   "name": "Natchitoches",
+   "slug": "natchitoches-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22071",
+   "name": "Orleans",
+   "slug": "orleans-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22073",
+   "name": "Ouachita",
+   "slug": "ouachita-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22075",
+   "name": "Plaquemines",
+   "slug": "plaquemines-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22077",
+   "name": "Pointe Coupee",
+   "slug": "pointe-coupee-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22079",
+   "name": "Rapides",
+   "slug": "rapides-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22081",
+   "name": "Red River",
+   "slug": "red-river-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22083",
+   "name": "Richland",
+   "slug": "richland-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22085",
+   "name": "Sabine",
+   "slug": "sabine-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22087",
+   "name": "St. Bernard",
+   "slug": "st-bernard-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22089",
+   "name": "St. Charles",
+   "slug": "st-charles-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22091",
+   "name": "St. Helena",
+   "slug": "st-helena-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22093",
+   "name": "St. James",
+   "slug": "st-james-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22095",
+   "name": "St. John the Baptist",
+   "slug": "st-john-the-baptist-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22097",
+   "name": "St. Landry",
+   "slug": "st-landry-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22099",
+   "name": "St. Martin",
+   "slug": "st-martin-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22101",
+   "name": "St. Mary",
+   "slug": "st-mary-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22103",
+   "name": "St. Tammany",
+   "slug": "st-tammany-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22105",
+   "name": "Tangipahoa",
+   "slug": "tangipahoa-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22107",
+   "name": "Tensas",
+   "slug": "tensas-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22109",
+   "name": "Terrebonne",
+   "slug": "terrebonne-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22111",
+   "name": "Union",
+   "slug": "union-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22113",
+   "name": "Vermilion",
+   "slug": "vermilion-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22115",
+   "name": "Vernon",
+   "slug": "vernon-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22117",
+   "name": "Washington",
+   "slug": "washington-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22119",
+   "name": "Webster",
+   "slug": "webster-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22121",
+   "name": "West Baton Rouge",
+   "slug": "west-baton-rouge-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22123",
+   "name": "West Carroll",
+   "slug": "west-carroll-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22125",
+   "name": "West Feliciana",
+   "slug": "west-feliciana-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "22127",
+   "name": "Winn",
+   "slug": "winn-parish",
+   "region": "US-LA",
+   "kind": "parish",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

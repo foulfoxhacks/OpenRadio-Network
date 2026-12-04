@@ -1,0 +1,558 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "45001",
+   "name": "Abbeville",
+   "slug": "abbeville-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45003",
+   "name": "Aiken",
+   "slug": "aiken-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45005",
+   "name": "Allendale",
+   "slug": "allendale-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45007",
+   "name": "Anderson",
+   "slug": "anderson-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45009",
+   "name": "Bamberg",
+   "slug": "bamberg-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45011",
+   "name": "Barnwell",
+   "slug": "barnwell-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45013",
+   "name": "Beaufort",
+   "slug": "beaufort-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45015",
+   "name": "Berkeley",
+   "slug": "berkeley-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45017",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45019",
+   "name": "Charleston",
+   "slug": "charleston-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45021",
+   "name": "Cherokee",
+   "slug": "cherokee-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45023",
+   "name": "Chester",
+   "slug": "chester-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45025",
+   "name": "Chesterfield",
+   "slug": "chesterfield-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45027",
+   "name": "Clarendon",
+   "slug": "clarendon-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45029",
+   "name": "Colleton",
+   "slug": "colleton-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45031",
+   "name": "Darlington",
+   "slug": "darlington-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45033",
+   "name": "Dillon",
+   "slug": "dillon-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45035",
+   "name": "Dorchester",
+   "slug": "dorchester-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45037",
+   "name": "Edgefield",
+   "slug": "edgefield-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45039",
+   "name": "Fairfield",
+   "slug": "fairfield-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45041",
+   "name": "Florence",
+   "slug": "florence-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45043",
+   "name": "Georgetown",
+   "slug": "georgetown-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45045",
+   "name": "Greenville",
+   "slug": "greenville-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45047",
+   "name": "Greenwood",
+   "slug": "greenwood-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45049",
+   "name": "Hampton",
+   "slug": "hampton-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45051",
+   "name": "Horry",
+   "slug": "horry-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45053",
+   "name": "Jasper",
+   "slug": "jasper-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45055",
+   "name": "Kershaw",
+   "slug": "kershaw-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45057",
+   "name": "Lancaster",
+   "slug": "lancaster-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45059",
+   "name": "Laurens",
+   "slug": "laurens-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45061",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45063",
+   "name": "Lexington",
+   "slug": "lexington-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45065",
+   "name": "McCormick",
+   "slug": "mccormick-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45067",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45069",
+   "name": "Marlboro",
+   "slug": "marlboro-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45071",
+   "name": "Newberry",
+   "slug": "newberry-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45073",
+   "name": "Oconee",
+   "slug": "oconee-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45075",
+   "name": "Orangeburg",
+   "slug": "orangeburg-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45077",
+   "name": "Pickens",
+   "slug": "pickens-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45079",
+   "name": "Richland",
+   "slug": "richland-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45081",
+   "name": "Saluda",
+   "slug": "saluda-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45083",
+   "name": "Spartanburg",
+   "slug": "spartanburg-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45085",
+   "name": "Sumter",
+   "slug": "sumter-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45087",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45089",
+   "name": "Williamsburg",
+   "slug": "williamsburg-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "45091",
+   "name": "York",
+   "slug": "york-county",
+   "region": "US-SC",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

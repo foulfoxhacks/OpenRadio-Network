@@ -1,0 +1,678 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "30001",
+   "name": "Beaverhead",
+   "slug": "beaverhead-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30003",
+   "name": "Big Horn",
+   "slug": "big-horn-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30005",
+   "name": "Blaine",
+   "slug": "blaine-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30007",
+   "name": "Broadwater",
+   "slug": "broadwater-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30009",
+   "name": "Carbon",
+   "slug": "carbon-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30011",
+   "name": "Carter",
+   "slug": "carter-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30013",
+   "name": "Cascade",
+   "slug": "cascade-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30015",
+   "name": "Chouteau",
+   "slug": "chouteau-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30017",
+   "name": "Custer",
+   "slug": "custer-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30019",
+   "name": "Daniels",
+   "slug": "daniels-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30021",
+   "name": "Dawson",
+   "slug": "dawson-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30023",
+   "name": "Deer Lodge",
+   "slug": "deer-lodge-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30025",
+   "name": "Fallon",
+   "slug": "fallon-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30027",
+   "name": "Fergus",
+   "slug": "fergus-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30029",
+   "name": "Flathead",
+   "slug": "flathead-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30031",
+   "name": "Gallatin",
+   "slug": "gallatin-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30033",
+   "name": "Garfield",
+   "slug": "garfield-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30035",
+   "name": "Glacier",
+   "slug": "glacier-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30037",
+   "name": "Golden Valley",
+   "slug": "golden-valley-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30039",
+   "name": "Granite",
+   "slug": "granite-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30041",
+   "name": "Hill",
+   "slug": "hill-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30043",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30045",
+   "name": "Judith Basin",
+   "slug": "judith-basin-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30047",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30049",
+   "name": "Lewis and Clark",
+   "slug": "lewis-and-clark-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30051",
+   "name": "Liberty",
+   "slug": "liberty-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30053",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30055",
+   "name": "McCone",
+   "slug": "mccone-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30057",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30059",
+   "name": "Meagher",
+   "slug": "meagher-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30061",
+   "name": "Mineral",
+   "slug": "mineral-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30063",
+   "name": "Missoula",
+   "slug": "missoula-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30065",
+   "name": "Musselshell",
+   "slug": "musselshell-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30067",
+   "name": "Park",
+   "slug": "park-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30069",
+   "name": "Petroleum",
+   "slug": "petroleum-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30071",
+   "name": "Phillips",
+   "slug": "phillips-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30073",
+   "name": "Pondera",
+   "slug": "pondera-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30075",
+   "name": "Powder River",
+   "slug": "powder-river-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30077",
+   "name": "Powell",
+   "slug": "powell-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30079",
+   "name": "Prairie",
+   "slug": "prairie-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30081",
+   "name": "Ravalli",
+   "slug": "ravalli-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30083",
+   "name": "Richland",
+   "slug": "richland-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30085",
+   "name": "Roosevelt",
+   "slug": "roosevelt-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30087",
+   "name": "Rosebud",
+   "slug": "rosebud-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30089",
+   "name": "Sanders",
+   "slug": "sanders-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30091",
+   "name": "Sheridan",
+   "slug": "sheridan-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30093",
+   "name": "Silver Bow",
+   "slug": "silver-bow-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30095",
+   "name": "Stillwater",
+   "slug": "stillwater-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30097",
+   "name": "Sweet Grass",
+   "slug": "sweet-grass-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30099",
+   "name": "Teton",
+   "slug": "teton-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30101",
+   "name": "Toole",
+   "slug": "toole-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30103",
+   "name": "Treasure",
+   "slug": "treasure-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30105",
+   "name": "Valley",
+   "slug": "valley-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30107",
+   "name": "Wheatland",
+   "slug": "wheatland-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30109",
+   "name": "Wibaux",
+   "slug": "wibaux-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "30111",
+   "name": "Yellowstone",
+   "slug": "yellowstone-county",
+   "region": "US-MT",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "41001",
+   "name": "Baker",
+   "slug": "baker-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41003",
+   "name": "Benton",
+   "slug": "benton-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41005",
+   "name": "Clackamas",
+   "slug": "clackamas-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41007",
+   "name": "Clatsop",
+   "slug": "clatsop-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41009",
+   "name": "Columbia",
+   "slug": "columbia-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41011",
+   "name": "Coos",
+   "slug": "coos-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41013",
+   "name": "Crook",
+   "slug": "crook-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41015",
+   "name": "Curry",
+   "slug": "curry-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41017",
+   "name": "Deschutes",
+   "slug": "deschutes-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41019",
+   "name": "Douglas",
+   "slug": "douglas-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41021",
+   "name": "Gilliam",
+   "slug": "gilliam-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41023",
+   "name": "Grant",
+   "slug": "grant-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41025",
+   "name": "Harney",
+   "slug": "harney-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41027",
+   "name": "Hood River",
+   "slug": "hood-river-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41029",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41031",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41033",
+   "name": "Josephine",
+   "slug": "josephine-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41035",
+   "name": "Klamath",
+   "slug": "klamath-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41037",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41039",
+   "name": "Lane",
+   "slug": "lane-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41041",
+   "name": "Lincoln",
+   "slug": "lincoln-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41043",
+   "name": "Linn",
+   "slug": "linn-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41045",
+   "name": "Malheur",
+   "slug": "malheur-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41047",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41049",
+   "name": "Morrow",
+   "slug": "morrow-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41051",
+   "name": "Multnomah",
+   "slug": "multnomah-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41053",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41055",
+   "name": "Sherman",
+   "slug": "sherman-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41057",
+   "name": "Tillamook",
+   "slug": "tillamook-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41059",
+   "name": "Umatilla",
+   "slug": "umatilla-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41061",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41063",
+   "name": "Wallowa",
+   "slug": "wallowa-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41065",
+   "name": "Wasco",
+   "slug": "wasco-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41067",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41069",
+   "name": "Wheeler",
+   "slug": "wheeler-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "41071",
+   "name": "Yamhill",
+   "slug": "yamhill-county",
+   "region": "US-OR",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

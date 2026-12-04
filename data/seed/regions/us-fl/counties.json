@@ -1,0 +1,810 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "12001",
+   "name": "Alachua",
+   "slug": "alachua-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12003",
+   "name": "Baker",
+   "slug": "baker-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12005",
+   "name": "Bay",
+   "slug": "bay-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12007",
+   "name": "Bradford",
+   "slug": "bradford-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12009",
+   "name": "Brevard",
+   "slug": "brevard-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12011",
+   "name": "Broward",
+   "slug": "broward-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12013",
+   "name": "Calhoun",
+   "slug": "calhoun-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12015",
+   "name": "Charlotte",
+   "slug": "charlotte-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12017",
+   "name": "Citrus",
+   "slug": "citrus-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12019",
+   "name": "Clay",
+   "slug": "clay-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12021",
+   "name": "Collier",
+   "slug": "collier-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12023",
+   "name": "Columbia",
+   "slug": "columbia-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12027",
+   "name": "DeSoto",
+   "slug": "desoto-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12029",
+   "name": "Dixie",
+   "slug": "dixie-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12031",
+   "name": "Duval",
+   "slug": "duval-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12033",
+   "name": "Escambia",
+   "slug": "escambia-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12035",
+   "name": "Flagler",
+   "slug": "flagler-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12037",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12039",
+   "name": "Gadsden",
+   "slug": "gadsden-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12041",
+   "name": "Gilchrist",
+   "slug": "gilchrist-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12043",
+   "name": "Glades",
+   "slug": "glades-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12045",
+   "name": "Gulf",
+   "slug": "gulf-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12047",
+   "name": "Hamilton",
+   "slug": "hamilton-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12049",
+   "name": "Hardee",
+   "slug": "hardee-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12051",
+   "name": "Hendry",
+   "slug": "hendry-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12053",
+   "name": "Hernando",
+   "slug": "hernando-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12055",
+   "name": "Highlands",
+   "slug": "highlands-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12057",
+   "name": "Hillsborough",
+   "slug": "hillsborough-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12059",
+   "name": "Holmes",
+   "slug": "holmes-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12061",
+   "name": "Indian River",
+   "slug": "indian-river-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12063",
+   "name": "Jackson",
+   "slug": "jackson-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12065",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12067",
+   "name": "Lafayette",
+   "slug": "lafayette-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12069",
+   "name": "Lake",
+   "slug": "lake-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12071",
+   "name": "Lee",
+   "slug": "lee-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12073",
+   "name": "Leon",
+   "slug": "leon-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12075",
+   "name": "Levy",
+   "slug": "levy-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12077",
+   "name": "Liberty",
+   "slug": "liberty-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12079",
+   "name": "Madison",
+   "slug": "madison-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12081",
+   "name": "Manatee",
+   "slug": "manatee-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12083",
+   "name": "Marion",
+   "slug": "marion-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12085",
+   "name": "Martin",
+   "slug": "martin-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12086",
+   "name": "Miami-Dade",
+   "slug": "miami-dade-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12087",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12089",
+   "name": "Nassau",
+   "slug": "nassau-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12091",
+   "name": "Okaloosa",
+   "slug": "okaloosa-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12093",
+   "name": "Okeechobee",
+   "slug": "okeechobee-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12095",
+   "name": "Orange",
+   "slug": "orange-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12097",
+   "name": "Osceola",
+   "slug": "osceola-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12099",
+   "name": "Palm Beach",
+   "slug": "palm-beach-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12101",
+   "name": "Pasco",
+   "slug": "pasco-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12103",
+   "name": "Pinellas",
+   "slug": "pinellas-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12105",
+   "name": "Polk",
+   "slug": "polk-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12107",
+   "name": "Putnam",
+   "slug": "putnam-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12109",
+   "name": "St. Johns",
+   "slug": "st-johns-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12111",
+   "name": "St. Lucie",
+   "slug": "st-lucie-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12113",
+   "name": "Santa Rosa",
+   "slug": "santa-rosa-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12115",
+   "name": "Sarasota",
+   "slug": "sarasota-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12117",
+   "name": "Seminole",
+   "slug": "seminole-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12119",
+   "name": "Sumter",
+   "slug": "sumter-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12121",
+   "name": "Suwannee",
+   "slug": "suwannee-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12123",
+   "name": "Taylor",
+   "slug": "taylor-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12125",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12127",
+   "name": "Volusia",
+   "slug": "volusia-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12129",
+   "name": "Wakulla",
+   "slug": "wakulla-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12131",
+   "name": "Walton",
+   "slug": "walton-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "12133",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-FL",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}

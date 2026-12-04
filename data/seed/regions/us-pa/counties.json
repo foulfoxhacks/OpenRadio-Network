@@ -1,0 +1,810 @@
+{
+ "_source": "census-tiger",
+ "_note": "County-equivalent names and FIPS codes per US Census Bureau (2020 reference files). Radio assessments start as not_assessed / unknown; nothing is assumed.",
+ "counties": [
+  {
+   "fips": "42001",
+   "name": "Adams",
+   "slug": "adams-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42003",
+   "name": "Allegheny",
+   "slug": "allegheny-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42005",
+   "name": "Armstrong",
+   "slug": "armstrong-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42007",
+   "name": "Beaver",
+   "slug": "beaver-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42009",
+   "name": "Bedford",
+   "slug": "bedford-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42011",
+   "name": "Berks",
+   "slug": "berks-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42013",
+   "name": "Blair",
+   "slug": "blair-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42015",
+   "name": "Bradford",
+   "slug": "bradford-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42017",
+   "name": "Bucks",
+   "slug": "bucks-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42019",
+   "name": "Butler",
+   "slug": "butler-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42021",
+   "name": "Cambria",
+   "slug": "cambria-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42023",
+   "name": "Cameron",
+   "slug": "cameron-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42025",
+   "name": "Carbon",
+   "slug": "carbon-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42027",
+   "name": "Centre",
+   "slug": "centre-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42029",
+   "name": "Chester",
+   "slug": "chester-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42031",
+   "name": "Clarion",
+   "slug": "clarion-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42033",
+   "name": "Clearfield",
+   "slug": "clearfield-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42035",
+   "name": "Clinton",
+   "slug": "clinton-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42037",
+   "name": "Columbia",
+   "slug": "columbia-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42039",
+   "name": "Crawford",
+   "slug": "crawford-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42041",
+   "name": "Cumberland",
+   "slug": "cumberland-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42043",
+   "name": "Dauphin",
+   "slug": "dauphin-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42045",
+   "name": "Delaware",
+   "slug": "delaware-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42047",
+   "name": "Elk",
+   "slug": "elk-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42049",
+   "name": "Erie",
+   "slug": "erie-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42051",
+   "name": "Fayette",
+   "slug": "fayette-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42053",
+   "name": "Forest",
+   "slug": "forest-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42055",
+   "name": "Franklin",
+   "slug": "franklin-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42057",
+   "name": "Fulton",
+   "slug": "fulton-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42059",
+   "name": "Greene",
+   "slug": "greene-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42061",
+   "name": "Huntingdon",
+   "slug": "huntingdon-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42063",
+   "name": "Indiana",
+   "slug": "indiana-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42065",
+   "name": "Jefferson",
+   "slug": "jefferson-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42067",
+   "name": "Juniata",
+   "slug": "juniata-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42069",
+   "name": "Lackawanna",
+   "slug": "lackawanna-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42071",
+   "name": "Lancaster",
+   "slug": "lancaster-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42073",
+   "name": "Lawrence",
+   "slug": "lawrence-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42075",
+   "name": "Lebanon",
+   "slug": "lebanon-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42077",
+   "name": "Lehigh",
+   "slug": "lehigh-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42079",
+   "name": "Luzerne",
+   "slug": "luzerne-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42081",
+   "name": "Lycoming",
+   "slug": "lycoming-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42083",
+   "name": "McKean",
+   "slug": "mckean-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42085",
+   "name": "Mercer",
+   "slug": "mercer-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42087",
+   "name": "Mifflin",
+   "slug": "mifflin-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42089",
+   "name": "Monroe",
+   "slug": "monroe-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42091",
+   "name": "Montgomery",
+   "slug": "montgomery-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42093",
+   "name": "Montour",
+   "slug": "montour-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42095",
+   "name": "Northampton",
+   "slug": "northampton-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42097",
+   "name": "Northumberland",
+   "slug": "northumberland-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42099",
+   "name": "Perry",
+   "slug": "perry-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42101",
+   "name": "Philadelphia",
+   "slug": "philadelphia-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42103",
+   "name": "Pike",
+   "slug": "pike-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42105",
+   "name": "Potter",
+   "slug": "potter-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42107",
+   "name": "Schuylkill",
+   "slug": "schuylkill-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42109",
+   "name": "Snyder",
+   "slug": "snyder-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42111",
+   "name": "Somerset",
+   "slug": "somerset-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42113",
+   "name": "Sullivan",
+   "slug": "sullivan-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42115",
+   "name": "Susquehanna",
+   "slug": "susquehanna-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42117",
+   "name": "Tioga",
+   "slug": "tioga-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42119",
+   "name": "Union",
+   "slug": "union-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42121",
+   "name": "Venango",
+   "slug": "venango-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42123",
+   "name": "Warren",
+   "slug": "warren-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42125",
+   "name": "Washington",
+   "slug": "washington-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42127",
+   "name": "Wayne",
+   "slug": "wayne-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42129",
+   "name": "Westmoreland",
+   "slug": "westmoreland-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42131",
+   "name": "Wyoming",
+   "slug": "wyoming-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  },
+  {
+   "fips": "42133",
+   "name": "York",
+   "slug": "york-county",
+   "region": "US-PA",
+   "kind": "county",
+   "assessment": {
+    "status": "not_assessed",
+    "statewide_system_presence": "unknown",
+    "independent_systems": "unknown"
+   }
+  }
+ ]
+}
