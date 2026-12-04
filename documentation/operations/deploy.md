@@ -42,8 +42,10 @@ data, on demand, and after a weekly data refresh. It runs the release audit firs
 live site afterwards, and then notifies IndexNow. It needs two repository (or `production`
 environment) secrets:
 
-- `CLOUDFLARE_API_TOKEN`: an API token with Workers Scripts Edit and Workers Routes Edit on the
-  `foulfoxhacks.dev` zone;
+- `CLOUDFLARE_API_TOKEN`: an API token scoped to the account, with Account › Workers Scripts:
+  Edit, and, on the `foulfoxhacks.dev` zone, Zone: Read, Workers Routes: Edit and DNS: Edit (the
+  Worker is bound to a custom domain, so the deploy also manages its DNS record). A token without
+  these fails the Deploy step with `403 No access to the specified resource`;
 - `CLOUDFLARE_ACCOUNT_ID` (a variable of the same name also works).
 
 Until both exist the job warns and skips deployment.
