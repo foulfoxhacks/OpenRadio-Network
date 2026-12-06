@@ -36,11 +36,16 @@ async fn get(uri: &str) -> (u16, String, Vec<u8>) {
 async fn brand_files_drive_logo_favicon_and_social_card() {
     let dir = std::env::temp_dir().join(format!("openradio-brand-{}", std::process::id()));
     std::fs::create_dir_all(dir.join("brand")).unwrap();
-    // A PNG header is all the size probe reads: 2000 x 683, the shape of the supplied banner.
+    // Minimal progressive JPEG header with a 1200 x 630 frame; the route serves the original bytes.
+    let jpeg = vec![
+        0xff, 0xd8, 0xff, 0xc2, 0x00, 0x11, 0x08, 0x02, 0x76, 0x04, 0xb0, 0x03,
+        0x01, 0x11, 0x00, 0x02, 0x11, 0x00, 0x03, 0x11, 0x00, 0xff, 0xd9,
+    ];
+    // PNG header for the 128px square logo mark.
     let mut png = b"\x89PNG\r\n\x1a\n\0\0\0\rIHDR".to_vec();
-    png.extend(2000u32.to_be_bytes());
-    png.extend(683u32.to_be_bytes());
-    std::fs::write(dir.join("brand/og-card.png"), &png).unwrap();
+    png.extend(128u32.to_be_bytes());
+    png.extend(128u32.to_be_bytes());
+    std::fs::write(dir.join("brand/og-card.jpg"), &jpeg).unwrap();
     std::fs::write(dir.join("brand/logo-mark.png"), &png).unwrap();
     // SAFETY: set before any test reads it; this binary has a single test.
     unsafe { std::env::set_var("OPENRADIO_ASSETS", &dir) };
@@ -49,21 +54,26 @@ async fn brand_files_drive_logo_favicon_and_social_card() {
     let html = String::from_utf8(body).unwrap();
     assert_eq!(s, 200);
     for want in [
-        r#"<meta property="og:image" content="https://openradio.example/assets/brand/og-card.png">"#,
-        r#"<meta property="og:image:width" content="2000"><meta property="og:image:height" content="683">"#,
+        r#"<meta property="og:image" content="https://openradio.example/assets/brand/og-card.jpg">"#,
+        r#"<meta property="og:image:type" content="image/jpeg">"#,
+        r#"<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">"#,
+        r#"<meta property="og:image:secure_url" content="https://openradio.example/assets/brand/og-card.jpg">"#,
         r#"<meta name="twitter:card" content="summary_large_image">"#,
-        r#"<link rel="icon" href="/assets/brand/logo-mark.png">"#,
-        r#"<img class="mark" src="/assets/brand/logo-mark.png" alt="""#,
+        r#"<link rel="icon" type="image/png" href="/assets/brand/logo-mark.png">"#,
+        r#"<link rel="apple-touch-icon" href="/assets/brand/logo-mark.png">"#,
+        r#"<img class="mark" src="/assets/brand/logo-mark.png" alt="Open-Radio Network logo" width="38" height="38">"#,
         r#""logo":"https://openradio.example/assets/brand/logo-mark.png""#,
-        " · Open-Radio Network</title>",
+        "<title>Open-Radio Network | Public Radio Systems &amp; Frequencies</title>",
     ] {
         assert!(html.contains(want), "missing {want}");
     }
-    let (s, ct, bytes) = get("/assets/brand/og-card.png").await;
+    let (s, ct, bytes) = get("/assets/brand/og-card.jpg").await;
+    assert_eq!((s, ct.as_str(), bytes), (200, "image/jpeg", jpeg));
+    let (s, ct, bytes) = get("/assets/brand/logo-mark.png").await;
     assert_eq!((s, ct.as_str(), bytes), (200, "image/png", png));
     for bad in [
         "/assets/brand/..%2F..%2FCargo.toml",
-        "/assets/other/og-card.png",
+        "/assets/other/og-card.jpg",
         "/assets/brand/x.exe",
         "/assets/brand/.hidden.png",
     ] {
