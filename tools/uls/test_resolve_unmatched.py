@@ -14,7 +14,8 @@ class UnmatchedResolverTests(unittest.TestCase):
         self.assertEqual(index.find(5, 5), ("39001", None))
         self.assertEqual(index.find(30, 30)[0], None)
         self.assertIn("outside", index.find(30, 30)[1])
-        self.assertEqual(index.find(5, 10)[0], "39001")
+        self.assertIsNone(index.find(5, 10)[0])
+        self.assertIn("multiple", index.find(5, 10)[1])
 
     def test_splits_multicounty_license_and_keeps_unmatched_locations(self):
         index = CountySpatialIndex(
