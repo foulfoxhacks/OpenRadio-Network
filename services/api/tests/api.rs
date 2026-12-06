@@ -274,13 +274,7 @@ async fn pages_are_crawlable_and_thin_pages_noindexed() {
     let thin_county = thin
         .counties
         .iter()
-        .find(|c| {
-            c.region != "US-OH"
-                && thin
-                    .systems
-                    .iter()
-                    .all(|s| s.region != c.region || !s.counties.contains(&c.slug))
-        })
+        .find(|c| c.region != "US-OH" && thin.systems.iter().all(|s| s.region != c.region))
         .expect("a county without a published system");
     let thin_path = thin.county_path(thin_county);
     let thin_key = format!("{}/{}", thin_county.region, thin_county.slug);
