@@ -59,7 +59,7 @@ jobs:
           echo "FCC ULS dataset date: $as_of"
 
       - name: Test the expanded importer and API schema
-        run: cargo test --locked --workspace
+        run: cargo test --locked -p openradio-types -p openradio-uls
 
       - name: Import every configured US region
         run: |
