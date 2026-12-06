@@ -105,8 +105,7 @@ def logical_lines(archive: zipfile.ZipFile, member: str, record_type: str):
         yield buffer
 
 
-def rows(archive: zipfile.ZipFile, member: str, record_type: str, schema: list[str]):
-    malformed = []
+def rows(archive: zipfile.ZipFile, member: str, record_type: str, schema: list[str], malformed: list):
     for line_number, line in enumerate(logical_lines(archive, member, record_type), 1):
         fields = line.split("|")
         if len(fields) != len(schema):
@@ -117,7 +116,7 @@ def rows(archive: zipfile.ZipFile, member: str, record_type: str, schema: list[s
                 "actual_fields": len(fields),
             })
             continue
-        yield dict(zip(schema, fields)), malformed
+        yield dict(zip(schema, fields))
 
 
 def dms(degrees, minutes, seconds, direction):
@@ -150,8 +149,7 @@ def parse_archive(input_path: Path, seed_dir: Path, observed_at: str | None = No
         ra_member = find_member(archive, "RA.dat")
         co_member = find_member(archive, "CO.dat")
 
-        for row, errors in rows(archive, ra_member, "RA", RA_FIELDS):
-            malformed_ra.extend(errors)
+        for row in rows(archive, ra_member, "RA", RA_FIELDS, malformed_ra):
             registration = clean(row["registration_number"])
             if not registration:
                 continue
@@ -205,8 +203,7 @@ def parse_archive(input_path: Path, seed_dir: Path, observed_at: str | None = No
             record["_date_action"] = clean(row["date_action"])
             ra_by_registration[registration] = record
 
-        for row, errors in rows(archive, co_member, "CO", CO_FIELDS):
-            malformed_co.extend(errors)
+        for row in rows(archive, co_member, "CO", CO_FIELDS, malformed_co):
             registration = clean(row["registration_number"])
             if not registration:
                 continue
