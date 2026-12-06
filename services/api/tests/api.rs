@@ -494,7 +494,7 @@ async fn comparison_requires_two_distinct_records() {
     let (_, _, two) = get(&format!("{path}&right=US-OH%2Fgreene-county")).await;
     assert!(two.contains("Comparison results"));
     assert!(two.contains("39113") && two.contains("39057"));
-    assert!(two.contains("MARCS-IP") && two.contains("unknown"));
+    assert!(two.contains("MARCS (Multi-Agency Radio Communication System)") && two.contains("unknown"));
     assert!(two.contains("noindex,follow"));
 }
 
