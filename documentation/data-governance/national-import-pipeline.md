@@ -52,6 +52,23 @@ frequency assignment does not, by itself, prove that a frequency is currently
 used, is a trunked control channel, belongs to a particular talkgroup, or is
 part of a particular system/site topology.
 
+### County-name reconciliation
+
+The national importer first matches FCC ULS location county names against the
+current Census county-equivalent seed. It does not discard unmatched records:
+they are retained in `unmatched-licenses.json` outside the site-ready county
+indexes. The staging bootstrap then uses
+`tools/uls/resolve_unmatched.py` with the Census TIGER/Line 2025 US county
+polygons to assign an unmatched location only when its FCC coordinates fall
+inside exactly one current county-equivalent polygon.
+
+This handles historical county-name changes and splits without guessing from
+old names. Offshore Gulf locations, outlying islands, missing coordinates, and
+boundary-ambiguous points remain in the unmatched review file. The resolution
+report records source geography, destination FIPS/county, and unresolved
+reasons. The point-in-polygon result is a geographic assignment only; it does
+not prove radio operation or system affiliation.
+
 ## Additional data required for a complete directory
 
 Each of these datasets needs its own permitted source adapter and validation:
