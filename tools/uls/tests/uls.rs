@@ -71,6 +71,7 @@ fn keeps_active_entity_land_mobile_services_and_drops_individuals() {
             51,
         ),
         row("LO", &[(1, "2"), (8, "1"), (13, "UNION"), (14, "OH")], 51),
+        row("LO", &[(1, "4"), (8, "1"), (13, "LOGAN"), (14, "OH")], 51),
         row(
             "LO",
             &[(1, "2"), (8, "2"), (13, "ELSEWHERE"), (14, "IN")],
