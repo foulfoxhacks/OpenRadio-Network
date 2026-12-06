@@ -79,6 +79,19 @@ async fn ohio_has_88_counties_and_every_assessment_is_cited() {
     );
 }
 
+#[test]
+fn ohio_marcs_presence_is_cited_for_all_88_counties() {
+    let st = store();
+    let ohio: Vec<_> = st.counties.iter().filter(|c| c.region == "US-OH").collect();
+    assert_eq!(ohio.len(), 88);
+    assert!(ohio.iter().all(|c| c.assessment.statewide_system_presence == openradio_types::Presence::Present));
+    assert!(ohio.iter().all(|c| c.assessment.status != openradio_types::AssessmentStatus::NotAssessed));
+    assert!(ohio.iter().all(|c| c.assessment.sources.iter().any(|p| p.source_id == "oh-ema-eop")));
+    let marcs = st.systems.iter().find(|s| s.id == "us-oh-marcs-ip").expect("MARCS-IP");
+    assert_eq!(marcs.counties.len(), 88);
+    assert!(ohio.iter().all(|c| marcs.counties.contains(&c.slug)));
+}
+
 #[tokio::test]
 async fn pagination_and_filters() {
     let v = json("/api/v1/regions/us-oh/children?limit=10&offset=80").await;
