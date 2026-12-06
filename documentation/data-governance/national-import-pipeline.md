@@ -17,6 +17,12 @@ The manual GitHub Actions workflow
 `openradio-uls` importer against the FCC's official Land Mobile Private
 public-access dataset.
 
+The existing deployment workflow already invokes `openradio-uls` with
+`--state ALL` to build the national FCC license dataset during deployment.
+This new manual workflow is a separate, non-publishing path for running one
+state or all configured regions and reviewing the resulting artifact before
+any canonical-data or production change.
+
 Run it from **Actions → FCC ULS state-by-state import → Run workflow**:
 
 - Enter `OH` (or another two-letter state/territory code) for one region.
