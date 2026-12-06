@@ -38,8 +38,9 @@ class ImportXlsxTests(unittest.TestCase):
             record = result["records"][0]
             self.assertEqual(record["site_number"], "01-01")
             self.assertEqual(record["county"], "adams-county")
-            self.assertEqual(record["latitude"], 38.724194)
-            self.assertEqual(record["longitude"], -83.362139)
+            self.assertEqual(record["lat"], 38.724194)
+            self.assertEqual(record["lon"], -83.362139)
+            self.assertEqual(record["odot_districts"], ["9"])
             self.assertEqual(record["aliases"], ["Blue Creek"])
             serialized = json.dumps(result)
             self.assertNotIn("SENSITIVE-SERIAL", serialized)
