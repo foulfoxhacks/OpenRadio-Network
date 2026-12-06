@@ -24,7 +24,7 @@ use std::sync::OnceLock;
 
 /// Brand files under `OPENRADIO_ASSETS` (default: this crate's `assets/`). Each is used only when the
 /// file exists, so a missing logo never renders a broken image or a broken link:
-/// `brand/logo-mark.svg|png` (header mark, favicon, Organization logo), `brand/og-card.png|jpg`
+/// `brand/logo-mark.svg|png` (header mark, favicon, Organization logo), `brand/og-card.png|jpg|svg`
 /// (Open Graph / X card), `fonts/orbitron.woff2`, `fonts/montserrat.woff2` (SIL OFL, self-hosted).
 pub struct Brand {
     dir: PathBuf,
