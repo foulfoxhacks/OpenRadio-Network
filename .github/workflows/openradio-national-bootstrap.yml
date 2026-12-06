@@ -68,6 +68,7 @@ jobs:
             "$RUNNER_TEMP/uls" --state ALL --as-of "$AS_OF" \
             --seed data/seed --out "$RUNNER_TEMP/uls-out" \
             2>&1 | tee "$RUNNER_TEMP/review/fcc-import.log"
+          cp "$RUNNER_TEMP/uls-out/unmatched-licenses.json" "$RUNNER_TEMP/review/unmatched-licenses.json"
 
       - name: Build national site-ready indexes
         run: |
@@ -172,6 +173,14 @@ jobs:
               "Site and county associations reflect ULS licensing locations and are not operational coverage assertions."
             ]
           }
+          unmatched_path=os.path.join(os.environ["RUNNER_TEMP"],"uls-out","unmatched-licenses.json")
+          if os.path.exists(unmatched_path):
+              with open(unmatched_path,encoding="utf-8") as f: unmatched=json.load(f)
+              entries=unmatched.get("entries",[])
+              out["unmatched_license_records"]=unmatched.get("unmatched_license_count",0)
+              out["unmatched_frequency_assignments"]=sum(len(x.get("frequencies",[])) for e in entries for x in e.get("licenses",[]))
+              out["unmatched_location_records"]=sum(len(x.get("locations",[])) for e in entries for x in e.get("licenses",[]))
+              out["unmatched_geographies"]=[{"state":e.get("state"),"source_county":e.get("source_county"),"licenses":e.get("license_count")} for e in entries]
           asr_path=os.path.join(os.environ["RUNNER_TEMP"],"asr-out","asr-summary.json")
           if os.path.exists(asr_path):
               with open(asr_path,encoding="utf-8") as f: out["antenna_structure_summary"]=json.load(f)
@@ -182,6 +191,8 @@ jobs:
               for k in ["dataset_as_of","region_count","county_files","license_records","frequency_assignments","location_records","known_trunked_licenses"]:
                   value = f"{out[k]:,}" if isinstance(out[k], int) else out[k]
                   f.write(f"- **{k.replace('_',' ').title()}:** {value}\n")
+              if "unmatched_license_records" in out:
+                  f.write(f"- **Unmatched license records retained for reconciliation:** {out['unmatched_license_records']:,}\\n")
               if "antenna_structure_summary" in out:
                   asr=out["antenna_structure_summary"]
                   f.write(f"- **FCC ASR registrations:** {asr['registrations']:,}\\n")
