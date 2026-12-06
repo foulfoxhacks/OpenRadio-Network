@@ -8,8 +8,8 @@ use std::io::BufRead;
 /// FCC Land Mobile service codes whose definitions explicitly identify trunked operation.
 /// New or unknown service codes remain in the license data but are not asserted to be trunked.
 pub const TRUNKED: &[&str] = &[
-    "YA", "YB", "YC", "YD", "YE", "YF", "YG", "YI", "YJ", "YK", "YL", "YM", "YO", "YP",
-    "YS", "SY", "YU", "YW", "YX", "QT",
+    "YA", "YB", "YC", "YD", "YE", "YF", "YG", "YI", "YJ", "YK", "YL", "YM", "YO", "YP", "YS", "SY",
+    "YU", "YW", "YX", "QT",
 ];
 
 /// Calls `f` with the fields of every `kind` record of a `.dat` stream. Records start with a
