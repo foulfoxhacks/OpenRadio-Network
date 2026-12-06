@@ -128,7 +128,6 @@ jobs:
                   "Active entity licensees are included across service codes; individual licensees and contact fields are excluded.",
                   "FCC license records do not establish that a frequency is a trunked control channel or that a talkgroup exists.",
                   "Talkgroups, system/site topology, and agency mappings require separately authorized official or community sources.",
-                  "Individual licensees and all contact fields are excluded; all service codes in the Land Mobile Private archive are retained."
               ]
           }
           out = os.path.join(os.environ["OUTPUT_DIR"], "import-summary.json")
