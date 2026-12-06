@@ -13,9 +13,11 @@ and verification state.
 ## First executable source: FCC ULS
 
 The manual GitHub Actions workflow
-`.github/workflows/fcc-uls-state-import.yml` runs the existing
-`openradio-uls` importer against the FCC's official Land Mobile Private
-public-access dataset.
+`.github/workflows/fcc-uls-state-import.yml` runs the `openradio-uls`
+importer against the FCC's official Land Mobile Private public-access dataset.
+The importer includes industrial/business, public-safety, and other service
+codes in that archive where the license is active and the licensee is an
+entity rather than an individual.
 
 The existing deployment workflow already invokes `openradio-uls` with
 `--state ALL` to build the national FCC license dataset during deployment.
@@ -36,11 +38,14 @@ deploy the site, or change production.
 
 ### What this source contains
 
-The current importer selects active public-safety land-mobile license records
-from FCC ULS. It associates licensees, callsigns, locations, coordinates,
-frequency assignments, emission designators, service codes, grant dates, and
-expiration dates with county files. Individual licensees and non-public-safety
-service classes are excluded.
+The importer reads the FCC ULS Land Mobile Private archive (`l_LMpriv.zip`)
+across **all service codes in that archive**, not only public-safety codes. It
+retains active entity licensees and excludes individual licensees and contact
+fields. It associates licensees, callsigns, locations, coordinates, frequency
+assignments, emission designators, service codes, grant dates, and expiration
+dates with county files. Trunked classification is based only on known FCC
+service codes whose definitions explicitly identify trunked operation; an
+unrecognized service code is retained but is not asserted to be trunked.
 
 FCC licensing data is not a verified radio-system directory. A license or
 frequency assignment does not, by itself, prove that a frequency is currently
@@ -103,3 +108,25 @@ successful authentication check does not authorize a bulk import.
   overwritten.
 - Unverified, disputed, restricted, or private-import data is not published.
 - Production publishing remains a separate, explicitly reviewed operation.
+
+
+## Ohio MARCS site-list extraction
+
+The Ohio DAS FY26 HVAC procurement attachment
+[`FY26_HVAC_Site_list.xlsx`](https://govtribe.com/file/government-file/fy26-hvac-site-list-dot-xlsx)
+is a public procurement attachment for MARCS remote communications locations.
+Its source text identifies site name, county, site number, latitude, longitude,
+and ODOT district fields. The attachment also contains HVAC equipment and
+contracting fields that are **not** relevant to the radio directory.
+
+`tools/marcs-sites/import_xlsx.py` reads only the six geographic/site
+columns. It does not extract manufacturer, HVAC model, serial number, costs,
+employee names, contact notes, or maintenance comments. It deduplicates
+multiple equipment rows by site number, validates coordinates against broad
+Ohio bounds, resolves county names against the Census seed, and flags conflicts
+or missing coordinates for review.
+
+The first acquisition run writes a review artifact, not production seed data.
+The workbook is not retained in the artifact. The candidate list represents
+locations in a maintenance procurement attachment; it is not claimed to be an
+exhaustive inventory of every MARCS tower or an operational status report.
