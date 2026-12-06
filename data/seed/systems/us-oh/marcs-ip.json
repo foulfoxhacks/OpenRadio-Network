@@ -134,6 +134,15 @@
       "verified_at": "2026-12-06",
       "confidence": 90,
       "notes": "Ohio DAS MARCS Helpdesk states that its NOC monitors 300+ tower sites. The page does not enumerate individual sites or their coordinates, so no site rows are inferred from this count."
+    },
+    {
+      "source_id": "oh-das-marcs",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/das.ohio.gov/technology-strategy/marcs/MARCS%20MAP%204_14_2021.pdf",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 85,
+      "notes": "Ohio DAS MARCS tower map revised 2021-04-14. It names tower locations and distinguishes On Air, partnership sites in progress, and partnership sites on air/simulcast. This is a historical map, not evidence of current operational status or exact coordinates."
     }
   ],
   "license_holders": [
