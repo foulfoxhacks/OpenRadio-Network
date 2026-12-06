@@ -188,6 +188,32 @@ async fn invalid_references_fail_load() {
 }
 
 #[tokio::test]
+async fn homepage_has_one_search_and_complete_brand_metadata() {
+    let (status, _, home) = get("/").await;
+    assert_eq!(status, 200);
+    assert_eq!(home.matches("role=\"search\"").count(), 1, "homepage keeps the hero search and hides the duplicate header search");
+    assert!(home.contains("<title>Open-Radio Network | Public Radio Systems &amp; Frequencies</title>"));
+    assert!(home.contains("Public radio systems. <span>Open to everyone.</span>"));
+    assert!(home.contains("Free, source-cited directory of public radio systems, FCC licenses, frequencies and talkgroups."));
+    assert!(home.contains(r#"<meta name="robots" content="index,follow,max-image-preview:large">"#));
+    assert!(home.contains(r#"<meta property="og:locale" content="en_US">"#));
+    assert!(home.contains(r#"<meta property="og:image" content="https://openradio.example/assets/brand/og-card.jpg">"#));
+    assert!(home.contains(r#"<meta property="og:image:type" content="image/jpeg">"#));
+    assert!(home.contains(r#"<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">"#));
+    assert!(home.contains(r#"<meta name="twitter:card" content="summary_large_image">"#));
+    assert!(home.contains(r#"<meta name="twitter:image:alt" content="Open-Radio Network logo and wordmark">"#));
+    assert!(home.contains(r#"<img class="mark" src="/assets/brand/logo-mark.png" alt="Open-Radio Network logo" width="38" height="38">"#));
+    assert!(home.contains("SearchAction"));
+    assert!(home.contains("https://openradio.example/search/?q={search_term_string}"));
+
+    let (_, _, results) = get("/search/?q=MARCS").await;
+    assert_eq!(results.matches("role=\"search\"").count(), 1, "results page keeps its query form without a duplicate header form");
+
+    let (_, _, interior) = get("/countries/").await;
+    assert_eq!(interior.matches("role=\"search\"").count(), 1, "interior pages retain the global search");
+}
+
+#[tokio::test]
 async fn pages_are_crawlable_and_thin_pages_noindexed() {
     let (s, ct, html) = get("/countries/united-states/ohio/").await;
     assert_eq!(s, 200);
