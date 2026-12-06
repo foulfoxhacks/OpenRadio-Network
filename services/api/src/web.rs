@@ -50,8 +50,8 @@ pub fn brand() -> &'static Brand {
         };
         let mark =
             first(&["brand/logo-mark.svg", "brand/logo-mark.png"]).map(|n| format!("/assets/{n}"));
-        let og = first(&["brand/og-card.png", "brand/og-card.jpg"])
-            .map(|n| (format!("/assets/{n}"), png_size(&dir.join(&n))));
+        let og = first(&["brand/og-card.png", "brand/og-card.jpg", "brand/og-card.svg"])
+            .map(|n| { let size = if n.ends_with(".svg") { Some((1200, 630)) } else { png_size(&dir.join(&n)) }; (format!("/assets/{n}"), size) });
         let font = |name: &str, file: &str, w: &str| {
             let url = if dir.join("fonts").join(file).is_file() { format!(",url(/assets/fonts/{file}) format(\"woff2\")") } else { String::new() };
             format!("@font-face{{font-family:\"{name}\";src:local(\"{name}\"){url};font-weight:{w};font-display:swap}}
@@ -213,7 +213,8 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
         Some((u, size)) => (
             "summary_large_image",
             format!(
-                r#"<meta property="og:image" content="{base}{u}">{}<meta property="og:image:alt" content="Open-Radio Network logo"><meta name="twitter:image" content="{base}{u}">"#,
+                r#"<meta property="og:image" content="{base}{u}"><meta property="og:image:secure_url" content="{base}{u}"><meta property="og:image:type" content="{}">{}<meta property="og:image:alt" content="OpenRadio Network — US radio systems, FCC licences, frequencies and talkgroups"><meta name="twitter:image" content="{base}{u}"><meta name="twitter:image:alt" content="OpenRadio Network — US radio systems, FCC licences, frequencies and talkgroups">"#,
+                if u.ends_with(".svg") { "image/svg+xml" } else if u.ends_with(".jpg") { "image/jpeg" } else { "image/png" },
                 size.map_or(String::new(), |(w, h)| format!(
                     r#"<meta property="og:image:width" content="{w}"><meta property="og:image:height" content="{h}">"#
                 ))
@@ -228,15 +229,15 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 <meta name="description" content="{d}">
 <link rel="canonical" href="{canonical}">{robots}
 <meta name="author" content="{PUBLISHER}"><meta name="publisher" content="{PUBLISHER}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Open-Radio Network"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{canonical}">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="Open-Radio Network"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{canonical}">
 <meta name="twitter:card" content="{card}"><meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}">{social}
-<meta name="theme-color" content="#0B1B3D">{icon}
+<meta name="theme-color" content="#101A33">{icon}
 <link rel="stylesheet" href="/assets/site.css?v={ver}"><link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
 <script type="application/ld+json">{ld}</script><script src="/assets/site.js?v={ver}" defer></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="bar-in"><a class="brand" href="/" aria-label="Open-Radio Network home">{logo}<span class="wm"><span class="wm1">OpenRadio</span><span class="wm1">Network</span></span></a><span class="tag">The open scanner radio &amp; frequency resource</span>
 <nav class="nav" aria-label="Primary">{menu}</nav>
-<form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="ZIP, city, county or frequency…" aria-label="Search the directory"></form></div></header>
+{top_search}</div></header>
 <div class="page">{nav}
 <main id="main"{home_class}>{heading}
 {body}</main></div>
@@ -248,9 +249,14 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 <div class="foot-base"><p>Published by {PUBLISHER}. Not affiliated with any government agency; always confirm operational details with the agency concerned.</p></div></footer>
 </body></html>"##,
         robots = if p.index {
-            ""
+            "\n<meta name=\"robots\" content=\"index,follow,max-image-preview:large\">"
         } else {
             "\n<meta name=\"robots\" content=\"noindex,follow\">"
+        },
+        top_search = if p.path == "/" {
+            String::new()
+        } else {
+            r#"<form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="ZIP, city, county or frequency…" aria-label="Search the directory"></form>"#.to_string()
         },
         nav = if p.path == "/" {
             String::new()
@@ -833,7 +839,7 @@ const STATUSES: [(&str, &str); 3] = [
 ];
 const SEARCH_FORM: &str = r#"<form class="hero-q" action="/search/" role="search"><input type="search" name="q" value="{q}" placeholder="ZIP, city, county, system, talkgroup or frequency" aria-label="Search the directory" maxlength="80" required><button>Search</button></form>"#;
 
-const HOME_TITLE: &str = "Open radio communications directory";
+const HOME_TITLE: &str = "US Radio Systems, Frequencies & Talkgroups";
 
 async fn home(State(st): State<AppState>) -> Html<String> {
     let all = stats(&st, None);
@@ -1063,7 +1069,7 @@ async fn home(State(st): State<AppState>) -> Html<String> {
 
     render(&st, Page {
         title: HOME_TITLE.into(),
-        desc: "Free, community-maintained directory of public radio systems, FCC licences, frequencies and talkgroups for every US county, with source attribution and an open API.".into(),
+        desc: "Explore US public-safety radio systems, FCC licences, frequencies, trunked sites and talkgroups. Browse by state or county with source citations and a free API.".into(),
         path: "/".into(), crumbs: vec![home_crumb()], index: true, body, ld: vec![], modified: None,
     })
 }
