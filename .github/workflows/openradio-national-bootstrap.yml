@@ -6,6 +6,13 @@ on:
       - data/ohio-marcs-county-coverage
     paths:
       - .github/workflows/openradio-national-bootstrap.yml
+      - tools/uls/**
+      - tools/asr/**
+      - tools/marcs-sites/**
+      - packages/radio-schema/src/lib.rs
+      - data/seed/sources/registry.json
+      - data/seed/regions/us-oh/counties.json
+      - data/seed/systems/us-oh/marcs-ip.json
 
 permissions:
   contents: read
@@ -192,11 +199,11 @@ jobs:
                   value = f"{out[k]:,}" if isinstance(out[k], int) else out[k]
                   f.write(f"- **{k.replace('_',' ').title()}:** {value}\n")
               if "unmatched_license_records" in out:
-                  f.write(f"- **Unmatched license records retained for reconciliation:** {out['unmatched_license_records']:,}\\n")
+                  f.write(f"- **Unmatched license records retained for reconciliation:** {out['unmatched_license_records']:,}\n")
               if "antenna_structure_summary" in out:
                   asr=out["antenna_structure_summary"]
-                  f.write(f"- **FCC ASR registrations:** {asr['registrations']:,}\\n")
-                  f.write(f"- **ASR registrations with coordinates:** {asr['with_coordinates']:,}\\n")
+                  f.write(f"- **FCC ASR registrations:** {asr['registrations']:,}\n")
+                  f.write(f"- **ASR registrations with coordinates:** {asr['with_coordinates']:,}\n")
               f.write("\nThis artifact is not published. FCC license records are not proof of on-air use, system topology, or talkgroup identity. ASR records are not automatically linked to radio systems.\n")
           PY
 
