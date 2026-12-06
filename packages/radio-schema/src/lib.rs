@@ -471,9 +471,8 @@ mod tests {
         assert_eq!(with_coordinates.lat, Some(38.7));
         assert_eq!(with_coordinates.lon, Some(-83.3));
 
-        let old_record: Site = serde_json::from_str(
-            r#"{"id":"site-2","name":"Legacy","provenance":[]}"#
-        ).unwrap();
+        let old_record: Site =
+            serde_json::from_str(r#"{"id":"site-2","name":"Legacy","provenance":[]}"#).unwrap();
         assert_eq!(old_record.lat, None);
         assert_eq!(old_record.lon, None);
         assert_eq!(old_record.site_number, None);
