@@ -1,0 +1,144 @@
+name: FCC ULS state-by-state import
+
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "Two-letter state/territory code (for example OH), or ALL for every configured US region"
+        type: string
+        required: true
+        default: OH
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fcc-uls-import-${{ inputs.state }}
+  cancel-in-progress: false
+
+jobs:
+  import:
+    name: Import ${{ inputs.state }} FCC public-safety licenses
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Validate state selection
+        env:
+          REQUESTED_STATE: ${{ inputs.state }}
+        run: |
+          set -euo pipefail
+          state="$(printf '%s' "$REQUESTED_STATE" | tr '[:lower:]' '[:upper:]' | xargs)"
+          case "$state" in
+            ALL|AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC|AS|GU|MP|PR|VI) ;;
+            *) echo "::error::Use a valid two-letter state/territory code or ALL."; exit 2 ;;
+          esac
+          echo "STATE=$state" >> "$GITHUB_ENV"
+
+      - name: Download the official FCC ULS public-access dataset
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/uls"
+          cd "$RUNNER_TEMP/uls"
+          curl -fsS --retry 3 --retry-delay 5 \
+            -o l_LMpriv.zip \
+            https://data.fcc.gov/download/pub/uls/complete/l_LMpriv.zip
+          unzip -q -o l_LMpriv.zip HD.dat EN.dat LO.dat FR.dat EM.dat counts
+          raw_date="$(sed -n 's/^File Creation Date: //p' counts | head -1)"
+          if [ -z "$raw_date" ]; then
+            echo "::error::FCC ULS counts file did not contain a file creation date."
+            exit 1
+          fi
+          as_of="$(date -u -d "$raw_date" +%F)"
+          echo "AS_OF=$as_of" >> "$GITHUB_ENV"
+          echo "FCC ULS dataset date: $as_of"
+          sha256sum l_LMpriv.zip
+
+      - name: Test the ULS importer
+        run: cargo test --locked -p openradio-uls
+
+      - name: Import the selected state or all configured regions
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/openradio-uls"
+          cargo run --locked --release -p openradio-uls -- \
+            "$RUNNER_TEMP/uls" \
+            --state "$STATE" \
+            --as-of "$AS_OF" \
+            --out "$RUNNER_TEMP/openradio-uls" \
+            2>&1 | tee "$RUNNER_TEMP/openradio-uls/import.log"
+
+      - name: Write import summary
+        env:
+          OUTPUT_DIR: ${{ runner.temp }}/openradio-uls
+        run: |
+          python3 - <<'PY'
+          import glob
+          import json
+          import os
+
+          root = os.path.join(os.environ["OUTPUT_DIR"], "licenses")
+          files = sorted(glob.glob(os.path.join(root, "us-*", "*.json")))
+          states = set()
+          counties = 0
+          licenses = 0
+          frequencies = 0
+          for path in files:
+              state = os.path.basename(os.path.dirname(path)).removeprefix("us-").upper()
+              states.add(state)
+              counties += 1
+              with open(path, encoding="utf-8") as stream:
+                  doc = json.load(stream)
+              rows = doc.get("licenses", [])
+              licenses += len(rows)
+              frequencies += sum(len(row.get("frequencies", [])) for row in rows)
+
+          summary = {
+              "source": "FCC ULS public-access l_LMpriv dataset",
+              "scope": "active public-safety land-mobile license records and associated locations/frequency assignments",
+              "state_selection": os.environ["STATE"],
+              "dataset_as_of": os.environ["AS_OF"],
+              "states_with_records": sorted(states),
+              "county_files": counties,
+              "license_records": licenses,
+              "frequency_assignments": frequencies,
+              "limitations": [
+                  "This is an FCC licensing dataset, not a complete radio-system directory.",
+                  "FCC license records do not establish that a frequency is a trunked control channel or that a talkgroup exists.",
+                  "Talkgroups, system/site topology, and agency mappings require separately authorized official or community sources.",
+                  "Individual licensees and non-public-safety radio services are excluded by the current importer."
+              ]
+          }
+          out = os.path.join(os.environ["OUTPUT_DIR"], "import-summary.json")
+          with open(out, "w", encoding="utf-8") as stream:
+              json.dump(summary, stream, indent=2)
+              stream.write("\n")
+
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as stream:
+              stream.write("# FCC ULS import result\n\n")
+              stream.write(f"- Selection: **{summary['state_selection']}**\n")
+              stream.write(f"- Dataset date: **{summary['dataset_as_of']}**\n")
+              stream.write(f"- States with records: **{len(states)}**\n")
+              stream.write(f"- County files: **{counties:,}**\n")
+              stream.write(f"- License records: **{licenses:,}**\n")
+              stream.write(f"- Frequency assignments: **{frequencies:,}**\n\n")
+              stream.write("> This import contains FCC public-safety land-mobile license records only. It does not import RadioReference data, talkgroups, or verified trunked-site/control-channel topology.\n")
+          PY
+
+      - name: Upload private-review import artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: fcc-uls-${{ inputs.state }}-${{ env.AS_OF }}
+          path: ${{ runner.temp }}/openradio-uls/
+          if-no-files-found: error
+          retention-days: 14
