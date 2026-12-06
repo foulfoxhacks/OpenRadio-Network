@@ -152,7 +152,8 @@ jobs:
           with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
               f.write("# OpenRadio national FCC inventory — staging only\n\n")
               for k in ["dataset_as_of","region_count","county_files","license_records","frequency_assignments","location_records","known_trunked_licenses"]:
-                  f.write(f"- **{k.replace('_',' ').title()}:** {out[k]:,} if numeric\n" if isinstance(out[k],int) else f"- **{k.replace('_',' ').title()}:** {out[k]}\n")
+                  value = f"{out[k]:,}" if isinstance(out[k], int) else out[k]
+                  f.write(f"- **{k.replace('_',' ').title()}:** {value}\n")
               f.write("\nThis artifact is not published. FCC license records are not proof of on-air use, system topology, or talkgroup identity.\n")
           PY
 
