@@ -6,7 +6,7 @@ directory with `OPENRADIO_ASSETS`.
 | File | Used for |
 |---|---|
 | `brand/logo-mark.svg` or `brand/logo-mark.png` | Header mark (36×36), favicon, JSON-LD `Organization.logo` |
-| `brand/og-card.png` or `brand/og-card.jpg` | `og:image` and `twitter:image` (`summary_large_image`). PNG width and height are read automatically |
+| `brand/og-card.png`, `brand/og-card.jpg` or `brand/og-card.svg` | `og:image` and `twitter:image` (`summary_large_image`). PNG width and height are read automatically |
 | `fonts/orbitron.woff2` | Headings and wordmark (Orbitron, SIL OFL 1.1) |
 | `fonts/montserrat.woff2` | Body and UI (Montserrat, SIL OFL 1.1) |
 
