@@ -1,14 +1,16 @@
 //! FCC ULS public access files (pipe-delimited `.dat`, layouts from the FCC "ULS Database
-//! Definitions SQL") → per-county licence files for the directory. Only fields the source registry
-//! permits for `fcc-uls` are kept; licences held by individuals are skipped.
+//! Definitions SQL") → per-county license files for the directory. All active Land Mobile Private
+//! service codes are retained for entity licensees; individual licensees and contact fields are excluded.
 use serde::Serialize;
 use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::io::BufRead;
 
-/// Public-safety land-mobile radio services (FCC `uls_radio_service_codes.csv`).
-pub const PUBLIC_SAFETY: &[&str] = &["PW", "YW", "GP", "YP", "GF", "YF", "SG", "SY", "SL", "QM"];
-/// Services licensed as trunked systems.
-pub const TRUNKED: &[&str] = &["YW", "YP", "YF", "SY"];
+/// FCC Land Mobile service codes whose definitions explicitly identify trunked operation.
+/// New or unknown service codes remain in the license data but are not asserted to be trunked.
+pub const TRUNKED: &[&str] = &[
+    "YA", "YB", "YC", "YD", "YE", "YF", "YG", "YI", "YJ", "YK", "YL", "YM", "YO", "YP",
+    "YS", "SY", "YU", "YW", "YX", "QT",
+];
 
 /// Calls `f` with the fields of every `kind` record of a `.dat` stream. Records start with a
 /// two-letter type and `|`; a line that does not is a continuation of a field that held a line break.
