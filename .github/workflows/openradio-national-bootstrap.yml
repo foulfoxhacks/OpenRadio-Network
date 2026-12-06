@@ -1,0 +1,168 @@
+name: OpenRadio national data bootstrap (review only)
+
+on:
+  push:
+    branches:
+      - data/ohio-marcs-county-coverage
+    paths:
+      - .github/workflows/openradio-national-bootstrap.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: openradio-national-bootstrap
+  cancel-in-progress: false
+
+jobs:
+  stage:
+    name: Build national FCC inventory and Ohio site review artifact
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install Python workbook reader
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Download official FCC ULS Land Mobile Private archive
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/uls" "$RUNNER_TEMP/uls-out" "$RUNNER_TEMP/data-out" "$RUNNER_TEMP/review"
+          cd "$RUNNER_TEMP/uls"
+          curl -fSL --retry 4 --retry-delay 5 --retry-all-errors \
+            -o l_LMpriv.zip \
+            https://data.fcc.gov/download/pub/uls/complete/l_LMpriv.zip
+          unzip -q -o l_LMpriv.zip HD.dat EN.dat LO.dat FR.dat EM.dat counts
+          raw_date="$(sed -n 's/^File Creation Date: //p' counts | head -1)"
+          test -n "$raw_date"
+          as_of="$(date -u -d "$raw_date" +%F)"
+          echo "AS_OF=$as_of" >> "$GITHUB_ENV"
+          sha256sum l_LMpriv.zip | tee "$RUNNER_TEMP/review/fcc-uls-sha256.txt"
+          echo "FCC ULS dataset date: $as_of"
+
+      - name: Test the expanded importer and API schema
+        run: cargo test --locked --workspace
+
+      - name: Import every configured US region
+        run: |
+          set -euo pipefail
+          cargo run --locked --release -p openradio-uls -- \
+            "$RUNNER_TEMP/uls" --state ALL --as-of "$AS_OF" \
+            --seed data/seed --out "$RUNNER_TEMP/uls-out" \
+            2>&1 | tee "$RUNNER_TEMP/review/fcc-import.log"
+
+      - name: Build national site-ready indexes
+        run: |
+          set -euo pipefail
+          cargo run --locked --release -p openradio-api --bin license-data -- \
+            "$RUNNER_TEMP/uls-out" "$RUNNER_TEMP/data-out" \
+            2>&1 | tee "$RUNNER_TEMP/review/license-data.log"
+          du -sh "$RUNNER_TEMP/uls-out" "$RUNNER_TEMP/data-out" | tee "$RUNNER_TEMP/review/data-sizes.txt"
+
+      - name: Attempt Ohio DAS MARCS site workbook acquisition
+        env:
+          WORKBOOK_URL: https://govtribe.com/file/government-file/fy26-hvac-site-list-dot-xlsx
+        run: |
+          set -euo pipefail
+          workbook="$RUNNER_TEMP/FY26_HVAC_Site_list.xlsx"
+          report="$RUNNER_TEMP/review/marcs-workbook-acquisition.json"
+          if curl -fSL --retry 2 --retry-delay 3 --max-time 120 \
+              -A "Mozilla/5.0 OpenRadio public-record importer" \
+              "$WORKBOOK_URL" -o "$workbook" \
+              && python -c 'import sys,zipfile; sys.exit(0 if zipfile.is_zipfile(sys.argv[1]) else 1)' "$workbook"; then
+            python -m pip install --disable-pip-version-check openpyxl
+            python -m unittest discover -s tools/marcs-sites -p 'test_*.py' -v
+            python tools/marcs-sites/import_xlsx.py \
+              --input "$workbook" \
+              --counties data/seed/regions/us-oh/counties.json \
+              --output "$RUNNER_TEMP/review/marcs-sites-candidate.json" \
+              | tee "$RUNNER_TEMP/review/marcs-sites-summary.txt"
+            python - <<'PY'
+          import json, os
+          p=os.path.join(os.environ["RUNNER_TEMP"],"review","marcs-workbook-acquisition.json")
+          with open(p,"w",encoding="utf-8") as f:
+              json.dump({"status":"downloaded_and_parsed","source":"Ohio DAS FY26 HVAC site list","binary_retained":False,"publication":"review_only"},f,indent=2)
+          PY
+          else
+            rm -f "$workbook"
+            python - <<'PY'
+          import json, os
+          p=os.path.join(os.environ["RUNNER_TEMP"],"review","marcs-workbook-acquisition.json")
+          with open(p,"w",encoding="utf-8") as f:
+              json.dump({"status":"download_unavailable","source":"Ohio DAS FY26 HVAC site list","url":os.environ["WORKBOOK_URL"],"publication":"not_attempted","note":"The original workbook bytes were not returned by the public mirror. No rows were fabricated."},f,indent=2)
+          PY
+            echo "::warning::Ohio DAS workbook download unavailable; national FCC import will still be retained as an artifact."
+          fi
+          # The workbook contains HVAC serial numbers and contract details; never upload or retain it.
+          rm -f "$workbook"
+
+      - name: Write national import summary
+        run: |
+          python - <<'PY'
+          import glob, json, os
+          root=os.path.join(os.environ["RUNNER_TEMP"],"uls-out","licenses")
+          states=set(); counties=licenses=frequencies=locations=trunked=0
+          by_service={}
+          for path in glob.glob(os.path.join(root,"us-*","*.json")):
+              state=os.path.basename(os.path.dirname(path)).removeprefix("us-").upper()
+              states.add(state); counties+=1
+              with open(path,encoding="utf-8") as f: doc=json.load(f)
+              rows=doc.get("licenses",[])
+              licenses+=len(rows)
+              frequencies+=sum(len(x.get("frequencies",[])) for x in rows)
+              locations+=sum(len(x.get("locations",[])) for x in rows)
+              trunked+=sum(bool(x.get("trunked")) for x in rows)
+              for x in rows:
+                  code=x.get("service","unknown")
+                  by_service[code]=by_service.get(code,0)+1
+          out={
+            "source":"FCC ULS Land Mobile Private public-access archive (l_LMpriv.zip)",
+            "dataset_as_of":os.environ["AS_OF"],
+            "scope":"Active non-individual entity licensees across all service codes in the Land Mobile Private archive; no contact fields or individual licensees.",
+            "regions_with_records":sorted(states),
+            "region_count":len(states),
+            "county_files":counties,
+            "license_records":licenses,
+            "frequency_assignments":frequencies,
+            "location_records":locations,
+            "known_trunked_licenses":trunked,
+            "licenses_by_service_code":dict(sorted(by_service.items())),
+            "publication":"staging artifact only; no seed changes or deployment",
+            "limitations":[
+              "An FCC license is not proof that a frequency is currently in use.",
+              "A frequency assignment does not identify a trunked control channel without separate evidence.",
+              "FCC ULS does not provide talkgroup IDs or radio-system topology.",
+              "Site and county associations reflect ULS licensing locations and are not operational coverage assertions."
+            ]
+          }
+          path=os.path.join(os.environ["RUNNER_TEMP"],"review","fcc-national-import-summary.json")
+          with open(path,"w",encoding="utf-8") as f: json.dump(out,f,indent=2); f.write("\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("# OpenRadio national FCC inventory — staging only\n\n")
+              for k in ["dataset_as_of","region_count","county_files","license_records","frequency_assignments","location_records","known_trunked_licenses"]:
+                  f.write(f"- **{k.replace('_',' ').title()}:** {out[k]:,} if numeric\n" if isinstance(out[k],int) else f"- **{k.replace('_',' ').title()}:** {out[k]}\n")
+              f.write("\nThis artifact is not published. FCC license records are not proof of on-air use, system topology, or talkgroup identity.\n")
+          PY
+
+      - name: Upload review artifacts (no raw HVAC workbook)
+        uses: actions/upload-artifact@v4
+        with:
+          name: openradio-national-bootstrap-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/data-out/
+            ${{ runner.temp }}/review/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 1
