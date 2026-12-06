@@ -121,10 +121,9 @@ pub trait Tables {
     fn open(&self, table: &str) -> std::io::Result<Box<dyn BufRead + '_>>;
 }
 
-/// Active public-safety licences with at least one fixed location in `state` (`*` for every state,
-/// keyed `ST|COUNTY`), grouped by the
-/// upper-case county name ULS reports for that location. Each county gets only its own locations
-/// and their frequencies.
+/// Active non-individual Land Mobile Private entity licenses with at least one fixed location in
+/// `state` (`*` for every state), keyed `ST|COUNTY`, grouped by the upper-case county name ULS
+/// reports for that location. Each county gets only its own locations and their frequencies.
 pub fn by_county(f: &impl Tables, state: &str) -> std::io::Result<BTreeMap<String, Vec<License>>> {
     type Key = (String, u32);
     // HD: 1 usi, 4 call_sign, 5 license_status, 6 radio_service_code, 7 grant, 8 expired.
