@@ -128,7 +128,7 @@ jobs:
                   "Active entity licensees are included across service codes; individual licensees and contact fields are excluded.",
                   "FCC license records do not establish that a frequency is a trunked control channel or that a talkgroup exists.",
                   "Talkgroups, system/site topology, and agency mappings require separately authorized official or community sources.",
-                  "Individual licensees and non-public-safety radio services are excluded by the current importer."
+                  "Individual licensees and all contact fields are excluded; all service codes in the Land Mobile Private archive are retained."
               ]
           }
           out = os.path.join(os.environ["OUTPUT_DIR"], "import-summary.json")
@@ -143,8 +143,10 @@ jobs:
               stream.write(f"- States with records: **{len(states)}**\n")
               stream.write(f"- County files: **{counties:,}**\n")
               stream.write(f"- License records: **{licenses:,}**\n")
-              stream.write(f"- Frequency assignments: **{frequencies:,}**\n\n")
-              stream.write("> This import contains FCC public-safety land-mobile license records only. It does not import RadioReference data, talkgroups, or verified trunked-site/control-channel topology.\n")
+              stream.write(f"- Frequency assignments: **{frequencies:,}**\n")
+              stream.write(f"- Location records: **{locations:,}**\n")
+              stream.write(f"- Known trunked licences: **{trunked:,}**\n\n")
+              stream.write("> This import contains active non-individual FCC Land Mobile Private license records across service codes. It does not import RadioReference data, talkgroups, or verified trunked-site/control-channel topology.\n")
           PY
 
       - name: Upload review artifact
