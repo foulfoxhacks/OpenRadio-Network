@@ -76,6 +76,18 @@
     "notes": "Imports never become public automatically. A user may separately submit items as community contributions."
   },
   {
+    "id": "oh-ema-eop", "name": "Ohio Emergency Management Agency, Ohio Emergency Operations Plan (ESF-2)",
+    "class": "public_record", "acquisition": "manual_transcription",
+    "authorization": { "status": "not_required", "basis": "Facts from an official Ohio Emergency Operations Plan; the document itself is not copied" },
+    "homepage": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf",
+    "license": "Facts from official publication (cite the document and page)",
+    "permitted_fields": ["statewide_system_presence", "assessment_status", "system_counties", "county", "notes"],
+    "storage_permitted": true, "redistribution": "attribution_required",
+    "retention_days": null, "attribution": "Ohio Emergency Management Agency, Ohio Emergency Operations Plan, ESF-2, p.6 (2026)", "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-06",
+    "notes": "The 2026 ESF-2 plan states MARCS is currently used in all 88 Ohio counties. This supports statewide-system presence only; it does not establish the absence of local or independently operated systems."
+  },
+  {
     "id": "radioreference-api", "name": "RadioReference SOAP Web Service",
     "class": "licensed", "acquisition": "api", "expect": "reject",
     "authorization": { "status": "pending", "note": "No written license on file. RadioReference terms (updated 2024-04-06, §8) prohibit using database tables or data beyond private non-commercial viewing without a prior written license." },
