@@ -1,0 +1,26 @@
+name: RadioReference authentication check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-auth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Test importer offline
+        run: python3 -m unittest discover -s tools/radioreference -v
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+      - name: Check RadioReference credentials
+        run: python3 tools/radioreference/importer.py check-auth
+        env:
+          RR_APP_KEY: ${{ secrets.RR_APP_KEY }}
+          RR_USERNAME: ${{ secrets.RR_USERNAME }}
+          RR_PASSWORD: ${{ secrets.RR_PASSWORD }}
