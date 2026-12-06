@@ -128,7 +128,9 @@ pub fn by_county(f: &impl Tables, state: &str) -> std::io::Result<BTreeMap<Strin
     // HD: 1 usi, 4 call_sign, 5 license_status, 6 radio_service_code, 7 grant, 8 expired.
     let mut hd: HashMap<String, [String; 4]> = HashMap::new();
     each(f.open("HD")?, "HD", |r| {
-        if col(r, 5) == "A" && PUBLIC_SAFETY.contains(&col(r, 6)) {
+        // The archive itself is the Land Mobile Private service family. Keep every active
+        // service code here; the caller separately excludes individual licensees from EN.dat.
+        if col(r, 5) == "A" {
             hd.insert(
                 col(r, 1).into(),
                 [col(r, 4), col(r, 6), col(r, 7), col(r, 8)].map(String::from),
@@ -199,6 +201,11 @@ pub fn by_county(f: &impl Tables, state: &str) -> std::io::Result<BTreeMap<Strin
         let Some((county, loc)) = lo.get(&k) else {
             return;
         };
+        // Only publish entity licensees with a matching EN licensee row. Do not expose individual
+        // license holders or synthesize a name when the entity record is absent.
+        if !en.contains_key(&k.0) {
+            return;
+        }
         let [call, svc, granted, expires] = &hd[&k.0];
         let lic = out
             .entry(county.clone())
