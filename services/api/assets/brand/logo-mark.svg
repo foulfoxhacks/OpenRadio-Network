@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">OpenRadio Network mark</title><desc id="desc">A blue and violet open radio wave symbol forming an O and V.</desc>
+<defs>
+ <linearGradient id="signal" x1="70" y1="70" x2="430" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#16C7E8"/><stop offset=".52" stop-color="#2878E7"/><stop offset="1" stop-color="#7657D6"/></linearGradient>
+ <linearGradient id="wave" x1="300" y1="55" x2="470" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#16C7E8"/><stop offset="1" stop-color="#2878E7"/></linearGradient>
+</defs>
+<path d="M325 112a170 170 0 1 0 2 286" fill="none" stroke="url(#signal)" stroke-width="58" stroke-linecap="round"/>
+<path d="m205 317 85-83 68 111 89-154" fill="none" stroke="url(#signal)" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324 62c49 5 92 33 118 74M308 106c32 4 60 22 78 48M296 150c18 2 34 12 44 27" fill="none" stroke="url(#wave)" stroke-width="24" stroke-linecap="round"/>
+</svg>

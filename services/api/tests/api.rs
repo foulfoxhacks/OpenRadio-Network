@@ -188,6 +188,41 @@ async fn invalid_references_fail_load() {
 }
 
 #[tokio::test]
+async fn home_has_one_primary_search_and_complete_brand_metadata() {
+    let (status, _, html) = get("/").await;
+    assert_eq!(status, 200);
+    assert_eq!(
+        html.matches(r#"class="hero-q""#).count(),
+        1,
+        "homepage has one prominent directory search"
+    );
+    assert!(
+        !html.contains(r#"class="q""#),
+        "duplicate header search is omitted on the homepage"
+    );
+    assert!(html.contains(
+        "<title>US Radio Systems, Frequencies &amp; Talkgroups · Open-Radio Network</title>"
+    ));
+    assert!(html.contains(r#"<meta name="description" content="Explore US public-safety radio systems, FCC licences, frequencies, trunked sites and talkgroups. Browse by state or county with source citations and a free API.">"#));
+    assert!(
+        html.contains(r#"<meta name="robots" content="index,follow,max-image-preview:large">"#)
+    );
+    assert!(html.contains(
+        r#"<meta property="og:image" content="https://openradio.example/assets/brand/og-card.svg">"#
+    ));
+    assert!(html.contains(r#"<meta property="og:image:type" content="image/svg+xml">"#));
+    assert!(html.contains(r#"<meta name="twitter:card" content="summary_large_image">"#));
+    assert!(html.contains("SearchAction") && html.contains("search_term_string"));
+    assert!(html.contains(r#"<link rel="icon" href="/assets/brand/logo-mark.svg">"#));
+    let (logo_status, logo_type, logo) = get("/assets/brand/logo-mark.svg").await;
+    assert_eq!((logo_status, logo_type.as_str()), (200, "image/svg+xml"));
+    assert!(logo.contains("OpenRadio Network mark"));
+    let (card_status, card_type, card) = get("/assets/brand/og-card.svg").await;
+    assert_eq!((card_status, card_type.as_str()), (200, "image/svg+xml"));
+    assert!(card.contains("1200") && card.contains("OpenRadio Network"));
+}
+
+#[tokio::test]
 async fn pages_are_crawlable_and_thin_pages_noindexed() {
     let (s, ct, html) = get("/countries/united-states/ohio/").await;
     assert_eq!(s, 200);
