@@ -1,5 +1,5 @@
 //! Synthetic rows in the FCC column layout (not real licences).
-use openradio_uls::{Tables, by_county, mhz};
+use openradio_uls::{TRUNKED, Tables, by_county, mhz};
 use std::collections::HashMap;
 
 struct Mem(HashMap<&'static str, String>);
@@ -156,4 +156,11 @@ fn keeps_active_entity_land_mobile_services_and_drops_individuals() {
         "out-of-state location excluded"
     );
     assert_eq!(mhz("852.0"), "852");
+}
+
+#[test]
+fn fcc_trunked_service_codes_include_all_defined_classes() {
+    for code in ["YE", "YJ", "YO"] {
+        assert!(TRUNKED.contains(&code), "{code} is defined as trunked by FCC");
+    }
 }
