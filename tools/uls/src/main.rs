@@ -136,16 +136,19 @@ fn main() {
         files += 1;
     }
     fs::create_dir_all(&out_root).unwrap();
+    let unmatched_json = serde_json::to_string_pretty(&serde_json::json!({
+        "source_id": "fcc-uls",
+        "dataset": "l_LMpriv",
+        "as_of": as_of,
+        "unmatched_license_count": unmatched_count,
+        "entries": unmatched
+    }))
+    .unwrap();
     fs::write(
         out_root.join("unmatched-licenses.json"),
-        serde_json::to_string_pretty(&serde_json::json!({
-            "source_id": "fcc-uls",
-            "dataset": "l_LMpriv",
-            "as_of": as_of,
-            "unmatched_license_count": unmatched_count,
-            "entries": unmatched
-        })).unwrap() + "\n",
-    ).unwrap();
+        format!("{unmatched_json}\\n"),
+    )
+    .unwrap();
     eprintln!(
         "wrote {files} county files: {lic} licence entries, {freqs} frequency rows; preserved {unmatched_count} unmatched licence entries in unmatched-licenses.json"
     );
