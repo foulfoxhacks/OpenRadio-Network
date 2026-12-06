@@ -161,6 +161,9 @@ fn keeps_active_entity_land_mobile_services_and_drops_individuals() {
 #[test]
 fn fcc_trunked_service_codes_include_all_defined_classes() {
     for code in ["YE", "YJ", "YO"] {
-        assert!(TRUNKED.contains(&code), "{code} is defined as trunked by FCC");
+        assert!(
+            TRUNKED.contains(&code),
+            "{code} is defined as trunked by FCC"
+        );
     }
 }
