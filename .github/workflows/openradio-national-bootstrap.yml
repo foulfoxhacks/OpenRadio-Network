@@ -45,9 +45,10 @@ jobs:
 
       - name: Test data extractors
         run: |
-          python -m pip install --disable-pip-version-check openpyxl
+          python -m pip install --disable-pip-version-check openpyxl pyshp "shapely>=2.0"
           python -m unittest discover -s tools/marcs-sites -p 'test_*.py' -v
           python -m unittest discover -s tools/asr -p 'test_*.py' -v
+          python -m unittest discover -s tools/uls -p 'test_*.py' -v
 
       - name: Download official FCC ULS Land Mobile Private archive
         run: |
@@ -75,7 +76,25 @@ jobs:
             "$RUNNER_TEMP/uls" --state ALL --as-of "$AS_OF" \
             --seed data/seed --out "$RUNNER_TEMP/uls-out" \
             2>&1 | tee "$RUNNER_TEMP/review/fcc-import.log"
+
+      - name: Resolve unmatched FCC county labels with Census TIGER coordinates
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/tiger"
+          curl -fSL --retry 4 --retry-delay 5 --retry-all-errors \
+            -o "$RUNNER_TEMP/tl_2025_us_county.zip" \
+            https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip
+          sha256sum "$RUNNER_TEMP/tl_2025_us_county.zip" | tee "$RUNNER_TEMP/review/census-tiger-sha256.txt"
+          unzip -q -o "$RUNNER_TEMP/tl_2025_us_county.zip" -d "$RUNNER_TEMP/tiger"
+          python tools/uls/resolve_unmatched.py \
+            --unmatched "$RUNNER_TEMP/uls-out/unmatched-licenses.json" \
+            --licenses-dir "$RUNNER_TEMP/uls-out/licenses" \
+            --seed data/seed \
+            --shapefile "$RUNNER_TEMP/tiger/tl_2025_us_county.shp" \
+            --report "$RUNNER_TEMP/review/county-resolution-report.json" \
+            2>&1 | tee "$RUNNER_TEMP/review/county-resolution.log"
           cp "$RUNNER_TEMP/uls-out/unmatched-licenses.json" "$RUNNER_TEMP/review/unmatched-licenses.json"
+          rm -f "$RUNNER_TEMP/tl_2025_us_county.zip"
 
       - name: Build national site-ready indexes
         run: |
