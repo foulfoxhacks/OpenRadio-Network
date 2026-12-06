@@ -180,7 +180,7 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
     let mut graph = vec![
         json!({"@type": "Organization", "@id": format!("{base}/#publisher"), "name": PUBLISHER, "url": "https://github.com/foulfoxhacks", "sameAs": [REPO_URL],
                "logo": brand().mark.as_ref().map(|m| format!("{base}{m}"))}),
-        json!({"@type": "WebSite", "@id": format!("{base}/#website"), "url": format!("{base}/"), "name": "Open-Radio Network", "publisher": {"@id": format!("{base}/#publisher")}, "inLanguage": "en"}),
+        json!({"@type": "WebSite", "@id": format!("{base}/#website"), "url": format!("{base}/"), "name": "Open-Radio Network", "alternateName": "OpenRadio", "description": "A free, source-cited directory of US public-safety radio systems, FCC licences, frequencies and talkgroups.", "publisher": {"@id": format!("{base}/#publisher")}, "inLanguage": "en", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": format!("{base}/search/?q={{search_term_string}}")}, "query-input": "required name=search_term_string"}}),
         json!({"@type": "WebPage", "@id": canonical, "url": canonical, "name": p.title, "description": p.desc, "inLanguage": "en",
                "isPartOf": {"@id": format!("{base}/#website")}, "publisher": {"@id": format!("{base}/#publisher")},
                "breadcrumb": {"@id": format!("{canonical}#breadcrumb")}, "dateModified": p.modified}),
