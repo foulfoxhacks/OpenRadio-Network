@@ -30,6 +30,28 @@ HTML pages take no query parameters; canonical URLs never include them. Filters 
 ## Status codes
 Unknown pages return 404 with `noindex`. The audit treats any internal link ≥ 400 as blocking.
 
+## Page metadata and search UX
+
+- Indexable pages explicitly emit `robots: index,follow,max-image-preview:large`; thin pages keep
+  `noindex,follow`. The site-wide `robots.txt` remains the authoritative crawler access policy.
+- The homepage has one prominent hero search. The search-results page has one query form. Other
+  directory pages retain the global header search; the homepage and results page do not render a
+  duplicate header form.
+- Titles and descriptions describe the actual Ohio-pilot-first, source-cited directory and its FCC
+  licence records, radio systems, frequencies, talkgroups, open API and SDRTrunk tools. Do not claim
+  complete verified coverage where the underlying data is still unassessed.
+- The obsolete `meta keywords` tag is intentionally omitted. Descriptive content, titles, headings,
+  source attribution, crawlable links and structured data are the meaningful signals.
+
+## Social previews and brand assets
+
+- `/assets/brand/logo-mark.png` is the square emblem used in the header, favicon, Apple touch icon
+  and Organization logo.
+- `/assets/brand/og-card.jpg` is a 1200×630 image with the complete OpenRadio wordmark. It is emitted
+  as absolute `og:image` and `twitter:image` URLs with MIME type, dimensions and alt text.
+- The two images are embedded in the Cloudflare Worker at build time and served from the same-origin
+  asset route; the Worker must not depend on a local filesystem.
+
 ## Security headers
 `nosniff`, strict referrer policy, CSP (`default-src 'none'` for HTML, same-origin for XML so the
 sitemap XSL loads). No inline scripts except JSON-LD data blocks (not executed).
