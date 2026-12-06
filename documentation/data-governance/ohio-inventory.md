@@ -23,6 +23,15 @@ A statewide-system presence finding does not prove that a county has no independ
 - The Ohio DAS MARCS page describes a statewide 700/800 MHz trunked radio and data network. Its Helpdesk page says the NOC monitors 300+ tower sites. That is an aggregate count, not a site roster; no individual site names, coordinates or frequencies are derived from it.
 - The official Ohio EMA Technical Communications page reports communications-device maintenance at 459 sites statewide. This is not treated as a MARCS site inventory because the page does not establish that all 459 are MARCS tower sites.
 
+## Site-inventory source identified (not yet imported)
+
+- The 2025 `FY26_HVAC_Site_list.xlsx` attachment for Ohio DAS solicitation `SRC0000030785` is publicly indexed at [GovTribe's file mirror](https://govtribe.com/file/government-file/fy26-hvac-site-list-dot-xlsx). It was posted 2025-05-13 and exposes structured site name, county, site number, latitude and longitude fields alongside HVAC-maintenance fields.
+- Treat this as a **partial MARCS maintenance-site inventory**, not an exhaustive list of all radio sites. Import only site name, site number, county and valid coordinates. Do not copy HVAC models, serial numbers, costs, contractor notes or other maintenance details.
+- Multiple HVAC-unit rows may share one radio site number. Deduplicate by site number; preserve one site record and its valid coordinate pair. Exclude proposed/relocation entries, unresolved out-of-state locations, rows with no stable site number, and coordinate conflicts until checked against the original.
+- The original OhioBuys attachment has not been retrieved in this session; only the search-indexed mirror text is accessible. Do not bulk-ingest partial search snippets. Obtain the original XLSX from the Ohio procurement record before completing the full site table.
+- The official 2021 Ohio DAS MARCS tower map is useful for historical name/status cross-checking but does not supply a current machine-readable site roster or reliable coordinates.
+- A public MWCD ArcGIS layer titled `MARCS Towers` was also found, but it is a third-party regional GIS layer last edited in 2020. Use only as a cross-check, not as the primary source of current MARCS locations.
+
 ## Technical-data source review
 
 - The Ohio SIEC *MARCS Pursuit Talkgroups* SOP publishes eight regional pursuit talkgroup labels and hex IDs for two radio-platform generations. The approval date field is blank, so these entries are not published as current talkgroups until their status and decimal IDs are independently confirmed.
