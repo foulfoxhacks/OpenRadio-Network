@@ -46,7 +46,11 @@ fn keeps_active_entity_land_mobile_services_and_drops_individuals() {
             30,
         ),
         row("EN", &[(1, "2"), (5, "L"), (7, "EXAMPLE CITY")], 30),
-        row("EN", &[(1, "4"), (5, "L"), (7, "EXAMPLE INDUSTRIAL COMPANY")], 30),
+        row(
+            "EN",
+            &[(1, "4"), (5, "L"), (7, "EXAMPLE INDUSTRIAL COMPANY")],
+            30,
+        ),
         row("EN", &[(1, "5"), (5, "L"), (7, "A PERSON"), (23, "I")], 30),
     ]
     .join("\r\n");
@@ -119,7 +123,11 @@ fn keeps_active_entity_land_mobile_services_and_drops_individuals() {
     let out = by_county(&t, "OH").unwrap();
     assert_eq!(out.keys().collect::<Vec<_>>(), ["LOGAN", "UNION"]);
     let logan = &out["LOGAN"];
-    assert_eq!(logan.len(), 2, "public safety and business entity licences retained");
+    assert_eq!(
+        logan.len(),
+        2,
+        "public safety and business entity licences retained"
+    );
     let l = logan.iter().find(|l| l.callsign == "TEST1").unwrap();
     assert_eq!(
         (l.callsign.as_str(), l.licensee.as_str(), l.trunked),
