@@ -191,8 +191,8 @@ async fn invalid_references_fail_load() {
 async fn home_has_one_primary_search_and_complete_brand_metadata() {
     let (status, _, html) = get("/").await;
     assert_eq!(status, 200);
-    assert_eq!(html.matches("class=\\"hero-q\\"").count(), 1, "homepage has one prominent directory search");
-    assert!(!html.contains("class=\\"q\\""), "duplicate header search is omitted on the homepage");
+    assert_eq!(html.matches(r#"class="hero-q""#).count(), 1, "homepage has one prominent directory search");
+    assert!(!html.contains(r#"class="q""#), "duplicate header search is omitted on the homepage");
     assert!(html.contains("<title>US Radio Systems, Frequencies &amp; Talkgroups · Open-Radio Network</title>"));
     assert!(html.contains(r#"<meta name="description" content="Explore US public-safety radio systems, FCC licences, frequencies, trunked sites and talkgroups. Browse by state or county with source citations and a free API.">"#));
     assert!(html.contains(r#"<meta name="robots" content="index,follow,max-image-preview:large">"#));
