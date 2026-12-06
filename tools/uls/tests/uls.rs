@@ -19,7 +19,7 @@ fn row(kind: &str, cols: &[(usize, &str)], width: usize) -> String {
 }
 
 #[test]
-fn keeps_active_public_safety_in_state_and_drops_individuals() {
+fn keeps_active_entity_land_mobile_services_and_drops_individuals() {
     let hd = [
         row(
             "HD",
@@ -35,7 +35,7 @@ fn keeps_active_public_safety_in_state_and_drops_individuals() {
         ),
         row("HD", &[(1, "2"), (4, "TEST2"), (5, "A"), (6, "YW")], 59),
         row("HD", &[(1, "3"), (4, "TEST3"), (5, "E"), (6, "PW")], 59), // expired
-        row("HD", &[(1, "4"), (4, "TEST4"), (5, "A"), (6, "IG")], 59), // business pool
+        row("HD", &[(1, "4"), (4, "TEST4"), (5, "A"), (6, "IG")], 59), // industrial/business conventional
         row("HD", &[(1, "5"), (4, "TEST5"), (5, "A"), (6, "PW")], 59), // individual
     ]
     .join("\r\n");
@@ -46,6 +46,7 @@ fn keeps_active_public_safety_in_state_and_drops_individuals() {
             30,
         ),
         row("EN", &[(1, "2"), (5, "L"), (7, "EXAMPLE CITY")], 30),
+        row("EN", &[(1, "4"), (5, "L"), (7, "EXAMPLE INDUSTRIAL COMPANY")], 30),
         row("EN", &[(1, "5"), (5, "L"), (7, "A PERSON"), (23, "I")], 30),
     ]
     .join("\r\n");
@@ -95,6 +96,7 @@ fn keeps_active_public_safety_in_state_and_drops_individuals() {
             30,
         ),
         row("FR", &[(1, "2"), (6, "2"), (8, "FB8"), (10, "852.0")], 30),
+        row("FR", &[(1, "4"), (6, "1"), (8, "FB"), (10, "451.0")], 30),
         row("FR", &[(1, "5"), (6, "1"), (8, "FB"), (10, "154.0")], 30),
     ]
     .join("\n");
@@ -116,8 +118,8 @@ fn keeps_active_public_safety_in_state_and_drops_individuals() {
     let out = by_county(&t, "OH").unwrap();
     assert_eq!(out.keys().collect::<Vec<_>>(), ["LOGAN", "UNION"]);
     let logan = &out["LOGAN"];
-    assert_eq!(logan.len(), 1, "individual licensee skipped");
-    let l = &logan[0];
+    assert_eq!(logan.len(), 2, "public safety and business entity licences retained");
+    let l = logan.iter().find(|l| l.callsign == "TEST1").unwrap();
     assert_eq!(
         (l.callsign.as_str(), l.licensee.as_str(), l.trunked),
         ("TEST1", "EXAMPLE COUNTY SHERIFF", false)
@@ -135,6 +137,10 @@ fn keeps_active_public_safety_in_state_and_drops_individuals() {
         ),
         ("155.73", vec!["11K2F3E".to_string()])
     );
+    let business = logan.iter().find(|l| l.callsign == "TEST4").unwrap();
+    assert_eq!(business.service, "IG");
+    assert!(!business.trunked);
+    assert_eq!(business.frequencies[0].mhz, "451");
     let u = &out["UNION"][0];
     assert!(
         u.trunked && u.frequencies.len() == 1,
