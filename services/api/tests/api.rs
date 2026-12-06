@@ -201,6 +201,12 @@ async fn home_has_one_primary_search_and_complete_brand_metadata() {
     assert!(html.contains(r#"<meta name="twitter:card" content="summary_large_image">"#));
     assert!(html.contains("SearchAction") && html.contains("search_term_string"));
     assert!(html.contains(r#"<link rel="icon" href="/assets/brand/logo-mark.svg">"#));
+    let (logo_status, logo_type, logo) = get("/assets/brand/logo-mark.svg").await;
+    assert_eq!((logo_status, logo_type.as_str()), (200, "image/svg+xml"));
+    assert!(logo.contains("OpenRadio Network mark"));
+    let (card_status, card_type, card) = get("/assets/brand/og-card.svg").await;
+    assert_eq!((card_status, card_type.as_str()), (200, "image/svg+xml"));
+    assert!(card.contains("1200") && card.contains("OpenRadio Network"));
 }
 
 #[tokio::test]
