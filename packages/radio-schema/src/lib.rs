@@ -394,6 +394,9 @@ pub struct Site {
     pub lat: Option<f64>,
     #[serde(default)]
     pub lon: Option<f64>,
+    /// Optional geographic/maintenance district identifiers supplied by a source.
+    #[serde(default)]
+    pub odot_districts: Vec<String>,
     #[serde(default)]
     pub county: Option<String>,
     #[serde(default)]
@@ -470,12 +473,14 @@ mod tests {
         assert_eq!(with_coordinates.site_number.as_deref(), Some("01-01"));
         assert_eq!(with_coordinates.lat, Some(38.7));
         assert_eq!(with_coordinates.lon, Some(-83.3));
+        assert!(with_coordinates.odot_districts.is_empty());
 
         let old_record: Site =
             serde_json::from_str(r#"{"id":"site-2","name":"Legacy","provenance":[]}"#).unwrap();
         assert_eq!(old_record.lat, None);
         assert_eq!(old_record.lon, None);
         assert_eq!(old_record.site_number, None);
+        assert!(old_record.odot_districts.is_empty());
     }
 
     #[test]
