@@ -56,6 +56,46 @@
     "notes": "Importer: tools/uls (openradio-uls) reads the official FCC Land Mobile Private licence download l_LMpriv.zip from https://data.fcc.gov/download/pub/uls/complete/. It retains active entity licensees across all service codes in that archive, excluding individual licensees and contact fields. It records callsigns, entity licensee names, service codes, locations, coordinates, frequencies, emission designators, grant dates and expiration dates. Trunked classification is asserted only for known FCC service codes explicitly defined as trunked. FCC licenses do not establish actual on-air use, control-channel role, system topology or talkgroup identity."
   },
   {
+    "id": "fcc-asr",
+    "name": "FCC Antenna Structure Registration (ASR) public bulk data",
+    "class": "public_record",
+    "acquisition": "bulk_download",
+    "authorization": {
+      "status": "not_required",
+      "basis": "FCC public Antenna Structure Registration files; public-access data are provided for research and private programming"
+    },
+    "homepage": "https://www.fcc.gov/general/download-fcc-datasets",
+    "license": "Public domain U.S. Government work",
+    "permitted_fields": [
+      "registration_number",
+      "file_number",
+      "city",
+      "state",
+      "county_fips",
+      "latitude",
+      "longitude",
+      "coordinate_type",
+      "array_position",
+      "array_total",
+      "height_m",
+      "ground_elevation_m",
+      "overall_height_agl_m",
+      "overall_height_amsl_m",
+      "structure_type",
+      "status_code",
+      "date_constructed",
+      "date_dismantled",
+      "faa_study_number"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Federal Communications Commission, Antenna Structure Registration public access data",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-06",
+    "notes": "Complete registration archive r_tower.zip: https://data.fcc.gov/download/pub/uls/complete/r_tower.zip. Importer tools/asr reads only RA and CO records and excludes owner/entity names, contact names, phone, fax, email, street addresses, ZIP codes, signatures and remarks. ASR covers structures subject to Part 17 registration requirements (including structures taller than 200 feet or near airport hazards); it is not a complete tower census and does not establish affiliation with a radio system. Keep ASR structures separate from radio-system sites; proximity is not proof of association."
+  },
+  {
     "id": "oh-das-hvac-sites",
     "name": "Ohio DAS FY26 HVAC procurement attachment — MARCS remote communications locations",
     "class": "public_record",
