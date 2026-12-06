@@ -130,3 +130,27 @@ The first acquisition run writes a review artifact, not production seed data.
 The workbook is not retained in the artifact. The candidate list represents
 locations in a maintenance procurement attachment; it is not claimed to be an
 exhaustive inventory of every MARCS tower or an operational status report.
+
+
+## FCC Antenna Structure Registration (ASR) infrastructure layer
+
+The FCC's complete ASR registration archive is available as
+[`r_tower.zip`](https://data.fcc.gov/download/pub/uls/complete/r_tower.zip).
+The FCC public notice describes the downloadable ASR files as pipe-delimited
+records and identifies the registration and coordinate tables. The current
+bootstrap importer reads only the `RA` (registration) and `CO` (coordinate)
+records.
+
+`tools/asr/import_asr.py` keeps registration number, file number, city/state,
+county FIPS, DMS-converted coordinates, structure heights, structure type,
+status, construction/dismantling dates, and FAA study number. It deliberately
+excludes owner/entity names, contacts, phone numbers, email addresses, street
+addresses, ZIP codes, signatures, and remarks.
+
+ASR is a separate infrastructure layer. Part 17 registration applies to
+structures meeting FCC registration criteria; it is not a complete census of
+all radio towers. An ASR record does not establish that a structure carries
+public-safety radio, MARCS, or any other particular radio system. Keep ASR
+structures separate from radio-system sites and use proximity only to propose
+a candidate match for independent verification. The bootstrap writes ASR
+shards to a review artifact; it does not publish them to production.
