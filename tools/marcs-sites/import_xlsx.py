@@ -54,23 +54,32 @@ def county_index(counties_path: Path) -> dict[str, str]:
 
 
 def find_header(sheet):
-    required = {"site", "county", "sitenumber", "latitude", "longitude", "odotdistrict"}
     for row_num, row in enumerate(sheet.iter_rows(min_row=1, max_row=min(sheet.max_row, 30), values_only=True), 1):
-        headers = {norm(v): i for i, v in enumerate(row) if v is not None}
         mapped = {}
-        for key, idx in headers.items():
-            if key == "site":
-                mapped["site"] = idx
+        site_name_columns = []
+        site_number_column = None
+        for idx, value in enumerate(row):
+            raw = clean(value).lower()
+            key = norm(value)
+            if raw == "site":
+                site_name_columns.append(idx)
+            elif raw in {"site #", "site no", "site no.", "site number", "site id"} or key in {"sitenumber", "siteno", "siteid"}:
+                site_number_column = idx
             elif key == "county":
                 mapped["county"] = idx
-            elif key in {"sitenumber", "siteno", "siteid"}:
-                mapped["site_number"] = idx
             elif key.startswith("latitudedecimaldegrees"):
                 mapped["latitude"] = idx
             elif key.startswith("longitudedecimaldegrees"):
                 mapped["longitude"] = idx
             elif key.startswith("odotdist"):
                 mapped["odot_district"] = idx
+
+        if site_name_columns:
+            mapped["site"] = site_name_columns[0]
+        # Some spreadsheets normalize both "Site" and "Site #" to the same token.
+        # The exact raw header is therefore used to keep the name and number columns distinct.
+        if site_number_column is not None:
+            mapped["site_number"] = site_number_column
         if set(mapped) == {"site", "county", "site_number", "latitude", "longitude", "odot_district"}:
             return row_num, mapped
     raise ValueError("Could not find the six expected site/location columns in the first 30 rows")
@@ -148,9 +157,9 @@ def parse_workbook(input_path: Path, counties_path: Path) -> dict:
             "site_number": site_number,
             "county": counties[0] if len(counties) == 1 else None,
             "source_county_names": county_names,
-            "latitude": lat,
-            "longitude": lon,
-            "odot_district": sorted({r["odot_district"] for r in rows if r["odot_district"]}),
+            "lat": lat,
+            "lon": lon,
+            "odot_districts": sorted({r["odot_district"] for r in rows if r["odot_district"]}),
             "source_rows": [r["row"] for r in rows],
             "review_status": "needs_review" if issues else "candidate",
             "review_issues": sorted(set(issues)),
