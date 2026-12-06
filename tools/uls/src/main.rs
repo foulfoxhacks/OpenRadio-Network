@@ -144,7 +144,7 @@ fn main() {
             "as_of": as_of,
             "unmatched_license_count": unmatched_count,
             "entries": unmatched
-        })).unwrap() + "\\n",
+        })).unwrap() + "\n",
     ).unwrap();
     eprintln!(
         "wrote {files} county files: {lic} licence entries, {freqs} frequency rows; preserved {unmatched_count} unmatched licence entries in unmatched-licenses.json"
