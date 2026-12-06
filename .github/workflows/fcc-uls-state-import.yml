@@ -135,7 +135,7 @@ jobs:
               stream.write("> This import contains FCC public-safety land-mobile license records only. It does not import RadioReference data, talkgroups, or verified trunked-site/control-channel topology.\n")
           PY
 
-      - name: Upload private-review import artifact
+      - name: Upload review artifact
         uses: actions/upload-artifact@v4
         with:
           name: fcc-uls-${{ inputs.state }}-${{ env.AS_OF }}
