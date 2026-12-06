@@ -386,6 +386,14 @@ fn default_feed_format() -> String {
 pub struct Site {
     pub id: String,
     pub name: String,
+    /// Source-assigned identifier such as an agency or MARCS site number.
+    #[serde(default)]
+    pub site_number: Option<String>,
+    /// Decimal degrees, only when a cited source supplies coordinates.
+    #[serde(default)]
+    pub lat: Option<f64>,
+    #[serde(default)]
+    pub lon: Option<f64>,
     #[serde(default)]
     pub county: Option<String>,
     #[serde(default)]
@@ -454,6 +462,23 @@ mod tests {
         assert_eq!(f[0], f[1]);
         assert!(serde_json::from_str::<Frequency>("5").is_err());
     }
+    #[test]
+    fn site_model_accepts_coordinates_and_old_records_without_them() {
+        let with_coordinates: Site = serde_json::from_str(
+            r#"{"id":"site-1","name":"Example","site_number":"01-01","lat":38.7,"lon":-83.3,"county":"adams-county","provenance":[]}"#
+        ).unwrap();
+        assert_eq!(with_coordinates.site_number.as_deref(), Some("01-01"));
+        assert_eq!(with_coordinates.lat, Some(38.7));
+        assert_eq!(with_coordinates.lon, Some(-83.3));
+
+        let old_record: Site = serde_json::from_str(
+            r#"{"id":"site-2","name":"Legacy","provenance":[]}"#
+        ).unwrap();
+        assert_eq!(old_record.lat, None);
+        assert_eq!(old_record.lon, None);
+        assert_eq!(old_record.site_number, None);
+    }
+
     #[test]
     fn talkgroup_range() {
         assert!(TalkgroupId::new(0).is_err());
