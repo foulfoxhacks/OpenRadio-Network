@@ -146,7 +146,7 @@ fn main() {
     .unwrap();
     fs::write(
         out_root.join("unmatched-licenses.json"),
-        format!("{unmatched_json}\\n"),
+        format!("{unmatched_json}\n"),
     )
     .unwrap();
     eprintln!(
