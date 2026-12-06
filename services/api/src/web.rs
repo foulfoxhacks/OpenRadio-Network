@@ -42,16 +42,26 @@ pub fn brand() -> &'static Brand {
         let dir = std::env::var_os("OPENRADIO_ASSETS")
             .map(PathBuf::from)
             .unwrap_or_else(|| PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("assets"));
-        let first = |names: &[&str]| {
-            names
-                .iter()
-                .find(|n| dir.join(n).is_file())
-                .map(|n| n.to_string())
+        let mark = if dir.join("brand/logo-mark.svg").is_file() {
+            Some("/assets/brand/logo-mark.svg".to_string())
+        } else if dir.join("brand/logo-mark.png").is_file() || cfg!(target_arch = "wasm32") {
+            Some("/assets/brand/logo-mark.png".to_string())
+        } else {
+            None
         };
-        let mark =
-            first(&["brand/logo-mark.svg", "brand/logo-mark.png"]).map(|n| format!("/assets/{n}"));
-        let og = first(&["brand/og-card.png", "brand/og-card.jpg"])
-            .map(|n| (format!("/assets/{n}"), png_size(&dir.join(&n))));
+        let og_file = if dir.join("brand/og-card.png").is_file() {
+            Some("brand/og-card.png")
+        } else if dir.join("brand/og-card.jpg").is_file() || cfg!(target_arch = "wasm32") {
+            Some("brand/og-card.jpg")
+        } else {
+            None
+        };
+        let og = og_file.map(|name| {
+            let size = image_size(&dir.join(name)).or_else(|| {
+                cfg!(target_arch = "wasm32").then(|| image_size_bytes(EMBEDDED_OG_CARD)).flatten()
+            });
+            (format!("/assets/{name}"), size)
+        });
         let font = |name: &str, file: &str, w: &str| {
             let url = if dir.join("fonts").join(file).is_file() { format!(",url(/assets/fonts/{file}) format(\"woff2\")") } else { String::new() };
             format!("@font-face{{font-family:\"{name}\";src:local(\"{name}\"){url};font-weight:{w};font-display:swap}}
@@ -67,14 +77,61 @@ pub fn brand() -> &'static Brand {
     })
 }
 
-/// Width and height from a PNG header, for `og:image:width`/`height`.
-fn png_size(p: &std::path::Path) -> Option<(u32, u32)> {
-    let b = std::fs::read(p).ok()?;
-    if b.len() < 24 || &b[..8] != b"\x89PNG\r\n\x1a\n" {
+// These two files are embedded in the Worker Wasm: Cloudflare has no local filesystem.
+const EMBEDDED_LOGO_MARK: &[u8] = include_bytes!("../assets/brand/logo-mark.png");
+const EMBEDDED_OG_CARD: &[u8] = include_bytes!("../assets/brand/og-card.jpg");
+
+/// Read PNG or JPEG dimensions for Open Graph metadata.
+fn image_size(path: &std::path::Path) -> Option<(u32, u32)> {
+    let bytes = std::fs::read(path).ok()?;
+    image_size_bytes(&bytes)
+}
+
+fn image_size_bytes(bytes: &[u8]) -> Option<(u32, u32)> {
+    if bytes.len() >= 24 && &bytes[..8] == b"\x89PNG\r\n\x1a\n" {
+        let n = |i: usize| u32::from_be_bytes([bytes[i], bytes[i + 1], bytes[i + 2], bytes[i + 3]]);
+        return Some((n(16), n(20)));
+    }
+    jpeg_size(bytes)
+}
+
+/// Find a JPEG Start Of Frame marker (baseline or progressive) without decoding the image.
+fn jpeg_size(bytes: &[u8]) -> Option<(u32, u32)> {
+    if bytes.len() < 4 || bytes[..2] != [0xff, 0xd8] {
         return None;
     }
-    let n = |i: usize| u32::from_be_bytes([b[i], b[i + 1], b[i + 2], b[i + 3]]);
-    Some((n(16), n(20)))
+    let mut i = 2;
+    while i + 3 < bytes.len() {
+        if bytes[i] != 0xff {
+            i += 1;
+            continue;
+        }
+        while i < bytes.len() && bytes[i] == 0xff {
+            i += 1;
+        }
+        let marker = *bytes.get(i)?;
+        i += 1;
+        if marker == 0xd9 || marker == 0xda {
+            break;
+        }
+        if marker == 0x01 || (0xd0..=0xd7).contains(&marker) {
+            continue;
+        }
+        let length = u16::from_be_bytes([*bytes.get(i)?, *bytes.get(i + 1)?]) as usize;
+        if length < 2 || i + length > bytes.len() {
+            return None;
+        }
+        if matches!(marker, 0xc0..=0xc3 | 0xc5..=0xc7 | 0xc9..=0xcb | 0xcd..=0xcf) {
+            if length < 7 {
+                return None;
+            }
+            let height = u16::from_be_bytes([bytes[i + 3], bytes[i + 4]]) as u32;
+            let width = u16::from_be_bytes([bytes[i + 5], bytes[i + 6]]) as u32;
+            return Some((width, height));
+        }
+        i += length;
+    }
+    None
 }
 
 async fn asset(Path((dir, file)): Path<(String, String)>) -> Response {
@@ -94,8 +151,19 @@ async fn asset(Path((dir, file)): Path<(String, String)>) -> Response {
     if !["brand", "fonts"].contains(&dir.as_str()) || !ok_name || ctype.is_empty() {
         return missing();
     }
-    match std::fs::read(brand().dir.join(&dir).join(&file)) {
-        Ok(bytes) => (
+    let bytes = std::fs::read(brand().dir.join(&dir).join(&file)).ok().or_else(|| {
+        if cfg!(target_arch = "wasm32") {
+            match (dir.as_str(), file.as_str()) {
+                ("brand", "logo-mark.png") => Some(EMBEDDED_LOGO_MARK.to_vec()),
+                ("brand", "og-card.jpg") => Some(EMBEDDED_OG_CARD.to_vec()),
+                _ => None,
+            }
+        } else {
+            None
+        }
+    });
+    match bytes {
+        Some(bytes) => (
             [
                 (header::CONTENT_TYPE, ctype),
                 (header::CACHE_CONTROL, "public, max-age=86400"),
@@ -103,7 +171,7 @@ async fn asset(Path((dir, file)): Path<(String, String)>) -> Response {
             bytes,
         )
             .into_response(),
-        Err(_) => missing(),
+        None => missing(),
     }
 }
 
@@ -180,7 +248,12 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
     let mut graph = vec![
         json!({"@type": "Organization", "@id": format!("{base}/#publisher"), "name": PUBLISHER, "url": "https://github.com/foulfoxhacks", "sameAs": [REPO_URL],
                "logo": brand().mark.as_ref().map(|m| format!("{base}{m}"))}),
-        json!({"@type": "WebSite", "@id": format!("{base}/#website"), "url": format!("{base}/"), "name": "Open-Radio Network", "publisher": {"@id": format!("{base}/#publisher")}, "inLanguage": "en"}),
+        json!({"@type": "WebSite", "@id": format!("{base}/#website"), "url": format!("{base}/"), "name": "Open-Radio Network",
+               "publisher": {"@id": format!("{base}/#publisher")}, "inLanguage": "en",
+               "image": brand().og.as_ref().map(|(u, _)| format!("{base}{u}")),
+               "potentialAction": {"@type": "SearchAction",
+                   "target": {"@type": "EntryPoint", "urlTemplate": format!("{base}/search/?q={{search_term_string}}")},
+                   "query-input": "required name=search_term_string"}}),
         json!({"@type": "WebPage", "@id": canonical, "url": canonical, "name": p.title, "description": p.desc, "inLanguage": "en",
                "isPartOf": {"@id": format!("{base}/#website")}, "publisher": {"@id": format!("{base}/#publisher")},
                "breadcrumb": {"@id": format!("{canonical}#breadcrumb")}, "dateModified": p.modified}),
@@ -204,31 +277,36 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
     let (t, d) = (esc(&p.title), esc(&p.desc));
     let b = brand();
     let icon = b.mark.as_ref().map_or(String::new(), |m| {
-        format!(r#"<link rel="icon" href="{m}">"#)
+        let mime = if m.ends_with(".svg") { "image/svg+xml" } else { "image/png" };
+        format!(r#"<link rel="icon" type="{mime}" href="{m}"><link rel="apple-touch-icon" href="{m}">"#)
     });
     let mark = b.mark.as_ref().map_or(LOGO.to_string(), |m| {
-        format!(r#"<img class="mark" src="{m}" alt="" width="38" height="38">"#)
+        format!(r#"<img class="mark" src="{m}" alt="Open-Radio Network logo" width="38" height="38">"#)
     });
     let (card, social) = match &b.og {
-        Some((u, size)) => (
-            "summary_large_image",
-            format!(
-                r#"<meta property="og:image" content="{base}{u}">{}<meta property="og:image:alt" content="Open-Radio Network logo"><meta name="twitter:image" content="{base}{u}">"#,
-                size.map_or(String::new(), |(w, h)| format!(
-                    r#"<meta property="og:image:width" content="{w}"><meta property="og:image:height" content="{h}">"#
-                ))
-            ),
-        ),
+        Some((u, size)) => {
+            let mime = if u.ends_with(".jpg") || u.ends_with(".jpeg") { "image/jpeg" } else { "image/png" };
+            (
+                "summary_large_image",
+                format!(
+                    r#"<meta property="og:image" content="{base}{u}"><meta property="og:image:secure_url" content="{base}{u}"><meta property="og:image:type" content="{mime}">{}<meta property="og:image:alt" content="Open-Radio Network cyan, blue and violet emblem with the full wordmark on a dark navy background"><meta name="twitter:image" content="{base}{u}"><meta name="twitter:image:alt" content="Open-Radio Network logo and wordmark">"#,
+                    size.map_or(String::new(), |(w, h)| format!(
+                        r#"<meta property="og:image:width" content="{w}"><meta property="og:image:height" content="{h}">"#
+                    ))
+                ),
+            )
+        }
         None => ("summary", String::new()),
     };
+    let page_title = if p.path == "/" { t.clone() } else { format!("{t} · Open-Radio Network") };
     Html(format!(
         r##"<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{t} · Open-Radio Network</title>
+<title>{page_title}</title>
 <meta name="description" content="{d}">
 <link rel="canonical" href="{canonical}">{robots}
 <meta name="author" content="{PUBLISHER}"><meta name="publisher" content="{PUBLISHER}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Open-Radio Network"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{canonical}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Open-Radio Network"><meta property="og:locale" content="en_US"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{canonical}">
 <meta name="twitter:card" content="{card}"><meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}">{social}
 <meta name="theme-color" content="#0B1B3D">{icon}
 <link rel="stylesheet" href="/assets/site.css?v={ver}"><link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
@@ -236,7 +314,7 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="bar-in"><a class="brand" href="/" aria-label="Open-Radio Network home">{logo}<span class="wm"><span class="wm1">OpenRadio</span><span class="wm1">Network</span></span></a><span class="tag">The open scanner radio &amp; frequency resource</span>
 <nav class="nav" aria-label="Primary">{menu}</nav>
-<form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="ZIP, city, county or frequency…" aria-label="Search the directory"></form></div></header>
+{header_search}</div></header>
 <div class="page">{nav}
 <main id="main"{home_class}>{heading}
 {body}</main></div>
@@ -248,9 +326,15 @@ pub fn render(st: &Store, p: Page) -> Html<String> {
 <div class="foot-base"><p>Published by {PUBLISHER}. Not affiliated with any government agency; always confirm operational details with the agency concerned.</p></div></footer>
 </body></html>"##,
         robots = if p.index {
-            ""
+            "\n<meta name=\"robots\" content=\"index,follow,max-image-preview:large\">"
         } else {
             "\n<meta name=\"robots\" content=\"noindex,follow\">"
+        },
+        page_title,
+        header_search = if p.path == "/" || p.path == "/search/" {
+            String::new()
+        } else {
+            r#"<form class="q" action="/search/" role="search"><input type="search" name="q" placeholder="ZIP, city, county or frequency…" aria-label="Search the directory"></form>"#.to_string()
         },
         nav = if p.path == "/" {
             String::new()
@@ -833,7 +917,7 @@ const STATUSES: [(&str, &str); 3] = [
 ];
 const SEARCH_FORM: &str = r#"<form class="hero-q" action="/search/" role="search"><input type="search" name="q" value="{q}" placeholder="ZIP, city, county, system, talkgroup or frequency" aria-label="Search the directory" maxlength="80" required><button>Search</button></form>"#;
 
-const HOME_TITLE: &str = "Open radio communications directory";
+const HOME_TITLE: &str = "Open-Radio Network | Public Radio Systems & Frequencies";
 
 async fn home(State(st): State<AppState>) -> Html<String> {
     let all = stats(&st, None);
@@ -856,8 +940,8 @@ async fn home(State(st): State<AppState>) -> Html<String> {
     // Hero
     let mut body = format!(
         r#"<section class="fp-hero" aria-labelledby="home-title"><div class="fp-hero-in">
-<h1 id="home-title">Radio information. <span>Open to everyone.</span></h1>
-<p class="fp-sub">A free, community-maintained alternative to RadioReference and Broadcastify, built on public records and official sources.</p>
+<h1 id="home-title">Public radio systems. <span>Open to everyone.</span></h1>
+<p class="fp-sub">A free, community-maintained radio directory built on public records and official sources, with FCC licence data, documented systems and an open API.</p>
 <ul class="fp-checks"><li>FCC licences for every US county</li><li>Trunked systems and talkgroups</li><li>Open API</li><li>No paywall, no account</li></ul>
 {search}
 <p class="fp-examples"><span>Try:</span>{examples}</p></div></section>"#,
@@ -1063,7 +1147,7 @@ async fn home(State(st): State<AppState>) -> Html<String> {
 
     render(&st, Page {
         title: HOME_TITLE.into(),
-        desc: "Free, community-maintained directory of public radio systems, FCC licences, frequencies and talkgroups for every US county, with source attribution and an open API.".into(),
+        desc: "Free, source-cited directory of public radio systems, FCC licenses, frequencies and talkgroups. Explore county research, an open API and SDRTrunk tools.".into(),
         path: "/".into(), crumbs: vec![home_crumb()], index: true, body, ld: vec![], modified: None,
     })
 }
