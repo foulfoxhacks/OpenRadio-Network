@@ -1,19 +1,17 @@
 # Brand assets
 
-Served at `/assets/brand/*` and `/assets/fonts/*`. The native server reads files from this directory;
-override it with `OPENRADIO_ASSETS`. The Cloudflare Worker embeds the two production brand images at
-compile time because the Worker runtime has no local filesystem.
+Served at `/assets/brand/*` and `/assets/fonts/*`. Each file is used only when it exists. Override the
+directory with `OPENRADIO_ASSETS`.
 
 | File | Used for |
 |---|---|
-| `brand/logo-mark.png` (128×128) | Header emblem, favicon, Apple touch icon and JSON-LD `Organization.logo` |
-| `brand/og-card.jpg` (1200×630) | Open Graph and X/Twitter `summary_large_image` preview, with the complete supplied wordmark |
+| `brand/logo-mark.svg` or `brand/logo-mark.png` | Header mark (36×36), favicon, JSON-LD `Organization.logo` |
+| `brand/og-card.png`, `brand/og-card.jpg` or `brand/og-card.svg` | `og:image` and `twitter:image` (`summary_large_image`). PNG width and height are read automatically |
 | `fonts/orbitron.woff2` | Headings and wordmark (Orbitron, SIL OFL 1.1) |
 | `fonts/montserrat.woff2` | Body and UI (Montserrat, SIL OFL 1.1) |
 
-Keep social cards at 1200×630 (1.91:1) and keep the full wordmark inside the safe area. JPEG and PNG
-dimensions are detected for the Open Graph width and height properties. The image assets are served
-from the same-origin `/assets/brand/` route with their correct media types.
+The OG card should be 1200×630 (1.91:1). Wider banners are cropped by most platforms. Keep the logo
+inside the central safe area.
 
 Palette (brand sheet): Midnight `#101A33` (primary), Signal Cyan `#16C7E8`, Radio Blue `#2878E7`, Wave Violet
 `#7657D6`, Mint Signal `#49D6B0`, White `#F7FAFF`. Tagline: *Listen • Connect • Broadcast*.

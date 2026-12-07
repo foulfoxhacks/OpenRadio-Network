@@ -386,6 +386,17 @@ fn default_feed_format() -> String {
 pub struct Site {
     pub id: String,
     pub name: String,
+    /// Source-assigned identifier such as an agency or MARCS site number.
+    #[serde(default)]
+    pub site_number: Option<String>,
+    /// Decimal degrees, only when a cited source supplies coordinates.
+    #[serde(default)]
+    pub lat: Option<f64>,
+    #[serde(default)]
+    pub lon: Option<f64>,
+    /// Optional geographic/maintenance district identifiers supplied by a source.
+    #[serde(default)]
+    pub odot_districts: Vec<String>,
     #[serde(default)]
     pub county: Option<String>,
     #[serde(default)]
@@ -395,6 +406,57 @@ pub struct Site {
     #[serde(default)]
     pub verification: Verification,
     pub provenance: Vec<Provenance>,
+}
+
+/// FCC-registered antenna structure. This is a separate infrastructure layer, not a
+/// radio-system site: proximity does not establish system ownership or operation.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct AntennaStructure {
+    pub registration_number: String,
+    #[serde(default)]
+    pub file_number: Option<String>,
+    #[serde(default)]
+    pub city: Option<String>,
+    pub state: String,
+    #[serde(default)]
+    pub county_fips: Option<String>,
+    #[serde(default)]
+    pub county: Option<String>,
+    #[serde(default)]
+    pub coordinates: Vec<AntennaCoordinate>,
+    #[serde(default)]
+    pub height_m: Option<f64>,
+    #[serde(default)]
+    pub ground_elevation_m: Option<f64>,
+    #[serde(default)]
+    pub overall_height_agl_m: Option<f64>,
+    #[serde(default)]
+    pub overall_height_amsl_m: Option<f64>,
+    #[serde(default)]
+    pub structure_type: Option<String>,
+    #[serde(default)]
+    pub status_code: Option<String>,
+    #[serde(default)]
+    pub date_constructed: Option<String>,
+    #[serde(default)]
+    pub date_dismantled: Option<String>,
+    #[serde(default)]
+    pub faa_study_number: Option<String>,
+    #[serde(default)]
+    pub verification: Verification,
+    pub provenance: Vec<Provenance>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct AntennaCoordinate {
+    pub lat: f64,
+    pub lon: f64,
+    #[serde(default)]
+    pub coordinate_type: Option<String>,
+    #[serde(default)]
+    pub array_position: Option<u16>,
+    #[serde(default)]
+    pub array_total: Option<u16>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -454,6 +516,34 @@ mod tests {
         assert_eq!(f[0], f[1]);
         assert!(serde_json::from_str::<Frequency>("5").is_err());
     }
+    #[test]
+    fn site_model_accepts_coordinates_and_old_records_without_them() {
+        let with_coordinates: Site = serde_json::from_str(
+            r#"{"id":"site-1","name":"Example","site_number":"01-01","lat":38.7,"lon":-83.3,"county":"adams-county","provenance":[]}"#
+        ).unwrap();
+        assert_eq!(with_coordinates.site_number.as_deref(), Some("01-01"));
+        assert_eq!(with_coordinates.lat, Some(38.7));
+        assert_eq!(with_coordinates.lon, Some(-83.3));
+        assert!(with_coordinates.odot_districts.is_empty());
+
+        let old_record: Site =
+            serde_json::from_str(r#"{"id":"site-2","name":"Legacy","provenance":[]}"#).unwrap();
+        assert_eq!(old_record.lat, None);
+        assert_eq!(old_record.lon, None);
+        assert_eq!(old_record.site_number, None);
+        assert!(old_record.odot_districts.is_empty());
+    }
+
+    #[test]
+    fn antenna_structure_accepts_multiple_coordinate_points() {
+        let structure: AntennaStructure = serde_json::from_str(
+            r#"{"registration_number":"1234567","state":"OH","coordinates":[{"lat":39.95,"lon":-84.1833333,"coordinate_type":"T","array_position":1,"array_total":1}],"verification":"official_source","provenance":[]}"#
+        ).unwrap();
+        assert_eq!(structure.registration_number, "1234567");
+        assert_eq!(structure.coordinates.len(), 1);
+        assert_eq!(structure.coordinates[0].array_position, Some(1));
+    }
+
     #[test]
     fn talkgroup_range() {
         assert!(TalkgroupId::new(0).is_err());

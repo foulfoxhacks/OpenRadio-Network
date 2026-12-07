@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   import:
-    name: Import ${{ inputs.state }} FCC public-safety licenses
+    name: Import ${{ inputs.state }} FCC Land Mobile Private licenses
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -93,6 +93,9 @@ jobs:
           counties = 0
           licenses = 0
           frequencies = 0
+          locations = 0
+          trunked = 0
+          service_counts = {}
           for path in files:
               state = os.path.basename(os.path.dirname(path)).removeprefix("us-").upper()
               states.add(state)
@@ -102,21 +105,29 @@ jobs:
               rows = doc.get("licenses", [])
               licenses += len(rows)
               frequencies += sum(len(row.get("frequencies", [])) for row in rows)
+              locations += sum(len(row.get("locations", [])) for row in rows)
+              trunked += sum(1 for row in rows if row.get("trunked"))
+              for row in rows:
+                  code = row.get("service", "unknown")
+                  service_counts[code] = service_counts.get(code, 0) + 1
 
           summary = {
               "source": "FCC ULS public-access l_LMpriv dataset",
-              "scope": "active public-safety land-mobile license records and associated locations/frequency assignments",
+              "scope": "active non-individual Land Mobile Private license records across all service codes, with associated locations and frequency assignments",
               "state_selection": os.environ["STATE"],
               "dataset_as_of": os.environ["AS_OF"],
               "states_with_records": sorted(states),
               "county_files": counties,
               "license_records": licenses,
               "frequency_assignments": frequencies,
+              "location_records": locations,
+              "known_trunked_licenses": trunked,
+              "licenses_by_service_code": dict(sorted(service_counts.items())),
               "limitations": [
-                  "This is an FCC licensing dataset, not a complete radio-system directory.",
+                  "This is an FCC Land Mobile Private licensing dataset, not a complete radio-system directory.",
+                  "Active entity licensees are included across service codes; individual licensees and contact fields are excluded.",
                   "FCC license records do not establish that a frequency is a trunked control channel or that a talkgroup exists.",
                   "Talkgroups, system/site topology, and agency mappings require separately authorized official or community sources.",
-                  "Individual licensees and non-public-safety radio services are excluded by the current importer."
               ]
           }
           out = os.path.join(os.environ["OUTPUT_DIR"], "import-summary.json")
@@ -131,8 +142,10 @@ jobs:
               stream.write(f"- States with records: **{len(states)}**\n")
               stream.write(f"- County files: **{counties:,}**\n")
               stream.write(f"- License records: **{licenses:,}**\n")
-              stream.write(f"- Frequency assignments: **{frequencies:,}**\n\n")
-              stream.write("> This import contains FCC public-safety land-mobile license records only. It does not import RadioReference data, talkgroups, or verified trunked-site/control-channel topology.\n")
+              stream.write(f"- Frequency assignments: **{frequencies:,}**\n")
+              stream.write(f"- Location records: **{locations:,}**\n")
+              stream.write(f"- Known trunked licences: **{trunked:,}**\n\n")
+              stream.write("> This import contains active non-individual FCC Land Mobile Private license records across service codes. It does not import RadioReference data, talkgroups, or verified trunked-site/control-channel topology.\n")
           PY
 
       - name: Upload review artifact

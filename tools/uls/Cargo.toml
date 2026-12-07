@@ -1,6 +1,6 @@
 [package]
 name = "openradio-uls"
-description = "Extract public-safety land-mobile licences for one state from the FCC ULS public access files."
+description = "Extract active non-individual Land Mobile Private licenses for one state from FCC ULS public access files."
 edition.workspace = true
 version.workspace = true
 license.workspace = true

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">OpenRadio Network — US radio systems, frequencies and talkgroups</title>
+<desc id="desc">Free, community-maintained radio directory with FCC licence records, trunked systems, frequencies, talkgroups and an open API.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#0B1B3D"/><stop offset=".58" stop-color="#101A33"/><stop offset="1" stop-color="#21165B"/></linearGradient>
+ <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(680 420 -480 775 1030 80)" gradientUnits="userSpaceOnUse"><stop stop-color="#2878E7" stop-opacity=".48"/><stop offset="1" stop-color="#2878E7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="accent" x1="180" y1="450" x2="1020" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#16C7E8"/><stop offset=".55" stop-color="#2878E7"/><stop offset="1" stop-color="#7657D6"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#glow)"/>
+<path d="M0 565c180-70 265-22 420-58s285-95 450-47 235 38 330-5v175H0Z" fill="#08132E" opacity=".58"/>
+<g transform="translate(96 124) scale(.72)"><path d="M325 112a170 170 0 1 0 2 286" fill="none" stroke="url(#accent)" stroke-width="58" stroke-linecap="round"/><path d="m205 317 85-83 68 111 89-154" fill="none" stroke="url(#accent)" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/><path d="M324 62c49 5 92 33 118 74M308 106c32 4 60 22 78 48M296 150c18 2 34 12 44 27" fill="none" stroke="#16C7E8" stroke-width="24" stroke-linecap="round"/></g>
+<path d="M475 172v290" stroke="#7657D6" stroke-width="3" opacity=".9"/>
+<text x="530" y="270" fill="#F7FAFF" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="800" letter-spacing="1">OPEN-RADIO</text>
+<text x="536" y="346" fill="url(#accent)" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" letter-spacing="18">NETWORK</text>
+<path d="M536 372h510" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+<text x="536" y="430" fill="#E4EDFF" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600">Public radio data. Open to everyone.</text>
+<text x="600" y="548" text-anchor="middle" fill="#B8C9E8" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="2">FCC LICENCES  •  FREQUENCIES  •  SYSTEMS  •  TALKGROUPS  •  OPEN API</text>
+<rect x="350" y="588" width="500" height="5" rx="2.5" fill="url(#accent)"/>
+</svg>

@@ -13,9 +13,11 @@ and verification state.
 ## First executable source: FCC ULS
 
 The manual GitHub Actions workflow
-`.github/workflows/fcc-uls-state-import.yml` runs the existing
-`openradio-uls` importer against the FCC's official Land Mobile Private
-public-access dataset.
+`.github/workflows/fcc-uls-state-import.yml` runs the `openradio-uls`
+importer against the FCC's official Land Mobile Private public-access dataset.
+The importer includes industrial/business, public-safety, and other service
+codes in that archive where the license is active and the licensee is an
+entity rather than an individual.
 
 The existing deployment workflow already invokes `openradio-uls` with
 `--state ALL` to build the national FCC license dataset during deployment.
@@ -36,16 +38,36 @@ deploy the site, or change production.
 
 ### What this source contains
 
-The current importer selects active public-safety land-mobile license records
-from FCC ULS. It associates licensees, callsigns, locations, coordinates,
-frequency assignments, emission designators, service codes, grant dates, and
-expiration dates with county files. Individual licensees and non-public-safety
-service classes are excluded.
+The importer reads the FCC ULS Land Mobile Private archive (`l_LMpriv.zip`)
+across **all service codes in that archive**, not only public-safety codes. It
+retains active entity licensees and excludes individual licensees and contact
+fields. It associates licensees, callsigns, locations, coordinates, frequency
+assignments, emission designators, service codes, grant dates, and expiration
+dates with county files. Trunked classification is based only on known FCC
+service codes whose definitions explicitly identify trunked operation; an
+unrecognized service code is retained but is not asserted to be trunked.
 
 FCC licensing data is not a verified radio-system directory. A license or
 frequency assignment does not, by itself, prove that a frequency is currently
 used, is a trunked control channel, belongs to a particular talkgroup, or is
 part of a particular system/site topology.
+
+### County-name reconciliation
+
+The national importer first matches FCC ULS location county names against the
+current Census county-equivalent seed. It does not discard unmatched records:
+they are retained in `unmatched-licenses.json` outside the site-ready county
+indexes. The staging bootstrap then uses
+`tools/uls/resolve_unmatched.py` with the Census TIGER/Line 2025 US county
+polygons to assign an unmatched location only when its FCC coordinates fall
+inside exactly one current county-equivalent polygon.
+
+This handles historical county-name changes and splits without guessing from
+old names. Offshore Gulf locations, outlying islands, missing coordinates, and
+boundary-ambiguous points remain in the unmatched review file. The resolution
+report records source geography, destination FIPS/county, and unresolved
+reasons. The point-in-polygon result is a geographic assignment only; it does
+not prove radio operation or system affiliation.
 
 ## Additional data required for a complete directory
 
@@ -103,3 +125,54 @@ successful authentication check does not authorize a bulk import.
   overwritten.
 - Unverified, disputed, restricted, or private-import data is not published.
 - Production publishing remains a separate, explicitly reviewed operation.
+
+
+## Ohio MARCS site-list extraction
+
+The Ohio DAS FY26 HVAC procurement attachment
+[`FY26_HVAC_Site_list.xlsx`](https://govtribe.com/file/government-file/fy26-hvac-site-list-dot-xlsx)
+is a public procurement attachment for MARCS remote communications locations.
+Its source text identifies site name, county, site number, latitude, longitude,
+and ODOT district fields. The attachment also contains HVAC equipment and
+contracting fields that are **not** relevant to the radio directory.
+
+`tools/marcs-sites/import_xlsx.py` reads only the six geographic/site
+columns. It does not extract manufacturer, HVAC model, serial number, costs,
+employee names, contact notes, or maintenance comments. It deduplicates
+multiple equipment rows by site number, validates coordinates against broad
+Ohio bounds, resolves county names against the Census seed, and flags conflicts
+or missing coordinates for review.
+
+The first acquisition run writes a review artifact, not production seed data.
+The workbook is not retained in the artifact. The candidate list represents
+locations in a maintenance procurement attachment; it is not claimed to be an
+exhaustive inventory of every MARCS tower or an operational status report.
+
+
+## FCC Antenna Structure Registration (ASR) infrastructure layer
+
+The FCC's complete ASR registration archive is available as
+[`r_tower.zip`](https://data.fcc.gov/download/pub/uls/complete/r_tower.zip).
+The FCC public notice describes the downloadable ASR files as pipe-delimited
+records and identifies the registration and coordinate tables. The current
+bootstrap importer reads only the `RA` (registration) and `CO` (coordinate)
+records.
+
+`tools/asr/import_asr.py` keeps registration number, file number, city/state,
+county FIPS, DMS-converted coordinates, structure heights, structure type,
+status, construction/dismantling dates, and FAA study number. It deliberately
+excludes owner/entity names, contacts, phone numbers, email addresses, street
+addresses, ZIP codes, signatures, and remarks.
+
+ASR is a separate infrastructure layer. Part 17 registration applies to
+structures meeting FCC registration criteria; it is not a complete census of
+all radio towers. An ASR record does not establish that a structure carries
+public-safety radio, MARCS, or any other particular radio system. Keep ASR
+structures separate from radio-system sites and use proximity only to propose
+a candidate match for independent verification. The bootstrap writes ASR
+shards to a review artifact; it does not publish them to production.
+
+
+## Latest completed staging run
+
+See [National import results — 2026-12-06](national-import-results-2026-12-06.md) for the successful national FCC ULS and ASR build, county reconciliation results, focused Ohio exports, artifact details, and publication limitations. The run remains review-only; no production deployment or canonical seed replacement occurred.

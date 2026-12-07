@@ -9,9 +9,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -21,9 +33,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -33,9 +57,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -45,9 +81,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -57,9 +105,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -69,9 +129,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -81,9 +153,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -93,9 +177,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -105,9 +201,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -117,9 +225,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -129,9 +249,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -141,9 +273,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -153,9 +297,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -165,9 +321,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -177,9 +345,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -189,9 +369,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -201,9 +393,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -216,7 +420,7 @@
     "status": "assessed",
     "statewide_system_presence": "present",
     "independent_systems": "present",
-    "notes": "The Cuyahoga County Office of Emergency Management names three main radio systems in the county: MARCS, the Greater Cleveland Radio Communication Network (GCRCN) and the Parma system, and says most public safety forces use at least one of them. Technical details for GCRCN and the Parma system are not yet recorded.",
+    "notes": "The Cuyahoga County Office of Emergency Management names three main radio systems in the county: MARCS, the Greater Cleveland Radio Communication Network (GCRCN) and the Parma system, and says most public safety forces use at least one of them. Technical details for GCRCN and the Parma system are not yet recorded. Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
     "sources": [
      {
       "source_id": "oh-local-gov",
@@ -226,6 +430,15 @@
       "verified_at": "2026-12-04",
       "confidence": 85,
       "notes": "The Ready Cuyahoga radios page lists MARCS, GCRCN and the Parma system as the county's three main radio systems."
+     },
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
      }
     ],
     "assessed_at": "2026-12-04"
@@ -238,9 +451,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -250,9 +475,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -262,9 +499,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -274,9 +523,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -286,9 +547,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -298,9 +571,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -313,7 +598,7 @@
     "status": "in_progress",
     "statewide_system_presence": "present",
     "independent_systems": "unknown",
-    "notes": "Franklin County Emergency Management and Homeland Security reports that in 2021 it managed the merger of the Franklin County Emergency Communications Radio System into the State of Ohio MARCS network. Whether any agency in the county still runs a separate system has not been checked against an official source.",
+    "notes": "Franklin County Emergency Management and Homeland Security reports that in 2021 it managed the merger of the Franklin County Emergency Communications Radio System into the State of Ohio MARCS network. Whether any agency in the county still runs a separate system has not been checked against an official source. Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
     "sources": [
      {
       "source_id": "oh-local-gov",
@@ -323,6 +608,15 @@
       "verified_at": "2026-12-04",
       "confidence": 85,
       "notes": "The 911 Regional Communications page describes the 2021 merger of the county radio system with MARCS."
+     },
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
      }
     ],
     "assessed_at": "2026-12-04"
@@ -335,9 +629,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -347,9 +653,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -359,9 +677,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -371,9 +701,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -383,9 +725,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -396,9 +750,9 @@
    "kind": "county",
    "assessment": {
     "status": "in_progress",
-    "statewide_system_presence": "unknown",
+    "statewide_system_presence": "present",
     "independent_systems": "present",
-    "notes": "Hamilton County's Communications Center history records the county's 15-site, 20-channel Motorola Astro 25 simulcast trunked system, dedicated on 16 July 2003, and the City of Cincinnati's 10-site, 20-channel system placed in service near the end of 2004. The page does not give the systems' current status or their relationship to MARCS.",
+    "notes": "Hamilton County's Communications Center history records the county's 15-site, 20-channel Motorola Astro 25 simulcast trunked system, dedicated on 16 July 2003, and the City of Cincinnati's 10-site, 20-channel system placed in service near the end of 2004. The page does not give the systems' current status or their relationship to MARCS. Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
     "sources": [
      {
       "source_id": "oh-local-gov",
@@ -408,6 +762,15 @@
       "verified_at": "2026-12-04",
       "confidence": 70,
       "notes": "Hamilton County Communications Center history page (undated; latest event 2016)."
+     },
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
      }
     ],
     "assessed_at": "2026-12-04"
@@ -420,9 +783,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -432,9 +807,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -444,9 +831,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -456,9 +855,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -468,9 +879,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -480,9 +903,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -492,9 +927,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -504,9 +951,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -516,9 +975,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -528,9 +999,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -540,9 +1023,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -552,9 +1047,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -564,9 +1071,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -576,9 +1095,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -588,9 +1119,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -600,9 +1143,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -612,9 +1167,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -624,9 +1191,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -636,9 +1215,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -648,9 +1239,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -660,9 +1263,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -672,9 +1287,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -684,9 +1311,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -696,9 +1335,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -708,9 +1359,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -721,9 +1384,9 @@
    "kind": "county",
    "assessment": {
     "status": "in_progress",
-    "statewide_system_presence": "unknown",
+    "statewide_system_presence": "present",
     "independent_systems": "unknown",
-    "notes": "The Montgomery County Sheriff's Office administers an 800 MHz radio system that serves numerous local public safety agencies and public service departments. The sheriff's page does not say whether the system is part of MARCS, so both presence fields stay unknown until an official source settles it.",
+    "notes": "The Montgomery County Sheriff's Office administers an 800 MHz radio system that serves numerous local public safety agencies and public service departments. The sheriff's page does not say whether the system is part of MARCS, so both presence fields stay unknown until an official source settles it. Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
     "sources": [
      {
       "source_id": "oh-local-gov",
@@ -733,6 +1396,15 @@
       "verified_at": "2026-12-04",
       "confidence": 75,
       "notes": "The Sheriff's Office Communications Systems page describes the 800 MHz system it administers."
+     },
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
      }
     ],
     "assessed_at": "2026-12-04"
@@ -745,9 +1417,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -757,9 +1441,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -769,9 +1465,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -781,9 +1489,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -793,9 +1513,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -805,9 +1537,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -817,9 +1561,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -829,9 +1585,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -841,9 +1609,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -853,9 +1633,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -865,9 +1657,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -877,9 +1681,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -889,9 +1705,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -901,9 +1729,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -913,9 +1753,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -925,9 +1777,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -937,9 +1801,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -949,9 +1825,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -961,9 +1849,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -976,7 +1876,7 @@
     "status": "assessed",
     "statewide_system_presence": "present",
     "independent_systems": "present",
-    "notes": "The Summit County – Akron 800MHz Regional Radio System, a 25-channel, 10-site simulcast P25 trunked system jointly owned by the County of Summit and the City of Akron, carries more than 80 public safety and public works departments. It is connected to MARCS as a Tier 4 partner, so MARCS interoperability is available while the county system remains locally operated.",
+    "notes": "The Summit County – Akron 800MHz Regional Radio System, a 25-channel, 10-site simulcast P25 trunked system jointly owned by the County of Summit and the City of Akron, carries more than 80 public safety and public works departments. It is connected to MARCS as a Tier 4 partner, so MARCS interoperability is available while the county system remains locally operated. Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
     "sources": [
      {
       "source_id": "oh-local-gov",
@@ -986,6 +1886,15 @@
       "verified_at": "2026-12-04",
       "confidence": 90,
       "notes": "The Summit County Division of Public Safety page describes the system's ownership, governance, technology and Tier 4 MARCS connection."
+     },
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
      }
     ],
     "assessed_at": "2026-12-04"
@@ -998,9 +1907,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1010,9 +1931,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1022,9 +1955,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1034,9 +1979,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1046,9 +2003,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1058,9 +2027,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1070,9 +2051,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1082,9 +2075,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1094,9 +2099,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1106,9 +2123,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   },
   {
@@ -1118,9 +2147,21 @@
    "region": "US-OH",
    "kind": "county",
    "assessment": {
-    "status": "not_assessed",
-    "statewide_system_presence": "unknown",
-    "independent_systems": "unknown"
+    "status": "in_progress",
+    "statewide_system_presence": "present",
+    "independent_systems": "unknown",
+    "notes": "Ohio EMA's 2026 EOP confirms MARCS is in use in all 88 Ohio counties. County-specific independent systems and their current status remain a separate assessment.",
+    "sources": [
+     {
+      "source_id": "oh-ema-eop",
+      "source_ref": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/Ohio_EOP/ESF-2-Communications-and-Information-Technology.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "confidence": 95,
+      "notes": "Ohio EMA's 2026 EOP, ESF-2, page 6 states that MARCS is currently in use in all 88 Ohio counties. This confirms statewide-system presence only; it does not determine whether a county also has an independently operated system."
+     }
+    ]
    }
   }
  ]

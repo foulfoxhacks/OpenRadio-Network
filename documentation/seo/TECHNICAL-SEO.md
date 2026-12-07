@@ -45,9 +45,9 @@ Unknown pages return 404 with `noindex`. The audit treats any internal link ≥ 
 
 ## Social previews and brand assets
 
-- `/assets/brand/logo-mark.png` is the square emblem used in the header, favicon, Apple touch icon
+- `/assets/brand/logo-mark.svg` is the square emblem used in the header, favicon, Apple touch icon
   and Organization logo.
-- `/assets/brand/og-card.jpg` is a 1200×630 image with the complete OpenRadio wordmark. It is emitted
+- `/assets/brand/og-card.svg` is a 1200×630 image with the complete OpenRadio wordmark. It is emitted
   as absolute `og:image` and `twitter:image` URLs with MIME type, dimensions and alt text.
 - The two images are embedded in the Cloudflare Worker at build time and served from the same-origin
   asset route; the Worker must not depend on a local filesystem.

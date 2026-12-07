@@ -1,14 +1,16 @@
 //! FCC ULS public access files (pipe-delimited `.dat`, layouts from the FCC "ULS Database
-//! Definitions SQL") → per-county licence files for the directory. Only fields the source registry
-//! permits for `fcc-uls` are kept; licences held by individuals are skipped.
+//! Definitions SQL") → per-county license files for the directory. All active Land Mobile Private
+//! service codes are retained for entity licensees; individual licensees and contact fields are excluded.
 use serde::Serialize;
 use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::io::BufRead;
 
-/// Public-safety land-mobile radio services (FCC `uls_radio_service_codes.csv`).
-pub const PUBLIC_SAFETY: &[&str] = &["PW", "YW", "GP", "YP", "GF", "YF", "SG", "SY", "SL", "QM"];
-/// Services licensed as trunked systems.
-pub const TRUNKED: &[&str] = &["YW", "YP", "YF", "SY"];
+/// FCC Land Mobile service codes whose definitions explicitly identify trunked operation.
+/// New or unknown service codes remain in the license data but are not asserted to be trunked.
+pub const TRUNKED: &[&str] = &[
+    "YA", "YB", "YC", "YD", "YE", "YF", "YG", "YI", "YJ", "YK", "YL", "YM", "YO", "YP", "YS", "SY",
+    "YU", "YW", "YX", "QT",
+];
 
 /// Calls `f` with the fields of every `kind` record of a `.dat` stream. Records start with a
 /// two-letter type and `|`; a line that does not is a continuation of a field that held a line break.
@@ -119,16 +121,17 @@ pub trait Tables {
     fn open(&self, table: &str) -> std::io::Result<Box<dyn BufRead + '_>>;
 }
 
-/// Active public-safety licences with at least one fixed location in `state` (`*` for every state,
-/// keyed `ST|COUNTY`), grouped by the
-/// upper-case county name ULS reports for that location. Each county gets only its own locations
-/// and their frequencies.
+/// Active non-individual Land Mobile Private entity licenses with at least one fixed location in
+/// `state` (`*` for every state), keyed `ST|COUNTY`, grouped by the upper-case county name ULS
+/// reports for that location. Each county gets only its own locations and their frequencies.
 pub fn by_county(f: &impl Tables, state: &str) -> std::io::Result<BTreeMap<String, Vec<License>>> {
     type Key = (String, u32);
     // HD: 1 usi, 4 call_sign, 5 license_status, 6 radio_service_code, 7 grant, 8 expired.
     let mut hd: HashMap<String, [String; 4]> = HashMap::new();
     each(f.open("HD")?, "HD", |r| {
-        if col(r, 5) == "A" && PUBLIC_SAFETY.contains(&col(r, 6)) {
+        // The archive itself is the Land Mobile Private service family. Keep every active
+        // service code here; the caller separately excludes individual licensees from EN.dat.
+        if col(r, 5) == "A" {
             hd.insert(
                 col(r, 1).into(),
                 [col(r, 4), col(r, 6), col(r, 7), col(r, 8)].map(String::from),
@@ -199,6 +202,11 @@ pub fn by_county(f: &impl Tables, state: &str) -> std::io::Result<BTreeMap<Strin
         let Some((county, loc)) = lo.get(&k) else {
             return;
         };
+        // Only publish entity licensees with a matching EN licensee row. Do not expose individual
+        // license holders or synthesize a name when the entity record is absent.
+        if !en.contains_key(&k.0) {
+            return;
+        }
         let [call, svc, granted, expires] = &hd[&k.0];
         let lic = out
             .entry(county.clone())
