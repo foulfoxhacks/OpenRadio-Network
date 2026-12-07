@@ -57,6 +57,13 @@ jobs:
         if: steps.cfg.outputs.ready == 'true'
         with:
           node-version: 22
+      - uses: actions/setup-python@v6
+        if: steps.cfg.outputs.ready == 'true'
+        with:
+          python-version: "3.12"
+      - name: Install Census spatial dependencies
+        if: steps.cfg.outputs.ready == 'true'
+        run: python -m pip install --disable-pip-version-check pyshp "shapely>=2.0"
       - name: ULS week
         if: steps.cfg.outputs.ready == 'true'
         id: week
@@ -78,6 +85,20 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           cargo run -q --release -p openradio-uls -- "$RUNNER_TEMP/uls" --state ALL --as-of "$as_of" --out "$RUNNER_TEMP/uls-out" 2> uls.log || { cat uls.log; exit 1; }
           tail -1 uls.log
+          mkdir -p "$RUNNER_TEMP/tiger"
+          curl -fSL --retry 4 --retry-delay 5 --retry-all-errors \
+            -o "$RUNNER_TEMP/tl_2025_us_county.zip" \
+            https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip
+          sha256sum "$RUNNER_TEMP/tl_2025_us_county.zip" | tee "$RUNNER_TEMP/tiger/tiger-sha256.txt"
+          unzip -q -o "$RUNNER_TEMP/tl_2025_us_county.zip" -d "$RUNNER_TEMP/tiger"
+          python tools/uls/resolve_unmatched.py \
+            --unmatched "$RUNNER_TEMP/uls-out/unmatched-licenses.json" \
+            --licenses-dir "$RUNNER_TEMP/uls-out/licenses" \
+            --seed data/seed \
+            --shapefile "$RUNNER_TEMP/tiger/tl_2025_us_county.shp" \
+            --report "$RUNNER_TEMP/tiger/county-resolution-report.json" \
+            2>&1 | tee "$RUNNER_TEMP/tiger/county-resolution.log"
+          rm -f "$RUNNER_TEMP/tl_2025_us_county.zip"
           cargo run -q --release -p openradio-api --bin license-data -- "$RUNNER_TEMP/uls-out" "$RUNNER_TEMP/data"
           cp -r data/geo "$RUNNER_TEMP/data/geo"  # ZIP, place and map files (tools/census/geo.py)
           echo "OPENRADIO_LICENSE_DATA=$RUNNER_TEMP/data" >> "$GITHUB_ENV"
