@@ -74,9 +74,10 @@ jobs:
         with:
           path: ${{ runner.temp }}/uls-zip
           key: uls-l_LMpriv-${{ steps.week.outputs.week }}
-      - name: Build national licence data
+      - name: Build and reconcile national licence data
         if: steps.cfg.outputs.ready == 'true'
         run: |
+          set -euo pipefail
           mkdir -p "$RUNNER_TEMP/uls-zip" "$RUNNER_TEMP/uls" && cd "$RUNNER_TEMP/uls"
           z="$RUNNER_TEMP/uls-zip/l_LMpriv.zip"
           [ -f "$z" ] || curl -fsS --retry 3 -o "$z" https://data.fcc.gov/download/pub/uls/complete/l_LMpriv.zip
