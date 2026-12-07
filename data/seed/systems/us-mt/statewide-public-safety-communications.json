@@ -1,0 +1,25 @@
+{
+  "id": "us-mt-statewide-public-safety-communications",
+  "slug": "statewide-public-safety-communications",
+  "name": "Montana Statewide Public Safety Communications System",
+  "region": "US-MT",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Montana Department of Justice, Statewide Public Safety Communications Program",
+  "description": "Montana's statewide public-safety radio communications system. The 2024 report to the Law and Justice Interim Committee records 74 radio tower sites and 15 dispatch centers, serving city, county, state, Tribal and federal agencies across Montana for EMS, fire, law enforcement, military and public works. The report's coverage map distinguishes operational, conventional-use, future and unknown sites. Individual site rows and county-wide coverage are not inferred from the aggregate inventory or map.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://archive.legmt.gov/content/Publications/services/2024-agency-reports/2024%20_Report_to_LJ_Interm_Comittee_on_Statewide_Public_Safety_Communications.pdf#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 95,
+      "notes": "Montana 2024 Report to the Law and Justice Interim Committee, page 1, identifies 74 tower sites and 15 dispatch centers and describes statewide public-safety agency use. Pages 2–3 document expansion and distinguish site/coverage statuses."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

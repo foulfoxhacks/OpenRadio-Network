@@ -1,0 +1,34 @@
+{
+  "id": "us-nv-nsrs",
+  "slug": "nsrs",
+  "name": "Nevada Shared Radio System (NSRS)",
+  "region": "US-NV",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Nevada Department of Transportation, Traffic Operations Technology Services",
+  "description": "Nevada's shared land-mobile-radio system, maintained by NDOT's Traffic Operations Technology Services. NDOT reports more than 75 radio towers throughout the state serving agencies that include the Highway Patrol, local law enforcement and emergency-service organizations. The system has been undergoing a P25 upgrade; this record leaves the current protocol unclassified until a current official technical specification confirms the deployed air interface. No individual site records are inferred from the tower count.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.dot.nv.gov/doing-business/about-ndot/ndot-divisions/operations/traffic-operations/traffic-operations-technology-services-tots",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 95,
+      "notes": "Nevada DOT TOTS page identifies the NSRS team and says it builds, maintains and supports more than 75 radio towers throughout Nevada for public-safety agencies."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.oem.nv.gov/agency-portfolio-sections-programs/mission-support-portfolio/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 85,
+      "notes": "Nevada OEM describes coordinating agency radio communications through NSRS alongside VHF, UHF and federal shared frequencies."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

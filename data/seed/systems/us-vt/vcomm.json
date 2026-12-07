@@ -1,0 +1,34 @@
+{
+  "id": "us-vt-vcomm",
+  "slug": "vcomm",
+  "name": "VCOMM (Vermont Communications System)",
+  "region": "US-VT",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Vermont Department of Public Safety, Radio Technology Services",
+  "description": "A statewide VHF/UHF interoperability radio system connecting first responders in Vermont's coverage area to the Williston and Westminster dispatch centers. Vermont Radio Technology Services describes VCOMM as an alternate operability path when an agency's primary land-mobile-radio system is unavailable. It is an interoperability system, not a complete inventory of Vermont's separate local police, fire and EMS radio networks.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://rts.vermont.gov/vcomm",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 90,
+      "notes": "Vermont DPS Radio Technology Services describes VCOMM's VHF/UHF interoperability purpose, coverage area and dispatch-center connection."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://rts.vermont.gov/about-rts",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 85,
+      "notes": "RTS is the state unit responsible for radio and communication infrastructure supporting state and local first-responder agencies."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}
