@@ -13,6 +13,7 @@ This change adds six state-operated or state-coordinated radio/interoperability 
 | Ohio | Summit County–Akron 800 MHz Regional Radio System | Ten-site, 25-channel P25 simulcast network; independently operated and linked to MARCS |
 | Ohio | Greater Cleveland Radio Communications Network | City-operated 800 MHz regional network serving Cleveland agencies and outside entities |
 | Ohio | Parma System | County-confirmed local system; technical details not published in the cited source |
+| Ohio | Lucas County 800 MHz Public Safety Radio System | Countywide 800 MHz system used by fire/rescue departments and extending to outside agencies |
 
 ## Publication and accuracy rules
 

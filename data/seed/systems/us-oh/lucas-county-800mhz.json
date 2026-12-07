@@ -1,0 +1,36 @@
+{
+  "id": "us-oh-lucas-county-800mhz",
+  "slug": "lucas-county-800mhz-radio-system",
+  "name": "Lucas County 800 MHz Public Safety Radio System",
+  "region": "US-OH",
+  "scope": "regional",
+  "protocol": "unknown",
+  "counties": [
+    "lucas-county"
+  ],
+  "operator": "Lucas County Sheriff's Office",
+  "description": "A countywide 800 MHz interoperable public-safety radio system used by Lucas County fire and rescue departments and extending to public-safety agencies outside the county. Lucas County's 2023 Popular Annual Financial Report identifies the Sheriff's Office as operating the countywide communications system; the 2026 Emergency Operations Plan confirms all county fire and rescue departments use the system. The cited public sources do not provide a complete site or talkgroup inventory, so none are inferred.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://www.co.lucas.oh.us/DocumentCenter/View/92716/2026-EOP#page=111",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 95,
+      "notes": "Lucas County/City of Toledo 2026 Emergency Operations Plan states that all fire and rescue departments use the Lucas County 800 MHz radio system and that it extends to public-safety agencies outside the county."
+    },
+    {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://www.co.lucas.oh.us/DocumentCenter/View/87530/2023-PAFR#page=8",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 95,
+      "notes": "Lucas County 2023 Popular Annual Financial Report identifies the Sheriff's Office as operating the countywide communications system, an 800 MHz interoperable public-safety radio system."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}
