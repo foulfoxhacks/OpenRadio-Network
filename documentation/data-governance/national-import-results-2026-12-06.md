@@ -97,4 +97,32 @@ The attempted download of the Ohio DAS FY26 HVAC site workbook was unavailable. 
 
 Only official FCC and Census public datasets were used in this build. No RadioReference or Broadcastify directory tables, talkgroup lists, or audio were copied into the artifact. Those sources remain blocked by the repository's source policy until a written license permits the intended acquisition, storage, and redistribution.
 
-The output is suitable for review and further enrichment. It has **not** been published to the production site, and no production settings or data stores were changed.
+At the time this staging run completed on 2026-12-06, the artifact had not been published to production. The subsequent production release is recorded below.
+
+## Production publication — 2026-12-07
+
+After PR [#22](https://github.com/foulfoxhacks/OpenRadio-Network/pull/22) was merged, the production workflow [47832401489](https://github.com/foulfoxhacks/OpenRadio-Network/actions/runs/47832401489) rebuilt the FCC ULS dataset from the official FCC archive, deployed the `openradio-data` static-data Worker, and deployed the OpenRadio site Worker.
+
+The production build reported:
+
+| Measure | Result |
+|---|---:|
+| County files | 3,227 |
+| County-level licence entries | 358,015 |
+| Frequency rows | 1,700,356 |
+| Derived data files | 11,065 |
+| Unmatched licence entries retained by importer | 181 |
+
+All production smoke-test routes returned HTTP 200: health, homepage, Ohio directory, systems API, main sitemap, national licence sitemap, and a licence detail page. IndexNow accepted 3,333 URLs with HTTP 200.
+
+### Reconciliation follow-up
+
+The first production release did not yet run the Census TIGER/Line point-in-polygon reconciliation used by the staging bootstrap. The 181 unmatched records were retained in the runner's unmatched file but were not included in county indexes. The production workflow is being updated to apply the same strict resolver before deriving public indexes: only a unique county-polygon match is assigned; ambiguous, missing-coordinate, and outside-polygon records remain unresolved.
+
+### Publication boundaries
+
+- FCC ULS county-level licence indexes are published through `openradio-data`.
+- The 61 FCC ASR state/territory shards remain review-only; they are not yet exposed through the public directory.
+- The Ohio DAS HVAC workbook was unavailable, so no candidate site rows were fabricated or published.
+- No RadioReference or Broadcastify directory data, talkgroups, or audio were copied or published.
+- FCC licence records do not establish current on-air use, control-channel roles, talkgroup IDs, or radio-system topology.
