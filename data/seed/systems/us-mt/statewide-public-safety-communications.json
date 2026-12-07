@@ -25,7 +25,7 @@
     "jefferson-county"
   ],
   "operator": "Montana Department of Justice, Statewide Public Safety Communications Program",
-  "description": "Montana's statewide public-safety radio communications system. The 2024 report to the Law and Justice Interim Committee records 74 radio tower sites and 15 dispatch centers, serving city, county, state, Tribal and federal agencies across Montana for EMS, fire, law enforcement, military and public works. The report's coverage map distinguishes operational, conventional-use, future and unknown sites. Individual site rows and county-wide coverage are not inferred from the aggregate inventory or map. The record associates only the 17 counties explicitly named in the report as having statewide dispatch equipment or documented extensive use; it does not imply that unlisted counties lack coverage.",
+  "description": "Montana's statewide public-safety radio communications system. The 2024 report to the Law and Justice Interim Committee records 74 radio tower sites and 15 dispatch centers, serving city, county, state, Tribal and federal agencies across Montana for EMS, fire, law enforcement, military and public works. The report's coverage map distinguishes operational, conventional-use, future and unknown sites. Individual site rows and county-wide coverage are not inferred from the aggregate inventory or map. The record associates only the 17 counties explicitly named in the report as having statewide dispatch equipment or documented extensive use; it does not imply that unlisted counties lack coverage. The 2025 program primer states that the system does not yet cover every part of Montana; proposed Phase II and Phase III expansion areas are not treated as current coverage.",
   "verification": "official_source",
   "provenance": [
     {
@@ -45,6 +45,15 @@
       "verified_at": "2026-12-07",
       "confidence": 90,
       "notes": "County associations are limited to jurisdictions explicitly named as having statewide-system dispatch equipment or documented extensive statewide-system use: Richland, Roosevelt, Yellowstone (Billings), Big Horn, Flathead, Hill, Blaine, Fergus, Judith Basin, Petroleum, Lewis and Clark, Cascade (Great Falls), Broadwater, Pondera, Silver Bow (Butte-Silver Bow), Valley and Jefferson. This is not a complete county coverage list."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://archive.legmt.gov/content/Committees/Interim/2025-2026/LGIC/9_25_2025/3-SPSCS_Primer.pdf#page=7",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 95,
+      "notes": "Montana's 2025 Statewide Public Safety Communications System primer distinguishes current coverage from proposed Phase II and Phase III expansion and explicitly notes that the system does not currently cover every part of the state. Proposed coverage is not included as operational coverage."
     }
   ],
   "sites": [],
