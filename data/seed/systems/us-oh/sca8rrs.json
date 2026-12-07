@@ -1,0 +1,36 @@
+{
+  "id": "us-oh-sca8rrs",
+  "slug": "summit-county-akron-800mhz-regional-radio-system",
+  "name": "Summit County–Akron 800 MHz Regional Radio System (SCA8RRS)",
+  "region": "US-OH",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "summit-county"
+  ],
+  "operator": "Summit County and City of Akron",
+  "description": "A ten-site, twenty-five-channel P25 simulcast trunked radio system jointly owned and operated by Summit County and the City of Akron. The county describes it as providing mission-critical voice and data communications to more than 80 public-safety and public-works departments throughout Summit County, supporting more than 6,000 digital radios. SCA8RRS is connected to Ohio MARCS as a Tier 4 partner but remains a separately operated regional system. Individual site identities and talkgroups are not inferred from aggregate counts.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://co.summitoh.net/departments/Akron-800MHz-Regional-Radio-System.html",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 98,
+      "notes": "Summit County's official system page identifies the county/city partnership, ten sites, twenty-five-channel simulcast P25 trunked technology, 6,000+ radios, 80+ departments and Tier 4 MARCS connection."
+    },
+    {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://co.summitoh.net/files-generic/24810/file/2026-summit-county-final-operating-budget.pdf#page=120",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 95,
+      "notes": "The 2026 Summit County operating budget independently describes the SCA8RRS as a ten-site, twenty-five-channel P25 simulcast system, jointly owned and operated by Summit County and Akron."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

@@ -1,0 +1,34 @@
+{
+  "id": "us-hi-hiwin",
+  "slug": "hiwin",
+  "name": "Hawaiʻi Wireless Interoperability Network (HIWIN)",
+  "region": "US-HI",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Hawaiʻi Office of Enterprise Technology Services",
+  "description": "A statewide land-mobile-radio network supporting state government first responders and state agencies. Hawaiʻi's emergency communications annex describes HIWIN as a survivable radio network that can provide interoperability between state government emergency personnel and first-responder networks operated by the individual counties. The official HIWIN site describes more than 45 remote radio facilities. Individual site identities, coordinates, talkgroups and county-by-county coverage are not inferred from those aggregate statements.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dod.hawaii.gov/hiema/files/2022/04/22-0412-State-Emergency-Support-Function-SESF-2-Communications-Annex.pdf#page=7",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 90,
+      "notes": "Hawaiʻi Emergency Support Function 2 annex (February 2022), page 7, identifies HIWIN as a statewide land-mobile-radio network supporting state government first responders and agencies, with interoperability to county first-responder networks."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://hiwin.hawaii.gov/what-is-hiwin/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 90,
+      "notes": "Official HIWIN overview describes more than 45 remote radio facilities. This aggregate figure is recorded in the description only; no individual site rows are inferred."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

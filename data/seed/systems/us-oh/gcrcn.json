@@ -1,0 +1,36 @@
+{
+  "id": "us-oh-gcrcn",
+  "slug": "gcrcn",
+  "name": "Greater Cleveland Radio Communications Network (GCRCN)",
+  "region": "US-OH",
+  "scope": "regional",
+  "protocol": "unknown",
+  "counties": [
+    "cuyahoga-county"
+  ],
+  "operator": "City of Cleveland, Office of Radio Communications",
+  "description": "A regional 800 MHz two-way radio network operated and maintained by the City of Cleveland Office of Radio Communications for city-wide agencies and outside entities. Cuyahoga County's Office of Emergency Management identifies GCRCN as one of the three main radio systems used by public-safety forces in the county. The cited official sources do not provide a complete site inventory or public talkgroup list; none are inferred.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://cuyahogacounty.gov/ready/1st-responders/radios",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 95,
+      "notes": "Cuyahoga County OEM identifies GCRCN as one of the three main radio systems in the county and says most public-safety forces use at least one of the listed systems."
+    },
+    {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/documents/2026-Mayors_Estimate.pdf#page=372",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 95,
+      "notes": "The City of Cleveland 2026 Mayor's Estimate describes the Office of Radio Communications' operation and oversight of GCRCN and its 800 MHz two-way radio services for city-wide agencies and outside entities."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

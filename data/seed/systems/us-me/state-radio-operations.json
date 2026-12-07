@@ -1,0 +1,25 @@
+{
+  "id": "us-me-state-radio-operations",
+  "slug": "state-radio-operations",
+  "name": "Maine State Government Radio Operations",
+  "region": "US-ME",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Maine Office of Information Technology",
+  "description": "Maine's state radio operations service provides mission-critical land-mobile-radio communications for state government public-safety and public-service agencies and interoperability with local partners statewide. The Office of Information Technology maintains radios, dispatch centers, sites and the radio network. The public service description does not identify individual systems, site locations, talkgroups or a specific air-interface protocol.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.maine.gov/oit/service-catalog/network-voice-radio/radio-operations",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 90,
+      "notes": "Maine IT Radio Operations service page identifies the statewide state-government radio service, local-partner interoperability, and maintenance of radio network infrastructure."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

@@ -116,14 +116,29 @@ async fn pagination_and_filters() {
         ),
         (8, Some(10))
     );
+    let marcs = json("/api/v1/systems?state=OH&q=marcs").await;
     assert_eq!(
-        json("/api/v1/systems?state=OH&q=marcs").await["meta"]["total"],
-        1
+        marcs["meta"]["total"], 2,
+        "MARCS and its Tier 4 regional partner"
     );
-    assert_eq!(
-        json("/api/v1/systems?region=US-OH").await["meta"]["total"],
-        1
-    );
+    let ohio_systems = json("/api/v1/systems?region=US-OH&limit=100").await;
+    assert_eq!(ohio_systems["meta"]["total"], 5);
+    let ohio_ids: Vec<&str> = ohio_systems["data"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter_map(|s| s["id"].as_str())
+        .collect();
+    for id in [
+        "us-oh-marcs-ip",
+        "us-oh-sca8rrs",
+        "us-oh-gcrcn",
+        "us-oh-parma-system",
+        "us-oh-lucas-county-800mhz",
+    ] {
+        assert!(ohio_ids.contains(&id), "missing Ohio system {id}");
+    }
+    assert_eq!(json("/api/v1/systems?limit=100").await["meta"]["total"], 50);
     assert_eq!(
         json("/api/v1/systems?region=US-XX").await["meta"]["total"],
         0

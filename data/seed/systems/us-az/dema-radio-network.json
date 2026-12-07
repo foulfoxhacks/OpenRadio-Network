@@ -1,0 +1,25 @@
+{
+  "id": "us-az-dema-radio-network",
+  "slug": "dema-radio-network",
+  "name": "Arizona Department of Emergency and Military Affairs Radio Network",
+  "region": "US-AZ",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Arizona Department of Emergency and Military Affairs, Communications Section",
+  "description": "A statewide VHF radio system operated by the Arizona Department of Emergency and Military Affairs. The agency describes repeaters at nine mountain-top sites linked by microwave, providing substantial in-state coverage. The system is used for the Emergency Alert System, Amber alerts, and Arizona Army National Guard ground and aviation communications. Individual site coordinates and talkgroups are not published in the cited overview and are not inferred.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dema.az.gov/emergency-management-landing-page/logistics-and-mutual-aid/communications",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-07",
+      "verified_at": "2026-12-07",
+      "confidence": 90,
+      "notes": "Arizona DEMA Communications page identifies the DEMA Radio Network as VHF, describes nine mountain-top repeater sites linked by microwave, and documents its EAS, Amber alert and Army National Guard uses."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}
