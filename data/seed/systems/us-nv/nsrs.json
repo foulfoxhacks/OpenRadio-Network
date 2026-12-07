@@ -7,7 +7,7 @@
   "protocol": "unknown",
   "counties": [],
   "operator": "Nevada Department of Transportation, Traffic Operations Technology Services",
-  "description": "Nevada's shared land-mobile-radio system, maintained by NDOT's Traffic Operations Technology Services. NDOT reports more than 75 radio towers throughout the state serving agencies that include the Highway Patrol, local law enforcement and emergency-service organizations. The system has been undergoing a P25 upgrade; this record leaves the current protocol unclassified until a current official technical specification confirms the deployed air interface. No individual site records are inferred from the tower count.",
+  "description": "Nevada's shared land-mobile-radio system, maintained by NDOT's Traffic Operations Technology Services. NDOT reports more than 75 radio towers throughout the state serving agencies that include the Highway Patrol, local law enforcement and emergency-service organizations. The cited official pages do not specify the current air-interface protocol, so it remains unclassified. No individual site records are inferred from the tower count.",
   "verification": "official_source",
   "provenance": [
     {
