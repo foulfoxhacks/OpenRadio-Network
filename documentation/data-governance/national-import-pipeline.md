@@ -171,3 +171,8 @@ public-safety radio, MARCS, or any other particular radio system. Keep ASR
 structures separate from radio-system sites and use proximity only to propose
 a candidate match for independent verification. The bootstrap writes ASR
 shards to a review artifact; it does not publish them to production.
+
+
+## Latest completed staging run
+
+See [National import results — 2026-12-06](national-import-results-2026-12-06.md) for the successful national FCC ULS and ASR build, county reconciliation results, focused Ohio exports, artifact details, and publication limitations. The run remains review-only; no production deployment or canonical seed replacement occurred.
