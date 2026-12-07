@@ -347,5 +347,31 @@
     "attribution": null,
     "rate_limit_per_minute": 1,
     "last_policy_review": "2026-12-03"
+  },
+  {
+    "id": "oh-das-sheriff-comm-status",
+    "name": "Ohio DAS Ohio Sheriff Communication Status map",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "County-level communication classifications published by the Ohio Department of Administrative Services in official legislative budget testimony"
+    },
+    "homepage": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_wm_1/meetings/cmte_h_wm_1_2025-02-26-1130_141/testimony/1774/das.pdf#page=4",
+    "license": "Facts from official Ohio government publication; cite the document and map date",
+    "permitted_fields": [
+      "county",
+      "assessment_status",
+      "statewide_system_presence",
+      "independent_systems",
+      "notes"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Ohio Department of Administrative Services, Ohio Sheriff Communication Status map, last updated 2025-02-25",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-07",
+    "notes": "The map classifies sheriff communications as MARCS SYSTEM, NON-MARCS, MARCS AND ANOTHER SYSTEM, or IN PROGRESS. It is not a complete inventory of every radio system, agency, or talkgroup in each county. Use NON-MARCS and MARCS AND ANOTHER SYSTEM only as evidence that an independent sheriff communications system is present; do not infer absence of other systems from MARCS SYSTEM."
   }
 ]
