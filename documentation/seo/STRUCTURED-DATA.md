@@ -5,7 +5,7 @@ Every page emits one JSON-LD `@graph` (see `web::render`):
 | Node | When | Key properties |
 |---|---|---|
 | `Organization` `#publisher` | always | name FoulFoxHacks, url, sameAs repo |
-| `WebSite` `#website` | always | publisher |
+| `WebSite` `#website` | always | publisher, branded social image, `SearchAction` targeting the public directory search |
 | `WebPage` | always | name, description, isPartOf, publisher, breadcrumb, dateModified (when known) |
 | `BreadcrumbList` | always | mirrors the visible breadcrumb |
 | `Country` | country pages | name, identifier (ISO 3166-1) |
