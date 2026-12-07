@@ -2,9 +2,10 @@
 //!
 //! Reads `HD.dat`, `EN.dat`, `LO.dat`, `FR.dat` and `EM.dat` extracted from the FCC ULS licence
 //! download `l_LMpriv.zip` (https://data.fcc.gov/download/pub/uls/complete/) and writes
-//! `<out>/licenses/<region>/<county-slug>.json` for every county with an active public-safety licence
-//! location. `--state ALL` reads every region in one pass. County names are matched against the
-//! Census county lists in `<seed>/regions`; unmatched ULS county names are reported and skipped.
+//! `<out>/licenses/<region>/<county-slug>.json` for every county with active non-individual
+//! Land Mobile Private license locations. `--state ALL` reads every region in one pass. County names
+//! are matched against the Census county lists in `<seed>/regions`; unmatched records are preserved
+//! separately in `<out>/unmatched-licenses.json` for later geographic reconciliation.
 use std::{collections::HashMap, fs, io::BufReader, path::PathBuf};
 
 struct Dir(PathBuf);
@@ -84,7 +85,8 @@ fn main() {
     }
     let filter = if state == "ALL" { "*" } else { state.as_str() };
     let data = openradio_uls::by_county(&Dir(dir.into()), filter).expect("read ULS tables");
-    let (mut files, mut lic, mut freqs, mut skipped) = (0, 0, 0, 0);
+    let (mut files, mut lic, mut freqs, mut unmatched_count) = (0, 0, 0, 0);
+    let mut unmatched = Vec::new();
     let mut merged: HashMap<(String, String, String), Vec<openradio_uls::License>> = HashMap::new();
     for (key, licenses) in data {
         let (st, name) = key
@@ -105,11 +107,17 @@ fn main() {
             .or_else(|| by_name.get(&(st.to_string(), n.trim_end_matches("COUNTY").to_string())))
             .or_else(|| by_name.get(&(st.to_string(), format!("{n}ISLAND"))));
         let Some(v) = hit else {
-            skipped += licenses.len();
+            unmatched_count += licenses.len();
             eprintln!(
-                "skipped unmatched ULS county {st} {name:?} ({} licences)",
+                "preserved unmatched ULS county {st} {name:?} ({} licences)",
                 licenses.len()
             );
+            unmatched.push(serde_json::json!({
+                "state": st,
+                "source_county": name,
+                "license_count": licenses.len(),
+                "licenses": licenses
+            }));
             continue;
         };
         merged.entry(v.clone()).or_default().extend(licenses);
@@ -127,7 +135,21 @@ fn main() {
         .unwrap();
         files += 1;
     }
+    fs::create_dir_all(&out_root).unwrap();
+    let unmatched_json = serde_json::to_string_pretty(&serde_json::json!({
+        "source_id": "fcc-uls",
+        "dataset": "l_LMpriv",
+        "as_of": as_of,
+        "unmatched_license_count": unmatched_count,
+        "entries": unmatched
+    }))
+    .unwrap();
+    fs::write(
+        out_root.join("unmatched-licenses.json"),
+        format!("{unmatched_json}\n"),
+    )
+    .unwrap();
     eprintln!(
-        "wrote {files} county files: {lic} licence entries, {freqs} frequency rows; {skipped} licence entries unmatched"
+        "wrote {files} county files: {lic} licence entries, {freqs} frequency rows; preserved {unmatched_count} unmatched licence entries in unmatched-licenses.json"
     );
 }

@@ -79,6 +79,33 @@ async fn ohio_has_88_counties_and_every_assessment_is_cited() {
     );
 }
 
+#[test]
+fn ohio_marcs_presence_is_cited_for_all_88_counties() {
+    let st = store();
+    let ohio: Vec<_> = st.counties.iter().filter(|c| c.region == "US-OH").collect();
+    assert_eq!(ohio.len(), 88);
+    assert!(
+        ohio.iter()
+            .all(|c| c.assessment.statewide_system_presence == openradio_types::Presence::Present)
+    );
+    assert!(
+        ohio.iter()
+            .all(|c| c.assessment.status != openradio_types::AssessmentStatus::NotAssessed)
+    );
+    assert!(ohio.iter().all(|c| {
+        c.assessment
+            .sources
+            .iter()
+            .any(|p| p.source_id == "oh-ema-eop")
+    }));
+    let marcs = st
+        .systems
+        .iter()
+        .find(|s| s.id == "us-oh-marcs-ip")
+        .expect("MARCS-IP");
+    assert_eq!(marcs.counties.len(), 88);
+    assert!(ohio.iter().all(|c| marcs.counties.contains(&c.slug)));
+}
 #[tokio::test]
 async fn pagination_and_filters() {
     let v = json("/api/v1/regions/us-oh/children?limit=10&offset=80").await;
@@ -242,15 +269,22 @@ async fn pages_are_crawlable_and_thin_pages_noindexed() {
         !county.contains("noindex") && county.contains(r#"id="licences""#),
         "county with FCC licence records is indexable"
     );
-    // Thin-page rule: the same county without any records falls back to noindex.
+    // Thin-page rule: a county with neither published systems nor license records is noindex.
     let mut thin = store();
+    let thin_county = thin
+        .counties
+        .iter()
+        .find(|c| c.region != "US-OH" && thin.systems.iter().all(|s| s.region != c.region))
+        .expect("a county without a published system");
+    let thin_path = thin.county_path(thin_county);
+    let thin_key = format!("{}/{}", thin_county.region, thin_county.slug);
     let mut sum = (*thin.lic.summary).clone();
-    sum.counties.remove("US-OH/adams-county");
+    sum.counties.remove(&thin_key);
     thin = thin.with_licences(openradio_api::licenses::Licences::new(
         sum,
         std::sync::Arc::new(openradio_api::licenses::Mem(Default::default())),
     ));
-    let (_, _, county) = get_with(thin, "/countries/united-states/ohio/adams-county/").await;
+    let (_, _, county) = get_with(thin, &thin_path).await;
     assert!(
         county.contains(r#"content="noindex,follow""#),
         "unassessed county without records must be noindex"
@@ -429,7 +463,7 @@ async fn coverage_filters_pagination_and_canonical_policy() {
     let (_, _, base) = get("/coverage/").await;
     assert!(base.contains("Showing 1–25 of 3234 counties"));
     assert!(!base.contains("noindex"));
-    let (status, _, filtered) = get("/coverage/?region=us-oh&q=39001&status=not_assessed").await;
+    let (status, _, filtered) = get("/coverage/?region=us-oh&q=39001&status=in_progress").await;
     assert_eq!(status, 200);
     assert!(filtered.contains("Adams County, Ohio"));
     assert!(filtered.contains("Showing 1–1 of 1 counties"));
@@ -440,10 +474,10 @@ async fn coverage_filters_pagination_and_canonical_policy() {
     assert!(no_match.contains("No counties match these filters."));
     let (_, _, assessed) = get("/coverage/?status=assessed").await;
     assert!(assessed.contains("Summit County, Ohio") && assessed.contains("Cuyahoga County, Ohio"));
-    let results = json("/api/v1/coverage?region=US-OH&q=39001&status=not_assessed").await;
+    let results = json("/api/v1/coverage?region=US-OH&q=39001&status=in_progress").await;
     assert_eq!(results["meta"]["total"], 1);
     assert_eq!(results["data"][0]["county"]["fips"], "39001");
-    assert_eq!(results["data"][0]["documented_systems"], 0);
+    assert_eq!(results["data"][0]["documented_systems"], 1);
     assert_eq!(results["meta"]["attribution"][0]["source"], "census-tiger");
     let (_, _, sitemap) = get("/sitemaps/pages.xml").await;
     assert!(sitemap.contains("/coverage/</loc>"));
@@ -460,7 +494,9 @@ async fn comparison_requires_two_distinct_records() {
     let (_, _, two) = get(&format!("{path}&right=US-OH%2Fgreene-county")).await;
     assert!(two.contains("Comparison results"));
     assert!(two.contains("39113") && two.contains("39057"));
-    assert!(two.contains("None documented") && two.contains("unknown"));
+    assert!(
+        two.contains("MARCS (Multi-Agency Radio Communication System)") && two.contains("unknown")
+    );
     assert!(two.contains("noindex,follow"));
 }
 

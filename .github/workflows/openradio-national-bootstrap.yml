@@ -1,0 +1,239 @@
+name: OpenRadio national data bootstrap (review only)
+
+on:
+  push:
+    branches:
+      - data/ohio-marcs-county-coverage
+    paths:
+      - .github/workflows/openradio-national-bootstrap.yml
+      - tools/uls/**
+      - tools/asr/**
+      - tools/marcs-sites/**
+      - packages/radio-schema/src/lib.rs
+      - data/seed/sources/registry.json
+      - data/seed/regions/us-oh/counties.json
+      - data/seed/systems/us-oh/marcs-ip.json
+
+permissions:
+  contents: read
+
+concurrency:
+  group: openradio-national-bootstrap
+  cancel-in-progress: true
+
+jobs:
+  stage:
+    name: Build national FCC license, ASR tower and Ohio site review artifacts
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install Python workbook reader
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Test data extractors
+        run: |
+          python -m pip install --disable-pip-version-check openpyxl pyshp "shapely>=2.0"
+          python -m unittest discover -s tools/marcs-sites -p 'test_*.py' -v
+          python -m unittest discover -s tools/asr -p 'test_*.py' -v
+          python -m unittest discover -s tools/uls -p 'test_*.py' -v
+
+      - name: Download official FCC ULS Land Mobile Private archive
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/uls" "$RUNNER_TEMP/uls-out" "$RUNNER_TEMP/data-out" "$RUNNER_TEMP/asr-out" "$RUNNER_TEMP/review"
+          cd "$RUNNER_TEMP/uls"
+          curl -fSL --retry 4 --retry-delay 5 --retry-all-errors \
+            -o l_LMpriv.zip \
+            https://data.fcc.gov/download/pub/uls/complete/l_LMpriv.zip
+          unzip -q -o l_LMpriv.zip HD.dat EN.dat LO.dat FR.dat EM.dat counts
+          raw_date="$(sed -n 's/^File Creation Date: //p' counts | head -1)"
+          test -n "$raw_date"
+          as_of="$(date -u -d "$raw_date" +%F)"
+          echo "AS_OF=$as_of" >> "$GITHUB_ENV"
+          sha256sum l_LMpriv.zip | tee "$RUNNER_TEMP/review/fcc-uls-sha256.txt"
+          echo "FCC ULS dataset date: $as_of"
+
+      - name: Test the expanded importer and API schema
+        run: cargo test --locked -p openradio-types -p openradio-uls
+
+      - name: Import every configured US region
+        run: |
+          set -euo pipefail
+          cargo run --locked --release -p openradio-uls -- \
+            "$RUNNER_TEMP/uls" --state ALL --as-of "$AS_OF" \
+            --seed data/seed --out "$RUNNER_TEMP/uls-out" \
+            2>&1 | tee "$RUNNER_TEMP/review/fcc-import.log"
+
+      - name: Resolve unmatched FCC county labels with Census TIGER coordinates
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/tiger"
+          curl -fSL --retry 4 --retry-delay 5 --retry-all-errors \
+            -o "$RUNNER_TEMP/tl_2025_us_county.zip" \
+            https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip
+          sha256sum "$RUNNER_TEMP/tl_2025_us_county.zip" | tee "$RUNNER_TEMP/review/census-tiger-sha256.txt"
+          unzip -q -o "$RUNNER_TEMP/tl_2025_us_county.zip" -d "$RUNNER_TEMP/tiger"
+          python tools/uls/resolve_unmatched.py \
+            --unmatched "$RUNNER_TEMP/uls-out/unmatched-licenses.json" \
+            --licenses-dir "$RUNNER_TEMP/uls-out/licenses" \
+            --seed data/seed \
+            --shapefile "$RUNNER_TEMP/tiger/tl_2025_us_county.shp" \
+            --report "$RUNNER_TEMP/review/county-resolution-report.json" \
+            2>&1 | tee "$RUNNER_TEMP/review/county-resolution.log"
+          cp "$RUNNER_TEMP/uls-out/unmatched-licenses.json" "$RUNNER_TEMP/review/unmatched-licenses.json"
+          rm -f "$RUNNER_TEMP/tl_2025_us_county.zip"
+
+      - name: Build national site-ready indexes
+        run: |
+          set -euo pipefail
+          cargo run --locked --release -p openradio-api --bin license-data -- \
+            "$RUNNER_TEMP/uls-out" "$RUNNER_TEMP/data-out" \
+            2>&1 | tee "$RUNNER_TEMP/review/license-data.log"
+          du -sh "$RUNNER_TEMP/uls-out" "$RUNNER_TEMP/data-out" | tee "$RUNNER_TEMP/review/data-sizes.txt"
+
+      - name: Download official FCC ASR registration archive
+        run: |
+          set -euo pipefail
+          curl -fSL --retry 4 --retry-delay 5 --retry-all-errors \
+            -o "$RUNNER_TEMP/r_tower.zip" \
+            https://data.fcc.gov/download/pub/uls/complete/r_tower.zip
+          sha256sum "$RUNNER_TEMP/r_tower.zip" | tee "$RUNNER_TEMP/review/fcc-asr-sha256.txt"
+
+      - name: Parse FCC ASR structures into separate state shards
+        run: |
+          set -euo pipefail
+          python tools/asr/import_asr.py \
+            --input "$RUNNER_TEMP/r_tower.zip" \
+            --seed data/seed \
+            --output "$RUNNER_TEMP/asr-out" \
+            --observed-at "$(date -u +%F)" \
+            2>&1 | tee "$RUNNER_TEMP/review/asr-import.log"
+          du -sh "$RUNNER_TEMP/asr-out" | tee "$RUNNER_TEMP/review/asr-data-size.txt"
+          # Do not retain or upload the raw FCC archive.
+          rm -f "$RUNNER_TEMP/r_tower.zip"
+
+      - name: Attempt Ohio DAS MARCS site workbook acquisition
+        env:
+          WORKBOOK_URL: https://govtribe.com/file/government-file/fy26-hvac-site-list-dot-xlsx
+        run: |
+          set -euo pipefail
+          workbook="$RUNNER_TEMP/FY26_HVAC_Site_list.xlsx"
+          report="$RUNNER_TEMP/review/marcs-workbook-acquisition.json"
+          if curl -fSL --retry 2 --retry-delay 3 --max-time 120 \
+              -A "Mozilla/5.0 OpenRadio public-record importer" \
+              "$WORKBOOK_URL" -o "$workbook" \
+              && python -c 'import sys,zipfile; sys.exit(0 if zipfile.is_zipfile(sys.argv[1]) else 1)' "$workbook"; then
+            python tools/marcs-sites/import_xlsx.py \
+              --input "$workbook" \
+              --counties data/seed/regions/us-oh/counties.json \
+              --output "$RUNNER_TEMP/review/marcs-sites-candidate.json" \
+              | tee "$RUNNER_TEMP/review/marcs-sites-summary.txt"
+            python - <<'PY'
+          import json, os
+          p=os.path.join(os.environ["RUNNER_TEMP"],"review","marcs-workbook-acquisition.json")
+          with open(p,"w",encoding="utf-8") as f:
+              json.dump({"status":"downloaded_and_parsed","source":"Ohio DAS FY26 HVAC site list","binary_retained":False,"publication":"review_only"},f,indent=2)
+          PY
+          else
+            rm -f "$workbook"
+            python - <<'PY'
+          import json, os
+          p=os.path.join(os.environ["RUNNER_TEMP"],"review","marcs-workbook-acquisition.json")
+          with open(p,"w",encoding="utf-8") as f:
+              json.dump({"status":"download_unavailable","source":"Ohio DAS FY26 HVAC site list","url":os.environ["WORKBOOK_URL"],"publication":"not_attempted","note":"The original workbook bytes were not returned by the public mirror. No rows were fabricated."},f,indent=2)
+          PY
+            echo "::warning::Ohio DAS workbook download unavailable; national FCC import will still be retained as an artifact."
+          fi
+          # The workbook contains HVAC serial numbers and contract details; never upload or retain it.
+          rm -f "$workbook"
+
+      - name: Write national import summary
+        run: |
+          python - <<'PY'
+          import glob, json, os
+          root=os.path.join(os.environ["RUNNER_TEMP"],"uls-out","licenses")
+          states=set(); counties=licenses=frequencies=locations=trunked=0
+          by_service={}
+          for path in glob.glob(os.path.join(root,"us-*","*.json")):
+              state=os.path.basename(os.path.dirname(path)).removeprefix("us-").upper()
+              states.add(state); counties+=1
+              with open(path,encoding="utf-8") as f: doc=json.load(f)
+              rows=doc.get("licenses",[])
+              licenses+=len(rows)
+              frequencies+=sum(len(x.get("frequencies",[])) for x in rows)
+              locations+=sum(len(x.get("locations",[])) for x in rows)
+              trunked+=sum(bool(x.get("trunked")) for x in rows)
+              for x in rows:
+                  code=x.get("service","unknown")
+                  by_service[code]=by_service.get(code,0)+1
+          out={
+            "source":"FCC ULS Land Mobile Private public-access archive (l_LMpriv.zip)",
+            "dataset_as_of":os.environ["AS_OF"],
+            "scope":"Active non-individual entity licensees across all service codes in the Land Mobile Private archive; no contact fields or individual licensees.",
+            "regions_with_records":sorted(states),
+            "region_count":len(states),
+            "county_files":counties,
+            "license_records":licenses,
+            "frequency_assignments":frequencies,
+            "location_records":locations,
+            "known_trunked_licenses":trunked,
+            "licenses_by_service_code":dict(sorted(by_service.items())),
+            "publication":"staging artifact only; no seed changes or deployment",
+            "limitations":[
+              "An FCC license is not proof that a frequency is currently in use.",
+              "A frequency assignment does not identify a trunked control channel without separate evidence.",
+              "FCC ULS does not provide talkgroup IDs or radio-system topology.",
+              "Site and county associations reflect ULS licensing locations and are not operational coverage assertions."
+            ]
+          }
+          unmatched_path=os.path.join(os.environ["RUNNER_TEMP"],"uls-out","unmatched-licenses.json")
+          if os.path.exists(unmatched_path):
+              with open(unmatched_path,encoding="utf-8") as f: unmatched=json.load(f)
+              entries=unmatched.get("entries",[])
+              out["unmatched_license_records"]=unmatched.get("unmatched_license_count",0)
+              out["unmatched_frequency_assignments"]=sum(len(x.get("frequencies",[])) for e in entries for x in e.get("licenses",[]))
+              out["unmatched_location_records"]=sum(len(x.get("locations",[])) for e in entries for x in e.get("licenses",[]))
+              out["unmatched_geographies"]=[{"state":e.get("state"),"source_county":e.get("source_county"),"licenses":e.get("license_count")} for e in entries]
+          asr_path=os.path.join(os.environ["RUNNER_TEMP"],"asr-out","asr-summary.json")
+          if os.path.exists(asr_path):
+              with open(asr_path,encoding="utf-8") as f: out["antenna_structure_summary"]=json.load(f)
+          path=os.path.join(os.environ["RUNNER_TEMP"],"review","fcc-national-import-summary.json")
+          with open(path,"w",encoding="utf-8") as f: json.dump(out,f,indent=2); f.write("\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("# OpenRadio national FCC inventory — staging only\n\n")
+              for k in ["dataset_as_of","region_count","county_files","license_records","frequency_assignments","location_records","known_trunked_licenses"]:
+                  value = f"{out[k]:,}" if isinstance(out[k], int) else out[k]
+                  f.write(f"- **{k.replace('_',' ').title()}:** {value}\n")
+              if "unmatched_license_records" in out:
+                  f.write(f"- **Unmatched license records retained for reconciliation:** {out['unmatched_license_records']:,}\n")
+              if "antenna_structure_summary" in out:
+                  asr=out["antenna_structure_summary"]
+                  f.write(f"- **FCC ASR registrations:** {asr['registrations']:,}\n")
+                  f.write(f"- **ASR registrations with coordinates:** {asr['with_coordinates']:,}\n")
+              f.write("\nThis artifact is not published. FCC license records are not proof of on-air use, system topology, or talkgroup identity. ASR records are not automatically linked to radio systems.\n")
+          PY
+
+      - name: Upload review artifacts (no raw HVAC workbook)
+        uses: actions/upload-artifact@v4
+        with:
+          name: openradio-national-bootstrap-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/data-out/
+            ${{ runner.temp }}/asr-out/
+            ${{ runner.temp }}/review/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 1
