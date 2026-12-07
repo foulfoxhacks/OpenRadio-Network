@@ -116,11 +116,12 @@ async fn pagination_and_filters() {
         ),
         (8, Some(10))
     );
-    let marcs = json("/api/v1/systems?state=OH&q=marcs").await;
-    assert_eq!(
-        marcs["meta"]["total"], 2,
-        "MARCS and its Tier 4 regional partner"
-    );
+    // The API searches names and slugs, so a MARCS mention in a description is not a hit.
+    for (query, id) in [("marcs", "us-oh-marcs-ip"), ("sca8rrs", "us-oh-sca8rrs")] {
+        let hits = json(&format!("/api/v1/systems?state=OH&q={query}")).await;
+        assert_eq!(hits["meta"]["total"], 1, "query: {query}");
+        assert_eq!(hits["data"][0]["id"], id, "query: {query}");
+    }
     let ohio_systems = json("/api/v1/systems?region=US-OH&limit=100").await;
     assert_eq!(ohio_systems["meta"]["total"], 5);
     let ohio_ids: Vec<&str> = ohio_systems["data"]
