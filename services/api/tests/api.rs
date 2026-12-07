@@ -117,7 +117,10 @@ async fn pagination_and_filters() {
         (8, Some(10))
     );
     let marcs = json("/api/v1/systems?state=OH&q=marcs").await;
-    assert_eq!(marcs["meta"]["total"], 2, "MARCS and its Tier 4 regional partner");
+    assert_eq!(
+        marcs["meta"]["total"], 2,
+        "MARCS and its Tier 4 regional partner"
+    );
     let ohio_systems = json("/api/v1/systems?region=US-OH&limit=100").await;
     assert_eq!(ohio_systems["meta"]["total"], 5);
     let ohio_ids: Vec<&str> = ohio_systems["data"]
