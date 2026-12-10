@@ -330,6 +330,12 @@ async fn seed_site_passes_release_blocking_audit() {
         .into_iter()
         .map(|e| e.path)
         .collect();
+    // One licence page per callsign in the licence data; the weekly FCC refresh changes this count.
+    let mut callsigns = 0;
+    for r in st.lic.regions() {
+        callsigns += st.lic.callsigns(r).await.len();
+    }
+    assert!(callsigns > 0, "licence fixture has callsigns");
     let report = audit::run(router(st), BASE, &eligible).await;
     assert_eq!(report.blockers(), 0, "{}", report.to_markdown());
     assert!(
@@ -337,8 +343,8 @@ async fn seed_site_passes_release_blocking_audit() {
         "crawled all county pages: {}",
         report.html_pages
     );
-    // Sitemaps list every eligible page plus one licence page per callsign (2,782 in Ohio).
-    assert_eq!(report.sitemap_urls, eligible.len() + 2782);
+    // Sitemaps list every eligible page plus one licence page per callsign.
+    assert_eq!(report.sitemap_urls, eligible.len() + callsigns);
 }
 
 #[tokio::test]
