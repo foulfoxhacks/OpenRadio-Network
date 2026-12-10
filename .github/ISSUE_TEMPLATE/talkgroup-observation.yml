@@ -1,0 +1,70 @@
+name: Talkgroup observation
+description: Add talkgroups you have monitored yourself on a trunked system listed on Open-Radio Network.
+title: "[Talkgroups]: "
+labels: ["talkgroup-observation", "oaes"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit talkgroups you heard on your own scanner or SDR, or that an official agency document lists.
+        A maintainer reviews each submission before import. Imported talkgroups are credited to your
+        GitHub username and shown as **unverified** until a second contributor reports the same ID and tag.
+        Do not copy from RadioReference, Broadcastify or any other directory whose terms restrict reuse.
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: The system's Open-Radio Network page URL or ID.
+      placeholder: https://openradio.foulfoxhacks.dev/systems/marcs-ip/
+    validations:
+      required: true
+  - type: textarea
+    id: talkgroups
+    attributes:
+      label: Talkgroups
+      description: |
+        One per line: decimal ID, alpha tag, description, category, county (optional), encrypted (yes/no, optional).
+        Separate fields with `|`. The county is the county the talkgroup serves, not where you listen from.
+      placeholder: |
+        2271 | LPS-1 | Interagency talkgroup with State Police | Interop | |
+        41005 | FCSO Dispatch | Sheriff dispatch | Law Dispatch | franklin-county | no
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: method
+    attributes:
+      label: How you know
+      options:
+        - Monitored on my own receiver
+        - Listed in an official agency document (link it below)
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official document URL
+      description: Required only when the talkgroups come from an official agency document.
+  - type: input
+    id: observed
+    attributes:
+      label: Date observed (YYYY-MM-DD)
+      placeholder: "2026-12-10"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything that helps review, such as the site you received or the radio ID range. No personal information or exact receiver locations.
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights
+      options:
+        - label: I observed these talkgroups myself or took them from the official document linked above.
+          required: true
+        - label: Nothing here was copied from RadioReference, Broadcastify or another restricted directory.
+          required: true
+        - label: I license this contribution under the project's database terms (licensing/contributor-terms).
+          required: true

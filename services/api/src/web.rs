@@ -1954,6 +1954,12 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         }
         body.push_str("</tbody></table></div>");
     }
+    let _ = write!(
+        body,
+        r#"<p>Heard a talkgroup on this system that is not listed? <a class="btn" href="{REPO_URL}/issues/new?template=talkgroup-observation.yml&amp;title={}&amp;system={}" rel="nofollow">Submit talkgroups you have monitored</a> Submissions are reviewed, credited to you and marked unverified until a second contributor reports the same ID and tag. Lists copied from other directories are not accepted.</p>"#,
+        enc(&format!("[Talkgroups]: {}", s.name)),
+        enc(&format!("{}{path}", st.base_url))
+    );
     body.push_str(r#"<h2>Sources</h2><table><thead><tr><th scope="col">Source</th><th scope="col">Observed</th><th scope="col">Confidence</th><th scope="col">Notes</th></tr></thead><tbody>"#);
     for p in &s.provenance {
         let src = st.registry.get(&p.source_id);

@@ -30,6 +30,8 @@ jobs:
         run: cargo test --workspace
       - name: Source licensing policy
         run: cargo run -q -p openradio-policy -- data/seed/sources/registry.json
+      - name: Community talkgroup importer tests
+        run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tools/community -p 'test_*.py' -v
       - name: OAES configuration, schemas and documentation drift
         run: cargo run -q -p oaes -- check
       - name: SEO / AEO / GEO release audit

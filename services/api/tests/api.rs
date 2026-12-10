@@ -390,6 +390,12 @@ async fn system_detail_and_playlist_without_channels() {
     assert!(
         page.contains("Live feeds: none authorized yet") && page.contains(r#""@type":"Dataset""#)
     );
+    assert!(
+        page.contains("template=talkgroup-observation.yml")
+            && page.contains("system=https%3A%2F%2F")
+            && page.contains("%2Fsystems%2Fmarcs-ip%2F"),
+        "system pages link to the prefilled talkgroup observation form"
+    );
 }
 
 #[tokio::test]
