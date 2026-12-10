@@ -89,7 +89,7 @@ jobs:
           echo "::add-mask::$token"
           echo "ANTHROPIC_AUTH_TOKEN=$token" >> "$GITHUB_ENV"
           echo "auth=wif" >> "$GITHUB_OUTPUT"; echo "ok=true" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         if: steps.creds.outputs.ok == 'true'
         with:
           node-version: 22
