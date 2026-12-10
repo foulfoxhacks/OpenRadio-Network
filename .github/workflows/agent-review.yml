@@ -27,7 +27,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           if [ -z "$ANTHROPIC_API_KEY" ]; then echo "ok=false" >> "$GITHUB_OUTPUT"; echo "::notice::ANTHROPIC_API_KEY not configured; independent AI review skipped. Human review is still required."; else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         if: steps.creds.outputs.ok == 'true'
         with:
           node-version: 22
