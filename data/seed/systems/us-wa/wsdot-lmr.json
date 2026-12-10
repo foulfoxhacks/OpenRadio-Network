@@ -1,0 +1,25 @@
+{
+  "id": "us-wa-wsdot-lmr",
+  "slug": "wsdot-lmr",
+  "name": "WSDOT Statewide P25 Radio System",
+  "region": "US-WA",
+  "scope": "statewide",
+  "protocol": "p25_phase2",
+  "counties": [],
+  "operator": "Washington State Department of Transportation",
+  "description": "A statewide, geographically redundant P25 Phase 2 land mobile radio system operated by WSDOT, with 136 communications sites, 18 consoles in 6 traffic management centers and over 4,000 mobile and portable radios. It carries the State Agency Emergency Network (STAEN), a statewide Phase 2 interoperable talkgroup for state agency communications with the State Emergency Operations Center.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://watech.wa.gov/sites/default/files/2023-10/WA%20SCIP_DRAFT_12.9.22_v3_0.pdf#page=9",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-10",
+      "verified_at": "2026-12-10",
+      "confidence": 80,
+      "notes": "Washington SCIP (draft dated 2022-12-09, published by WaTech), page 9: WSDOT statewide P25 Phase 2 LMR system, 136 sites, 18 consoles, over 4,000 radios, STAEN talkgroup."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

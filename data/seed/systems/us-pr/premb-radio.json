@@ -1,0 +1,25 @@
+{
+  "id": "us-pr-premb-radio",
+  "slug": "premb-radio",
+  "name": "Puerto Rico Emergency Management Bureau Radio System",
+  "region": "US-PR",
+  "scope": "statewide",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Puerto Rico Emergency Management Bureau",
+  "description": "The Emergency Management Bureau's P25 conventional radio system. The Department of Public Safety's 2025 engineering RFP lists it among the systems handling critical radio communications across Puerto Rico, which the Department plans to integrate into a unified territory-wide P25 system.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://recovery.pr.gov/documents/DSP-RFP-2025-005_20250801T200046.661Z.pdf#page=7",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-10",
+      "verified_at": "2026-12-10",
+      "confidence": 80,
+      "notes": "Puerto Rico Department of Public Safety RFP DSP-RFP-2025-005 (A&E services for the PRPSWCI), page 7: list of existing systems handling critical LMR communications across the Territory."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

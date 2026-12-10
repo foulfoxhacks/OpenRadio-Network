@@ -1,0 +1,25 @@
+{
+  "id": "us-ny-nysp-radio",
+  "slug": "nysp-radio",
+  "name": "New York State Police Radio System",
+  "region": "US-NY",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "New York State Police, Division Communications (Radio Services Unit)",
+  "description": "The State Police's statewide radio system, managed with its supporting infrastructure by the Radio Services Unit of Division Communications, which operates 14 dispatch centers across the state. In New York City the Division uses the Metro-21 Radio System, which in 2024 received a new system core enabling roaming onto the MTA Police regional radio network. The air interface is not yet recorded from an official source.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://troopers.ny.gov/system/files/documents/2026/01/2024-annual-report-final.pdf#page=9",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-10",
+      "verified_at": "2026-12-10",
+      "confidence": 75,
+      "notes": "NYSP 2024 Annual Report, pages 9-10: Radio Services Unit manages the statewide radio system; 14 dispatch centers; Metro-21 system core for roaming with MTA Police."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

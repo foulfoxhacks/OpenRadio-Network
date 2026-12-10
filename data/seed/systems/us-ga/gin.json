@@ -1,0 +1,25 @@
+{
+  "id": "us-ga-gin",
+  "slug": "gin",
+  "name": "GIN (Georgia Interoperability Network)",
+  "region": "US-GA",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Georgia Department of Public Safety, Communications Services Section",
+  "description": "A network that promotes interoperable communications between federal, state and local first responders throughout Georgia, administered by the Communications Services Section of the Department of Public Safety. It links existing radio systems rather than replacing them; the air interface of connected systems is not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://dps.georgia.gov/technology",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-10",
+      "verified_at": "2026-12-10",
+      "confidence": 75,
+      "notes": "Georgia DPS Technology page: Communications Services Section administers the Georgia Interoperability Network (GIN)."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

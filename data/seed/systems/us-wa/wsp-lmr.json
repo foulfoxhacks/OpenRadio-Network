@@ -1,0 +1,34 @@
+{
+  "id": "us-wa-wsp-lmr",
+  "slug": "wsp-lmr",
+  "name": "Washington State Patrol Land Mobile Radio System",
+  "region": "US-WA",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Washington State Patrol, Electronic Services Division",
+  "description": "The Washington State Patrol's statewide land mobile radio network, operated by its Electronic Services Division, which maintains over 120 communication sites statewide and supports over 2,500 mobile and portable radios. ESD completed an upgrade of the system with the FBI and Motorola in July 2020, including an interoperable connection to the FBI's nationwide radio system. The air interface is not yet recorded from an official source.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://wsp.wa.gov/2020-esd-ar/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-10",
+      "verified_at": "2026-12-10",
+      "confidence": 80,
+      "notes": "WSP 2020 Electronic Services Division annual report: statewide LMR network, over 120 sites, over 2,500 radios, July 2020 upgrade with the FBI and Motorola."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://watech.wa.gov/sites/default/files/2023-10/WA%20SCIP_DRAFT_12.9.22_v3_0.pdf#page=9",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-10",
+      "verified_at": "2026-12-10",
+      "confidence": 75,
+      "notes": "Washington SCIP (draft dated 2022-12-09), page 9: ESD operates the statewide LMR network with over 120 communication sites and over 2,500 radios."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}
