@@ -57,7 +57,7 @@ jobs:
         if: steps.cfg.outputs.ready == 'true'
         with:
           node-version: 22
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         if: steps.cfg.outputs.ready == 'true'
         with:
           python-version: "3.12"
