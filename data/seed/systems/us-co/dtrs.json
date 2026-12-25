@@ -20,6 +20,10 @@
       "notes": "The DHSEM OPSC page states the office includes the Digital Trunked Radio System, a near-seamless statewide system serving more than 1,000 agencies."
     }
   ],
+  "license_holders": [
+    "STATE OF COLORADO",
+    "State of Colorado"
+  ],
   "sites": [],
   "talkgroups": []
 }

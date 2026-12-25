@@ -1,0 +1,24 @@
+{
+  "id": "us-al-airs",
+  "slug": "airs",
+  "name": "Alabama Interoperable Radio System (AIRS)",
+  "region": "US-AL",
+  "scope": "regional",
+  "protocol": "unknown",
+  "counties": [],
+  "description": "A 700 MHz radio system. The Alabama First Responder Wireless Commission names it among the public safety systems in use in the state and says Alabama has no single, unified statewide system.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://afrwc.alabama.gov/wp-content/uploads/2018/11/2018-AL-SCIP_Draft-v4_11-1-2018.pdf#page=16",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 65,
+      "notes": "Alabama Statewide Communication Interoperability Plan, November 2018 draft, Land Mobile Radio."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

@@ -20,6 +20,11 @@
       "notes": "The PSP PA-STARNet page states P25 Phase II TDMA, 150 towers and greater than 95 percent mobile coverage for all 67 counties."
     }
   ],
+  "license_holders": [
+    "COMMONWEALTH OF PENNSYLVANIA",
+    "Commonwealth of Pennsylvania",
+    "PENNSYLVANIA, COMMONWEALTH OF"
+  ],
   "sites": [],
   "talkgroups": []
 }

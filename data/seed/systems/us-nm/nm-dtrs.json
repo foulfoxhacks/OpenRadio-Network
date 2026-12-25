@@ -20,6 +20,9 @@
       "notes": "The DoIT Public Safety Radio Communications page states the operator, 700/800 MHz P25 Phase II, sites, agencies and call volume as of April 2026."
     }
   ],
+  "license_holders": [
+    "New Mexico, State of"
+  ],
   "sites": [],
   "talkgroups": []
 }

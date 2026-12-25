@@ -1,0 +1,24 @@
+{
+  "id": "us-mp-cnmi-lmr",
+  "slug": "cnmi-lmr",
+  "name": "CNMI Land Mobile Radio Systems",
+  "region": "US-MP",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "description": "Land mobile radio systems serving Saipan, Tinian and Rota. In fiscal year 2023 CNMI Homeland Security and Emergency Management set a goal of planning their integration into a P25 800 MHz trunked system.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://cnmileg.net/resources/files/2023%20CCR/HSEM%202023%20CCR.pdf#page=13",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 70,
+      "notes": "CNMI HSEM Citizen Centric Report, fiscal year 2023, pages 12 and 13."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

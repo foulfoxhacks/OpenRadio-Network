@@ -20,6 +20,10 @@
       "notes": "NYSP 2024 Annual Report, pages 9-10: Radio Services Unit manages the statewide radio system; 14 dispatch centers; Metro-21 system core for roaming with MTA Police."
     }
   ],
+  "license_holders": [
+    "NEW YORK STATE POLICE",
+    "STATE OF NEW YORK, DIVISION OF STATE POLICE"
+  ],
   "sites": [],
   "talkgroups": []
 }

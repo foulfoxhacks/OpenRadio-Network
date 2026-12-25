@@ -20,6 +20,11 @@
       "notes": "The DMS SLERS page states the operator (under section 282.709, Florida Statutes), 800/700 MHz operation, 200 sites, coverage and over 20,500 radios."
     }
   ],
+  "license_holders": [
+    "FLORIDA, STATE OF",
+    "FLORIDA, STATE of",
+    "Florida, State of"
+  ],
   "sites": [],
   "talkgroups": []
 }

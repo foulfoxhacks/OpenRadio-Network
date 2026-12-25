@@ -20,6 +20,9 @@
       "notes": "State of Delaware news release (Division of Communications, 2025-09-23): legacy 800 MHz system decommissioned; new statewide system is P25 compliant with TDMA."
     }
   ],
+  "license_holders": [
+    "DELAWARE, STATE OF"
+  ],
   "sites": [],
   "talkgroups": []
 }

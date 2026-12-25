@@ -20,6 +20,9 @@
       "notes": "The Cal OES Radio Communications Branch CRIS page states the P25 compliant trunked design, phased build-out and 700 MHz and VHF high-band sites."
     }
   ],
+  "license_holders": [
+    "CALIFORNIA, STATE OF"
+  ],
   "sites": [],
   "talkgroups": []
 }

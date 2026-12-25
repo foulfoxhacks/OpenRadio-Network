@@ -20,6 +20,13 @@
       "notes": "The RIEMA Operations Support Branch RISCON page describes the statewide system and its role."
     }
   ],
+  "license_holders": [
+    "RHODE ISLAND, STATE OF  Emergency Management Agency",
+    "RHODE ISLAND, STATE OF - EMERGENCY MANAGEMENT AGENCY",
+    "RHODE ISLAND, STATE OF - Emergency Management Agency",
+    "RHODE ISLAND, STATE OF- EMERGENCY MANAGEMENT AGENCY",
+    "Rhode Island, State of - Emergency Management Agency"
+  ],
   "sites": [],
   "talkgroups": []
 }

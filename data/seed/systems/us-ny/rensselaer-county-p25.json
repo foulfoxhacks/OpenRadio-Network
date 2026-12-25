@@ -1,0 +1,1184 @@
+{
+  "id": "us-ny-rensselaer-county-p25",
+  "slug": "rensselaer-county-p25",
+  "name": "Rensselaer County 800 MHz Radio System",
+  "region": "US-NY",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "rensselaer-county"
+  ],
+  "operator": "Rensselaer County Bureau of Public Safety",
+  "description": "Rensselaer County's 800 MHz P25 trunked radio system for fire, EMS and county agencies. The talkgroups come from the fleet map the Bureau of Public Safety publishes, which skips reference numbers 89 to 167.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "ny-rensselaer-bps",
+      "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+    }
+  ],
+  "license_holders": [
+    "County of Rensselaer - Bureau of Public Safety",
+    "County of Rensselaer"
+  ],
+  "sites": [],
+  "talkgroups": [
+    {
+      "id": 101,
+      "alpha_tag": "TAC 1",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "alpha_tag": "TAC 2",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "alpha_tag": "TAC 3",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "alpha_tag": "TAC 4",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "alpha_tag": "TAC 5",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "alpha_tag": "TAC 6 EGB",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "alpha_tag": "TAC 7 RFD DISPATCH",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "alpha_tag": "TAC 8",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "alpha_tag": "TAC 9 ADMIN/FP",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "alpha_tag": "TAC 10 EMS",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "alpha_tag": "TAC 20",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "alpha_tag": "TAC 21",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "alpha_tag": "TAC 22",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "alpha_tag": "TAC 23",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "alpha_tag": "TAC 24",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "alpha_tag": "TAC 25",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "alpha_tag": "TAC 26",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "alpha_tag": "TAC 27",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "alpha_tag": "TAC 28",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "alpha_tag": "TAC 29",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "alpha_tag": "TAC 30",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "alpha_tag": "TAC 31",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "alpha_tag": "TAC 32",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "alpha_tag": "TAC 33",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "alpha_tag": "TAC 34",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "alpha_tag": "TAC 35",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "alpha_tag": "TAC 36",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "alpha_tag": "TAC 37",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "alpha_tag": "TAC 38",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "alpha_tag": "TAC 39",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "alpha_tag": "HAZMAT/DECON",
+      "category": "Bureau of Public Safety",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "alpha_tag": "CAUSE & ORIGIN",
+      "category": "Bureau of Public Safety",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "alpha_tag": "CAPITAL 800",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "alpha_tag": "TROY FD 1",
+      "category": "Troy Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "alpha_tag": "TROY FD 2",
+      "category": "Troy Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "alpha_tag": "TROY FD 3",
+      "category": "Troy Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 401,
+      "alpha_tag": "HIGHWAY MAIN DISPATCH",
+      "category": "County Government",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 402,
+      "alpha_tag": "HIGHWAY INCIDENT",
+      "category": "County Government",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 403,
+      "alpha_tag": "HIGHWAY SUPERVISORS",
+      "category": "County Government",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 404,
+      "alpha_tag": "HEALTH DEPT",
+      "category": "County Government",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 405,
+      "alpha_tag": "FACILITIES A",
+      "category": "Bureau of Public Safety",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 406,
+      "alpha_tag": "FACILITIES B",
+      "category": "Bureau of Public Safety",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 407,
+      "alpha_tag": "FACILITIES C",
+      "category": "Bureau of Public Safety",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 408,
+      "alpha_tag": "BPS DISPATCH",
+      "category": "Bureau of Public Safety",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 409,
+      "alpha_tag": "BPS STAFF OPS",
+      "category": "Bureau of Public Safety",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 410,
+      "alpha_tag": "WC FIRE INTEROP",
+      "category": "Washington County Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 411,
+      "alpha_tag": "WC LAW INTEROP",
+      "category": "Washington County Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "alpha_tag": "WC EMS INTEROP",
+      "category": "Washington County Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 413,
+      "alpha_tag": "WC LAW TAC",
+      "category": "Washington County Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 414,
+      "alpha_tag": "WC DPS STAFF",
+      "category": "Washington County Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 415,
+      "alpha_tag": "IA 1",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 416,
+      "alpha_tag": "IA 2",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 418,
+      "alpha_tag": "IA 4",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 419,
+      "alpha_tag": "IA 5",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 420,
+      "alpha_tag": "IA 6",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 1000,
+      "alpha_tag": "FIRE DISPATCH",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 1001,
+      "alpha_tag": "EMS DISPATCH",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "alpha_tag": "DISPATCH 2",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "alpha_tag": "COUNTYWIDE",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "alpha_tag": "EGB DISPATCH",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "alpha_tag": "ALERT(FIRE/EMS)",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "alpha_tag": "FIRE/EMS EMERGENCY",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "alpha_tag": "BPS MGMT OPS",
+      "category": "Bureau of Public Safety",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 1110,
+      "alpha_tag": "EMERGENCY LAW",
+      "category": "Fire/EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    }
+  ]
+}

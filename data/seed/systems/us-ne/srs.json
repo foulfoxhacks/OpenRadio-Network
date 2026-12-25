@@ -20,6 +20,13 @@
       "notes": "The OCIO SRS page states a P25 digital system with 64 towers, more than 95 percent state coverage and ROC radios in more than 97 percent of counties."
     }
   ],
+  "license_holders": [
+    "NEBRASKA STATE OF",
+    "NEBRASKA, STATE OF",
+    "Nebraska, State of",
+    "OCIO-State of Nebraska",
+    "STATE OF NEBRASKA"
+  ],
   "sites": [],
   "talkgroups": []
 }

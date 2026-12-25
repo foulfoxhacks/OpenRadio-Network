@@ -20,6 +20,14 @@
       "notes": "Maine IT Radio Operations service page identifies the statewide state-government radio service, local-partner interoperability, and maintenance of radio network infrastructure."
     }
   ],
+  "license_holders": [
+    "MAINE, STATE OF - MSCOMMNET",
+    "Maine, State of - MSCommNet",
+    "State of Maine, O.I.T., Radio Operations",
+    "State of Maine, O.I.T., Radio Operations  MSCN",
+    "State of Maine, O.I.T., Radio Operations MSCN",
+    "State of Maine, O.I.T.,Radio Operations MSCN"
+  ],
   "sites": [],
   "talkgroups": []
 }

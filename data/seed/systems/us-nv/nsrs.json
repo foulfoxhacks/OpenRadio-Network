@@ -29,6 +29,12 @@
       "notes": "Nevada OEM describes coordinating agency radio communications through NSRS alongside VHF, UHF and federal shared frequencies."
     }
   ],
+  "license_holders": [
+    "NEVADA, STATE OF (DEPT. OF TRANSPORTATION)",
+    "NEVADA, STATE OF DEPARTMENT OF TRANSPORTATION",
+    "Nevada, State of (Dept. of Transportation)",
+    "State of Nevada, Dept. of Transportation"
+  ],
   "sites": [],
   "talkgroups": []
 }

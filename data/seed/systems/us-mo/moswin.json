@@ -20,6 +20,10 @@
       "notes": "The DPS Interoperable Communications page states over 150 tower sites, P25 trunked operation on 150/700/800 MHz and more than 1,500 agencies."
     }
   ],
+  "license_holders": [
+    "MISSOURI, STATE OF",
+    "Missouri, State of"
+  ],
   "sites": [],
   "talkgroups": []
 }

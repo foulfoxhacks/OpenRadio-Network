@@ -20,6 +20,12 @@
       "notes": "The SDPSCC home page states the trunked digital VHF network, 2002 start, 57 tower sites, coverage and users."
     }
   ],
+  "license_holders": [
+    "BIT STATE RADIO COMMUNICATIONS ENGINEERING",
+    "BIT/STATE RADIO COMMUNICATIONS ENGINEERING",
+    "BIT/State Radio Communications Engineering",
+    "BITState Radio Communications Engineering"
+  ],
   "sites": [],
   "talkgroups": []
 }

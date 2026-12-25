@@ -20,6 +20,10 @@
       "notes": "The WYDOT WyoLink page describes WyoLink as Wyoming's statewide public safety interoperable radio communications system."
     }
   ],
+  "license_holders": [
+    "WYOMING, STATE OF",
+    "Wyoming, State of"
+  ],
   "sites": [],
   "talkgroups": []
 }

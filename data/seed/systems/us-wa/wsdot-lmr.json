@@ -20,6 +20,10 @@
       "notes": "Washington SCIP (draft dated 2022-12-09, published by WaTech), page 9: WSDOT statewide P25 Phase 2 LMR system, 136 sites, 18 consoles, over 4,000 radios, STAEN talkgroup."
     }
   ],
+  "license_holders": [
+    "WASHINGTON, STATE OF; DEPARTMENT OF TRANSPORTATION",
+    "WASHINGTON, STATE OF; Department of Transportation"
+  ],
   "sites": [],
   "talkgroups": []
 }

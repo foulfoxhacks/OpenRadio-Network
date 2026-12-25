@@ -20,6 +20,9 @@
       "notes": "The KWIEC KY SERVS page describes a 700 MHz P25 trunked statewide platform being constructed, with 169 designed repeater sites."
     }
   ],
+  "license_holders": [
+    "KENTUCKY, COMMONWEALTH OF"
+  ],
   "sites": [],
   "talkgroups": []
 }

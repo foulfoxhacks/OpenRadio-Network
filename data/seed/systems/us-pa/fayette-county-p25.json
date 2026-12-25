@@ -1,0 +1,1223 @@
+{
+  "id": "us-pa-fayette-county-p25",
+  "slug": "fayette-county-p25",
+  "name": "Fayette County 911 P25 Radio System",
+  "region": "US-PA",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "fayette-county"
+  ],
+  "operator": "Fayette County 911",
+  "description": "Fayette County's 800 MHz P25 digital trunked public safety radio system. Channels and talkgroups come from the scanner list the county 911 center publishes, last revised in January 2015, so assignments may have changed since.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "pa-fayette-911",
+      "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 65,
+      "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+    }
+  ],
+  "license_holders": [
+    "FAYETTE, COUNTY OF"
+  ],
+  "sites": [
+    {
+      "id": "fayette-county-channels",
+      "name": "Fayette County system channels",
+      "county": "fayette-county",
+      "control_channels": [
+        860462500,
+        860237500,
+        858462500,
+        858237500
+      ],
+      "frequencies": [
+        860462500,
+        860237500,
+        858462500,
+        858237500,
+        856237500,
+        855462500,
+        854987500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    }
+  ],
+  "talkgroups": [
+    {
+      "id": 1002,
+      "alpha_tag": "26-Fire Dspch",
+      "description": "Fire Dispatch",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "alpha_tag": "26-Fire CMD 1",
+      "description": "Fire Dispatch",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "alpha_tag": "26-Fire CMD 2",
+      "description": "Fire Dispatch",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "alpha_tag": "26-FD04_OPS",
+      "description": "Fire-Tac",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "alpha_tag": "26-FD05_OPS",
+      "description": "Fire-Tac",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "alpha_tag": "26-FD06_OPS",
+      "description": "Fire-Tac",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "alpha_tag": "26-FD07_OPS",
+      "description": "Fire-Tac",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "alpha_tag": "26-FD08_OPS",
+      "description": "Fire-Tac",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "alpha_tag": "26-FD09_OPS",
+      "description": "Fire-Tac",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "alpha_tag": "26-FD10 ADMIN",
+      "description": "Fire-Talk",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "alpha_tag": "26-XPATCH 1",
+      "description": "Interop",
+      "category": "Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1034,
+      "alpha_tag": "26-SHERIFF",
+      "description": "Law-Talk",
+      "category": "County Law",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1035,
+      "alpha_tag": "26-APO",
+      "description": "Law-Talk",
+      "category": "County Law",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1036,
+      "alpha_tag": "26-DA",
+      "description": "Law-Talk",
+      "category": "County Law",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1037,
+      "alpha_tag": "26-JPO",
+      "description": "Law-Talk",
+      "category": "County Law",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1038,
+      "alpha_tag": "26-CORONER",
+      "description": "Law-Talk",
+      "category": "County Law",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1039,
+      "alpha_tag": "26-CL_OPS",
+      "description": "Law-Talk",
+      "category": "County Law",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1040,
+      "alpha_tag": "26-CONSTABLE",
+      "description": "Law-Talk",
+      "category": "County Law",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1041,
+      "alpha_tag": "26-SAR",
+      "description": "Emergency Ops",
+      "category": "County Law",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1042,
+      "alpha_tag": "26-EMG911",
+      "description": "Law-Talk",
+      "category": "County Law",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1066,
+      "alpha_tag": "26-Brownsville PD",
+      "description": "Law Dispatch",
+      "category": "Local Police",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1067,
+      "alpha_tag": "26-Connellsville PD",
+      "description": "Law Dispatch",
+      "category": "Local Police",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1068,
+      "alpha_tag": "26-Uniontown PD",
+      "description": "Law Dispatch",
+      "category": "Local Police",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1069,
+      "alpha_tag": "26-North PD",
+      "description": "Law Dispatch",
+      "category": "Local Police",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1070,
+      "alpha_tag": "26-South PD",
+      "description": "Law Dispatch",
+      "category": "Local Police",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1073,
+      "alpha_tag": "26-PD09 OPS",
+      "description": "Law-Tac",
+      "category": "Local Police",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1074,
+      "alpha_tag": "26-XPATCH 2",
+      "description": "Interop",
+      "category": "Local Police",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1075,
+      "alpha_tag": "26-SW Regional",
+      "description": "Law Dispatch",
+      "category": "Local Police",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1098,
+      "alpha_tag": "26-Comm Ofc",
+      "description": "Public Works",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1099,
+      "alpha_tag": "26-ELECTION",
+      "description": "Public Works",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1100,
+      "alpha_tag": "26-BLDG & GRND",
+      "description": "Public Works",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1101,
+      "alpha_tag": "26-BRIDGE DEPT",
+      "description": "Public Works",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1102,
+      "alpha_tag": "26-ZONE PLAN",
+      "description": "Public Works",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1103,
+      "alpha_tag": "26-FACT 1",
+      "description": "Transportation",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1104,
+      "alpha_tag": "26-FACT 2",
+      "description": "Transportation",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1105,
+      "alpha_tag": "26-FACT 3",
+      "description": "Transportation",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1106,
+      "alpha_tag": "26-PRISON",
+      "description": "Public Works",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1107,
+      "alpha_tag": "26-TAX OFC",
+      "description": "Public Works",
+      "category": "County Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1130,
+      "alpha_tag": "26-EMS DSPC",
+      "description": "EMS Dispatch",
+      "category": "EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1131,
+      "alpha_tag": "26-EMS CMD",
+      "description": "EMS Dispatch",
+      "category": "EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1132,
+      "alpha_tag": "26-EMS OPS",
+      "description": "EMS-TAC",
+      "category": "EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1134,
+      "alpha_tag": "26-MC05 HLND",
+      "description": "Hospital",
+      "category": "EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1135,
+      "alpha_tag": "26-MC06 UTN",
+      "description": "Hospital",
+      "category": "EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1136,
+      "alpha_tag": "26-MC07 OOS",
+      "description": "Hospital",
+      "category": "EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1139,
+      "alpha_tag": "26-EMS ADMIN",
+      "description": "EMS-Talk",
+      "category": "EMS",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1162,
+      "alpha_tag": "26-EMA01 ADMIN",
+      "description": "Emergency Ops",
+      "category": "EMA",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1163,
+      "alpha_tag": "26-EMA02--911",
+      "description": "Emergency Ops",
+      "category": "EMA",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1164,
+      "alpha_tag": "26-TEAM 900",
+      "description": "Emergency Ops",
+      "category": "EMA",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1165,
+      "alpha_tag": "26-EMA10 LOCAL",
+      "description": "Emergency Ops",
+      "category": "EMA",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1194,
+      "alpha_tag": "26-MUNCPL ADM",
+      "description": "Public Works",
+      "category": "Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1195,
+      "alpha_tag": "26-CVL CITY",
+      "description": "Public Works",
+      "category": "Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1196,
+      "alpha_tag": "26-UTN CITY",
+      "description": "Public Works",
+      "category": "Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1197,
+      "alpha_tag": "26-NE MUNICPL",
+      "description": "Public Works",
+      "category": "Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1198,
+      "alpha_tag": "26-NW MUNICPL",
+      "description": "Public Works",
+      "category": "Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1199,
+      "alpha_tag": "26-SE MUNICPL",
+      "description": "Public Works",
+      "category": "Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1200,
+      "alpha_tag": "26-SW MUNICPL",
+      "description": "Public Works",
+      "category": "Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1201,
+      "alpha_tag": "26-MUNCPL OPS",
+      "description": "Public Works",
+      "category": "Public Works",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1242,
+      "alpha_tag": "26-MA12",
+      "description": "MULTI-TAC",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1243,
+      "alpha_tag": "26-MA13",
+      "description": "MULTI-TAC",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1244,
+      "alpha_tag": "26-MA14",
+      "description": "MULTI-TAC",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    },
+    {
+      "id": 1245,
+      "alpha_tag": "26-MA15",
+      "description": "MULTI-TAC",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "pa-fayette-911",
+          "source_ref": "https://www.fayettecountypa.org/DocumentCenter/View/539/800-mHz-Digital-Trunked-System-Scanner-List-PDF#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 65,
+          "notes": "Fayette County 911 radio frequency and talkgroup list, revised January 2, 2015."
+        }
+      ]
+    }
+  ]
+}

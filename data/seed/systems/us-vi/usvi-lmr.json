@@ -1,0 +1,25 @@
+{
+  "id": "us-vi-usvi-lmr",
+  "slug": "usvi-lmr",
+  "name": "U.S. Virgin Islands Land Mobile Radio System",
+  "region": "US-VI",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Virgin Islands Bureau of Information Technology",
+  "description": "Territorial government land mobile radio system used for emergency response. The Bureau reports $160 million in FEMA funding for an upgrade of the system.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://legvi.org/committeemeetings/Budget,%20Appropriations%20and%20Finance/FY%202026%20Budget%20Hearings/07-23-2025%20DLCA%20CCC%20BIT/Bureau%20of%20Information%20Technology/Testimony/FY%202026%20BIT%20Budget%20Testimony.pdf#page=4",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 75,
+      "notes": "Bureau of Information Technology fiscal year 2026 budget testimony, pages 3 and 4."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

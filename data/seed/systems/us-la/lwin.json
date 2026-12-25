@@ -4,10 +4,10 @@
   "name": "LWIN (Louisiana Wireless Information Network)",
   "region": "US-LA",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [],
   "operator": "State of Louisiana",
-  "description": "One of the largest statewide radio systems in the country. GOHSEP reports more than 109,000 users at federal, state, local and non-governmental levels, 150 active tower sites, 95 percent portable on-street coverage throughout the state, and better than 95 percent in-building coverage in the nine largest metropolitan areas. The air interface is not yet recorded from an official source.",
+  "description": "One of the largest statewide radio systems in the country. GOHSEP reports more than 109,000 users at federal, state, local and non-governmental levels, 150 active tower sites, 95 percent portable on-street coverage throughout the state, and better than 95 percent in-building coverage in the nine largest metropolitan areas. It is a Project 25 trunked system operating primarily in the 700 and 800 MHz bands.",
   "verification": "official_source",
   "provenance": [
     {
@@ -18,7 +18,20 @@
       "verified_at": "2026-12-04",
       "confidence": 80,
       "notes": "The GOHSEP LWIN page states 150 active tower sites, more than 109,000 users and 95 percent portable on-street coverage throughout the State."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://gohsep.la.gov/media/ugihaaxm/louisiana-field-operations-guide_fog_july-2022_final.pdf#page=32",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Louisiana Statewide Field Operations Guide, Version 1.0, July 2022: LWIN is a Project 25 compliant trunked system in the 700 and 800 MHz bands."
     }
+  ],
+  "license_holders": [
+    "LOUISIANA, STATE OF",
+    "STATE OF LOUISIANA"
   ],
   "sites": [],
   "talkgroups": []

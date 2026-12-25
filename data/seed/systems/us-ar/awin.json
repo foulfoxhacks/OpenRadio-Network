@@ -20,6 +20,13 @@
       "notes": "The ADEM AWIN Technology page describes a statewide P25 700/800 MHz trunked system with over 100 tower sites. Parts of the page are dated (it mentions sites planned for 2012)."
     }
   ],
+  "license_holders": [
+    "ARKANSAS, STATE OF",
+    "ARKANSAS, STATE OF**GOV**",
+    "ARKANSAS, STATE OF,   AWIN",
+    "STATE OF ARKANSAS",
+    "STATE OF ARKANSAS - DIVISION OF EMERGENCY MANAGEMENT"
+  ],
   "sites": [],
   "talkgroups": []
 }

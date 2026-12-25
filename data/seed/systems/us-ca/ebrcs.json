@@ -1,0 +1,298 @@
+{
+  "id": "us-ca-ebrcs",
+  "slug": "ebrcs",
+  "name": "East Bay Regional Communications System (EBRCS)",
+  "region": "US-CA",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "alameda-county",
+    "contra-costa-county"
+  ],
+  "operator": "East Bay Regional Communications System Authority",
+  "description": "700/800 MHz P25 trunked radio system shared by public agencies in Alameda and Contra Costa counties. The 2018 Bay Area interoperability plan reports more than 13,000 subscribers and a move to P25 Phase II by 2020.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "ca-bayrics-ticp",
+      "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=3",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 75,
+      "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018."
+    }
+  ],
+  "license_holders": [
+    "EAST BAY REGIONAL COMMUNICATIONS SYSTEM AUTHORITY"
+  ],
+  "sites": [],
+  "talkgroups": [
+    {
+      "id": 1001,
+      "alpha_tag": "EB Calling",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "alpha_tag": "EB Interop 1",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "alpha_tag": "EB Interop 2",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "alpha_tag": "EB Interop 3",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "alpha_tag": "EB Interop 4",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "alpha_tag": "EB Interop 5",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1015,
+      "alpha_tag": "EBLAW1",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1016,
+      "alpha_tag": "EBLAW2",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1017,
+      "alpha_tag": "EBLAW3",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1018,
+      "alpha_tag": "EBLAW4",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Law Enforcement Interop",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1027,
+      "alpha_tag": "EBFIRE1",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=17",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1036,
+      "alpha_tag": "EBFIRE2",
+      "description": "East Bay regional shared talkgroup",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=17",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1038,
+      "alpha_tag": "EBEMS2",
+      "description": "East Bay regional shared talkgroup",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=17",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    },
+    {
+      "id": 1039,
+      "alpha_tag": "EBEMS1",
+      "description": "East Bay regional shared talkgroup",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ca-bayrics-ticp",
+          "source_ref": "http://www.bayrics.net/uploads/1/2/4/6/12466172/item_7_-_bay_area_regional_ticp.pdf#page=17",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Bay Area Regional Tactical Interoperable Communications Plan, December 2018, East Bay shared channel list."
+        }
+      ]
+    }
+  ]
+}

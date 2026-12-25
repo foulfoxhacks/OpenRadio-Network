@@ -29,6 +29,10 @@
       "notes": "The UCA home page states UCA is upgrading the public safety radio network to comply with P25."
     }
   ],
+  "license_holders": [
+    "UTAH COMMUNICATION AUTHORITY",
+    "UTAH COMMUNICATIONS AUTHORITY"
+  ],
   "sites": [],
   "talkgroups": []
 }

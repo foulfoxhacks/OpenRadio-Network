@@ -20,6 +20,11 @@
       "notes": "The Virginia State Police STARS program page states the system is based on Project 25 technology, trunked digital voice and data, and lists 23 state agencies."
     }
   ],
+  "license_holders": [
+    "VIRGINIA DEPARTMENT OF STATE POLICE",
+    "VIRGINIA STATE POLICE",
+    "Virginia Department of State Police"
+  ],
   "sites": [],
   "talkgroups": []
 }

@@ -29,6 +29,9 @@
       "notes": "Official HIWIN overview describes more than 45 remote radio facilities. This aggregate figure is recorded in the description only; no individual site rows are inferred."
     }
   ],
+  "license_holders": [
+    "HAWAII, STATE OF"
+  ],
   "sites": [],
   "talkgroups": []
 }

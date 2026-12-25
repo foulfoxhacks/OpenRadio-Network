@@ -20,6 +20,9 @@
       "notes": "The DESPP CTS page describes CLMRN as a P25 Phase 1 and 2, 700/800 MHz trunked system with 98 percent mobile coverage statewide."
     }
   ],
+  "license_holders": [
+    "CONNECTICUT, STATE OF"
+  ],
   "sites": [],
   "talkgroups": []
 }

@@ -1,0 +1,29 @@
+{
+  "id": "us-id-idaho-state-lmr",
+  "slug": "idaho-state-lmr",
+  "name": "Idaho State Land Mobile Radio Networks",
+  "region": "US-ID",
+  "scope": "statewide",
+  "protocol": "unknown",
+  "counties": [],
+  "operator": "Idaho Military Division, Public Safety Communications",
+  "description": "Land mobile radio networks serving state agencies including Idaho State Police, EMS and the Idaho Transportation Department. The same division runs the state microwave network of 130 sites that carries public safety voice, video and data.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.imd.idaho.gov/public-safety-communications-and-it-services-division-manages-state-emergency-radio-system/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 70,
+      "notes": "Idaho Military Division article dated March 19, 2018."
+    }
+  ],
+  "license_holders": [
+    "STATE OF IDAHO",
+    "State of Idaho"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

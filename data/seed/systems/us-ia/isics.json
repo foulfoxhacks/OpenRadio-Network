@@ -20,6 +20,1512 @@
       "notes": "The Iowa DPS ISICSB page describes ISICS as a two-zone 700/800 MHz P25 Phase II statewide platform with 95 percent mobile coverage."
     }
   ],
+  "license_holders": [
+    "IOWA, STATE OF",
+    "Iowa,State of"
+  ],
   "sites": [],
-  "talkgroups": []
+  "talkgroups": [
+    {
+      "id": 3001,
+      "alpha_tag": "IACALL1",
+      "description": "Statewide interoperability talkgroup",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 3002,
+      "alpha_tag": "IATAC2",
+      "description": "Statewide interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 3003,
+      "alpha_tag": "IATAC3",
+      "description": "Statewide interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 3004,
+      "alpha_tag": "IATAC4",
+      "description": "Statewide interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 3005,
+      "alpha_tag": "IATAC5",
+      "description": "Statewide interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 3006,
+      "alpha_tag": "IATAC6",
+      "description": "Statewide interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 3007,
+      "alpha_tag": "IATAC7E",
+      "description": "Statewide interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 3008,
+      "alpha_tag": "IATAC8E",
+      "description": "Statewide interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 3009,
+      "alpha_tag": "IATAC9E",
+      "description": "Statewide interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 3020,
+      "alpha_tag": "IA EMTAC",
+      "description": "Statewide interoperability talkgroup",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13001,
+      "alpha_tag": "R1CALL11",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13002,
+      "alpha_tag": "R1TAC12",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13003,
+      "alpha_tag": "R1TAC13",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13004,
+      "alpha_tag": "R1TAC14",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13005,
+      "alpha_tag": "R1TAC15",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13006,
+      "alpha_tag": "R1TAC16",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13007,
+      "alpha_tag": "R1TAC17E",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13008,
+      "alpha_tag": "R1TAC18E",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13009,
+      "alpha_tag": "R1TAC19E",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13011,
+      "alpha_tag": "SR1CALL111",
+      "description": "Sub-Region 1 interoperability talkgroup",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13012,
+      "alpha_tag": "SR1TAC112",
+      "description": "Sub-Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13013,
+      "alpha_tag": "SR1TAC113",
+      "description": "Sub-Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13014,
+      "alpha_tag": "SR1TAC114",
+      "description": "Sub-Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13015,
+      "alpha_tag": "SR1TAC115",
+      "description": "Sub-Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13016,
+      "alpha_tag": "SR1TAC116",
+      "description": "Sub-Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13017,
+      "alpha_tag": "SR1TAC117E",
+      "description": "Sub-Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13018,
+      "alpha_tag": "SR1TAC118E",
+      "description": "Sub-Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13019,
+      "alpha_tag": "SR1TAC119E",
+      "description": "Sub-Region 1 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13020,
+      "alpha_tag": "R1EMTAC",
+      "description": "Region 1 interoperability talkgroup",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=40",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13601,
+      "alpha_tag": "R2CALL21",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13602,
+      "alpha_tag": "R2TAC22",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13603,
+      "alpha_tag": "R2TAC23",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13604,
+      "alpha_tag": "R2TAC24",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13605,
+      "alpha_tag": "R2TAC25",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13606,
+      "alpha_tag": "R2TAC26",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13607,
+      "alpha_tag": "R2TAC27E",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13608,
+      "alpha_tag": "R2TAC28E",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13609,
+      "alpha_tag": "R2TAC29E",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13620,
+      "alpha_tag": "R2EMTAC",
+      "description": "Region 2 interoperability talkgroup",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=41",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13801,
+      "alpha_tag": "R3CALL31",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13802,
+      "alpha_tag": "R3TAC32",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13803,
+      "alpha_tag": "R3TAC33",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13804,
+      "alpha_tag": "R3TAC34",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13805,
+      "alpha_tag": "R3TAC35",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13806,
+      "alpha_tag": "R3TAC36",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13807,
+      "alpha_tag": "R3TAC37E",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13808,
+      "alpha_tag": "R3TAC38E",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13809,
+      "alpha_tag": "R3TAC39E",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 13820,
+      "alpha_tag": "R3EMTAC",
+      "description": "Region 3 interoperability talkgroup",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14001,
+      "alpha_tag": "R4CALL41",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14002,
+      "alpha_tag": "R4TAC42",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14003,
+      "alpha_tag": "R4TAC43",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14004,
+      "alpha_tag": "R4TAC44",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14005,
+      "alpha_tag": "R4TAC45",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14006,
+      "alpha_tag": "R4TAC46",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14007,
+      "alpha_tag": "R4TAC47E",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14008,
+      "alpha_tag": "R4TAC48E",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14009,
+      "alpha_tag": "R4TAC49E",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14020,
+      "alpha_tag": "R4EMTAC",
+      "description": "Region 4 interoperability talkgroup",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=42",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14201,
+      "alpha_tag": "R5CALL51",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14202,
+      "alpha_tag": "R5TAC52",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14203,
+      "alpha_tag": "R5TAC53",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14204,
+      "alpha_tag": "R5TAC54",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14205,
+      "alpha_tag": "R5TAC55",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14206,
+      "alpha_tag": "R5TAC56",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14207,
+      "alpha_tag": "R5TAC57E",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14208,
+      "alpha_tag": "R5TAC58E",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14209,
+      "alpha_tag": "R5TAC59E",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14220,
+      "alpha_tag": "R5EMTAC",
+      "description": "Region 5 interoperability talkgroup",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14401,
+      "alpha_tag": "R6CALL61",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14402,
+      "alpha_tag": "R6TAC62",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14403,
+      "alpha_tag": "R6TAC63",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14404,
+      "alpha_tag": "R6TAC64",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14405,
+      "alpha_tag": "R6TAC65",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14406,
+      "alpha_tag": "R6TAC66",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14407,
+      "alpha_tag": "R6TAC67E",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14408,
+      "alpha_tag": "R6TAC68E",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14409,
+      "alpha_tag": "R6TAC69E",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "Interop Tactical",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 14420,
+      "alpha_tag": "R6EMTAC",
+      "description": "Region 6 interoperability talkgroup",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ia-isicsb",
+          "source_ref": "https://dps.iowa.gov/media/695/download#page=43",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Iowa Field Operations Guide, Version 1.3, November 2024, ISICS trunked system talkgroups."
+        }
+      ]
+    }
+  ]
 }

@@ -20,6 +20,848 @@
       "notes": "The OEC WISCOM page describes a statewide VHF P25 trunked system with 150 RF sites, over 900 agencies and a 95 percent mobile coverage design."
     }
   ],
+  "license_holders": [
+    "WISCONSIN, STATE OF",
+    "Wisconsin, State Of",
+    "Wisconsin, State of"
+  ],
   "sites": [],
-  "talkgroups": []
+  "talkgroups": [
+    {
+      "id": 1,
+      "alpha_tag": "SCALL1",
+      "description": "Statewide talkgroup",
+      "category": "Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "alpha_tag": "STAC2",
+      "description": "Statewide talkgroup",
+      "category": "Tactical/Interoperability",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "alpha_tag": "STAC3",
+      "description": "Statewide talkgroup",
+      "category": "Tactical/Interoperability",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "alpha_tag": "STAC4",
+      "description": "Statewide talkgroup",
+      "category": "Tactical/Interoperability",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "alpha_tag": "STAC5",
+      "description": "Statewide talkgroup",
+      "category": "Tactical/Interoperability",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "alpha_tag": "STAC6",
+      "description": "Statewide talkgroup",
+      "category": "Tactical/Interoperability",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "alpha_tag": "STAC7",
+      "description": "Statewide talkgroup",
+      "category": "Tactical/Interoperability",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "alpha_tag": "STAC8",
+      "description": "Statewide talkgroup",
+      "category": "Tactical/Interoperability",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "alpha_tag": "RCALL11SW",
+      "description": "Southwest talkgroup",
+      "category": "Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "alpha_tag": "RTAC12SW",
+      "description": "Southwest talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "alpha_tag": "RTAC13SW",
+      "description": "Southwest talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "alpha_tag": "RTAC14SW",
+      "description": "Southwest talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "alpha_tag": "RCALL21SE",
+      "description": "Southeast talkgroup",
+      "category": "Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "alpha_tag": "RTAC22SE",
+      "description": "Southeast talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "alpha_tag": "RTAC23SE",
+      "description": "Southeast talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "alpha_tag": "RTAC24SE",
+      "description": "Southeast talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "alpha_tag": "RCALL31EC",
+      "description": "East Central talkgroup",
+      "category": "Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "alpha_tag": "RTAC32EC",
+      "description": "East Central talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "alpha_tag": "RTAC33EC",
+      "description": "East Central talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "alpha_tag": "RTAC34EC",
+      "description": "East Central talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "alpha_tag": "RCALL41NE",
+      "description": "Northeast talkgroup",
+      "category": "Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "alpha_tag": "RTAC42NE",
+      "description": "Northeast talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "alpha_tag": "RTAC43NE",
+      "description": "Northeast talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "alpha_tag": "RTAC44NE",
+      "description": "Northeast talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "alpha_tag": "RCALL51WC",
+      "description": "West Central talkgroup",
+      "category": "Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "alpha_tag": "RTAC52WC",
+      "description": "West Central talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "alpha_tag": "RTAC53WC",
+      "description": "West Central talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "alpha_tag": "RTAC54WC",
+      "description": "West Central talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "alpha_tag": "RCALL61NW",
+      "description": "Northwest talkgroup",
+      "category": "Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "alpha_tag": "RTAC62NW",
+      "description": "Northwest talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "alpha_tag": "RTAC63NW",
+      "description": "Northwest talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "alpha_tag": "RTAC64NW",
+      "description": "Northwest talkgroup",
+      "category": "Tactical",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "alpha_tag": "HAZMAT",
+      "description": "Statewide talkgroup",
+      "category": "Hazmat Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "alpha_tag": "COLLAPSE",
+      "description": "Statewide talkgroup",
+      "category": "Collapse Rescue Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "alpha_tag": "MABAS1",
+      "description": "Statewide talkgroup",
+      "category": "MABAS Interdivisional",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "alpha_tag": "MABAS2",
+      "description": "Statewide talkgroup",
+      "category": "MABAS Regional Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "alpha_tag": "EPS1",
+      "description": "Statewide talkgroup",
+      "category": "Emergency Police Services",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 4971,
+      "alpha_tag": "HERC 1 NW",
+      "description": "Region 1 talkgroup",
+      "category": "Regional Hospital Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 4972,
+      "alpha_tag": "HERC 2 NC",
+      "description": "Region 2 talkgroup",
+      "category": "Regional Hospital Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 4973,
+      "alpha_tag": "HERC 3 NE",
+      "description": "Region 3 talkgroup",
+      "category": "Regional Hospital Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 4974,
+      "alpha_tag": "HERC 4 WC",
+      "description": "Region 4 talkgroup",
+      "category": "Regional Hospital Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 4975,
+      "alpha_tag": "HERC 5 SC",
+      "description": "Region 5 talkgroup",
+      "category": "Regional Hospital Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 4976,
+      "alpha_tag": "HERC 6 EC",
+      "description": "Region 6 talkgroup",
+      "category": "Regional Hospital Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    },
+    {
+      "id": 4977,
+      "alpha_tag": "HERC 7 SE",
+      "description": "Region 7 talkgroup",
+      "category": "Regional Hospital Coordination",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "wi-oec-wifog",
+          "source_ref": "https://oec.wi.gov/state-of-wisconsin-interoperable-communications-field-operations-guide/",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Wisconsin Interoperable Communications Field Operations Guide, Version 2.3, November 2021, Ch. 8.6 Regional and Statewide Talkgroups and IDs."
+        }
+      ]
+    }
+  ]
 }

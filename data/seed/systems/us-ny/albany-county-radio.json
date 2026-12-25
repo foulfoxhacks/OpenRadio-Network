@@ -1,0 +1,387 @@
+{
+  "id": "us-ny-albany-county-radio",
+  "slug": "albany-county-radio",
+  "name": "Albany County Radio System",
+  "region": "US-NY",
+  "scope": "local",
+  "protocol": "unknown",
+  "counties": [
+    "albany-county"
+  ],
+  "description": "Trunked radio system serving Albany County, the City of Albany fire department and the Town of Colonie fire service. Recorded from the neighbouring Rensselaer County fleet map, which lists the fire talkgroups its units use on it.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "ny-rensselaer-bps",
+      "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+    }
+  ],
+  "sites": [],
+  "talkgroups": [
+    {
+      "id": 10702,
+      "alpha_tag": "AC FIRE 1",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 10723,
+      "alpha_tag": "AC FOPS 3",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 10724,
+      "alpha_tag": "AC FOPS 4",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 10725,
+      "alpha_tag": "AC FOPS 5",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 10726,
+      "alpha_tag": "AC FOPS 6",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 10727,
+      "alpha_tag": "AC FOPS 7",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 10728,
+      "alpha_tag": "AC FOPS 8E",
+      "category": "Albany County Fire",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 10729,
+      "alpha_tag": "AC FOPS 9",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 11702,
+      "alpha_tag": "AC FIRE 2",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 11721,
+      "alpha_tag": "AC FOPS 1",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 11722,
+      "alpha_tag": "AC FOPS 2",
+      "category": "Albany County Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 13202,
+      "alpha_tag": "AC AFD 1",
+      "category": "Albany City Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 13203,
+      "alpha_tag": "AC AFD 2",
+      "category": "Albany City Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 13204,
+      "alpha_tag": "AC AFD 3",
+      "category": "Albany City Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 13205,
+      "alpha_tag": "AC AFD 4",
+      "category": "Albany City Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 15102,
+      "alpha_tag": "TOC FIRE DISPATCH",
+      "category": "Town of Colonie Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 15103,
+      "alpha_tag": "TOC FIRE OPS 1",
+      "category": "Town of Colonie Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 15104,
+      "alpha_tag": "TOC FIRE OPS 2",
+      "category": "Town of Colonie Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 15105,
+      "alpha_tag": "TOC FIRE OPS 3",
+      "category": "Town of Colonie Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    },
+    {
+      "id": 15106,
+      "alpha_tag": "TOC FIRE OPS 4",
+      "category": "Town of Colonie Fire",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ny-rensselaer-bps",
+          "source_ref": "http://www.renscony.gov/DocumentCenter/View/291/Motorola-P25-800Mhz-System-Fleet-Map-PDF#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+        }
+      ]
+    }
+  ]
+}

@@ -232,6 +232,173 @@
     "last_policy_review": "2026-12-04"
   },
   {
+    "id": "il-iema-swit",
+    "name": "Illinois IEMA-OHS interoperability publications",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from the STARCOM21 talkgroup tables in the Illinois Interoperable Communications Field Operations Guide, published by IEMA-OHS on its public website; documents themselves are not copied"
+    },
+    "homepage": "https://iemaohs.illinois.gov/",
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "talkgroup",
+      "alpha_tag",
+      "description",
+      "category",
+      "encrypted"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Illinois Emergency Management Agency and Office of Homeland Security (IEMA-OHS)",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-25"
+  },
+  {
+    "id": "ia-isicsb",
+    "name": "Iowa ISICS Board publications",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from the ISICS talkgroup tables in the Iowa Field Operations Guide, published by the Iowa Department of Public Safety; documents themselves are not copied"
+    },
+    "homepage": "https://dps.iowa.gov/",
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "talkgroup",
+      "alpha_tag",
+      "description",
+      "category",
+      "encrypted"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Iowa Statewide Interoperable Communications System Board",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-25"
+  },
+  {
+    "id": "wi-oec-wifog",
+    "name": "Wisconsin Interoperable Communications Field Operations Guide",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from the WISCOM talkgroup table in the guide, published as a web page that states its information is unclassified; documents themselves are not copied"
+    },
+    "homepage": "https://oec.wi.gov/",
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "talkgroup",
+      "alpha_tag",
+      "description",
+      "category",
+      "encrypted"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Wisconsin Office of Emergency Communications",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-25"
+  },
+  {
+    "id": "pa-fayette-911",
+    "name": "Fayette County (PA) 911 scanner list",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from the frequency and talkgroup list the county 911 center publishes for scanner listeners; documents themselves are not copied"
+    },
+    "homepage": "https://www.fayettecountypa.org/",
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "name",
+      "operator",
+      "scope",
+      "protocol",
+      "county",
+      "frequency",
+      "control_channel",
+      "talkgroup",
+      "alpha_tag",
+      "description",
+      "category",
+      "encrypted"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Fayette County 911, Pennsylvania",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-25"
+  },
+  {
+    "id": "ny-rensselaer-bps",
+    "name": "Rensselaer County (NY) radio fleet map",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from the 800 MHz master fleet map published on the county website; documents themselves are not copied"
+    },
+    "homepage": "https://www.renscony.gov/",
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "name",
+      "operator",
+      "scope",
+      "protocol",
+      "county",
+      "talkgroup",
+      "alpha_tag",
+      "description",
+      "category",
+      "encrypted"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Rensselaer County Bureau of Public Safety, New York",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-25"
+  },
+  {
+    "id": "ca-bayrics-ticp",
+    "name": "Bay Area Regional Tactical Interoperable Communications Plan",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from the shared channel lists in the regional plan published by the BayRICS joint powers authority; documents themselves are not copied"
+    },
+    "homepage": "http://www.bayrics.net/",
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "name",
+      "operator",
+      "scope",
+      "protocol",
+      "county",
+      "talkgroup",
+      "alpha_tag",
+      "description",
+      "category",
+      "encrypted"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Bay Area Regional Interoperable Communications Systems Authority (BayRICS)",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-25"
+  },
+  {
     "id": "openradio-community",
     "name": "OpenRadio community contributions",
     "class": "community",

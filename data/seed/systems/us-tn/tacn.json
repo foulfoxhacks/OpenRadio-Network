@@ -29,6 +29,11 @@
       "notes": "TACN Minimum Requirements: devices on the system must be Project 25 Phase II (TDMA) compliant."
     }
   ],
+  "license_holders": [
+    "TENNESSEE, STATE OF (TACN)",
+    "TENNESSEE, STATE OF, (TACN)",
+    "Tennessee, State of (TACN)"
+  ],
   "sites": [],
   "talkgroups": []
 }

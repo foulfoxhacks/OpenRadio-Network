@@ -20,6 +20,11 @@
       "notes": "The NCSHP VIPER page describes VIPER as North Carolina's statewide public safety communications network, used by local agencies in an increasing number of counties."
     }
   ],
+  "license_holders": [
+    "NORTH CAROLINA STATE HIGHWAY PATROL",
+    "NORTH CAROLINA STATE HIGHWAY PATTROL",
+    "North Carolina State Highway Patrol"
+  ],
   "sites": [],
   "talkgroups": []
 }

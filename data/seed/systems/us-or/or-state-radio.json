@@ -20,6 +20,9 @@
       "notes": "Oregon SCIP (November 2025), State Radio System section: ODOT system is P25 Phase 2 with 49 radio sites and ISSI links. Operator stated on page 11."
     }
   ],
+  "license_holders": [
+    "OREGON, STATE OF, DEPT. OF TRANS"
+  ],
   "sites": [],
   "talkgroups": []
 }

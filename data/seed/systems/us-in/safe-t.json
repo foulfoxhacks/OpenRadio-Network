@@ -20,6 +20,15 @@
       "notes": "The IDHS Office of Emergency Communications page describes SAFE-T as a statewide P25 700/800 MHz trunked system with more than 175 sites."
     }
   ],
+  "license_holders": [
+    "STATE OF INDIANA - IPSC",
+    "STATE OF INDIANA - OFFICE OF EMERGENCY COMMUNICATIONS",
+    "State of Indiana - IPSC",
+    "State of Indiana - OEC",
+    "State of Indiana - Office of Emergency Communications",
+    "State of Indiana- Office of Emergency Communication",
+    "State of Indiana- Office of Emergency Communications"
+  ],
   "sites": [],
   "talkgroups": []
 }

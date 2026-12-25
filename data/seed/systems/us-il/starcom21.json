@@ -20,6 +20,1531 @@
       "notes": "The Illinois DoIT STARCOM21 page describes a statewide 700/800 MHz P25 trunked network owned and operated by Motorola Solutions with 240+ sites."
     }
   ],
+  "license_holders": [
+    "ILLINOIS, STATE OF",
+    "STATE OF ILLINOIS"
+  ],
   "sites": [],
-  "talkgroups": []
+  "talkgroups": [
+    {
+      "id": 4827,
+      "alpha_tag": "IL-HZMT",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 MABAS zone, position 7.",
+      "category": "Fire Mutual Aid (MABAS)",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=65",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 4828,
+      "alpha_tag": "IL-TRT",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 MABAS zone, position 9.",
+      "category": "Fire Mutual Aid (MABAS)",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=65",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 4830,
+      "alpha_tag": "MABAS OPS1",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 MABAS zone, position 3.",
+      "category": "Fire Mutual Aid (MABAS)",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=65",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 4831,
+      "alpha_tag": "MABAS SEC",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 MABAS zone, position 2.",
+      "category": "Fire Mutual Aid (MABAS)",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=65",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 4833,
+      "alpha_tag": "IL-HZMT SEC",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 MABAS zone, position 8.",
+      "category": "Fire Mutual Aid (MABAS)",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=65",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 4834,
+      "alpha_tag": "IL-TRT SEC",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 MABAS zone, position 10.",
+      "category": "Fire Mutual Aid (MABAS)",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=65",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 4836,
+      "alpha_tag": "MABAS OPS3E",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 MABAS zone, position 5.",
+      "category": "Fire Mutual Aid (MABAS)",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=65",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 4839,
+      "alpha_tag": "MABAS OPS2",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 MABAS zone, position 4.",
+      "category": "Fire Mutual Aid (MABAS)",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=65",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 4840,
+      "alpha_tag": "MABAS OPS4E",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 MABAS zone, position 6.",
+      "category": "Fire Mutual Aid (MABAS)",
+      "encrypted": true,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=65",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30300,
+      "alpha_tag": "EMA",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 6.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=51",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30301,
+      "alpha_tag": "IL-INC A15",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 15. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=54",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30302,
+      "alpha_tag": "IL-102A",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 15.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=52",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30303,
+      "alpha_tag": "IL-INC A6",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 6. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30304,
+      "alpha_tag": "IL-RGN 2",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 7.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=51",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30305,
+      "alpha_tag": "IL-INC A7",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 7. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30306,
+      "alpha_tag": "IL-RGN 3",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 8.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=51",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30307,
+      "alpha_tag": "IL-INC A8",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 8. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30320,
+      "alpha_tag": "IL-RGN 4",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 9.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=51",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30321,
+      "alpha_tag": "IL-INC A9",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 9. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30322,
+      "alpha_tag": "IL-RGN 6",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 10.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=52",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30323,
+      "alpha_tag": "IL-INC A10",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 10. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30324,
+      "alpha_tag": "IL-RGN 7",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 11.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=52",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30325,
+      "alpha_tag": "IL-INC A11",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 11. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30326,
+      "alpha_tag": "IL-RGN 8",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 12.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=52",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30328,
+      "alpha_tag": "IL-CALL",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 1.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=51",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30329,
+      "alpha_tag": "ILEAS",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 2.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=51",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30330,
+      "alpha_tag": "MABAS",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 3.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=51",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30331,
+      "alpha_tag": "IDPH",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 4.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=51",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30332,
+      "alpha_tag": "IL-INC A1",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 1. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30333,
+      "alpha_tag": "IL-INC A2",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 2. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30334,
+      "alpha_tag": "IL-INC A3",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 3. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30335,
+      "alpha_tag": "IL-INC A12",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 12. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=54",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30336,
+      "alpha_tag": "IL-RGN 9",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 13.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=52",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30337,
+      "alpha_tag": "IL-INC A13",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 13. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=54",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30338,
+      "alpha_tag": "IL-RGN11",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 14.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=52",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30339,
+      "alpha_tag": "IPWMAN",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 5.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=51",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30340,
+      "alpha_tag": "IL-INC A4",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 4. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30341,
+      "alpha_tag": "IL-INC A5",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 5. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=53",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30342,
+      "alpha_tag": "IL-INC A14",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 14. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=54",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30343,
+      "alpha_tag": "IL-INC A16",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident A zone, position 16. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=54",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 30344,
+      "alpha_tag": "IL-102B",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Calling zone, position 16.",
+      "category": "Interop Calling",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=52",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37108,
+      "alpha_tag": "IL-INC B1",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 1. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37109,
+      "alpha_tag": "IL-INC B2",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 2. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37110,
+      "alpha_tag": "IL-INC B3",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 3. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37111,
+      "alpha_tag": "IL-INC B4",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 4. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37112,
+      "alpha_tag": "IL-INC B5",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 5. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37113,
+      "alpha_tag": "IL-INC B6",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 6. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37114,
+      "alpha_tag": "IL-INC B7",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 7. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37115,
+      "alpha_tag": "IL-INC B8",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 8. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37116,
+      "alpha_tag": "IL-INC B9",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 9. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37117,
+      "alpha_tag": "IL-INC B10",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 10. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37118,
+      "alpha_tag": "IL-INC B11",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 11. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=55",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37119,
+      "alpha_tag": "IL-INC B12",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 12. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=56",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37120,
+      "alpha_tag": "IL-INC B13",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 13. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=56",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37121,
+      "alpha_tag": "IL-INC B14",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 14. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=56",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37122,
+      "alpha_tag": "IL-INC B15",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 15. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=56",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37123,
+      "alpha_tag": "IL-INC B16",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Incident B zone, position 16. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Incident",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=56",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37124,
+      "alpha_tag": "IL-RSV 1",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 1. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37125,
+      "alpha_tag": "IL-RSV 2",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 2. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37126,
+      "alpha_tag": "IL-RSV 3",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 3. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37127,
+      "alpha_tag": "IL-RSV 4",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 4. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37128,
+      "alpha_tag": "IL-RSV 5",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 5. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37129,
+      "alpha_tag": "IL-RSV 6",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 6. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37130,
+      "alpha_tag": "IL-RSV 7",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 7. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37131,
+      "alpha_tag": "IL-RSV 8",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 8. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37132,
+      "alpha_tag": "IL-RSV 9",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 9. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37133,
+      "alpha_tag": "IL-RSV 10",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 10. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37134,
+      "alpha_tag": "IL-RSV 11",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 11. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=57",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37135,
+      "alpha_tag": "IL-RSV 12",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 12. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=58",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37136,
+      "alpha_tag": "IL-RSV 13",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 13. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=58",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37137,
+      "alpha_tag": "IL-RSV 14",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 14. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=58",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37138,
+      "alpha_tag": "IL-RSV 15",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 15. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=58",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37139,
+      "alpha_tag": "IL-RSV 16",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 Reserve A zone, position 16. Use must be approved through the SWIC/IEMA & OHS Operations Center.",
+      "category": "Interop Reserve",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=58",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37156,
+      "alpha_tag": "NWS-CHI",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 NWS zone, position 1.",
+      "category": "Weather Service",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=63",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37157,
+      "alpha_tag": "NWS-QUAD",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 NWS zone, position 2.",
+      "category": "Weather Service",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=63",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37158,
+      "alpha_tag": "NWS-LINC",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 NWS zone, position 3.",
+      "category": "Weather Service",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=63",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37159,
+      "alpha_tag": "NWS-STL",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 NWS zone, position 4.",
+      "category": "Weather Service",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=63",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37160,
+      "alpha_tag": "NWS-PDK",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 NWS zone, position 5.",
+      "category": "Weather Service",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=63",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37161,
+      "alpha_tag": "NWS-MKE",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 NWS zone, position 6.",
+      "category": "Weather Service",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=63",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    },
+    {
+      "id": 37162,
+      "alpha_tag": "NWS-SW",
+      "description": "Illinois Statewide Interoperability Template, STARCOM21 NWS zone, position 7.",
+      "category": "Weather Service",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "il-iema-swit",
+          "source_ref": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/interoperability/iifog.pdf#page=63",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-10",
+          "verified_at": "2026-12-10",
+          "confidence": 85,
+          "notes": "Illinois Interoperable Communications Field Operations Guide, Version 3.0, August 2024, Section 3-5 STARCOM21 interoperability talkgroups."
+        }
+      ]
+    }
+  ]
 }

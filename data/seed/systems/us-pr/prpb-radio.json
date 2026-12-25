@@ -20,6 +20,10 @@
       "notes": "Puerto Rico Department of Public Safety RFP DSP-RFP-2025-005 (A&E services for the PRPSWCI), page 7: list of existing systems handling critical LMR communications across the Territory."
     }
   ],
+  "license_holders": [
+    "PUERTO RICO STATE POLICE",
+    "Puerto Rico State Police"
+  ],
   "sites": [],
   "talkgroups": []
 }

@@ -20,6 +20,9 @@
       "notes": "The DPS OKWIN page states the partners, 43 sites, 800 MHz trunked operation, population coverage, agencies and radios (last modified 2025-01-08)."
     }
   ],
+  "license_holders": [
+    "Oklahoma Department of Public Safety"
+  ],
   "sites": [],
   "talkgroups": []
 }
