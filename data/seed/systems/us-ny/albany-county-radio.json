@@ -4,11 +4,11 @@
   "name": "Albany County Radio System",
   "region": "US-NY",
   "scope": "local",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [
     "albany-county"
   ],
-  "description": "Trunked radio system serving Albany County, the City of Albany fire department and the Town of Colonie fire service. Recorded from the neighbouring Rensselaer County fleet map, which lists the fire talkgroups its units use on it.",
+  "description": "Trunked radio system serving Albany County, the City of Albany fire department and the Town of Colonie fire service. Recorded from the neighbouring Rensselaer County fleet map, which lists the fire talkgroups its units use on it. The City of Albany describes it as an 800 MHz trunked P25 system installed in 2015.",
   "verification": "official_source",
   "provenance": [
     {
@@ -19,6 +19,15 @@
       "verified_at": "2026-12-25",
       "confidence": 85,
       "notes": "Rensselaer County Master Fleet Map, version 10.13, February 26, 2025."
+    },
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://albanyny.gov/DocumentCenter/View/11633/Albany-City---CAD-Mobile-LERMS-FRMS-RFP-Final?bidId=#page=26",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "City of Albany RFP 2024-35: Albany 911 and its partners use an 800 MHz trunked P25 radio system installed in 2015."
     }
   ],
   "sites": [],

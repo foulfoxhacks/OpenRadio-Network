@@ -1,0 +1,56 @@
+{
+  "id": "us-fl-pasco-county-p25",
+  "slug": "pasco-county-p25",
+  "name": "Pasco County P25 Radio System",
+  "region": "US-FL",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "pasco-county"
+  ],
+  "operator": "Pasco County",
+  "description": "Pasco County's 800 MHz P25 radio system, used by Pasco County Fire Rescue. The county publishes eight channels for in-building repeaters and says more may be added; tower names and control channels are not given.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://cms1files.revize.com/pasco/Documents/Services/Building%20Construction/Permits%20And%20Forms/DOCUMENTS,%20FORMS,%20FEES%20&%20CODES/CONTRACTORS/Requirements%20for%20Radio%20System%20Signal%20Boosters%20(PDF).pdf#page=4",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 75,
+      "notes": "Pasco County Fire Rescue in-building radio requirements, donor site frequencies. The document is undated and cites deadlines from 2019 to 2025."
+    }
+  ],
+  "sites": [
+    {
+      "id": "published-system-channels",
+      "name": "Published system channels",
+      "county": "pasco-county",
+      "control_channels": [],
+      "frequencies": [
+        855162500,
+        855362500,
+        855637500,
+        855862500,
+        856362500,
+        856887500,
+        857387500,
+        858312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://cms1files.revize.com/pasco/Documents/Services/Building%20Construction/Permits%20And%20Forms/DOCUMENTS,%20FORMS,%20FEES%20&%20CODES/CONTRACTORS/Requirements%20for%20Radio%20System%20Signal%20Boosters%20(PDF).pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "Pasco County Fire Rescue in-building radio requirements, donor site frequencies. The document is undated and cites deadlines from 2019 to 2025."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

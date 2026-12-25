@@ -1,0 +1,230 @@
+{
+  "id": "us-oh-city-of-columbus-p25",
+  "slug": "city-of-columbus-p25",
+  "name": "City of Columbus P25 Radio System",
+  "region": "US-OH",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "franklin-county"
+  ],
+  "operator": "City of Columbus",
+  "description": "The City of Columbus 800 MHz P25 trunked radio system. The city's in-building radio guidelines list 28 channels, four of them control, and seven tower sites. The guidelines are undated and refer to rules taking effect in January 2018.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.columbus.gov/files/sharedassets/city/v/1/building-and-zoning/document-library/emergency-responder-radio-system-guidelines.pdf#page=13",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 75,
+      "notes": "City of Columbus Emergency Responder Radio System Guidelines, Appendix A, P-25 trunked system frequencies."
+    }
+  ],
+  "license_holders": [
+    "CITY OF COLUMBUS DEPT. OF PUBLIC SAFETY/DIV. OF SUPPORT SERVICES"
+  ],
+  "sites": [
+    {
+      "id": "system-channels-7-towers",
+      "name": "System channels (7 towers)",
+      "county": "franklin-county",
+      "control_channels": [
+        851412500,
+        851662500,
+        853037500,
+        859212500
+      ],
+      "frequencies": [
+        851162500,
+        851412500,
+        851662500,
+        853037500,
+        853450000,
+        853775000,
+        856437500,
+        856487500,
+        856937500,
+        856987500,
+        857437500,
+        857487500,
+        857937500,
+        857987500,
+        858012500,
+        858437500,
+        858487500,
+        858937500,
+        858987500,
+        859212500,
+        859437500,
+        859487500,
+        859937500,
+        859987500,
+        860212500,
+        860487500,
+        860937500,
+        860987500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.columbus.gov/files/sharedassets/city/v/1/building-and-zoning/document-library/emergency-responder-radio-system-guidelines.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "City of Columbus Emergency Responder Radio System Guidelines, Appendix A, P-25 trunked system frequencies."
+        }
+      ]
+    },
+    {
+      "id": "rhodes-tower",
+      "name": "Rhodes Tower",
+      "lat": 39.963056,
+      "lon": -82.999722,
+      "county": "franklin-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.columbus.gov/files/sharedassets/city/v/1/building-and-zoning/document-library/emergency-responder-radio-system-guidelines.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "City of Columbus Emergency Responder Radio System Guidelines, Appendix A, tower site locations."
+        }
+      ]
+    },
+    {
+      "id": "griggs-tower",
+      "name": "Griggs Tower",
+      "lat": 40.013889,
+      "lon": -83.094444,
+      "county": "franklin-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.columbus.gov/files/sharedassets/city/v/1/building-and-zoning/document-library/emergency-responder-radio-system-guidelines.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "City of Columbus Emergency Responder Radio System Guidelines, Appendix A, tower site locations."
+        }
+      ]
+    },
+    {
+      "id": "groves-tower",
+      "name": "Groves Tower",
+      "lat": 39.933889,
+      "lon": -82.888333,
+      "county": "franklin-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.columbus.gov/files/sharedassets/city/v/1/building-and-zoning/document-library/emergency-responder-radio-system-guidelines.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "City of Columbus Emergency Responder Radio System Guidelines, Appendix A, tower site locations."
+        }
+      ]
+    },
+    {
+      "id": "lazelle-tower",
+      "name": "Lazelle Tower",
+      "lat": 40.137222,
+      "lon": -82.995556,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.columbus.gov/files/sharedassets/city/v/1/building-and-zoning/document-library/emergency-responder-radio-system-guidelines.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "City of Columbus Emergency Responder Radio System Guidelines, Appendix A, tower site locations."
+        }
+      ]
+    },
+    {
+      "id": "morse-tower",
+      "name": "Morse Tower",
+      "lat": 40.063333,
+      "lon": -82.895833,
+      "county": "franklin-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.columbus.gov/files/sharedassets/city/v/1/building-and-zoning/document-library/emergency-responder-radio-system-guidelines.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "City of Columbus Emergency Responder Radio System Guidelines, Appendix A, tower site locations."
+        }
+      ]
+    },
+    {
+      "id": "parsons-tower",
+      "name": "Parsons Tower",
+      "lat": 39.841389,
+      "lon": -82.989722,
+      "county": "franklin-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.columbus.gov/files/sharedassets/city/v/1/building-and-zoning/document-library/emergency-responder-radio-system-guidelines.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "City of Columbus Emergency Responder Radio System Guidelines, Appendix A, tower site locations."
+        }
+      ]
+    },
+    {
+      "id": "east-broad-tower",
+      "name": "East Broad Tower",
+      "lat": 39.98275,
+      "lon": -82.827972,
+      "county": "franklin-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.columbus.gov/files/sharedassets/city/v/1/building-and-zoning/document-library/emergency-responder-radio-system-guidelines.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "City of Columbus Emergency Responder Radio System Guidelines, Appendix A, tower site locations."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

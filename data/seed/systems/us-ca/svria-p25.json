@@ -1,0 +1,27 @@
+{
+  "id": "us-ca-svria-p25",
+  "slug": "svria-p25",
+  "name": "Silicon Valley Regional Interoperability Authority P25 System",
+  "region": "US-CA",
+  "scope": "regional",
+  "protocol": "p25_phase2",
+  "counties": [
+    "santa-clara-county"
+  ],
+  "operator": "Silicon Valley Regional Interoperability Authority",
+  "description": "The 700 MHz P25 Phase 2 digital trunked radio system of the Silicon Valley Regional Interoperability Authority, which Palo Alto requires buildings to support for emergency responder coverage.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.paloalto.gov/files/assets/public/v/1/development-services/fire-prevention/pafd-errcs-standard.pdf#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 80,
+      "notes": "Palo Alto Fire Department Section 510 ERRCS standard, revised June 25, 2020: SVRIA P25 Phase 2 700 MHz digital trunked radio system."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

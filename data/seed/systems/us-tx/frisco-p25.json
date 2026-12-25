@@ -1,0 +1,61 @@
+{
+  "id": "us-tx-frisco-p25",
+  "slug": "frisco-p25",
+  "name": "City of Frisco P25 Radio System",
+  "region": "US-TX",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "collin-county",
+    "denton-county"
+  ],
+  "operator": "City of Frisco",
+  "description": "The City of Frisco's 700/800 MHz P25 trunked radio system, also used by the neighbouring Town of Prosper. Prosper Fire Rescue publishes ten trunked channels licensed to Frisco; control channels are not marked.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://prospertx.gov/DocumentCenter/View/3296/AHJ-Specification-for-ERRC-Systems-PDF#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 80,
+      "notes": "Prosper Fire Rescue in-building radio specification, revised May 2024, trunked channels licensed to the City of Frisco under WQGI561."
+    }
+  ],
+  "license_holders": [
+    "City of Frisco"
+  ],
+  "sites": [
+    {
+      "id": "published-trunked-channels",
+      "name": "Published trunked channels",
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        852062500,
+        853062500,
+        854212500,
+        856612500,
+        857612500,
+        858187500,
+        858612500,
+        859037500,
+        859612500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://prospertx.gov/DocumentCenter/View/3296/AHJ-Specification-for-ERRC-Systems-PDF#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Prosper Fire Rescue in-building radio specification, revised May 2024, trunked channels licensed to the City of Frisco under WQGI561."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

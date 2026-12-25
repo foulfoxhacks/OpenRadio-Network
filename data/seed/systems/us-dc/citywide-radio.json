@@ -4,12 +4,12 @@
   "name": "District of Columbia Citywide Radio System",
   "region": "US-DC",
   "scope": "regional",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [
     "district-of-columbia"
   ],
   "operator": "Office of Unified Communications",
-  "description": "The District's public safety radio system, serving the Metropolitan Police Department, DC Fire and EMS, 22 other District agencies and several regional and federal partners, with over 7,000 radios. The air interface is not yet recorded from an official source.",
+  "description": "The District's public safety radio system, serving the Metropolitan Police Department, DC Fire and EMS, 22 other District agencies and several regional and federal partners, with over 7,000 radios. It is a P25 700/800 MHz system using both FDMA and TDMA.",
   "verification": "official_source",
   "provenance": [
     {
@@ -20,6 +20,15 @@
       "verified_at": "2026-12-04",
       "confidence": 75,
       "notes": "The OUC Information Technology page states OUC manages the Citywide Radio System and lists its users and radio count."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://ouc.dc.gov/sites/default/files/dc/sites/OUC/page_content/attachments/1-2-Building-owner-responsibilities.pdf#page=3",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "DC Office of Unified Communications building owner responsibilities: standardized P25 700/800 MHz FDMA/TDMA system."
     }
   ],
   "sites": [],

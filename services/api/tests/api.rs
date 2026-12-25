@@ -123,7 +123,7 @@ async fn pagination_and_filters() {
         assert_eq!(hits["data"][0]["id"], id, "query: {query}");
     }
     let ohio_systems = json("/api/v1/systems?region=US-OH&limit=100").await;
-    assert_eq!(ohio_systems["meta"]["total"], 5);
+    assert_eq!(ohio_systems["meta"]["total"], 6);
     let ohio_ids: Vec<&str> = ohio_systems["data"]
         .as_array()
         .unwrap()
@@ -136,10 +136,11 @@ async fn pagination_and_filters() {
         "us-oh-gcrcn",
         "us-oh-parma-system",
         "us-oh-lucas-county-800mhz",
+        "us-oh-city-of-columbus-p25",
     ] {
         assert!(ohio_ids.contains(&id), "missing Ohio system {id}");
     }
-    assert_eq!(json("/api/v1/systems?limit=100").await["meta"]["total"], 66);
+    assert_eq!(json("/api/v1/systems?limit=100").await["meta"]["total"], 79);
     assert_eq!(
         json("/api/v1/systems?region=US-XX").await["meta"]["total"],
         0

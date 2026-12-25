@@ -4,10 +4,10 @@
   "name": "Colorado Digital Trunked Radio System (DTRS)",
   "region": "US-CO",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [],
   "operator": "Colorado Department of Public Safety, Division of Homeland Security and Emergency Management, Office of Public Safety Communications",
-  "description": "Colorado's near-seamless statewide wireless system, which DHSEM says enables direct communications for more than 1,000 state, local, federal and tribal public safety agencies. The Office of Public Safety Communications moved from the Governor's Office of Information Technology to DHSEM on July 1, 2023. The air interface is not yet recorded from an official source.",
+  "description": "Colorado's near-seamless statewide wireless system, which DHSEM says enables direct communications for more than 1,000 state, local, federal and tribal public safety agencies. The Office of Public Safety Communications moved from the Governor's Office of Information Technology to DHSEM on July 1, 2023. The system is an APCO Project 25 700/800 MHz trunked network.",
   "verification": "official_source",
   "provenance": [
     {
@@ -18,6 +18,15 @@
       "verified_at": "2026-12-04",
       "confidence": 80,
       "notes": "The DHSEM OPSC page states the office includes the Digital Trunked Radio System, a near-seamless statewide system serving more than 1,000 agencies."
+    },
+    {
+      "source_id": "co-ccnc",
+      "source_ref": "https://ccncinc.org/about-us/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "CCNC history page: the State of Colorado purchased an APCO 25 system that became the 700/800 MHz Digital Trunked Radio System."
     }
   ],
   "license_holders": [

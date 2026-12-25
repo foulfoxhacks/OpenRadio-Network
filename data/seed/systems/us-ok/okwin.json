@@ -4,10 +4,10 @@
   "name": "OKWIN (Oklahoma Wireless Information Network)",
   "region": "US-OK",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [],
   "operator": "OKWIN partners: Oklahoma Department of Public Safety and the cities of Edmond, Norman, Shawnee, Tulsa and Owasso",
-  "description": "A forty-three site, 800 MHz trunked public safety radio system whose infrastructure is owned and maintained by its partners. DPS reports coverage of 70 percent of Oklahoma's population, along Interstate 44 from Texas to Missouri and along Interstate 35 south of Oklahoma City, with more than 520 agencies and 40,000 radios. The air interface is not yet recorded from an official source.",
+  "description": "A forty-three site, 800 MHz trunked public safety radio system whose infrastructure is owned and maintained by its partners. DPS reports coverage of 70 percent of Oklahoma's population, along Interstate 44 from Texas to Missouri and along Interstate 35 south of Oklahoma City, with more than 520 agencies and 40,000 radios. The 2021 state interoperability plan says the state completed its move from P25 Phase I to Phase II in 2020.",
   "verification": "official_source",
   "provenance": [
     {
@@ -18,6 +18,15 @@
       "verified_at": "2026-12-04",
       "confidence": 80,
       "notes": "The DPS OKWIN page states the partners, 43 sites, 800 MHz trunked operation, population coverage, agencies and radios (last modified 2025-01-08)."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://oklahoma.gov/content/dam/ok/en/homeland-security/documents/interoperable-comms/OK-SCIP-FINAL-11-2-21.pdf#page=8",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Oklahoma Statewide Communication Interoperability Plan, September 2021: the state completed its transition from P25 Phase I to Phase II in 2020."
     }
   ],
   "license_holders": [

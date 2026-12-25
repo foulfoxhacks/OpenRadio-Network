@@ -1847,13 +1847,16 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
     if s.sites.is_empty() {
         body.push_str("<p>No sites have been verified and published yet.</p>")
     } else {
-        let list = |v: &[openradio_types::Frequency]| {
+        let list = |v: Vec<&openradio_types::Frequency>| {
+            if v.is_empty() {
+                return "—".to_string();
+            }
             v.iter()
                 .map(|f| f.to_string())
                 .collect::<Vec<_>>()
                 .join(", ")
         };
-        body.push_str(r#"<table><thead><tr><th scope="col">Site</th><th scope="col">County</th><th scope="col">Control channels (MHz)</th><th scope="col">Other frequencies (MHz)</th><th scope="col">Status</th></tr></thead><tbody>"#);
+        body.push_str(r#"<div class="scroll"><table><thead><tr><th scope="col">Site</th><th scope="col">County</th><th scope="col">Coordinates</th><th scope="col">Control channels (MHz)</th><th scope="col">Other frequencies (MHz)</th><th scope="col">Status</th></tr></thead><tbody>"#);
         for x in &s.sites {
             let county = x
                 .county
@@ -1861,16 +1864,25 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
                 .and_then(|k| st.county(&s.region, k))
                 .map(|k| format!(r#"<a href="{}">{}</a>"#, st.county_path(k), esc(&k.name)))
                 .unwrap_or_else(|| "—".into());
+            let coord = match (x.lat, x.lon) {
+                (Some(a), Some(b)) => format!("{a:.4}, {b:.4}"),
+                _ => "—".into(),
+            };
+            let other = x
+                .frequencies
+                .iter()
+                .filter(|f| !x.control_channels.contains(f))
+                .collect();
             let _ = write!(
                 body,
-                "<tr><td>{}</td><td>{county}</td><td>{}</td><td>{}</td><td>{}</td></tr>",
+                "<tr><td>{}</td><td>{county}</td><td>{coord}</td><td>{}</td><td>{}</td><td>{}</td></tr>",
                 esc(&x.name),
-                list(&x.control_channels),
-                list(&x.frequencies),
+                list(x.control_channels.iter().collect()),
+                list(other),
                 badge(x.verification)
             );
         }
-        body.push_str("</tbody></table>");
+        body.push_str("</tbody></table></div>");
     }
     if !s.license_holders.is_empty() {
         let rows = st.lic.trunked(&s.region).await;
@@ -1960,7 +1972,7 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
         enc(&format!("[Talkgroups]: {}", s.name)),
         enc(&format!("{}{path}", st.base_url))
     );
-    body.push_str(r#"<h2>Sources</h2><table><thead><tr><th scope="col">Source</th><th scope="col">Observed</th><th scope="col">Confidence</th><th scope="col">Notes</th></tr></thead><tbody>"#);
+    body.push_str(r#"<h2>Sources</h2><div class="scroll"><table><thead><tr><th scope="col">Source</th><th scope="col">Observed</th><th scope="col">Confidence</th><th scope="col">Notes</th></tr></thead><tbody>"#);
     for p in &s.provenance {
         let src = st.registry.get(&p.source_id);
         let _ = write!(
@@ -1969,7 +1981,10 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
             esc(src.map(|x| x.name.as_str()).unwrap_or(&p.source_id)),
             p.source_ref
                 .as_deref()
-                .map(|u| format!(r#"<br><a href="{0}" rel="nofollow">{0}</a>"#, esc(u)))
+                .map(|u| format!(
+                    r#"<br><a class="src" href="{0}" rel="nofollow">{0}</a>"#,
+                    esc(u)
+                ))
                 .unwrap_or_default(),
             esc(&p.observed_at),
             p.confidence,
@@ -1997,7 +2012,7 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
     };
     let _ = write!(
         body,
-        r#"</tbody></table><h2>Download</h2><ul class="dl"><li><a href="/api/v1/systems/{0}">System record (JSON)</a></li><li><a href="/api/v1/systems/{0}/sites">Sites (JSON)</a></li><li><a href="/api/v1/systems/{0}/talkgroups">Talkgroups (JSON)</a></li><li>{xml}</li><li>{tr}</li></ul><p>{1}</p>"#,
+        r#"</tbody></table></div><h2>Download</h2><ul class="dl"><li><a href="/api/v1/systems/{0}">System record (JSON)</a></li><li><a href="/api/v1/systems/{0}/sites">Sites (JSON)</a></li><li><a href="/api/v1/systems/{0}/talkgroups">Talkgroups (JSON)</a></li><li>{xml}</li><li>{tr}</li></ul><p>{1}</p>"#,
         s.slug,
         format_args!(
             r#"<a class="btn" href="{}">Open in SDRTrunk Studio</a> {}"#,
@@ -2520,7 +2535,7 @@ ul{padding-left:1.2rem}li::marker{color:var(--blue)}
 table{border-collapse:separate;border-spacing:0;width:100%;background:var(--panel);font-size:.9rem;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);margin:0 0 1.25rem}
 th,td{border-bottom:1px solid var(--line);padding:.6rem .8rem;text-align:left;vertical-align:top}tr:last-child td{border-bottom:0}tbody tr:hover td{background:#F6F9FE}
 th{position:sticky;top:0;background:var(--panel2);font-weight:700;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}td:first-child,td time{white-space:nowrap}
-.scroll{max-height:70vh;overflow:auto;border-radius:var(--r);margin:0 0 1.25rem}.scroll table{margin:0}.cols{columns:3 14rem}
+td:has(a.src){white-space:normal}td a.src{display:inline-block;min-width:12rem;white-space:normal;overflow-wrap:anywhere}.scroll{max-height:70vh;overflow:auto;border-radius:var(--r);margin:0 0 1.25rem}.scroll table{margin:0}.cols{columns:3 14rem}
 code{font-family:var(--mono);font-size:.85em;background:var(--panel2);border:1px solid var(--line);padding:.05rem .3rem;border-radius:.3rem}
 pre{background:var(--navy);color:#DCE6F8;border-radius:var(--r);padding:1rem;overflow:auto}pre code{background:none;border:0;color:inherit}
 .badge{display:inline-block;font-size:.72rem;font-weight:700;padding:.1rem .6rem;border-radius:1rem;background:var(--neutral-bg);color:var(--muted);white-space:nowrap}

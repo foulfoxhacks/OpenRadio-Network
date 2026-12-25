@@ -7,7 +7,7 @@
   "protocol": "p25_phase2",
   "counties": [],
   "operator": "Maryland Department of Information Technology; governed by the Statewide Interoperability Radio Control Board",
-  "description": "Maryland's Statewide Public Safety Interoperability Radio System, an APCO Project 25 Phase II 700 MHz trunked land mobile radio system with encryption capabilities for public safety. Its operation and maintenance are coordinated by the Statewide Interoperability Radio Control Board in the Department of Information Technology.",
+  "description": "Maryland's Statewide Public Safety Interoperability Radio System, an APCO Project 25 Phase II 700 MHz trunked land mobile radio system with encryption capabilities for public safety. Its operation and maintenance are coordinated by the Statewide Interoperability Radio Control Board in the Department of Information Technology. Sites are recorded here only for the Anne Arundel and Calvert County cells, from those counties' published requirements.",
   "verification": "official_source",
   "provenance": [
     {
@@ -27,6 +27,24 @@
       "verified_at": "2026-12-04",
       "confidence": 80,
       "notes": "The Radio Control Board page names the board as the governance body for Maryland FiRST."
+    },
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=18",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 3 system frequencies."
+    },
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=19",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Calvert County in-building two-way radio requirements, Table 3 system frequencies."
     }
   ],
   "license_holders": [
@@ -40,6 +58,235 @@
     "STATE OF MARYLAND-DEPT OF INFO TECHNOLOGY",
     "State of Maryland - DoIT"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "anne-arundel-simulcast-cell",
+      "name": "Anne Arundel simulcast cell",
+      "county": "anne-arundel-county",
+      "control_channels": [
+        773831250
+      ],
+      "frequencies": [
+        769506250,
+        770456250,
+        771456250,
+        772431250,
+        773081250,
+        773831250,
+        774131250,
+        774781250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 3 system frequencies."
+        }
+      ]
+    },
+    {
+      "id": "greenbury-point-asr",
+      "name": "Greenbury Point ASR",
+      "county": "anne-arundel-county",
+      "control_channels": [
+        772781250
+      ],
+      "frequencies": [
+        769268750,
+        770768750,
+        771318750,
+        771706250,
+        772781250,
+        773968750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 3 system frequencies."
+        }
+      ]
+    },
+    {
+      "id": "tracys-landing-asr",
+      "name": "Tracy's Landing ASR",
+      "lat": 38.785583,
+      "lon": -76.598333,
+      "county": "anne-arundel-county",
+      "control_channels": [
+        773681250
+      ],
+      "frequencies": [
+        771156250,
+        771881250,
+        772231250,
+        772856250,
+        773681250,
+        774456250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 3 system frequencies."
+        },
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "calvert-simulcast-cell",
+      "name": "Calvert simulcast cell",
+      "control_channels": [
+        774081250
+      ],
+      "frequencies": [
+        769931250,
+        771256250,
+        772193750,
+        773531250,
+        774081250,
+        774818750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 3 system frequencies."
+        }
+      ]
+    },
+    {
+      "id": "sunderland-sha-calvert-cell-tower",
+      "name": "Sunderland SHA (Calvert cell tower)",
+      "lat": 38.658886,
+      "lon": -76.608689,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "prince-frederick-sha-calvert-cell-tower",
+      "name": "Prince Frederick SHA (Calvert cell tower)",
+      "lat": 38.534403,
+      "lon": -76.588364,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "benedict-calvert-cell-tower",
+      "name": "Benedict (Calvert cell tower)",
+      "lat": 38.529056,
+      "lon": -76.732444,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "north-calvert-cliffs-calvert-cell-tower",
+      "name": "North Calvert Cliffs (Calvert cell tower)",
+      "lat": 38.438972,
+      "lon": -76.467667,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "lusby-calvert-cell-tower",
+      "name": "Lusby (Calvert cell tower)",
+      "lat": 38.382464,
+      "lon": -76.442906,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

@@ -1,0 +1,190 @@
+{
+  "id": "us-ne-sarpy-county-p25",
+  "slug": "sarpy-county-p25",
+  "name": "Sarpy County P25 Radio System",
+  "region": "US-NE",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "sarpy-county"
+  ],
+  "operator": "Sarpy County Emergency Communications Department",
+  "description": "Sarpy County's 800 MHz simulcast P25 trunked radio system, using Phase 1 and Phase 2 on six tower sites and 12 channels. The county document does not mark which channels carry control.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.sarpy.gov//DocumentCenter/View/4104/ERRCS-RF-Policy-Document-Package#page=11",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Sarpy County ERRCS RF Policy Document Package, Section 3 technical criteria, FCC licence WQYQ806."
+    }
+  ],
+  "license_holders": [
+    "Sarpy County Communications Agency",
+    "SARPY COUNTY COMMUNICATIONS AGENCY"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels-6-towers",
+      "name": "Simulcast channels (6 towers)",
+      "county": "sarpy-county",
+      "control_channels": [],
+      "frequencies": [
+        854612500,
+        855137500,
+        855387500,
+        855712500,
+        856237500,
+        856837500,
+        857237500,
+        857987500,
+        858237500,
+        858987500,
+        859237500,
+        859787500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sarpy.gov//DocumentCenter/View/4104/ERRCS-RF-Policy-Document-Package#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Sarpy County ERRCS RF Policy Document Package, Section 3 technical criteria, FCC licence WQYQ806."
+        }
+      ]
+    },
+    {
+      "id": "courthouse",
+      "name": "Courthouse",
+      "lat": 41.141278,
+      "lon": -96.039861,
+      "county": "sarpy-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sarpy.gov//DocumentCenter/View/4104/ERRCS-RF-Policy-Document-Package#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Sarpy County ERRCS RF Policy Document Package, Section 3 technical criteria, FCC licence WQYQ806."
+        }
+      ]
+    },
+    {
+      "id": "wayne-street",
+      "name": "Wayne Street",
+      "lat": 41.145194,
+      "lon": -95.898139,
+      "county": "sarpy-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sarpy.gov//DocumentCenter/View/4104/ERRCS-RF-Policy-Document-Package#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Sarpy County ERRCS RF Policy Document Package, Section 3 technical criteria, FCC licence WQYQ806."
+        }
+      ]
+    },
+    {
+      "id": "platteview",
+      "name": "Platteview",
+      "lat": 41.094111,
+      "lon": -96.076694,
+      "county": "sarpy-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sarpy.gov//DocumentCenter/View/4104/ERRCS-RF-Policy-Document-Package#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Sarpy County ERRCS RF Policy Document Package, Section 3 technical criteria, FCC licence WQYQ806."
+        }
+      ]
+    },
+    {
+      "id": "gretna-monopole",
+      "name": "Gretna Monopole",
+      "lat": 41.147389,
+      "lon": -96.232528,
+      "county": "sarpy-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sarpy.gov//DocumentCenter/View/4104/ERRCS-RF-Policy-Document-Package#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Sarpy County ERRCS RF Policy Document Package, Section 3 technical criteria, FCC licence WQYQ806."
+        }
+      ]
+    },
+    {
+      "id": "kptm",
+      "name": "KPTM",
+      "lat": 41.071083,
+      "lon": -96.225639,
+      "county": "sarpy-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sarpy.gov//DocumentCenter/View/4104/ERRCS-RF-Policy-Document-Package#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Sarpy County ERRCS RF Policy Document Package, Section 3 technical criteria, FCC licence WQYQ806."
+        }
+      ]
+    },
+    {
+      "id": "la-vista-fire-station",
+      "name": "La Vista Fire Station",
+      "lat": 41.182889,
+      "lon": -96.080694,
+      "county": "sarpy-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sarpy.gov//DocumentCenter/View/4104/ERRCS-RF-Policy-Document-Package#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Sarpy County ERRCS RF Policy Document Package, Section 3 technical criteria, FCC licence WQYQ806."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

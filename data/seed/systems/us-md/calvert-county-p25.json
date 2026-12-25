@@ -1,0 +1,376 @@
+{
+  "id": "us-md-calvert-county-p25",
+  "slug": "calvert-county-p25",
+  "name": "Calvert County P25 Radio System",
+  "region": "US-MD",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "calvert-county"
+  ],
+  "operator": "Calvert County Emergency Communications Division",
+  "description": "Calvert County's 800 MHz Motorola P25 Phase 2 TDMA trunked radio system, with 15 sites and 10 channels. Public safety agencies in the county also use Maryland FiRST. The county document does not mark which channels carry control.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=19",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Calvert County in-building two-way radio requirements, Table 3 system frequencies."
+    }
+  ],
+  "license_holders": [
+    "Calvert, County of Maryland"
+  ],
+  "sites": [
+    {
+      "id": "system-channels-15-towers",
+      "name": "System channels (15 towers)",
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [
+        852187500,
+        852250000,
+        857137500,
+        857637500,
+        858137500,
+        858512500,
+        858562500,
+        859112500,
+        859512500,
+        859562500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 3 system frequencies."
+        }
+      ]
+    },
+    {
+      "id": "mt-hope",
+      "name": "Mt Hope",
+      "lat": 38.674333,
+      "lon": -76.594,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "island-creek",
+      "name": "Island Creek",
+      "lat": 38.463278,
+      "lon": -76.557278,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "barstow",
+      "name": "Barstow",
+      "lat": 38.53655,
+      "lon": -76.617436,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "emmanuel-church",
+      "name": "Emmanuel Church",
+      "lat": 38.592006,
+      "lon": -76.553506,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "huntingtown",
+      "name": "Huntingtown",
+      "lat": 38.61925,
+      "lon": -76.61225,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "lusby",
+      "name": "Lusby",
+      "lat": 38.382975,
+      "lon": -76.442939,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "dunkirk",
+      "name": "Dunkirk",
+      "lat": 38.726136,
+      "lon": -76.654064,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "bayside-forest-water-tower",
+      "name": "Bayside Forest Water Tower",
+      "lat": 38.567761,
+      "lon": -76.527942,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "chesapeake-village-water-tower",
+      "name": "Chesapeake Village Water Tower",
+      "lat": 38.675642,
+      "lon": -76.540922,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "southern-connector",
+      "name": "Southern Connector",
+      "lat": 38.356167,
+      "lon": -76.434317,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "highlands-water-tower",
+      "name": "Highlands Water Tower",
+      "lat": 38.707586,
+      "lon": -76.550989,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "sha",
+      "name": "SHA",
+      "lat": 38.534417,
+      "lon": -76.588464,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "st-leonard-water-tower",
+      "name": "St Leonard Water Tower",
+      "lat": 38.473047,
+      "lon": -76.508975,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "bg-e",
+      "name": "BG&E",
+      "lat": 38.434056,
+      "lon": -76.447889,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "north-calvert-cliffs",
+      "name": "North Calvert Cliffs",
+      "lat": 38.438986,
+      "lon": -76.467683,
+      "county": "calvert-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.calvertcountymd.gov/DocumentCenter/View/42346#page=20",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Calvert County in-building two-way radio requirements, Table 4 site information."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

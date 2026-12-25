@@ -1,0 +1,529 @@
+{
+  "id": "us-md-anne-arundel-county-p25",
+  "slug": "anne-arundel-county-p25",
+  "name": "Anne Arundel County P25 Radio System",
+  "region": "US-MD",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "anne-arundel-county"
+  ],
+  "operator": "Anne Arundel County",
+  "description": "Anne Arundel County's 800 MHz Motorola ASTRO 25 P25 Phase 2 TDMA simulcast trunked radio system, with 22 sites and 12 channels. Public safety agencies in the county also use Maryland FiRST.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=18",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 3 system frequencies."
+    }
+  ],
+  "license_holders": [
+    "ANNE ARUNDEL, COUNTY OF"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels-22-towers",
+      "name": "Simulcast channels (22 towers)",
+      "county": "anne-arundel-county",
+      "control_channels": [
+        851137500,
+        852687500,
+        853325000,
+        854512500
+      ],
+      "frequencies": [
+        851137500,
+        852687500,
+        853325000,
+        853837500,
+        854187500,
+        854512500,
+        854712500,
+        855837500,
+        856012500,
+        856162500,
+        856412500,
+        856512500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 3 system frequencies."
+        }
+      ]
+    },
+    {
+      "id": "arnold-wells",
+      "name": "Arnold Wells",
+      "lat": 39.036972,
+      "lon": -76.482019,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "arundel-center",
+      "name": "Arundel Center",
+      "lat": 38.979386,
+      "lon": -76.494814,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "arundel-vfd",
+      "name": "Arundel VFD",
+      "lat": 38.988569,
+      "lon": -76.670408,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "broad-creek",
+      "name": "Broad Creek",
+      "lat": 38.980233,
+      "lon": -76.566506,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "brooklyn-park",
+      "name": "Brooklyn Park",
+      "lat": 39.221967,
+      "lon": -76.612175,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "crownsville",
+      "name": "Crownsville",
+      "lat": 39.012136,
+      "lon": -76.604036,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "davidsonville",
+      "name": "Davidsonville",
+      "lat": 38.903647,
+      "lon": -76.650294,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "eastern",
+      "name": "Eastern",
+      "lat": 39.125244,
+      "lon": -76.524753,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "friendship",
+      "name": "Friendship",
+      "lat": 38.744756,
+      "lon": -76.587781,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "gambrills",
+      "name": "Gambrills",
+      "lat": 39.031736,
+      "lon": -76.692806,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "glebe-heights",
+      "name": "Glebe Heights",
+      "lat": 38.916025,
+      "lon": -76.540467,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "greenbury",
+      "name": "Greenbury",
+      "lat": 38.979028,
+      "lon": -76.454222,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "hotel-district",
+      "name": "Hotel District",
+      "lat": 39.199508,
+      "lon": -76.682056,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "jessup",
+      "name": "Jessup",
+      "lat": 39.137286,
+      "lon": -76.753875,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "maryland-city",
+      "name": "Maryland City",
+      "lat": 39.091947,
+      "lon": -76.810503,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "millersville",
+      "name": "Millersville",
+      "lat": 39.098911,
+      "lon": -76.622325,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "northern-pd",
+      "name": "Northern PD",
+      "lat": 39.208694,
+      "lon": -76.641,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "piney-orchard",
+      "name": "Piney Orchard",
+      "lat": 39.078142,
+      "lon": -76.712075,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "shipley",
+      "name": "Shipley",
+      "lat": 39.154528,
+      "lon": -76.716133,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "solley",
+      "name": "Solley",
+      "lat": 39.180556,
+      "lon": -76.54975,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "sudley",
+      "name": "Sudley",
+      "lat": 38.813308,
+      "lon": -76.5784,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "waysons",
+      "name": "Waysons",
+      "lat": 38.795992,
+      "lon": -76.680058,
+      "county": "anne-arundel-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.aacounty.org/sites/default/files/2023-05/communications-enhancement-system-requirements.pdf#page=19",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Anne Arundel County in-building two-way radio requirements, revised February 10, 2026, Table 4 site information."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

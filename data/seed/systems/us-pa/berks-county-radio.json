@@ -1,0 +1,477 @@
+{
+  "id": "us-pa-berks-county-radio",
+  "slug": "berks-county-radio",
+  "name": "Berks County Public Safety Radio System",
+  "region": "US-PA",
+  "scope": "local",
+  "protocol": "unknown",
+  "counties": [
+    "berks-county"
+  ],
+  "operator": "Berks County",
+  "description": "Berks County's 700 MHz public safety radio system, split into a north site with 12 channels and nine sub-sites and a south site with 16 channels and ten sub-sites. The county document does not name the radio standard or the control channels.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=10",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 80,
+      "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix A channel plans."
+    }
+  ],
+  "license_holders": [
+    "County of Berks"
+  ],
+  "sites": [
+    {
+      "id": "north-site-channels-9-sub-sites",
+      "name": "North site channels (9 sub-sites)",
+      "control_channels": [],
+      "frequencies": [
+        769281250,
+        769293750,
+        770506250,
+        770518750,
+        771356250,
+        771368750,
+        771931250,
+        772256250,
+        772881250,
+        772893750,
+        774456250,
+        774468750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix A channel plans."
+        }
+      ]
+    },
+    {
+      "id": "south-site-channels-10-sub-sites",
+      "name": "South site channels (10 sub-sites)",
+      "control_channels": [],
+      "frequencies": [
+        769781250,
+        769793750,
+        770081250,
+        770093750,
+        770643750,
+        771781250,
+        771793750,
+        772281250,
+        772293750,
+        772556250,
+        772568750,
+        773181250,
+        773193750,
+        773968750,
+        774218750,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix A channel plans."
+        }
+      ]
+    },
+    {
+      "id": "albany-north",
+      "name": "Albany (north)",
+      "lat": 40.596888,
+      "lon": -75.933769,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "bethel-north",
+      "name": "Bethel (north)",
+      "lat": 40.514333,
+      "lon": -76.327889,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "blue-mountain-north",
+      "name": "Blue Mountain (north)",
+      "lat": 40.531138,
+      "lon": -76.200223,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "hamburg-north",
+      "name": "Hamburg (north)",
+      "lat": 40.552194,
+      "lon": -75.976417,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "kutztown-north",
+      "name": "Kutztown (north)",
+      "lat": 40.528917,
+      "lon": -75.788278,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "longswamp-north",
+      "name": "Longswamp (north)",
+      "lat": 40.477389,
+      "lon": -75.683944,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "north-heidelberg-north",
+      "name": "North Heidelberg (north)",
+      "lat": 40.405083,
+      "lon": -76.151833,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "north-campus-north",
+      "name": "North Campus (north)",
+      "lat": 40.385556,
+      "lon": -76.015611,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "west-penn-north",
+      "name": "West Penn (north)",
+      "lat": 40.694806,
+      "lon": -75.847361,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "alsace-south",
+      "name": "Alsace (south)",
+      "lat": 40.405972,
+      "lon": -75.855222,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "bally-south",
+      "name": "Bally (south)",
+      "lat": 40.429667,
+      "lon": -75.594361,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "courthouse-south",
+      "name": "Courthouse (south)",
+      "lat": 40.336361,
+      "lon": -75.925361,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "cumru-south",
+      "name": "Cumru (south)",
+      "lat": 40.270028,
+      "lon": -75.990778,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "earl-south",
+      "name": "Earl (south)",
+      "lat": 40.350705,
+      "lon": -75.686404,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "mount-penn-ii-south",
+      "name": "Mount Penn II (south)",
+      "lat": 40.348635,
+      "lon": -75.901711,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "ontelaunee-south",
+      "name": "Ontelaunee (south)",
+      "lat": 40.420722,
+      "lon": -75.940056,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "robeson-south",
+      "name": "Robeson (south)",
+      "lat": 40.286389,
+      "lon": -75.894361,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "turnpike-south",
+      "name": "Turnpike (south)",
+      "lat": 40.13387,
+      "lon": -75.86582,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    },
+    {
+      "id": "union-south",
+      "name": "Union (south)",
+      "lat": 40.229083,
+      "lon": -75.8065,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.readingpa.gov/images/fire_marshal/Berks_County_Public_Safety_Radio_System_Signal_Booster_Requirements_2022-05-.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "Berks County Public Safety Radio System Signal Booster Technical Requirements, June 2022, Appendix B sub-site locations."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

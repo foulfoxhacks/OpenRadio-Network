@@ -4,10 +4,10 @@
   "name": "Washington State Patrol Land Mobile Radio System",
   "region": "US-WA",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [],
   "operator": "Washington State Patrol, Electronic Services Division",
-  "description": "The Washington State Patrol's statewide land mobile radio network, operated by its Electronic Services Division, which maintains over 120 communication sites statewide and supports over 2,500 mobile and portable radios. ESD completed an upgrade of the system with the FBI and Motorola in July 2020, including an interoperable connection to the FBI's nationwide radio system. The air interface is not yet recorded from an official source.",
+  "description": "The Washington State Patrol's statewide land mobile radio network, operated by its Electronic Services Division, which maintains over 120 communication sites statewide and supports over 2,500 mobile and portable radios. ESD completed an upgrade of the system with the FBI and Motorola in July 2020, including an interoperable connection to the FBI's nationwide radio system. The State Patrol converted its radio system to digital P25 for narrowbanding and added 700 MHz trunked sites in the central Puget Sound area.",
   "verification": "official_source",
   "provenance": [
     {
@@ -27,6 +27,15 @@
       "verified_at": "2026-12-10",
       "confidence": 75,
       "notes": "Washington SCIP (draft dated 2022-12-09), page 9: ESD operates the statewide LMR network with over 120 communication sites and over 2,500 radios."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?isFinding=false&arn=1015481#page=39",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Washington State Auditor performance audit of the State Patrol radio project, 2015, agency response: the State Patrol narrowbanded in digital P25."
     }
   ],
   "sites": [],

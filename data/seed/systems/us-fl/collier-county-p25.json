@@ -1,0 +1,413 @@
+{
+  "id": "us-fl-collier-county-p25",
+  "slug": "collier-county-p25",
+  "name": "Collier County P25 Radio System",
+  "region": "US-FL",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "collier-county"
+  ],
+  "operator": "Collier County",
+  "description": "Collier County's 800 MHz P25 Phase 2 trunked radio system, with ten simulcast towers and four single-site stations. The county says any licensed channel can be assigned as the control channel, so no control channels are marked.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=15",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, table of licensed frequencies."
+    }
+  ],
+  "license_holders": [
+    "COLLIER, COUNTY OF"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-cell-channels-10-towers",
+      "name": "Simulcast cell channels (10 towers)",
+      "control_channels": [],
+      "frequencies": [
+        854362500,
+        856437500,
+        856487500,
+        856937500,
+        856962500,
+        857487500,
+        857962500,
+        858937500,
+        858962500,
+        859487500,
+        860437500,
+        860487500,
+        860762500,
+        860962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, table of licensed frequencies."
+        }
+      ]
+    },
+    {
+      "id": "loop-road",
+      "name": "Loop Road",
+      "lat": 25.762611,
+      "lon": -80.935889,
+      "control_channels": [],
+      "frequencies": [
+        856262500,
+        857212500,
+        857937500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        },
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, table of licensed frequencies."
+        }
+      ]
+    },
+    {
+      "id": "carnestown",
+      "name": "Carnestown",
+      "lat": 25.910111,
+      "lon": -81.363694,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [
+        854437500,
+        855487500,
+        859262500,
+        859937500,
+        860937500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        },
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, table of licensed frequencies."
+        }
+      ]
+    },
+    {
+      "id": "miles-city",
+      "name": "Miles City",
+      "lat": 26.161694,
+      "lon": -81.349139,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [
+        851087500,
+        852087500,
+        852650000,
+        853562500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        },
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, table of licensed frequencies."
+        }
+      ]
+    },
+    {
+      "id": "i-75-east-dot",
+      "name": "I-75 East DOT",
+      "lat": 26.168972,
+      "lon": -81.082583,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [
+        856762500,
+        857762500,
+        858037500,
+        858762500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        },
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, table of licensed frequencies."
+        }
+      ]
+    },
+    {
+      "id": "immokalee",
+      "name": "Immokalee",
+      "lat": 26.395056,
+      "lon": -81.412833,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    },
+    {
+      "id": "nch-baker",
+      "name": "NCH-Baker",
+      "lat": 26.150972,
+      "lon": -81.798667,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    },
+    {
+      "id": "corkscrew",
+      "name": "Corkscrew",
+      "lat": 26.276667,
+      "lon": -81.601111,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    },
+    {
+      "id": "north-naples",
+      "name": "North Naples",
+      "lat": 26.225917,
+      "lon": -81.77925,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    },
+    {
+      "id": "old-41",
+      "name": "Old 41",
+      "lat": 26.317583,
+      "lon": -81.787139,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    },
+    {
+      "id": "gulf-coast-hs",
+      "name": "Gulf Coast HS",
+      "lat": 26.27025,
+      "lon": -81.706222,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    },
+    {
+      "id": "county-barn",
+      "name": "County Barn",
+      "lat": 26.12625,
+      "lon": -81.727778,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    },
+    {
+      "id": "marco-island",
+      "name": "Marco Island",
+      "lat": 25.9245,
+      "lon": -81.728361,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    },
+    {
+      "id": "krehling",
+      "name": "Krehling",
+      "lat": 26.030833,
+      "lon": -81.642222,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    },
+    {
+      "id": "wavv",
+      "name": "WAVV",
+      "lat": 26.183056,
+      "lon": -81.574722,
+      "county": "collier-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.collier.gov/files/assets/county/v/1/public-safety/documents/public-safety-radio/collier-p25-system-guidelines-for-erces-installations-october-2026.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "Collier County P25 Radio System Guidelines for In-Building Radio Coverage Systems, October 2026, tower site technical data."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

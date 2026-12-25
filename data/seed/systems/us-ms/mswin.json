@@ -4,10 +4,10 @@
   "name": "MSWIN (Mississippi Wireless Information Network)",
   "region": "US-MS",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25_phase2",
   "counties": [],
   "operator": "Mississippi Wireless Communication Commission",
-  "description": "Mississippi's 700 MHz trunked voice and data network providing statewide interoperability to subscribers throughout Mississippi, with a 97 percent all-weather mobile radio coverage guarantee. Portable coverage is not guaranteed. The air interface is not yet recorded from an official source.",
+  "description": "Mississippi's 700 MHz trunked voice and data network providing statewide interoperability to subscribers throughout Mississippi, with a 97 percent all-weather mobile radio coverage guarantee. Portable coverage is not guaranteed.",
   "verification": "official_source",
   "provenance": [
     {
@@ -18,6 +18,15 @@
       "verified_at": "2026-12-04",
       "confidence": 80,
       "notes": "The Wireless Communication Commission FAQ describes MSWIN as a statewide 700 MHz trunked voice and data network with a 97 percent mobile coverage guarantee."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.lbo.ms.gov/misc/strategic/FY27/601-00-plan.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Mississippi Wireless Communication Commission strategic plan, FY2027-2031: MSWIN is a 700 MHz Project 25 (P25)/Phase 2 trunked network."
     }
   ],
   "license_holders": [

@@ -1,0 +1,79 @@
+{
+  "id": "us-nc-raleigh-wake-p25",
+  "slug": "raleigh-wake-p25",
+  "name": "Raleigh-Wake 911 P25 Radio System",
+  "region": "US-NC",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "wake-county"
+  ],
+  "operator": "Raleigh-Wake Emergency Communications Center",
+  "description": "The 800 MHz P25 digital trunked system used by the Raleigh-Wake Emergency Communications Center for emergency responders in Wake County. Raleigh's 2019 fire marshal bulletin lists 24 simulcast channels, four of them control. It says a Fuquay-Varina transmitter used other frequencies, which are not listed.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR18/TB-17_Emergency_Responder_Radio_Coverage.pdf#page=7",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 75,
+      "notes": "City of Raleigh Office of the Fire Marshal Technical Bulletin TB-17, effective January 1, 2019, system frequencies. Channel 18 is omitted because its printed pair does not match."
+    }
+  ],
+  "license_holders": [
+    "WAKE, COUNTY OF"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels",
+      "name": "Simulcast channels",
+      "county": "wake-county",
+      "control_channels": [
+        853150000,
+        853462500,
+        853925000,
+        853962500
+      ],
+      "frequencies": [
+        851037500,
+        851150000,
+        851200000,
+        851262500,
+        851287500,
+        851462500,
+        851537500,
+        851625000,
+        851650000,
+        851762500,
+        851962500,
+        852150000,
+        852262500,
+        852650000,
+        852787500,
+        852962500,
+        853150000,
+        853200000,
+        853262500,
+        853462500,
+        853650000,
+        853925000,
+        853962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR18/TB-17_Emergency_Responder_Radio_Coverage.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 75,
+          "notes": "City of Raleigh Office of the Fire Marshal Technical Bulletin TB-17, effective January 1, 2019, system frequencies. Channel 18 is omitted because its printed pair does not match."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

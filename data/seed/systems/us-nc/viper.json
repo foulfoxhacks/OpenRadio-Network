@@ -4,10 +4,10 @@
   "name": "VIPER (Voice Interoperability Plan for Emergency Responders)",
   "region": "US-NC",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [],
   "operator": "North Carolina State Highway Patrol (VIPER Unit)",
-  "description": "North Carolina's statewide public safety communications network, providing digital voice communications to first responders and partner agencies across the state. State and federal agencies use it, as do local law enforcement, fire and EMS agencies in an increasing number of counties; adoption by local agencies varies by county. The air interface is not yet recorded from an official page read here.",
+  "description": "North Carolina's statewide public safety communications network, providing digital voice communications to first responders and partner agencies across the state. State and federal agencies use it, as do local law enforcement, fire and EMS agencies in an increasing number of counties; adoption by local agencies varies by county. VIPER is a P25 system. Dynamic Dual Mode was enabled on all talkgroups on July 1, 2025, as agencies move to Phase 2 TDMA operation.",
   "verification": "official_source",
   "provenance": [
     {
@@ -18,6 +18,15 @@
       "verified_at": "2026-12-04",
       "confidence": 80,
       "notes": "The NCSHP VIPER page describes VIPER as North Carolina's statewide public safety communications network, used by local agencies in an increasing number of counties."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.ncshp.gov/sites/default/files/2026-06/VIPER%20Approved%20Radio%20List%202026.pdf#page=3",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "NC State Highway Patrol VIPER approved radio list, January 1, 2026: Dynamic Dual Mode was enabled on all talkgroups on July 1, 2025, with Phase 2 P25 (TDMA) conversion under way."
     }
   ],
   "license_holders": [

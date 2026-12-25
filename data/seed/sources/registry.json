@@ -232,6 +232,99 @@
     "last_policy_review": "2026-12-04"
   },
   {
+    "id": "us-local-gov",
+    "name": "US county, city and regional agency official publications",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from radio-system documents published by US county, city and regional public safety agencies; documents themselves are not copied"
+    },
+    "homepage": null,
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "name",
+      "operator",
+      "scope",
+      "protocol",
+      "county",
+      "description",
+      "frequency",
+      "control_channel",
+      "site_name",
+      "site_number",
+      "location"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "The publishing county, city or regional agency (cited on each record)",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-25"
+  },
+  {
+    "id": "ak-almr-omo",
+    "name": "Alaska Land Mobile Radio Operations Management Office",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from the ALMR service level agreement published by the Operations Management Office; the document itself is not copied"
+    },
+    "homepage": "https://alaskalandmobileradio.org/",
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "name",
+      "operator",
+      "scope",
+      "protocol",
+      "county",
+      "description",
+      "frequency",
+      "control_channel",
+      "site_name",
+      "site_number",
+      "location"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Alaska Land Mobile Radio Operations Management Office",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-25"
+  },
+  {
+    "id": "co-ccnc",
+    "name": "Consolidated Communications Network of Colorado",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from the public CCNC website about the Digital Trunked Radio System; pages themselves are not copied"
+    },
+    "homepage": "https://ccncinc.org/",
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "name",
+      "operator",
+      "scope",
+      "protocol",
+      "county",
+      "description",
+      "frequency",
+      "control_channel",
+      "site_name",
+      "site_number",
+      "location"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "Consolidated Communications Network of Colorado",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2026-12-25"
+  },
+  {
     "id": "il-iema-swit",
     "name": "Illinois IEMA-OHS interoperability publications",
     "class": "public_record",

@@ -4,11 +4,11 @@
   "name": "Parma System",
   "region": "US-OH",
   "scope": "local",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [
     "cuyahoga-county"
   ],
-  "description": "Cuyahoga County's Office of Emergency Management identifies the Parma System as one of the three main radio systems within Cuyahoga County and says most public-safety forces use at least one of the listed systems. The cited official source does not identify the system operator, protocol, frequencies, sites or talkgroups; those details are intentionally left unspecified.",
+  "description": "Cuyahoga County's Office of Emergency Management identifies the Parma System as one of the three main radio systems within Cuyahoga County and says most public-safety forces use at least one of the listed systems. City of Parma Ordinance 113-24 describes it as an existing 11-channel L3Harris P25 simulcast system. Frequencies, sites and talkgroups are not recorded here.",
   "verification": "official_source",
   "provenance": [
     {
@@ -19,8 +19,18 @@
       "verified_at": "2026-12-07",
       "confidence": 85,
       "notes": "Cuyahoga County OEM names the Parma System as one of the three main radio systems in the county. No technical details are supplied on the cited page."
+    },
+    {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://www.cityofparma-oh.gov/AgendaCenter/ViewFile/Item/197?fileID=872#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "City of Parma Ordinance 113-24: maintenance of the city's existing L3 Harris P-25, 11-channel simulcast radio system."
     }
   ],
   "sites": [],
-  "talkgroups": []
+  "talkgroups": [],
+  "operator": "City of Parma"
 }

@@ -4,10 +4,10 @@
   "name": "Hawaiʻi Wireless Interoperability Network (HIWIN)",
   "region": "US-HI",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [],
   "operator": "Hawaiʻi Office of Enterprise Technology Services",
-  "description": "A statewide land-mobile-radio network supporting state government first responders and state agencies. Hawaiʻi's emergency communications annex describes HIWIN as a survivable radio network that can provide interoperability between state government emergency personnel and first-responder networks operated by the individual counties. The official HIWIN site describes more than 45 remote radio facilities. Individual site identities, coordinates, talkgroups and county-by-county coverage are not inferred from those aggregate statements.",
+  "description": "A statewide land-mobile-radio network supporting state government first responders and state agencies. Hawaiʻi's emergency communications annex describes HIWIN as a survivable radio network that can provide interoperability between state government emergency personnel and first-responder networks operated by the individual counties. The official HIWIN site describes more than 45 remote radio facilities. Individual site identities, coordinates, talkgroups and county-by-county coverage are not inferred from those aggregate statements. HIWIN is a digital 700/800 MHz Project 25 system.",
   "verification": "official_source",
   "provenance": [
     {
@@ -27,6 +27,15 @@
       "verified_at": "2026-12-07",
       "confidence": 90,
       "notes": "Official HIWIN overview describes more than 45 remote radio facilities. This aggregate figure is recorded in the description only; no individual site rows are inferred."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://hiwin.hawaii.gov/wp-content/uploads/2016/11/Acceptable-Use-Policy-170211.pdf#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "HIWIN Acceptable Use Policy: digital 700/800 MHz system using the APCO Project 25 standard."
     }
   ],
   "license_holders": [

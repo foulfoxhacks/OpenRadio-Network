@@ -4,10 +4,10 @@
   "name": "ALMR (Alaska Land Mobile Radio)",
   "region": "US-AK",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [],
   "operator": "State of Alaska, in cooperation with the US Department of Defense and other government entities",
-  "description": "A shared land mobile radio system operated by the State of Alaska with the US Department of Defense and other government entities, and one of the primary daily systems for DOT&PF crews, police and fire departments. Coverage by borough or census area is not recorded here.",
+  "description": "A shared land mobile radio system operated by the State of Alaska with the US Department of Defense and other government entities, and one of the primary daily systems for DOT&PF crews, police and fire departments. Coverage by borough or census area is not recorded here. The network is a Motorola ASTRO P25 trunked system in two zones, divided at the Denali Highway. The service level agreement names each site by zone and owner but gives no coordinates or frequencies.",
   "verification": "official_source",
   "provenance": [
     {
@@ -18,12 +18,1534 @@
       "verified_at": "2026-12-04",
       "confidence": 75,
       "notes": "The DOT&PF Iways ALMR page states the State of Alaska operates ALMR in cooperation with the US Department of Defense and other government entities."
+    },
+    {
+      "source_id": "ak-almr-omo",
+      "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=5",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026: ALMR is a Motorola ASTRO P25 digital trunking system divided into zones."
     }
   ],
   "license_holders": [
     "ALASKA, STATE OF",
     "State of Alaska"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "alcantra",
+      "name": "Alcantra",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=36",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "anchor-river",
+      "name": "Anchor River",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=36",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "atwood",
+      "name": "Atwood",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=36",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "auke-lake",
+      "name": "Auke Lake",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=36",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "bailey-hill",
+      "name": "Bailey Hill",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=36",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "blueberry-hill",
+      "name": "Blueberry Hill",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=36",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "byers-creek",
+      "name": "Byers Creek",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=36",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "chulitna",
+      "name": "Chulitna",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=36",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "cooper-mountain",
+      "name": "Cooper Mountain",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "cottonwood-creek",
+      "name": "Cottonwood Creek",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "diamond-ridge",
+      "name": "Diamond Ridge",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "dimond-courthouse",
+      "name": "Dimond Courthouse",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "divide",
+      "name": "Divide",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "ernestine-mountain",
+      "name": "Ernestine Mountain",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "fire-station-12",
+      "name": "Fire Station 12",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "girdwood",
+      "name": "Girdwood",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "glennallen",
+      "name": "Glennallen",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "goose-creek-700-800mhz",
+      "name": "Goose Creek 700/800MHz",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "haines",
+      "name": "Haines",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "heney-range",
+      "name": "Heney Range",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "high-mountain",
+      "name": "High Mountain",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "honolulu",
+      "name": "Honolulu",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "hope",
+      "name": "Hope",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "hurricane",
+      "name": "Hurricane",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "kasilof",
+      "name": "Kasilof",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "kenai-beacon",
+      "name": "Kenai Beacon",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "lena-point",
+      "name": "Lena Point",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "lions-head",
+      "name": "Lions Head",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "moose-pass",
+      "name": "Moose Pass",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "new-knik",
+      "name": "New Knik",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "nikiski",
+      "name": "Nikiski",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "ninilchik",
+      "name": "Ninilchik",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "pillar-mountain",
+      "name": "Pillar Mountain",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "pipeline-hills",
+      "name": "Pipeline Hills",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "portage",
+      "name": "Portage",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "rabbit-creek",
+      "name": "Rabbit Creek",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "saddle-mountain",
+      "name": "Saddle Mountain",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "sawmill",
+      "name": "Sawmill",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "seldovia",
+      "name": "Seldovia",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "seward",
+      "name": "Seward",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "silvertip",
+      "name": "Silvertip",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "sitka",
+      "name": "Sitka",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "skagway",
+      "name": "Skagway",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "ski-hill",
+      "name": "Ski Hill",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "sourdough",
+      "name": "Sourdough",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "sterling",
+      "name": "Sterling",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "summit-lake",
+      "name": "Summit Lake",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "sunnahae-mountain",
+      "name": "Sunnahae Mountain",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "tahneta-pass",
+      "name": "Tahneta Pass",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "tolsona",
+      "name": "Tolsona",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "tsina",
+      "name": "Tsina",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "valdez",
+      "name": "Valdez",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=37",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "whittier",
+      "name": "Whittier",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "willow-creek",
+      "name": "Willow Creek",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "willow-mountain",
+      "name": "Willow Mountain",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "wolcott-mountain",
+      "name": "Wolcott Mountain",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "womens-bay",
+      "name": "Women's Bay",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "beaver-creek",
+      "name": "Beaver Creek",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "canyon-creek",
+      "name": "Canyon Creek",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "cathedral-rapids",
+      "name": "Cathedral Rapids",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "delta",
+      "name": "Delta",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "dot-lake",
+      "name": "Dot Lake",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "ester-dome",
+      "name": "Ester Dome",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "garner",
+      "name": "Garner",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "harding-lake",
+      "name": "Harding Lake",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "independent-ridge",
+      "name": "Independent Ridge",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "money-knob",
+      "name": "Money Knob",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "nenana",
+      "name": "Nenana",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "paxson",
+      "name": "Paxson",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "peger-road",
+      "name": "Peger Road",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "reindeer-hills",
+      "name": "Reindeer Hills",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "tok",
+      "name": "Tok",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "trims",
+      "name": "Trims",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "yanert",
+      "name": "Yanert",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: State of Alaska-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "r1-north-jber",
+      "name": "R1 North (JBER)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "site-summit-usarak",
+      "name": "Site Summit (USARAK)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 1."
+        }
+      ]
+    },
+    {
+      "id": "birch-hill-usarak",
+      "name": "Birch Hill (USARAK)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "black-rapids-usarak",
+      "name": "Black Rapids (USARAK)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "clear-clear-afs",
+      "name": "Clear (Clear AFS)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "donnelly-dome-usarak",
+      "name": "Donnelly Dome (USARAK)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "fort-greely-usarak",
+      "name": "Fort Greely (USARAK)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "hill-3265-eielson-afb",
+      "name": "Hill 3265 (Eielson AFB)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "pole-hill-eielson-afb",
+      "name": "Pole Hill (Eielson AFB)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 2."
+        }
+      ]
+    },
+    {
+      "id": "quarry-hill-eielson-afb",
+      "name": "Quarry Hill (Eielson AFB)",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "ak-almr-omo",
+          "source_ref": "https://storage.alaskalandmobileradio.org/wp-content/uploads/2026/02/18094035/20260218_SLA-V11.pdf#page=38",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "ALMR Service Level Agreement, Version 11, February 9, 2026, Appendix C Site Ownership: US Department of Defense-owned, Zone 2."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

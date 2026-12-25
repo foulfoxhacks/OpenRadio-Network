@@ -1,0 +1,268 @@
+{
+  "id": "us-ca-city-of-san-diego-p25",
+  "slug": "city-of-san-diego-p25",
+  "name": "City of San Diego P25 Radio System",
+  "region": "US-CA",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "san-diego-county"
+  ],
+  "operator": "City of San Diego",
+  "description": "The City of San Diego's 700/800 MHz P25 trunked radio system. San Diego Fire-Rescue publishes 20 channels in each band and seven city communications sites, four of them shared with San Diego County.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=16",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A city frequency use."
+    }
+  ],
+  "license_holders": [
+    "SAN DIEGO, CITY OF"
+  ],
+  "sites": [
+    {
+      "id": "citywide-700-mhz-channels",
+      "name": "Citywide 700 MHz channels",
+      "county": "san-diego-county",
+      "control_channels": [
+        769806250,
+        770306250,
+        770806250,
+        771481250
+      ],
+      "frequencies": [
+        769306250,
+        769318750,
+        769506250,
+        769556250,
+        769756250,
+        769806250,
+        769818750,
+        770018750,
+        770256250,
+        770268750,
+        770306250,
+        770518750,
+        770756250,
+        770768750,
+        770806250,
+        771056250,
+        771068750,
+        771268750,
+        771481250,
+        771493750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A city frequency use."
+        }
+      ]
+    },
+    {
+      "id": "citywide-800-mhz-channels",
+      "name": "Citywide 800 MHz channels",
+      "county": "san-diego-county",
+      "control_channels": [
+        854112500,
+        855687500,
+        856187500,
+        856312500
+      ],
+      "frequencies": [
+        854012500,
+        854112500,
+        854237500,
+        854362500,
+        854637500,
+        854662500,
+        854737500,
+        854962500,
+        855062500,
+        855087500,
+        855262500,
+        855587500,
+        855687500,
+        855912500,
+        856187500,
+        856312500,
+        856837500,
+        856887500,
+        857087500,
+        857137500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A city frequency use."
+        }
+      ]
+    },
+    {
+      "id": "city-administration-building",
+      "name": "City Administration Building",
+      "lat": 32.717044,
+      "lon": -117.162678,
+      "county": "san-diego-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A communications sites."
+        }
+      ]
+    },
+    {
+      "id": "mount-soledad",
+      "name": "Mount Soledad",
+      "lat": 32.839747,
+      "lon": -117.252819,
+      "county": "san-diego-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A communications sites."
+        }
+      ]
+    },
+    {
+      "id": "san-ysidro-view",
+      "name": "San Ysidro View",
+      "lat": 32.561875,
+      "lon": -117.035217,
+      "county": "san-diego-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A communications sites."
+        }
+      ]
+    },
+    {
+      "id": "cowles-mountain",
+      "name": "Cowles Mountain",
+      "lat": 32.813611,
+      "lon": -117.032278,
+      "county": "san-diego-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A communications sites."
+        }
+      ]
+    },
+    {
+      "id": "black-mountain",
+      "name": "Black Mountain",
+      "lat": 32.981467,
+      "lon": -117.116633,
+      "county": "san-diego-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A communications sites."
+        }
+      ]
+    },
+    {
+      "id": "encanto",
+      "name": "Encanto",
+      "lat": 32.704678,
+      "lon": -117.052539,
+      "county": "san-diego-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A communications sites."
+        }
+      ]
+    },
+    {
+      "id": "otay-mountain",
+      "name": "Otay Mountain",
+      "lat": 32.600639,
+      "lon": -116.841083,
+      "county": "san-diego-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.sandiego.gov/sites/default/files/2025-01/c-1-emergency-responder-communication-enhancement-systems.pdf#page=15",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 85,
+          "notes": "San Diego Fire-Rescue Standard C-1, revised January 22, 2026, Appendix A communications sites."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

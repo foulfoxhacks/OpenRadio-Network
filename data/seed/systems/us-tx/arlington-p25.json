@@ -1,0 +1,117 @@
+{
+  "id": "us-tx-arlington-p25",
+  "slug": "arlington-p25",
+  "name": "City of Arlington P25 Radio System",
+  "region": "US-TX",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "tarrant-county"
+  ],
+  "operator": "City of Arlington",
+  "description": "The City of Arlington's 800 MHz P25 Phase 2 radio system, a three-site simulcast with 12 channels and a mix of encrypted and clear talkgroups. The city document does not mark which channels carry control.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.arlingtontx.gov/files/assets/city/v/4/fire/documents/fire-prevention/coa-enhanced-radio-coverage-information.pdf#page=4",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 80,
+      "notes": "City of Arlington Enhanced Radio Coverage Information, required frequencies and donor sites. The document is undated."
+    }
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels-3-towers",
+      "name": "Simulcast channels (3 towers)",
+      "county": "tarrant-county",
+      "control_channels": [],
+      "frequencies": [
+        852562500,
+        853262500,
+        854812500,
+        855137500,
+        856487500,
+        856712500,
+        857487500,
+        857712500,
+        858487500,
+        858712500,
+        859487500,
+        859712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.arlingtontx.gov/files/assets/city/v/4/fire/documents/fire-prevention/coa-enhanced-radio-coverage-information.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "City of Arlington Enhanced Radio Coverage Information, required frequencies and donor sites. The document is undated."
+        }
+      ]
+    },
+    {
+      "id": "cooper",
+      "name": "Cooper",
+      "county": "tarrant-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.arlingtontx.gov/files/assets/city/v/4/fire/documents/fire-prevention/coa-enhanced-radio-coverage-information.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "City of Arlington Enhanced Radio Coverage Information, required frequencies and donor sites. The document is undated."
+        }
+      ]
+    },
+    {
+      "id": "curry",
+      "name": "Curry",
+      "county": "tarrant-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.arlingtontx.gov/files/assets/city/v/4/fire/documents/fire-prevention/coa-enhanced-radio-coverage-information.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "City of Arlington Enhanced Radio Coverage Information, required frequencies and donor sites. The document is undated."
+        }
+      ]
+    },
+    {
+      "id": "lake-arlington",
+      "name": "Lake Arlington",
+      "county": "tarrant-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.arlingtontx.gov/files/assets/city/v/4/fire/documents/fire-prevention/coa-enhanced-radio-coverage-information.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-25",
+          "verified_at": "2026-12-25",
+          "confidence": 80,
+          "notes": "City of Arlington Enhanced Radio Coverage Information, required frequencies and donor sites. The document is undated."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

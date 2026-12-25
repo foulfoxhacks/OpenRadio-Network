@@ -4,10 +4,10 @@
   "name": "WyoLink",
   "region": "US-WY",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [],
   "operator": "Wyoming Department of Transportation (WyoLink office)",
-  "description": "Wyoming's statewide public safety interoperable radio communications system. The air interface and site count are not yet recorded from an official source.",
+  "description": "Wyoming's statewide public safety interoperable radio communications system. WyoLink is a P25 trunked system using VHF and 800 MHz sites. The November 2025 commission packet counts 99 current sites.",
   "verification": "official_source",
   "provenance": [
     {
@@ -18,6 +18,15 @@
       "verified_at": "2026-12-04",
       "confidence": 75,
       "notes": "The WYDOT WyoLink page describes WyoLink as Wyoming's statewide public safety interoperable radio communications system."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Administration/PSCC/Business%20Meetings/Guest%20Packet%20(November%202025).pdf#page=42",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Wyoming Public Safety Communications Commission meeting packet, November 2025: WyoLink coverage design uses VHF and 800 MHz P25-FDMA; the packet counts 99 current sites."
     }
   ],
   "license_holders": [

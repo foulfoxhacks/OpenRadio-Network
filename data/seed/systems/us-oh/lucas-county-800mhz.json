@@ -4,12 +4,12 @@
   "name": "Lucas County 800 MHz Public Safety Radio System",
   "region": "US-OH",
   "scope": "regional",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [
     "lucas-county"
   ],
   "operator": "Lucas County Sheriff's Office",
-  "description": "A countywide 800 MHz interoperable public-safety radio system used by Lucas County fire and rescue departments and extending to public-safety agencies outside the county. Lucas County's 2023 Popular Annual Financial Report identifies the Sheriff's Office as operating the countywide communications system; the 2026 Emergency Operations Plan confirms all county fire and rescue departments use the system. The cited public sources do not provide a complete site or talkgroup inventory, so none are inferred.",
+  "description": "A countywide 800 MHz interoperable public-safety radio system used by Lucas County fire and rescue departments and extending to public-safety agencies outside the county. Lucas County's 2023 Popular Annual Financial Report identifies the Sheriff's Office as operating the countywide communications system; the 2026 Emergency Operations Plan confirms all county fire and rescue departments use the system. The cited public sources do not provide a complete site or talkgroup inventory, so none are inferred. The emergency plan describes it as an 800 MHz, P25-compliant trunked system.",
   "verification": "official_source",
   "provenance": [
     {
@@ -29,6 +29,15 @@
       "verified_at": "2026-12-07",
       "confidence": 95,
       "notes": "Lucas County 2023 Popular Annual Financial Report identifies the Sheriff's Office as operating the countywide communications system, an 800 MHz interoperable public-safety radio system."
+    },
+    {
+      "source_id": "oh-local-gov",
+      "source_ref": "https://www.co.lucas.oh.us/DocumentCenter/View/92327/ESF-2-Communications#page=2",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "Lucas County Emergency Operations Plan, ESF-2: 800 MHz, P25-compliant, trunked Countywide Communications System."
     }
   ],
   "sites": [],

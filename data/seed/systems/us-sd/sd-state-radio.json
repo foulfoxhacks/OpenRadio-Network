@@ -4,10 +4,10 @@
   "name": "South Dakota State Radio System",
   "region": "US-SD",
   "scope": "statewide",
-  "protocol": "unknown",
+  "protocol": "p25",
   "counties": [],
   "operator": "State of South Dakota, with oversight from the South Dakota Public Safety Communications Council",
-  "description": "A statewide trunked digital VHF network turned up in 2002. The Public Safety Communications Council reports over 57 tower sites, coverage of 98% of the state's 77,000 square miles, and service to over 20,000 first responders. The air interface is not yet recorded from an official source.",
+  "description": "A statewide trunked digital VHF network turned up in 2002. The Public Safety Communications Council reports over 57 tower sites, coverage of 98% of the state's 77,000 square miles, and service to over 20,000 first responders. It is a P25 trunked VHF system, updated to be Phase II compliant in 2023 and still used in Phase I mode as of the 2024 state interoperability plan.",
   "verification": "official_source",
   "provenance": [
     {
@@ -18,6 +18,15 @@
       "verified_at": "2026-12-04",
       "confidence": 75,
       "notes": "The SDPSCC home page states the trunked digital VHF network, 2002 start, 57 tower sites, coverage and users."
+    },
+    {
+      "source_id": "us-state-gov",
+      "source_ref": "https://stateradio.sd.gov/documents/SD%20SCIP%202024.pdf#page=11",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "confidence": 85,
+      "notes": "South Dakota Statewide Communication Interoperability Plan, September 2024: P25 trunked VHF system, Phase II compliant since 2023 and still used in Phase I mode."
     }
   ],
   "license_holders": [
