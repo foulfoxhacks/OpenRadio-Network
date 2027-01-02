@@ -1,0 +1,171 @@
+{
+  "id": "us-or-klamath-county-vhf",
+  "slug": "klamath-county-vhf",
+  "name": "Klamath County VHF Radio System",
+  "region": "US-OR",
+  "scope": "local",
+  "protocol": "analog_fm",
+  "counties": [
+    "klamath-county"
+  ],
+  "operator": "Klamath Interoperability Radio Group",
+  "description": "An analog VHF conventional radio system put in service in November 2017, with four simulcast sites carrying one fire and one law channel, plus three standalone repeater sites. The 2021 assessment recommended replacing it. Frequencies are not published in it.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://klamath911.specialdistrict.org/files/0b2d0823c/MCP+Final+Report+-+Klamath+Co+OR_MAPs+Report+with+Addendum_24MAY2021_FINAL.pdf#page=9",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 75,
+      "notes": "Klamath Interoperability Radio Group radio system assessment, April 2021, Table 2."
+    }
+  ],
+  "sites": [
+    {
+      "id": "hamaker",
+      "name": "Hamaker",
+      "lat": 42.069444,
+      "lon": -121.972778,
+      "county": "klamath-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://klamath911.specialdistrict.org/files/0b2d0823c/MCP+Final+Report+-+Klamath+Co+OR_MAPs+Report+with+Addendum_24MAY2021_FINAL.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Klamath Interoperability Radio Group radio system assessment, April 2021, Table 2."
+        }
+      ]
+    },
+    {
+      "id": "hogback",
+      "name": "Hogback",
+      "lat": 42.242778,
+      "lon": -121.706944,
+      "county": "klamath-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://klamath911.specialdistrict.org/files/0b2d0823c/MCP+Final+Report+-+Klamath+Co+OR_MAPs+Report+with+Addendum_24MAY2021_FINAL.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Klamath Interoperability Radio Group radio system assessment, April 2021, Table 2."
+        }
+      ]
+    },
+    {
+      "id": "applegate",
+      "name": "Applegate",
+      "lat": 42.707222,
+      "lon": -121.718611,
+      "county": "klamath-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://klamath911.specialdistrict.org/files/0b2d0823c/MCP+Final+Report+-+Klamath+Co+OR_MAPs+Report+with+Addendum_24MAY2021_FINAL.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Klamath Interoperability Radio Group radio system assessment, April 2021, Table 2."
+        }
+      ]
+    },
+    {
+      "id": "odell-butte",
+      "name": "Odell Butte",
+      "lat": 43.470833,
+      "lon": -121.863333,
+      "county": "klamath-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://klamath911.specialdistrict.org/files/0b2d0823c/MCP+Final+Report+-+Klamath+Co+OR_MAPs+Report+with+Addendum_24MAY2021_FINAL.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Klamath Interoperability Radio Group radio system assessment, April 2021, Table 2."
+        }
+      ]
+    },
+    {
+      "id": "swan-lake-point",
+      "name": "Swan Lake Point",
+      "lat": 42.408056,
+      "lon": -121.668611,
+      "county": "klamath-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://klamath911.specialdistrict.org/files/0b2d0823c/MCP+Final+Report+-+Klamath+Co+OR_MAPs+Report+with+Addendum_24MAY2021_FINAL.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Klamath Interoperability Radio Group radio system assessment, April 2021, Table 2."
+        }
+      ]
+    },
+    {
+      "id": "pelican-butte",
+      "name": "Pelican Butte",
+      "county": "klamath-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://klamath911.specialdistrict.org/files/0b2d0823c/MCP+Final+Report+-+Klamath+Co+OR_MAPs+Report+with+Addendum_24MAY2021_FINAL.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Klamath Interoperability Radio Group radio system assessment, April 2021, Table 2. Coordinates are left out because the printed values look misprinted."
+        }
+      ]
+    },
+    {
+      "id": "bly",
+      "name": "Bly",
+      "county": "klamath-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://klamath911.specialdistrict.org/files/0b2d0823c/MCP+Final+Report+-+Klamath+Co+OR_MAPs+Report+with+Addendum_24MAY2021_FINAL.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Klamath Interoperability Radio Group radio system assessment, April 2021, Table 2. Coordinates are left out because the printed values look misprinted."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

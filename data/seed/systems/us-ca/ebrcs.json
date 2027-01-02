@@ -10,7 +10,7 @@
     "contra-costa-county"
   ],
   "operator": "East Bay Regional Communications System Authority",
-  "description": "700/800 MHz P25 trunked radio system shared by public agencies in Alameda and Contra Costa counties. The 2018 Bay Area interoperability plan reports more than 13,000 subscribers and a move to P25 Phase II by 2020.",
+  "description": "700/800 MHz P25 trunked radio system shared by public agencies in Alameda and Contra Costa counties. The 2018 Bay Area interoperability plan reports more than 13,000 subscribers and a move to P25 Phase II by 2020. Channels are recorded only for the cell that serves Berkeley and Oakland.",
   "verification": "official_source",
   "provenance": [
     {
@@ -26,7 +26,150 @@
   "license_holders": [
     "EAST BAY REGIONAL COMMUNICATIONS SYSTEM AUTHORITY"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "berkeley-and-oakland-cell-channels",
+      "name": "Berkeley and Oakland cell channels",
+      "county": "alameda-county",
+      "control_channels": [
+        773468750,
+        773743750,
+        774218750,
+        774493750
+      ],
+      "frequencies": [
+        769093750,
+        769768750,
+        770293750,
+        770568750,
+        770843750,
+        771193750,
+        771493750,
+        771793750,
+        772093750,
+        772393750,
+        772693750,
+        772993750,
+        773468750,
+        773743750,
+        774218750,
+        774493750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://in-buildingwireless.com/wp-content/uploads/2021/03/BFD-Emergency-Responder-Radio-Coverage-System-V7.pdf#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "City of Berkeley emergency responder radio coverage guideline (2013 fire code edition), section N; copy hosted by a vendor. The fourth control channel, 773.46875 MHz, is the alternate. All 16 are on the current EBRCSA FCC licence WQMY905."
+        }
+      ]
+    },
+    {
+      "id": "550-6th-street-oakland",
+      "name": "550 6th Street, Oakland",
+      "county": "alameda-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://in-buildingwireless.com/wp-content/uploads/2021/03/BFD-Emergency-Responder-Radio-Coverage-System-V7.pdf#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "City of Berkeley emergency responder radio coverage guideline (2013 fire code edition), section O; copy hosted by a vendor. The printed coordinates for this location are not valid or do not match its address, so none are recorded."
+        }
+      ]
+    },
+    {
+      "id": "9333-seneca-street-oakland",
+      "name": "9333 Seneca Street, Oakland",
+      "lat": 37.756083,
+      "lon": -122.157194,
+      "county": "alameda-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://in-buildingwireless.com/wp-content/uploads/2021/03/BFD-Emergency-Responder-Radio-Coverage-System-V7.pdf#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "City of Berkeley emergency responder radio coverage guideline (2013 fire code edition), section O; copy hosted by a vendor."
+        }
+      ]
+    },
+    {
+      "id": "9700-skyline-boulevard-oakland",
+      "name": "9700 Skyline Boulevard, Oakland",
+      "lat": 37.820306,
+      "lon": -122.18475,
+      "county": "alameda-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://in-buildingwireless.com/wp-content/uploads/2021/03/BFD-Emergency-Responder-Radio-Coverage-System-V7.pdf#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "City of Berkeley emergency responder radio coverage guideline (2013 fire code edition), section O; copy hosted by a vendor."
+        }
+      ]
+    },
+    {
+      "id": "kalx",
+      "name": "KALX",
+      "lat": 37.877667,
+      "lon": -122.246778,
+      "county": "alameda-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://in-buildingwireless.com/wp-content/uploads/2021/03/BFD-Emergency-Responder-Radio-Coverage-System-V7.pdf#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "City of Berkeley emergency responder radio coverage guideline (2013 fire code edition), section O; copy hosted by a vendor."
+        }
+      ]
+    },
+    {
+      "id": "lbnl-lab-berkeley",
+      "name": "LBNL Lab, Berkeley",
+      "county": "alameda-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://in-buildingwireless.com/wp-content/uploads/2021/03/BFD-Emergency-Responder-Radio-Coverage-System-V7.pdf#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "City of Berkeley emergency responder radio coverage guideline (2013 fire code edition), section O; copy hosted by a vendor. The printed coordinates for this location are not valid or do not match its address, so none are recorded."
+        }
+      ]
+    }
+  ],
   "talkgroups": [
     {
       "id": 1001,

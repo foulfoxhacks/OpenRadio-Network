@@ -9,7 +9,7 @@
     "maricopa-county"
   ],
   "operator": "TOPAZ Regional Wireless Cooperative",
-  "description": "A P25 voice radio network shared by East Valley public safety agencies, including Mesa, Gilbert, Apache Junction and Queen Creek. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "A P25 voice radio network shared by East Valley public safety agencies, including Mesa, Gilbert, Apache Junction and Queen Creek. The cooperative publishes which 800 MHz channels cover each member area. Control channels, tower locations and talkgroups are not published.",
   "verification": "official_source",
   "provenance": [
     {
@@ -22,6 +22,154 @@
       "notes": "TRWC board meeting supporting documents, December 12, 2024: capital projects for the TOPAZ P25 Voice Radio Network. Members are named on the TRWC website."
     }
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "mesa-gilbert-and-apache-junction-channels",
+      "name": "Mesa, Gilbert and Apache Junction channels",
+      "control_channels": [],
+      "frequencies": [
+        851112500,
+        851250000,
+        851425000,
+        851687500,
+        851850000,
+        851875000,
+        852062500,
+        852075000,
+        852137500,
+        852250000,
+        852262500,
+        852300000,
+        852425000,
+        852550000,
+        852600000,
+        852675000,
+        852750000,
+        852775000,
+        852825000,
+        852900000,
+        853050000,
+        853100000,
+        853200000,
+        853250000,
+        853275000,
+        853350000,
+        853412500,
+        853500000,
+        853525000,
+        853637500,
+        853887500,
+        853962500,
+        854087500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://topazrwc.org/wp-content/uploads/2026/09/TRWC-ERRCS-Frequencies.xlsx",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "TOPAZ Regional Wireless Cooperative frequency chart for in-building coverage, linked from topazrwc.org/equipment. Channels are listed by member area; control channels are not marked."
+        }
+      ]
+    },
+    {
+      "id": "queen-creek-and-superstition-fire-channels",
+      "name": "Queen Creek and Superstition Fire channels",
+      "control_channels": [],
+      "frequencies": [
+        851112500,
+        851250000,
+        851425000,
+        851687500,
+        851850000,
+        851875000,
+        852062500,
+        852075000,
+        852137500,
+        852187500,
+        852250000,
+        852262500,
+        852300000,
+        852337500,
+        852425000,
+        852550000,
+        852600000,
+        852612500,
+        852675000,
+        852750000,
+        852775000,
+        852825000,
+        852900000,
+        852937500,
+        853050000,
+        853100000,
+        853200000,
+        853250000,
+        853275000,
+        853300000,
+        853350000,
+        853412500,
+        853487500,
+        853500000,
+        853525000,
+        853637500,
+        853887500,
+        853962500,
+        854087500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://topazrwc.org/wp-content/uploads/2026/09/TRWC-ERRCS-Frequencies.xlsx",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "TOPAZ Regional Wireless Cooperative frequency chart for in-building coverage, linked from topazrwc.org/equipment. Channels are listed by member area; control channels are not marked."
+        }
+      ]
+    },
+    {
+      "id": "fort-mcdowell-fountain-hills-fire-and-rio-verde-channels",
+      "name": "Fort McDowell, Fountain Hills Fire and Rio Verde channels",
+      "county": "maricopa-county",
+      "control_channels": [],
+      "frequencies": [
+        851112500,
+        851250000,
+        851425000,
+        851687500,
+        851850000,
+        851875000,
+        852062500,
+        852137500,
+        852262500,
+        852550000,
+        852775000,
+        853100000,
+        853250000,
+        853412500,
+        853637500,
+        853887500,
+        853962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://topazrwc.org/wp-content/uploads/2026/09/TRWC-ERRCS-Frequencies.xlsx",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "TOPAZ Regional Wireless Cooperative frequency chart for in-building coverage, linked from topazrwc.org/equipment. Channels are listed by member area; control channels are not marked."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

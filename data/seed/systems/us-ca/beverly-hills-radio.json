@@ -1,0 +1,122 @@
+{
+  "id": "us-ca-beverly-hills-radio",
+  "slug": "beverly-hills-radio",
+  "name": "City of Beverly Hills Radio System",
+  "region": "US-CA",
+  "scope": "local",
+  "protocol": "unknown",
+  "counties": [
+    "los-angeles-county"
+  ],
+  "operator": "City of Beverly Hills",
+  "description": "A two-site UHF public safety radio system with five trunked and four conventional channels. The document does not name the digital standard or mark a control channel.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.digitechx.com/wp-content/uploads/2020/11/Beverly-Hills-ERRCS-Guidelines.pdf#page=4",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 70,
+      "notes": "Beverly Hills Fire Department radio coverage guideline, revised May 2018; copy hosted by a vendor. The five trunked channels are on current City of Beverly Hills FCC licences."
+    }
+  ],
+  "license_holders": [
+    "BEVERLY HILLS, CITY OF"
+  ],
+  "sites": [
+    {
+      "id": "trunked-channels-2-sites",
+      "name": "Trunked channels (2 sites)",
+      "county": "los-angeles-county",
+      "control_channels": [],
+      "frequencies": [
+        482125000,
+        482200000,
+        482225000,
+        482400000,
+        482625000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.digitechx.com/wp-content/uploads/2020/11/Beverly-Hills-ERRCS-Guidelines.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 70,
+          "notes": "Beverly Hills Fire Department radio coverage guideline, revised May 2018; copy hosted by a vendor. The five trunked channels are on current City of Beverly Hills FCC licences."
+        }
+      ]
+    },
+    {
+      "id": "conventional-channels-2-sites",
+      "name": "Conventional channels (2 sites)",
+      "county": "los-angeles-county",
+      "control_channels": [],
+      "frequencies": [
+        453525000,
+        453650000,
+        460575000,
+        460625000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.digitechx.com/wp-content/uploads/2020/11/Beverly-Hills-ERRCS-Guidelines.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 70,
+          "notes": "Beverly Hills Fire Department radio coverage guideline, revised May 2018; copy hosted by a vendor. The five trunked channels are on current City of Beverly Hills FCC licences."
+        }
+      ]
+    },
+    {
+      "id": "walker-drive",
+      "name": "Walker Drive",
+      "lat": 34.109702,
+      "lon": -118.39126,
+      "county": "los-angeles-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.digitechx.com/wp-content/uploads/2020/11/Beverly-Hills-ERRCS-Guidelines.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 70,
+          "notes": "Beverly Hills Fire Department radio coverage guideline, revised May 2018; copy hosted by a vendor. The five trunked channels are on current City of Beverly Hills FCC licences."
+        }
+      ]
+    },
+    {
+      "id": "beverly-hills-police-department",
+      "name": "Beverly Hills Police Department",
+      "lat": 34.073669,
+      "lon": -118.399949,
+      "county": "los-angeles-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.digitechx.com/wp-content/uploads/2020/11/Beverly-Hills-ERRCS-Guidelines.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 70,
+          "notes": "Beverly Hills Fire Department radio coverage guideline, revised May 2018; copy hosted by a vendor. The five trunked channels are on current City of Beverly Hills FCC licences."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

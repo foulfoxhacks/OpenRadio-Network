@@ -1,0 +1,60 @@
+{
+  "id": "us-fl-coral-gables-800mhz",
+  "slug": "coral-gables-800mhz",
+  "name": "City of Coral Gables 800 MHz Radio System",
+  "region": "US-FL",
+  "scope": "local",
+  "protocol": "unknown",
+  "counties": [
+    "miami-dade-county"
+  ],
+  "operator": "City of Coral Gables",
+  "description": "An 800 MHz radio system run by the City of Coral Gables and, the city says, used by other municipalities in the area. The document does not name the digital standard, control channels or tower sites.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.coralgables.com/sites/default/files/mediaexport/Fire%20Dept/Applications-%20Forms/CGFD-BDA-(Revision-9-21)-EK.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 75,
+      "notes": "City of Coral Gables in-building coverage guidelines, revised September 9, 2021, channels under city licence WPCJ404. Mutual aid channels and an 854.4875 MHz channel under another callsign are left out."
+    }
+  ],
+  "license_holders": [
+    "CORAL GABLES, CITY OF"
+  ],
+  "sites": [
+    {
+      "id": "city-channels",
+      "name": "City channels",
+      "county": "miami-dade-county",
+      "control_channels": [],
+      "frequencies": [
+        851200000,
+        851225000,
+        851675000,
+        851700000,
+        853050000,
+        853075000,
+        853550000,
+        853775000,
+        853800000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.coralgables.com/sites/default/files/mediaexport/Fire%20Dept/Applications-%20Forms/CGFD-BDA-(Revision-9-21)-EK.pdf#page=6",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "City of Coral Gables in-building coverage guidelines, revised September 9, 2021, channels under city licence WPCJ404. Mutual aid channels and an 854.4875 MHz channel under another callsign are left out."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

@@ -1,0 +1,105 @@
+{
+  "id": "us-nc-charlotte-uasi-p25",
+  "slug": "charlotte-uasi-p25",
+  "name": "Charlotte UASI Radio System",
+  "region": "US-NC",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "mecklenburg-county"
+  ],
+  "operator": "City of Charlotte",
+  "description": "The 800 MHz trunked simulcast radio system shared by Charlotte and Mecklenburg County, with eight primary tower sites and 30 channels. Charlotte runs it and is the lead agency for radio interoperability in the surrounding Urban Area Security Initiative region. Tower locations and talkgroups are not published.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.charlottenc.gov/files/sharedassets/city/v/1/public-safety/documents/public-safety-erccs-document.pdf#page=10",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 90,
+      "notes": "Charlotte ERCCS guide, revised September 4, 2025, Appendix A, Charlotte UASI channels."
+    },
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.charlottenc.gov/files/sharedassets/city/v/1/city-government/departments/documents/clerks-office/ordinances/2020-2024/resolutions-2022/september-26-2022.pdf",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 85,
+      "notes": "City of Charlotte resolutions, September 26, 2022: shared 800 MHz trunked system with eight primary simulcast tower sites."
+    },
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.charlottenc.gov/files/sharedassets/city/v/1/city-government/departments/documents/clerks-office/ordinances/2010-2014/2013/resolutions-2013/october-28-2013.pdf#page=33",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 75,
+      "notes": "City of Charlotte resolutions, October 28, 2013: agreement connecting the Stanly County ASTRO P25 simulcast subsystem to the Charlotte radio system."
+    }
+  ],
+  "license_holders": [
+    "MECKLENBURG, COUNTY OF",
+    "Charlotte, City of"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels-8-primary-sites",
+      "name": "Simulcast channels (8 primary sites)",
+      "county": "mecklenburg-county",
+      "control_channels": [
+        852912500,
+        853262500,
+        853350000,
+        853812500
+      ],
+      "frequencies": [
+        851237500,
+        851700000,
+        851812500,
+        852087500,
+        852237500,
+        852375000,
+        852812500,
+        852912500,
+        853100000,
+        853262500,
+        853350000,
+        853812500,
+        855487500,
+        855737500,
+        855987500,
+        856237500,
+        856487500,
+        856737500,
+        856987500,
+        857237500,
+        857487500,
+        857762500,
+        858987500,
+        859237500,
+        859487500,
+        859987500,
+        860237500,
+        860487500,
+        860762500,
+        860987500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.charlottenc.gov/files/sharedassets/city/v/1/public-safety/documents/public-safety-erccs-document.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Charlotte ERCCS guide, revised September 4, 2025, Appendix A, Charlotte UASI channels."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

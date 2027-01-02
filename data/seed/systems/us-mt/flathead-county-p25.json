@@ -1,0 +1,160 @@
+{
+  "id": "us-mt-flathead-county-p25",
+  "slug": "flathead-county-p25",
+  "name": "Flathead County P25 Radio System",
+  "region": "US-MT",
+  "scope": "local",
+  "protocol": "p25_phase1",
+  "counties": [
+    "flathead-county"
+  ],
+  "operator": "Flathead County",
+  "description": "Flathead County runs P25 Phase 1 trunked sites in the 700/800 MHz band and in VHF. The FCC describes the county's VHF P25 sites as part of the State of Montana's P25 trunked system.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://flatheadcounty.gov/department-directory/commissioners-office/public-notices/calls-bids-rfqs-rfps/request-proposal-detention-center-distributed-antenna-system-das",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 90,
+      "notes": "Flathead County detention center DAS request for proposals, December 1, 2026, Appendix B, Table B-1. Channels listed as \"Control or Voice/Data\" are recorded as control channels. 170.8500 MHz was not found on the county's FCC licences; the other channels were."
+    },
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://flatheadcounty.gov/download_file/view/801b390b-2138-46b8-94c0-43b530e8e25d/3079#page=9",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 90,
+      "notes": "Questions and answers for the same request: the 700/800 MHz trunked system is Phase 1 P25. FCC order DA 15-188 describes the county VHF P25 system as part of the State of Montana P25 digital trunking system."
+    }
+  ],
+  "license_holders": [
+    "FLATHEAD, COUNTY OF",
+    "Flathead, County of"
+  ],
+  "sites": [
+    {
+      "id": "lone-pine-700-800-mhz",
+      "name": "Lone Pine (700/800 MHz)",
+      "lat": 48.17602,
+      "lon": -114.35019,
+      "county": "flathead-county",
+      "control_channels": [
+        770306250,
+        770581250,
+        771006250
+      ],
+      "frequencies": [
+        770306250,
+        770581250,
+        771006250,
+        771481250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://flatheadcounty.gov/department-directory/commissioners-office/public-notices/calls-bids-rfqs-rfps/request-proposal-detention-center-distributed-antenna-system-das",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Flathead County detention center DAS request for proposals, December 1, 2026, Appendix B, Table B-1. Channels listed as \"Control or Voice/Data\" are recorded as control channels. 170.8500 MHz was not found on the county's FCC licences; the other channels were."
+        }
+      ]
+    },
+    {
+      "id": "big-mountain-700-800-mhz",
+      "name": "Big Mountain (700/800 MHz)",
+      "lat": 48.50595,
+      "lon": -114.34778,
+      "county": "flathead-county",
+      "control_channels": [
+        852537500,
+        853062500
+      ],
+      "frequencies": [
+        851100000,
+        852537500,
+        853062500,
+        853900000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://flatheadcounty.gov/department-directory/commissioners-office/public-notices/calls-bids-rfqs-rfps/request-proposal-detention-center-distributed-antenna-system-das",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Flathead County detention center DAS request for proposals, December 1, 2026, Appendix B, Table B-1. Channels listed as \"Control or Voice/Data\" are recorded as control channels. 170.8500 MHz was not found on the county's FCC licences; the other channels were."
+        }
+      ]
+    },
+    {
+      "id": "big-mountain-vhf",
+      "name": "Big Mountain (VHF)",
+      "lat": 48.50595,
+      "lon": -114.34778,
+      "county": "flathead-county",
+      "control_channels": [
+        154942500,
+        170850000
+      ],
+      "frequencies": [
+        154920000,
+        154942500,
+        155190000,
+        155970000,
+        170850000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://flatheadcounty.gov/department-directory/commissioners-office/public-notices/calls-bids-rfqs-rfps/request-proposal-detention-center-distributed-antenna-system-das",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Flathead County detention center DAS request for proposals, December 1, 2026, Appendix B, Table B-1. Channels listed as \"Control or Voice/Data\" are recorded as control channels. 170.8500 MHz was not found on the county's FCC licences; the other channels were."
+        }
+      ]
+    },
+    {
+      "id": "kalispell-water-tower-vhf",
+      "name": "Kalispell Water Tower (VHF)",
+      "lat": 48.21279,
+      "lon": -114.32129,
+      "county": "flathead-county",
+      "control_channels": [
+        151310000,
+        153875000
+      ],
+      "frequencies": [
+        151310000,
+        153875000,
+        154890000,
+        155700000,
+        161850000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://flatheadcounty.gov/department-directory/commissioners-office/public-notices/calls-bids-rfqs-rfps/request-proposal-detention-center-distributed-antenna-system-das",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Flathead County detention center DAS request for proposals, December 1, 2026, Appendix B, Table B-1. Channels listed as \"Control or Voice/Data\" are recorded as control channels. 170.8500 MHz was not found on the county's FCC licences; the other channels were."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

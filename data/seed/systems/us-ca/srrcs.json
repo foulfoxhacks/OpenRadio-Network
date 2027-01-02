@@ -9,7 +9,7 @@
     "sacramento-county"
   ],
   "operator": "County of Sacramento DTECH Radio Communications Division",
-  "description": "The 700/800 MHz simulcast P25 trunked radio system run by the County of Sacramento, with System ID 05F2. Channels are published for the county subsystem and for the Twitchell Island and Folsom sites; control channels are not marked in the text.",
+  "description": "The 700/800 MHz simulcast P25 trunked radio system run by the County of Sacramento, with System ID 05F2. Channels are published for the county subsystem and for the Twitchell Island and Folsom sites. The standard highlights the control channels.",
   "verification": "official_source",
   "provenance": [
     {
@@ -32,7 +32,12 @@
       "name": "County subsystem",
       "site_number": "12",
       "county": "sacramento-county",
-      "control_channels": [],
+      "control_channels": [
+        852350000,
+        853187500,
+        853450000,
+        853875000
+      ],
       "frequencies": [
         851050000,
         851262500,
@@ -72,9 +77,9 @@
           "source_ref": "https://metrofire.ca.gov/files/09cf2a87a/FPS+32+-+Installation+of+Emergency+Responder+Radio+Coverage+Systems.pdf#page=26",
           "contributor": "openradio-maintainers",
           "observed_at": "2026-12-25",
-          "verified_at": "2026-12-25",
+          "verified_at": "2027-01-02",
           "confidence": 85,
-          "notes": "Sacramento Metropolitan Fire District Fire Prevention Standard 32, effective July 10, 2025, Appendix E SRRCS radio system information, System ID 05F2."
+          "notes": "Sacramento Metropolitan Fire District Fire Prevention Standard 32, effective July 10, 2025, Appendix E SRRCS radio system information, System ID 05F2. Control channels are the rows highlighted in yellow."
         }
       ]
     },
@@ -82,7 +87,12 @@
       "id": "twitchell-island-ars",
       "name": "Twitchell Island ARS",
       "site_number": "13",
-      "control_channels": [],
+      "control_channels": [
+        773481250,
+        773881250,
+        774231250,
+        774631250
+      ],
       "frequencies": [
         769106250,
         770031250,
@@ -104,9 +114,9 @@
           "source_ref": "https://metrofire.ca.gov/files/09cf2a87a/FPS+32+-+Installation+of+Emergency+Responder+Radio+Coverage+Systems.pdf#page=26",
           "contributor": "openradio-maintainers",
           "observed_at": "2026-12-25",
-          "verified_at": "2026-12-25",
+          "verified_at": "2027-01-02",
           "confidence": 85,
-          "notes": "Sacramento Metropolitan Fire District Fire Prevention Standard 32, effective July 10, 2025, Appendix E SRRCS radio system information, System ID 05F2."
+          "notes": "Sacramento Metropolitan Fire District Fire Prevention Standard 32, effective July 10, 2025, Appendix E SRRCS radio system information, System ID 05F2. Control channels are the rows highlighted in yellow."
         }
       ]
     },
@@ -115,7 +125,11 @@
       "name": "Folsom ARS",
       "site_number": "3",
       "county": "sacramento-county",
-      "control_channels": [],
+      "control_channels": [
+        852225000,
+        852850000,
+        853825000
+      ],
       "frequencies": [
         851700000,
         852225000,
@@ -129,9 +143,9 @@
           "source_ref": "https://metrofire.ca.gov/files/09cf2a87a/FPS+32+-+Installation+of+Emergency+Responder+Radio+Coverage+Systems.pdf#page=26",
           "contributor": "openradio-maintainers",
           "observed_at": "2026-12-25",
-          "verified_at": "2026-12-25",
+          "verified_at": "2027-01-02",
           "confidence": 85,
-          "notes": "Sacramento Metropolitan Fire District Fire Prevention Standard 32, effective July 10, 2025, Appendix E SRRCS radio system information, System ID 05F2."
+          "notes": "Sacramento Metropolitan Fire District Fire Prevention Standard 32, effective July 10, 2025, Appendix E SRRCS radio system information, System ID 05F2. Control channels are the rows highlighted in yellow."
         }
       ]
     }

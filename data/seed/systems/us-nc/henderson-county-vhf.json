@@ -1,0 +1,215 @@
+{
+  "id": "us-nc-henderson-county-vhf",
+  "slug": "henderson-county-vhf",
+  "name": "Henderson County VHF Radio System",
+  "region": "US-NC",
+  "scope": "local",
+  "protocol": "unknown",
+  "counties": [
+    "henderson-county"
+  ],
+  "operator": "Henderson County",
+  "description": "A VHF trunked radio system with six mountain and courthouse sites, each on its own channels. The 2019 county document does not name the digital standard or the control channels.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/HCES%20-%20ERRCS%20January%202019%20Revised%20%28002%29.pdf#page=16",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 65,
+      "notes": "Henderson County ERRCS technical criteria, January 1, 2019, Appendix D; copy hosted by the Safer Buildings Coalition."
+    }
+  ],
+  "sites": [
+    {
+      "id": "bearwallow-mountain",
+      "name": "Bearwallow Mountain",
+      "lat": 35.461382,
+      "lon": -82.35762,
+      "county": "henderson-county",
+      "control_channels": [],
+      "frequencies": [
+        150852500,
+        150942500,
+        150972500,
+        153237500,
+        153432500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/HCES%20-%20ERRCS%20January%202019%20Revised%20%28002%29.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Henderson County ERRCS technical criteria, January 1, 2019, Appendix D; copy hosted by the Safer Buildings Coalition."
+        }
+      ]
+    },
+    {
+      "id": "corbin-mountain",
+      "name": "Corbin Mountain",
+      "lat": 35.168065,
+      "lon": -82.434557,
+      "county": "henderson-county",
+      "control_channels": [],
+      "frequencies": [
+        150867500,
+        150950000,
+        151527500,
+        151602500,
+        152862500,
+        153027500,
+        153102500,
+        153732500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/HCES%20-%20ERRCS%20January%202019%20Revised%20%28002%29.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Henderson County ERRCS technical criteria, January 1, 2019, Appendix D; copy hosted by the Safer Buildings Coalition."
+        }
+      ]
+    },
+    {
+      "id": "forge-mountain",
+      "name": "Forge Mountain",
+      "lat": 35.363353,
+      "lon": -82.624108,
+      "county": "henderson-county",
+      "control_channels": [],
+      "frequencies": [
+        150882500,
+        152262500,
+        153447500,
+        153522500,
+        154555000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/HCES%20-%20ERRCS%20January%202019%20Revised%20%28002%29.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Henderson County ERRCS technical criteria, January 1, 2019, Appendix D; copy hosted by the Safer Buildings Coalition."
+        }
+      ]
+    },
+    {
+      "id": "courthouse",
+      "name": "Courthouse",
+      "lat": 35.314551,
+      "lon": -82.460322,
+      "county": "henderson-county",
+      "control_channels": [],
+      "frequencies": [
+        150935000,
+        151970000,
+        153372500,
+        153582500,
+        153612500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/HCES%20-%20ERRCS%20January%202019%20Revised%20%28002%29.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Henderson County ERRCS technical criteria, January 1, 2019, Appendix D; copy hosted by the Safer Buildings Coalition."
+        }
+      ]
+    },
+    {
+      "id": "pinnacle-mountain",
+      "name": "Pinnacle Mountain",
+      "lat": 35.229938,
+      "lon": -82.539751,
+      "county": "henderson-county",
+      "control_channels": [],
+      "frequencies": [
+        150957500,
+        153162500,
+        153207500,
+        153222500,
+        153282500,
+        153327500,
+        153507500,
+        153597500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/HCES%20-%20ERRCS%20January%202019%20Revised%20%28002%29.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Henderson County ERRCS technical criteria, January 1, 2019, Appendix D; copy hosted by the Safer Buildings Coalition."
+        }
+      ]
+    },
+    {
+      "id": "edneyville",
+      "name": "Edneyville",
+      "county": "henderson-county",
+      "control_channels": [],
+      "frequencies": [
+        151977500,
+        153462500,
+        153492500,
+        153687500,
+        154610000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/HCES%20-%20ERRCS%20January%202019%20Revised%20%28002%29.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Henderson County ERRCS technical criteria, January 1, 2019, Appendix D; copy hosted by the Safer Buildings Coalition. The channel table calls this site Edneyville; the location table has no site of that name and lists Sugarloaf Mountain without channels."
+        }
+      ]
+    },
+    {
+      "id": "sugarloaf-mountain",
+      "name": "Sugarloaf Mountain",
+      "lat": 35.384983,
+      "lon": -82.299901,
+      "county": "henderson-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/HCES%20-%20ERRCS%20January%202019%20Revised%20%28002%29.pdf#page=16",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Henderson County ERRCS technical criteria, January 1, 2019, Appendix D; copy hosted by the Safer Buildings Coalition. The channel table calls this site Edneyville; the location table has no site of that name and lists Sugarloaf Mountain without channels."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

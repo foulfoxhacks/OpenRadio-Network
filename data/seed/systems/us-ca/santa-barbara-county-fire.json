@@ -1,0 +1,376 @@
+{
+  "id": "us-ca-santa-barbara-county-fire",
+  "slug": "santa-barbara-county-fire",
+  "name": "Santa Barbara County Fire Radio System",
+  "region": "US-CA",
+  "scope": "local",
+  "protocol": "unknown",
+  "counties": [
+    "santa-barbara-county"
+  ],
+  "operator": "Santa Barbara County Fire Department",
+  "description": "A VHF repeater system with six fire channels: Fire 1 on 154.250 MHz and Command 2 to 6 on 154.995, 155.715, 154.950, 155.130 and 154.800 MHz. The county lists which channels each tower transmits. Towers that only receive, or whose channels are unclear in the document, are shown without frequencies.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 85,
+      "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+    }
+  ],
+  "license_holders": [
+    "SANTA BARBARA, COUNTY OF"
+  ],
+  "sites": [
+    {
+      "id": "casino",
+      "name": "Casino",
+      "lat": 34.608056,
+      "lon": -120.0875,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [
+        154250000,
+        154995000,
+        155715000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "foster",
+      "name": "Foster",
+      "lat": 34.881944,
+      "lon": -120.444167,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "gaviota",
+      "name": "Gaviota",
+      "lat": 34.512778,
+      "lon": -120.231111,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [
+        154250000,
+        155715000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "harris",
+      "name": "Harris",
+      "lat": 34.738611,
+      "lon": -120.445833,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [
+        154250000,
+        154800000,
+        154950000,
+        154995000,
+        155130000,
+        155715000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "la-cumbre",
+      "name": "La Cumbre",
+      "lat": 34.500278,
+      "lon": -119.721111,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [
+        154250000,
+        154800000,
+        154950000,
+        154995000,
+        155130000,
+        155715000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "plowshare",
+      "name": "Plowshare",
+      "lat": 35.05,
+      "lon": -120.040833,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [
+        154250000,
+        154800000,
+        154950000,
+        154995000,
+        155130000,
+        155715000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "purisima",
+      "name": "Purisima",
+      "lat": 34.684722,
+      "lon": -120.151944,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "rincon",
+      "name": "Rincon",
+      "lat": 34.372778,
+      "lon": -119.420833,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [
+        154250000,
+        154800000,
+        154950000,
+        154995000,
+        155130000,
+        155715000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "santa-ynez",
+      "name": "Santa Ynez",
+      "lat": 34.526667,
+      "lon": -119.978333,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [
+        154250000,
+        154800000,
+        154950000,
+        154995000,
+        155130000,
+        155715000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "chalk-hill-solvang",
+      "name": "Chalk Hill, Solvang",
+      "lat": 34.596389,
+      "lon": -120.135556,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "sudden",
+      "name": "Sudden",
+      "lat": 34.566389,
+      "lon": -120.499722,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [
+        155715000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "tepusquet",
+      "name": "Tepusquet",
+      "lat": 34.915,
+      "lon": -120.1825,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [
+        154250000,
+        154800000,
+        154950000,
+        154995000,
+        155130000,
+        155715000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "vic-trace",
+      "name": "Vic Trace",
+      "lat": 34.404444,
+      "lon": -119.703333,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    },
+    {
+      "id": "white-hills",
+      "name": "White Hills",
+      "lat": 34.570278,
+      "lon": -120.354444,
+      "county": "santa-barbara-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbcfire.com/wp-content/uploads/2024/06/Standard-7-ERCCS.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Santa Barbara County Fire Department Standard 7, revised June 12, 2024, Appendix A. Only the fire channels have published frequencies; sheriff, medical and local government channels are named without them."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

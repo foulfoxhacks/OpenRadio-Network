@@ -1,0 +1,60 @@
+{
+  "id": "us-fl-jacksonville-p25",
+  "slug": "jacksonville-p25",
+  "name": "City of Jacksonville P25 Radio System",
+  "region": "US-FL",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "duval-county"
+  ],
+  "operator": "City of Jacksonville",
+  "description": "A 28-channel Motorola 800 MHz P25 linear simulcast radio system. The city lists its four control channels and says channel 4, 855.2125 MHz, is the primary. The voice channels are not listed.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/sbc-attribute-change.pdf#page=3",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 75,
+      "notes": "City of Jacksonville BDA survey and installation requirements (undated), control channels; copy hosted by the Safer Buildings Coalition. All four are on current City of Jacksonville FCC licences."
+    }
+  ],
+  "license_holders": [
+    "JACKSONVILLE, CITY OF"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-control-channels",
+      "name": "Simulcast control channels",
+      "county": "duval-county",
+      "control_channels": [
+        855212500,
+        855487500,
+        855962500,
+        855987500
+      ],
+      "frequencies": [
+        855212500,
+        855487500,
+        855962500,
+        855987500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/sbc-attribute-change.pdf#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "City of Jacksonville BDA survey and installation requirements (undated), control channels; copy hosted by the Safer Buildings Coalition. All four are on current City of Jacksonville FCC licences."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

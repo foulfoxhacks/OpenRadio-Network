@@ -4,12 +4,12 @@
   "name": "Government of Guam public safety radio system",
   "region": "US-GU",
   "scope": "regional",
-  "protocol": "unknown",
+  "protocol": "other",
   "counties": [
     "guam"
   ],
   "operator": "Guam Police Department",
-  "description": "Guam's public safety land mobile radio system, first implemented in 1989. In January 2025 the Governor's office announced that the Guam Police Department and Motorola Solutions will design, build, deploy and maintain a Project 25 replacement, funded with $11.5 million in ARPA money. The current air interface is not recorded from an official source.",
+  "description": "Guam's public safety land mobile radio system, first implemented in 1989. In January 2024 it was an 800 MHz Motorola SmartNet analog trunked system with four repeater sites. In January 2025 the Governor's office announced that the Guam Police Department and Motorola Solutions will build a Project 25 replacement, funded with $11.5 million in ARPA money. Frequencies are not published.",
   "verification": "official_source",
   "provenance": [
     {
@@ -25,6 +25,83 @@
   "license_holders": [
     "GUAM, GOVERNMENT OF"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "barrigada-heights",
+      "name": "Barrigada Heights",
+      "county": "guam",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-state-gov",
+          "source_ref": "https://gpd.guam.gov/wp-gpd-content/uploads/2024/01/RFP-GPD-2024-001-Government-of-Guam-P25-LMR-Communication-System-Upgrade.pdf#page=85",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Guam Police Department RFP GPD-2024-001, January 2024, existing repeater sites."
+        }
+      ]
+    },
+    {
+      "id": "orote-point",
+      "name": "Orote Point",
+      "county": "guam",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-state-gov",
+          "source_ref": "https://gpd.guam.gov/wp-gpd-content/uploads/2024/01/RFP-GPD-2024-001-Government-of-Guam-P25-LMR-Communication-System-Upgrade.pdf#page=85",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Guam Police Department RFP GPD-2024-001, January 2024, existing repeater sites."
+        }
+      ]
+    },
+    {
+      "id": "pigua",
+      "name": "Pigua",
+      "county": "guam",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-state-gov",
+          "source_ref": "https://gpd.guam.gov/wp-gpd-content/uploads/2024/01/RFP-GPD-2024-001-Government-of-Guam-P25-LMR-Communication-System-Upgrade.pdf#page=85",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Guam Police Department RFP GPD-2024-001, January 2024, existing repeater sites."
+        }
+      ]
+    },
+    {
+      "id": "malojloj",
+      "name": "Malojloj",
+      "county": "guam",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-state-gov",
+          "source_ref": "https://gpd.guam.gov/wp-gpd-content/uploads/2024/01/RFP-GPD-2024-001-Government-of-Guam-P25-LMR-Communication-System-Upgrade.pdf#page=85",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Guam Police Department RFP GPD-2024-001, January 2024, existing repeater sites."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

@@ -1,0 +1,60 @@
+{
+  "id": "us-fl-sarasota-county-p25",
+  "slug": "sarasota-county-p25",
+  "name": "Sarasota County P25 Radio System",
+  "region": "US-FL",
+  "scope": "local",
+  "protocol": "p25_phase1",
+  "counties": [
+    "sarasota-county"
+  ],
+  "operator": "Sarasota County Public Safety Communications",
+  "description": "A 17-channel Motorola 800 MHz P25 Phase 1 simulcast radio system with nine tower sites. The control channel is normally channel 1, 851.3875 MHz, and may rotate among four channels. The voice channels are not listed.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/BDAPlanReviewInspectionChe.pdf#page=4",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 75,
+      "notes": "Sarasota County Fire Department BDA checklist, revised December 6, 2019, control channels; copy hosted by the Safer Buildings Coalition. All four are on current Sarasota County FCC licences."
+    }
+  ],
+  "license_holders": [
+    "Sarasota County of"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-control-channels-9-sites",
+      "name": "Simulcast control channels (9 sites)",
+      "county": "sarasota-county",
+      "control_channels": [
+        851387500,
+        851687500,
+        851762500,
+        851787500
+      ],
+      "frequencies": [
+        851387500,
+        851687500,
+        851762500,
+        851787500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/BDAPlanReviewInspectionChe.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Sarasota County Fire Department BDA checklist, revised December 6, 2019, control channels; copy hosted by the Safer Buildings Coalition. All four are on current Sarasota County FCC licences."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

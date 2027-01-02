@@ -1,0 +1,206 @@
+{
+  "id": "us-tx-city-of-houston-p25",
+  "slug": "city-of-houston-p25",
+  "name": "City of Houston P25 Radio System",
+  "region": "US-TX",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "harris-county"
+  ],
+  "operator": "Houston Information Technology Services",
+  "description": "Houston's 700/800 MHz P25 radio system, which the city says serves more than 20,000 radios from over 50 tower sites for city departments and more than 40 partner agencies. The city publishes four control channels for each of five simulcast areas and the downtown tunnel site. Voice channels, towers and talkgroups are not published.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.houstontx.gov/hits/dc-standards/275319-EMERGENCY-RESPONDER-RADIO-COMMUNICATION-SYSTEM.pdf#page=4",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 90,
+      "notes": "City of Houston IT design guideline section 275319, Version 6.0, October 15, 2026, system frequencies marked CC (control channel). Voice channels are not listed."
+    }
+  ],
+  "license_holders": [
+    "City of Houston",
+    "CITY OF HOUSTON"
+  ],
+  "sites": [
+    {
+      "id": "general-government-services",
+      "name": "General Government Services",
+      "county": "harris-county",
+      "control_channels": [
+        858937500,
+        859262500,
+        859437500,
+        859937500
+      ],
+      "frequencies": [
+        858937500,
+        859262500,
+        859437500,
+        859937500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.houstontx.gov/hits/dc-standards/275319-EMERGENCY-RESPONDER-RADIO-COMMUNICATION-SYSTEM.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "City of Houston IT design guideline section 275319, Version 6.0, October 15, 2026, system frequencies marked CC (control channel). Voice channels are not listed."
+        }
+      ]
+    },
+    {
+      "id": "north-east-public-safety-simulcast",
+      "name": "North East Public Safety Simulcast",
+      "county": "harris-county",
+      "control_channels": [
+        771556250,
+        772781250,
+        773131250,
+        773431250
+      ],
+      "frequencies": [
+        771556250,
+        772781250,
+        773131250,
+        773431250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.houstontx.gov/hits/dc-standards/275319-EMERGENCY-RESPONDER-RADIO-COMMUNICATION-SYSTEM.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "City of Houston IT design guideline section 275319, Version 6.0, October 15, 2026, system frequencies marked CC (control channel). Voice channels are not listed."
+        }
+      ]
+    },
+    {
+      "id": "north-west-public-safety-simulcast",
+      "name": "North West Public Safety Simulcast",
+      "county": "harris-county",
+      "control_channels": [
+        772806250,
+        773243750,
+        773656250,
+        773968750
+      ],
+      "frequencies": [
+        772806250,
+        773243750,
+        773656250,
+        773968750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.houstontx.gov/hits/dc-standards/275319-EMERGENCY-RESPONDER-RADIO-COMMUNICATION-SYSTEM.pdf#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "City of Houston IT design guideline section 275319, Version 6.0, October 15, 2026, system frequencies marked CC (control channel). Voice channels are not listed."
+        }
+      ]
+    },
+    {
+      "id": "south-east-public-safety-simulcast",
+      "name": "South East Public Safety Simulcast",
+      "county": "harris-county",
+      "control_channels": [
+        771406250,
+        771631250,
+        772931250,
+        773381250
+      ],
+      "frequencies": [
+        771406250,
+        771631250,
+        772931250,
+        773381250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.houstontx.gov/hits/dc-standards/275319-EMERGENCY-RESPONDER-RADIO-COMMUNICATION-SYSTEM.pdf#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "City of Houston IT design guideline section 275319, Version 6.0, October 15, 2026, system frequencies marked CC (control channel). Voice channels are not listed."
+        }
+      ]
+    },
+    {
+      "id": "south-west-public-safety-simulcast",
+      "name": "South West Public Safety Simulcast",
+      "county": "harris-county",
+      "control_channels": [
+        771843750,
+        772218750,
+        772593750,
+        773743750
+      ],
+      "frequencies": [
+        771843750,
+        772218750,
+        772593750,
+        773743750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.houstontx.gov/hits/dc-standards/275319-EMERGENCY-RESPONDER-RADIO-COMMUNICATION-SYSTEM.pdf#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "City of Houston IT design guideline section 275319, Version 6.0, October 15, 2026, system frequencies marked CC (control channel). Voice channels are not listed."
+        }
+      ]
+    },
+    {
+      "id": "downtown-tunnel-site",
+      "name": "Downtown Tunnel Site",
+      "county": "harris-county",
+      "control_channels": [
+        769543750,
+        769756250,
+        770006250,
+        770306250
+      ],
+      "frequencies": [
+        769543750,
+        769756250,
+        770006250,
+        770306250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.houstontx.gov/hits/dc-standards/275319-EMERGENCY-RESPONDER-RADIO-COMMUNICATION-SYSTEM.pdf#page=5",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "City of Houston IT design guideline section 275319, Version 6.0, October 15, 2026, system frequencies marked CC (control channel). Voice channels are not listed."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

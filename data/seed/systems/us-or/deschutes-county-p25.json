@@ -1,0 +1,144 @@
+{
+  "id": "us-or-deschutes-county-p25",
+  "slug": "deschutes-county-p25",
+  "name": "Deschutes County 911 P25 Radio System",
+  "region": "US-OR",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "deschutes-county"
+  ],
+  "operator": "Deschutes County 911",
+  "description": "An L3Harris P25 Phase II trunked radio system. Cline Butte, 5-Mile Butte and Hoodoo were existing sites in 2022, when the county funded three more: Henkle (five 700 MHz channels), Long Butte (five 800 MHz channels, simulcast with Cline Butte) and three conventional P25 channels at the Camp Sherman fire station. Frequencies and talkgroups are not published.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/deschutes-meet-ef9078d40c50417fbc6fe51ac83a9507/ITEM-Attachment-001-5ffffecfb4ce4db5acdbca4b72c3cc36.pdf#page=3",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 75,
+      "notes": "Deschutes County 911 statement of work for three added radio sites, July 7, 2022. Completion is not confirmed in the document."
+    }
+  ],
+  "sites": [
+    {
+      "id": "cline-butte",
+      "name": "Cline Butte",
+      "county": "deschutes-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/deschutes-meet-ef9078d40c50417fbc6fe51ac83a9507/ITEM-Attachment-001-5ffffecfb4ce4db5acdbca4b72c3cc36.pdf#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Deschutes County 911 statement of work for three added radio sites, July 7, 2022. Completion is not confirmed in the document."
+        }
+      ]
+    },
+    {
+      "id": "5-mile-butte",
+      "name": "5-Mile Butte",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/deschutes-meet-ef9078d40c50417fbc6fe51ac83a9507/ITEM-Attachment-001-5ffffecfb4ce4db5acdbca4b72c3cc36.pdf#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Deschutes County 911 statement of work for three added radio sites, July 7, 2022. Completion is not confirmed in the document."
+        }
+      ]
+    },
+    {
+      "id": "hoodoo",
+      "name": "Hoodoo",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/deschutes-meet-ef9078d40c50417fbc6fe51ac83a9507/ITEM-Attachment-001-5ffffecfb4ce4db5acdbca4b72c3cc36.pdf#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Deschutes County 911 statement of work for three added radio sites, July 7, 2022. Completion is not confirmed in the document."
+        }
+      ]
+    },
+    {
+      "id": "henkle",
+      "name": "Henkle",
+      "lat": 44.335556,
+      "lon": -121.485833,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/deschutes-meet-ef9078d40c50417fbc6fe51ac83a9507/ITEM-Attachment-001-5ffffecfb4ce4db5acdbca4b72c3cc36.pdf#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Deschutes County 911 statement of work for three added radio sites, July 7, 2022. Completion is not confirmed in the document."
+        }
+      ]
+    },
+    {
+      "id": "long-butte",
+      "name": "Long Butte",
+      "lat": 44.173875,
+      "lon": -121.276881,
+      "county": "deschutes-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/deschutes-meet-ef9078d40c50417fbc6fe51ac83a9507/ITEM-Attachment-001-5ffffecfb4ce4db5acdbca4b72c3cc36.pdf#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Deschutes County 911 statement of work for three added radio sites, July 7, 2022. Completion is not confirmed in the document."
+        }
+      ]
+    },
+    {
+      "id": "camp-sherman-fire-station-704",
+      "name": "Camp Sherman Fire Station 704",
+      "lat": 44.449781,
+      "lon": -121.654028,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/deschutes-meet-ef9078d40c50417fbc6fe51ac83a9507/ITEM-Attachment-001-5ffffecfb4ce4db5acdbca4b72c3cc36.pdf#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 75,
+          "notes": "Deschutes County 911 statement of work for three added radio sites, July 7, 2022. Completion is not confirmed in the document."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

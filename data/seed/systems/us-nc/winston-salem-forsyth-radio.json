@@ -1,0 +1,67 @@
+{
+  "id": "us-nc-winston-salem-forsyth-radio",
+  "slug": "winston-salem-forsyth-radio",
+  "name": "Winston-Salem and Forsyth County Radio System",
+  "region": "US-NC",
+  "scope": "regional",
+  "protocol": "unknown",
+  "counties": [
+    "forsyth-county"
+  ],
+  "operator": "City of Winston-Salem and Forsyth County",
+  "description": "An 800 MHz trunked simulcast radio system described in 2021 as having eight sites and 15 channels, running Motorola ASTRO in mixed digital and analog mode. The city and county were then seeking a P25 upgrade or replacement; its completion is not recorded here. The 15 channels are still licensed.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.cityofws.org/DocumentCenter/View/18060/Ad-web--Public-Safety-Radio-System-Upfit-Replacement-----1-20-21#page=13",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 65,
+      "notes": "Winston-Salem and Forsyth County RFP21171, January 2021, current frequencies (pages 13 and 14). All 15 are still on current FCC licences."
+    }
+  ],
+  "license_holders": [
+    "Winston-Salem/Forsyth County Interagency Communications",
+    "Winston-Salem / Forsyth County Interagency Communications"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels-8-sites",
+      "name": "Simulcast channels (8 sites)",
+      "county": "forsyth-county",
+      "control_channels": [],
+      "frequencies": [
+        851212500,
+        851425000,
+        851662500,
+        851712500,
+        851925000,
+        852175000,
+        852275000,
+        852425000,
+        852675000,
+        852825000,
+        853075000,
+        853200000,
+        853275000,
+        853562500,
+        853675000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.cityofws.org/DocumentCenter/View/18060/Ad-web--Public-Safety-Radio-System-Upfit-Replacement-----1-20-21#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Winston-Salem and Forsyth County RFP21171, January 2021, current frequencies (pages 13 and 14). All 15 are still on current FCC licences."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

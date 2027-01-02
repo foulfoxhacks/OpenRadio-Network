@@ -142,7 +142,7 @@ async fn pagination_and_filters() {
     }
     assert_eq!(
         json("/api/v1/systems?limit=100").await["meta"]["total"],
-        103
+        118
     );
     assert_eq!(
         json("/api/v1/systems?region=US-XX").await["meta"]["total"],

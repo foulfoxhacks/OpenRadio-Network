@@ -1,0 +1,219 @@
+{
+  "id": "us-fl-hernando-county-p25",
+  "slug": "hernando-county-p25",
+  "name": "Hernando County P25 Radio System",
+  "region": "US-FL",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "hernando-county"
+  ],
+  "operator": "Hernando County Sheriff's Office",
+  "description": "A 700 MHz P25 Phase 2 linear simulcast radio system with eight tower sites. The channels listed come from the sheriff's FCC licence. No control channel is published.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2025/radio-frequencies-towers-after-p25-upgrade.pdf#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 65,
+      "notes": "Tower list after the P25 upgrade, 2025; copy hosted by the Safer Buildings Coalition. The sheet does not name its issuer. Its tower locations match the cities on Hernando County Sheriff's Office FCC licences WRWC959 and WRWM381."
+    }
+  ],
+  "license_holders": [
+    "Hernando County Sheriff's Office"
+  ],
+  "sites": [
+    {
+      "id": "licensed-channels-8-towers",
+      "name": "Licensed channels (8 towers)",
+      "county": "hernando-county",
+      "control_channels": [],
+      "frequencies": [
+        769831250,
+        770831250,
+        771206250,
+        771531250,
+        771881250,
+        772556250,
+        773656250,
+        774156250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 70,
+          "notes": "FCC licence WRWC959, Hernando County Sheriff's Office, 700 MHz trunked public safety service. A licence shows authorised channels, not which are on the air."
+        }
+      ]
+    },
+    {
+      "id": "19510-youth-dr",
+      "name": "19510 Youth Dr",
+      "lat": 28.590167,
+      "lon": -82.409528,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2025/radio-frequencies-towers-after-p25-upgrade.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Tower list after the P25 upgrade, 2025; copy hosted by the Safer Buildings Coalition. The sheet does not name its issuer. Its tower locations match the cities on Hernando County Sheriff's Office FCC licences WRWC959 and WRWM381."
+        }
+      ]
+    },
+    {
+      "id": "23291-powell-rd",
+      "name": "23291 Powell Rd",
+      "lat": 28.505283,
+      "lon": -82.347363,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2025/radio-frequencies-towers-after-p25-upgrade.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Tower list after the P25 upgrade, 2025; copy hosted by the Safer Buildings Coalition. The sheet does not name its issuer. Its tower locations match the cities on Hernando County Sheriff's Office FCC licences WRWC959 and WRWM381."
+        }
+      ]
+    },
+    {
+      "id": "5308-drew-st",
+      "name": "5308 Drew St",
+      "lat": 28.508616,
+      "lon": -82.474311,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2025/radio-frequencies-towers-after-p25-upgrade.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Tower list after the P25 upgrade, 2025; copy hosted by the Safer Buildings Coalition. The sheet does not name its issuer. Its tower locations match the cities on Hernando County Sheriff's Office FCC licences WRWC959 and WRWM381."
+        }
+      ]
+    },
+    {
+      "id": "3119-commercial-way",
+      "name": "3119 Commercial Way",
+      "lat": 28.476944,
+      "lon": -82.614028,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2025/radio-frequencies-towers-after-p25-upgrade.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Tower list after the P25 upgrade, 2025; copy hosted by the Safer Buildings Coalition. The sheet does not name its issuer. Its tower locations match the cities on Hernando County Sheriff's Office FCC licences WRWC959 and WRWM381."
+        }
+      ]
+    },
+    {
+      "id": "11010-cortez-blvd",
+      "name": "11010 Cortez Blvd",
+      "lat": 28.529722,
+      "lon": -82.544556,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2025/radio-frequencies-towers-after-p25-upgrade.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Tower list after the P25 upgrade, 2025; copy hosted by the Safer Buildings Coalition. The sheet does not name its issuer. Its tower locations match the cities on Hernando County Sheriff's Office FCC licences WRWC959 and WRWM381."
+        }
+      ]
+    },
+    {
+      "id": "15048-norris-bishop-lp",
+      "name": "15048 Norris Bishop Lp",
+      "lat": 28.666389,
+      "lon": -82.483194,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2025/radio-frequencies-towers-after-p25-upgrade.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Tower list after the P25 upgrade, 2025; copy hosted by the Safer Buildings Coalition. The sheet does not name its issuer. Its tower locations match the cities on Hernando County Sheriff's Office FCC licences WRWC959 and WRWM381."
+        }
+      ]
+    },
+    {
+      "id": "15007-broad-st",
+      "name": "15007 Broad St",
+      "lat": 28.640456,
+      "lon": -82.3408,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2025/radio-frequencies-towers-after-p25-upgrade.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Tower list after the P25 upgrade, 2025; copy hosted by the Safer Buildings Coalition. The sheet does not name its issuer. Its tower locations match the cities on Hernando County Sheriff's Office FCC licences WRWC959 and WRWM381."
+        }
+      ]
+    },
+    {
+      "id": "7050-trieman-blvd",
+      "name": "7050 Trieman Blvd",
+      "lat": 28.53,
+      "lon": -82.163472,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2025/radio-frequencies-towers-after-p25-upgrade.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 65,
+          "notes": "Tower list after the P25 upgrade, 2025; copy hosted by the Safer Buildings Coalition. The sheet does not name its issuer. Its tower locations match the cities on Hernando County Sheriff's Office FCC licences WRWC959 and WRWM381."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

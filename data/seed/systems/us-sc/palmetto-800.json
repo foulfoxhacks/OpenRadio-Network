@@ -7,7 +7,7 @@
   "protocol": "p25",
   "counties": [],
   "operator": "South Carolina Department of Administration; a cost-shared partnership of state and local government, power utilities and Motorola Solutions",
-  "description": "South Carolina's statewide public safety radio system, a Motorola P25 system built as a cost-shared public/private partnership between state government, local governments, power utilities and Motorola Solutions, with the goal of public-safety-grade statewide coverage.",
+  "description": "South Carolina's statewide public safety radio system, a Motorola P25 system built as a cost-shared public/private partnership between state government, local governments, power utilities and Motorola Solutions, with the goal of public-safety-grade statewide coverage. Channels are recorded for the Charleston County simulcast cell only.",
   "verification": "official_source",
   "provenance": [
     {
@@ -20,6 +20,56 @@
       "notes": "The Department of Administration Palmetto 800 page describes the statewide Motorola P25 system and its partnership structure."
     }
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "charleston-county-simulcast-channels",
+      "name": "Charleston County simulcast channels",
+      "county": "charleston-county",
+      "control_channels": [
+        857487500,
+        857937500,
+        858487500,
+        858937500
+      ],
+      "frequencies": [
+        851350000,
+        852350000,
+        852900000,
+        853537500,
+        856237500,
+        856487500,
+        856737500,
+        856937500,
+        857237500,
+        857487500,
+        857737500,
+        857937500,
+        858237500,
+        858487500,
+        858737500,
+        858937500,
+        859237500,
+        859487500,
+        859737500,
+        859937500,
+        860237500,
+        860487500,
+        860737500,
+        860937500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.charleston-sc.gov/DocumentCenter/View/25202/Emergency-Responder-Radio-Coverage#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 85,
+          "notes": "Charleston Fire Department information bulletin IB-2019-11-06-03, revised May 26, 2023, Charleston County simulcast frequencies. The bulletin says city fire and police and county EMS use Palmetto 800. All 24 are on current Charleston County FCC licences."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

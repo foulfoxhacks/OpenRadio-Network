@@ -6,10 +6,11 @@
   "scope": "regional",
   "protocol": "p25",
   "counties": [
-    "maricopa-county"
+    "maricopa-county",
+    "pinal-county"
   ],
   "operator": "Regional Wireless Cooperative",
-  "description": "A 700 MHz Motorola ASTRO 25 trunked radio system shared by 21 cities, towns, fire districts and other agencies across 5,000 square miles of south-central Arizona. A separate VHF simplex system serves fire hazard zones. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "A 700 MHz Motorola ASTRO 25 trunked radio system shared by 21 cities, towns, fire districts and other agencies across 5,000 square miles of south-central Arizona. The cooperative publishes the channels, control channels and towers of eight simulcast cells, lettered A to D, F to H and J. A separate VHF simplex system serves fire hazard zones. Talkgroups are not published.",
   "verification": "official_source",
   "provenance": [
     {
@@ -22,6 +23,1358 @@
       "notes": "RWC about page: Motorola ASTRO 25 700 MHz digital trunked system, 21 members. ASTRO 25 is Motorola's Project 25 product line."
     }
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "simulcast-a-channels",
+      "name": "Simulcast A channels",
+      "county": "maricopa-county",
+      "control_channels": [
+        771681250,
+        771793750,
+        772043750,
+        772181250
+      ],
+      "frequencies": [
+        771681250,
+        771793750,
+        771931250,
+        772043750,
+        772181250,
+        772293750,
+        772481250,
+        772543750,
+        772731250,
+        772793750,
+        772931250,
+        773181250,
+        773431250,
+        774231250,
+        774481250,
+        774731250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-ctyh-200-w-washington-st",
+      "name": "Simulcast A/B tower CTYH (200 W. Washington St)",
+      "lat": 33.448667,
+      "lon": -112.077361,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-fs34-50-n-51st-ave",
+      "name": "Simulcast A/B tower FS34 (50 N. 51st Ave)",
+      "lat": 33.449194,
+      "lon": -112.169667,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-glen-4020-w-glenrosa-ave",
+      "name": "Simulcast A/B tower GLEN (4020 W. Glenrosa Ave)",
+      "lat": 33.498944,
+      "lon": -112.14625,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-amtn-23060-n-27th-ave",
+      "name": "Simulcast A/B tower AMTN (23060 N. 27th Ave)",
+      "lat": 33.695306,
+      "lon": -112.119167,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-mgil-701-w-carefree-hwy",
+      "name": "Simulcast A/B tower MGIL (701 W. Carefree Hwy)",
+      "lat": 33.791972,
+      "lon": -112.085694,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-nmtn-10600-n-7th-st",
+      "name": "Simulcast A/B tower NMTN (10600 N. 7th St)",
+      "lat": 33.585583,
+      "lon": -112.072361,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-sqpw-6202-n-24th-st",
+      "name": "Simulcast A/B tower SQPW (6202 N 24th St)",
+      "lat": 33.531722,
+      "lon": -112.030694,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-sapt-3400-e-sky-harbor-blvd",
+      "name": "Simulcast A/B tower SAPT (3400 E. Sky Harbor Blvd)",
+      "lat": 33.435333,
+      "lon": -112.009583,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-gnwy-15040-n-tatum-blvd",
+      "name": "Simulcast A/B tower GNWY (15040 N. Tatum Blvd)",
+      "lat": 33.623694,
+      "lon": -111.978861,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-dove-33003-n-52nd-st",
+      "name": "Simulcast A/B tower DOVE (33003 N. 52nd St)",
+      "lat": 33.785833,
+      "lon": -111.968889,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-arca-5220-e-thomas-rd",
+      "name": "Simulcast A/B tower ARCA (5220 E. Thomas Rd)",
+      "lat": 33.4805,
+      "lon": -111.968361,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-a-b-tower-asuw-4450-w-sweetwater-rd",
+      "name": "Simulcast A/B tower ASUW (4450 W. Sweetwater Rd)",
+      "lat": 33.605222,
+      "lon": -112.155,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast A channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-b-channels",
+      "name": "Simulcast B channels",
+      "county": "maricopa-county",
+      "control_channels": [
+        770831250,
+        771131250,
+        771181250,
+        771431250
+      ],
+      "frequencies": [
+        770831250,
+        771131250,
+        771181250,
+        771381250,
+        771431250,
+        771631250,
+        771881250,
+        771981250,
+        772131250,
+        772231250,
+        772381250,
+        772431250,
+        772631250,
+        772681250,
+        772881250,
+        773131250,
+        773381250,
+        773681250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast B channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-c-channels",
+      "name": "Simulcast C channels",
+      "county": "maricopa-county",
+      "control_channels": [
+        770106250,
+        770356250,
+        772106250,
+        772356250
+      ],
+      "frequencies": [
+        769106250,
+        769356250,
+        769606250,
+        769856250,
+        770106250,
+        770356250,
+        770606250,
+        770856250,
+        771106250,
+        771356250,
+        771606250,
+        771856250,
+        772106250,
+        772356250,
+        772606250,
+        772856250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast C channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-c-tower-hami-911-s-hamilton",
+      "name": "Simulcast C tower HAMI (911 S. Hamilton)",
+      "lat": 33.293028,
+      "lon": -111.832111,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast C channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-c-tower-tftc-1342-e-university-ave",
+      "name": "Simulcast C tower TFTC (1342 E. University Ave)",
+      "lat": 33.423417,
+      "lon": -111.916417,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast C channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-c-tower-dpss-12717-s-central-ave",
+      "name": "Simulcast C tower DPSS (12717 S. Central Ave)",
+      "lat": 33.332556,
+      "lon": -112.066806,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast C channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-c-tower-tpds-8201-s-hardy-dr",
+      "name": "Simulcast C tower TPDS (8201 S. Hardy Dr)",
+      "lat": 33.340889,
+      "lon": -111.952917,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast C channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-c-tower-cftc-3550-s-dobson-rd",
+      "name": "Simulcast C tower CFTC (3550 S. Dobson Rd)",
+      "lat": 33.253167,
+      "lon": -111.888083,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast C channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-c-tower-marc-45695-w-edison-rd",
+      "name": "Simulcast C tower MARC (45695 W. Edison Rd)",
+      "lat": 33.065472,
+      "lon": -112.060944,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast C channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-d-channels",
+      "name": "Simulcast D channels",
+      "county": "maricopa-county",
+      "control_channels": [
+        772081250,
+        772331250,
+        772581250,
+        772831250
+      ],
+      "frequencies": [
+        772081250,
+        772331250,
+        772581250,
+        772831250,
+        773156250,
+        773406250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast D channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-d-tower-octr-43240-n-black-canyon-fwy",
+      "name": "Simulcast D tower OCTR (43240 N. Black Canyon Fwy)",
+      "lat": 33.876417,
+      "lon": -112.1475,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast D channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-d-tower-f141-43814-n-new-river-rd",
+      "name": "Simulcast D tower F141 (43814 N. New River Rd)",
+      "lat": 33.883333,
+      "lon": -112.073111,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast D channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-d-tower-f146-3116-w-new-river-rd",
+      "name": "Simulcast D tower F146 (3116 W. New River Rd)",
+      "lat": 33.921417,
+      "lon": -112.128194,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast D channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-f-channels",
+      "name": "Simulcast F channels",
+      "county": "maricopa-county",
+      "control_channels": [
+        771918750,
+        773168750,
+        774168750,
+        774418750
+      ],
+      "frequencies": [
+        771168750,
+        771418750,
+        771668750,
+        771918750,
+        772168750,
+        772418750,
+        772556250,
+        772668750,
+        772806250,
+        772918750,
+        773168750,
+        773418750,
+        773668750,
+        773918750,
+        774168750,
+        774418750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast F channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-f-tower-tftc-1342-e-university-dr",
+      "name": "Simulcast F tower TFTC (1342 E. University Dr)",
+      "lat": 33.423417,
+      "lon": -111.916417,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast F channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-f-tower-tpds-8201-s-hardy-dr",
+      "name": "Simulcast F tower TPDS (8201 S. Hardy Dr)",
+      "lat": 33.340889,
+      "lon": -111.952917,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast F channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-f-tower-pgwt-245-e-marigold-ln",
+      "name": "Simulcast F tower PGWT (245 E. Marigold Ln)",
+      "lat": 33.445361,
+      "lon": -111.939333,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast F channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-f-tower-bbut-1705-w-broadway-rd",
+      "name": "Simulcast F tower BBUT (1705 W. Broadway Rd)",
+      "lat": 33.406694,
+      "lon": -111.967361,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast F channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-f-tower-smtn-12717-s-central-ave",
+      "name": "Simulcast F tower SMTN (12717 S. Central Ave)",
+      "lat": 33.334694,
+      "lon": -112.059833,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=11",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast F channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-channels",
+      "name": "Simulcast G channels",
+      "county": "maricopa-county",
+      "control_channels": [
+        771068750,
+        771568750,
+        771618750,
+        771868750
+      ],
+      "frequencies": [
+        769318750,
+        769568750,
+        769818750,
+        770068750,
+        770318750,
+        770568750,
+        770818750,
+        771068750,
+        771318750,
+        771568750,
+        771618750,
+        771868750,
+        772056250,
+        772118750,
+        772306250,
+        772368750,
+        772618750,
+        772868750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-gwtp-7300-w-greenway-rd",
+      "name": "Simulcast G tower GWTP (7300 W. Greenway Rd)",
+      "lat": 33.626361,
+      "lon": -112.214194,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-tctr-8343-w-monroe-st",
+      "name": "Simulcast G tower TCTR (8343 W. Monroe St)",
+      "lat": 33.577056,
+      "lon": -112.238194,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-afwt-9510-w-lone-mountain-pkwy",
+      "name": "Simulcast G tower AFWT (9510 W. Lone Mountain Pkwy)",
+      "lat": 33.739611,
+      "lon": -112.264389,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-wadd-41835-n-castle-hot-springs-rd",
+      "name": "Simulcast G tower WADD (41835 N. Castle Hot Springs Rd)",
+      "lat": 33.846722,
+      "lon": -112.27725,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-lafb-969-super-saber-st-luke-afb",
+      "name": "Simulcast G tower LAFB (969 Super Saber St Luke AFB)",
+      "lat": 33.530806,
+      "lon": -112.366833,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-glpd-6835-n-57th-dr",
+      "name": "Simulcast G tower GLPD (6835 N. 57th Dr)",
+      "lat": 33.537389,
+      "lon": -112.182167,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-f195-23100-n-lake-pleasant-rd",
+      "name": "Simulcast G tower F195 (23100 N. Lake Pleasant Rd)",
+      "lat": 33.69275,
+      "lon": -112.2785,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-twtp-9501-w-pima-st",
+      "name": "Simulcast G tower TWTP (9501 W. Pima St)",
+      "lat": 33.428806,
+      "lon": -112.261639,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-pypk-28345-n-pyramid-peak-pkwy",
+      "name": "Simulcast G tower PYPK (28345 N. Pyramid Peak Pkwy)",
+      "lat": 33.7405,
+      "lon": -112.194167,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-g-tower-spa2-15667-w-planada-ln",
+      "name": "Simulcast G tower SPA2 (15667 W. Planada Ln)",
+      "lat": 33.693306,
+      "lon": -112.397694,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=12",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast G channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-channels",
+      "name": "Simulcast H channels",
+      "county": "maricopa-county",
+      "control_channels": [
+        771093750,
+        771343750,
+        771593750,
+        771843750
+      ],
+      "frequencies": [
+        769093750,
+        769343750,
+        769593750,
+        769843750,
+        770093750,
+        770343750,
+        770593750,
+        770843750,
+        771093750,
+        771343750,
+        771593750,
+        771843750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-tower-sciv-3700-n-75th-st",
+      "name": "Simulcast H tower SCIV (3700 N. 75th St)",
+      "lat": 33.488722,
+      "lon": -111.921083,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-tower-s042-26906-n-pima-rd",
+      "name": "Simulcast H tower S042 (26906 N. Pima Rd)",
+      "lat": 33.729389,
+      "lon": -111.893472,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-tower-sdmh-12575-e-via-linda",
+      "name": "Simulcast H tower SDMH (12575 E. Via Linda)",
+      "lat": 33.588139,
+      "lon": -111.808,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-tower-f610-16701-n-100th-st",
+      "name": "Simulcast H tower F610 (16701 N. 100th St)",
+      "lat": 33.635556,
+      "lon": -111.86375,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-tower-f614-27775-n-alma-school-rd",
+      "name": "Simulcast H tower F614 (27775 N. Alma School Rd)",
+      "lat": 33.737,
+      "lon": -111.844917,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-tower-s089-39205-n-alister-mckenzie-dr",
+      "name": "Simulcast H tower S089 (39205 N Alister Mckenzie Dr)",
+      "lat": 33.842278,
+      "lon": -111.876472,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-tower-scse-12177-calle-serena",
+      "name": "Simulcast H tower SCSE (12177 Calle Serena)",
+      "lat": 33.690806,
+      "lon": -111.816833,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-tower-dove-33003-n-52nd-st",
+      "name": "Simulcast H tower DOVE (33003 N 52nd St)",
+      "lat": 33.785972,
+      "lon": -111.969056,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-h-tower-pvrf-6827-e-highlands-dr",
+      "name": "Simulcast H tower PVRF (6827 E. Highlands Dr)",
+      "lat": 33.536194,
+      "lon": -111.988778,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=13",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast H channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-j-channels",
+      "name": "Simulcast J channels",
+      "county": "maricopa-county",
+      "control_channels": [
+        769118750,
+        769368750,
+        769618750,
+        769868750
+      ],
+      "frequencies": [
+        769118750,
+        769368750,
+        769618750,
+        769868750,
+        770118750,
+        770368750,
+        772781250,
+        773931250,
+        774181250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast J channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-j-tower-atwr-26596-w-lower-buckeye",
+      "name": "Simulcast J tower ATWR (26596 W. Lower Buckeye)",
+      "lat": 33.422833,
+      "lon": -112.634556,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast J channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-j-tower-fest-28016-w-sun-valley-pkwy",
+      "name": "Simulcast J tower FEST (28016 W. Sun Valley Pkwy)",
+      "lat": 33.659583,
+      "lon": -112.655,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast J channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-j-tower-estr-11461-s-171st-ave",
+      "name": "Simulcast J tower ESTR (11461 S. 171st Ave)",
+      "lat": 33.346111,
+      "lon": -112.422222,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast J channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-j-tower-rbvw-16699-s-rainbow-valley-rd",
+      "name": "Simulcast J tower RBVW (16699 S. Rainbow Valley Rd)",
+      "lat": 33.294778,
+      "lon": -112.448917,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast J channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-j-tower-gcom-14455-w-van-buren-st",
+      "name": "Simulcast J tower GCOM (14455 W. Van Buren St)",
+      "lat": 33.447722,
+      "lon": -112.369278,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast J channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-j-tower-jrbt-2127-n-199th-ave",
+      "name": "Simulcast J tower JRBT (2127 N. 199th Ave)",
+      "lat": 33.470639,
+      "lon": -112.485556,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast J channels and sites."
+        }
+      ]
+    },
+    {
+      "id": "simulcast-j-tower-tart-31550-w-mcdowell-rd",
+      "name": "Simulcast J tower TART (31550 W. McDowell Rd)",
+      "lat": 33.465722,
+      "lon": -112.7395,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://img1.wsimg.com/blobby/go/e438a6b9-0dd2-45ca-965b-b100aed782f1/downloads/2b6407da-f047-46b7-ac56-71c7fad267d2/ERRCS%20Vendor%20Packet%20-%20REVISED%20COPY%202026.06.29.pdf#page=14",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Regional Wireless Cooperative ERRCS Vendor Packet, revised June 29, 2026, linked from rwcaz.org, Simulcast J channels and sites."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

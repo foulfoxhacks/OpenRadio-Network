@@ -1,0 +1,124 @@
+{
+  "id": "us-nh-nashua-merrimack-800mhz",
+  "slug": "nashua-merrimack-800mhz",
+  "name": "Nashua and Merrimack 800 MHz Radio System",
+  "region": "US-NH",
+  "scope": "regional",
+  "protocol": "unknown",
+  "counties": [
+    "hillsborough-county"
+  ],
+  "operator": "City of Nashua",
+  "description": "A 10-channel, three-site 800 MHz trunked simulcast radio system run by the City of Nashua and also used by the Town of Merrimack's public safety agencies. The documents do not say which digital standard it uses.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.merrimacknh.gov/DocumentCenter/View/3619/Merrimack---Nashua-Bda-Policy---Procedure-Updated-4-25-2025-a#page=7",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 90,
+      "notes": "Merrimack and Nashua BDA policy, updated April 25, 2025, frequency list. The text says the control channel is highlighted, but no highlight shows in the published copy, so none is marked."
+    }
+  ],
+  "license_holders": [
+    "City of Nashua, NH Communications Division"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels-3-sites",
+      "name": "Simulcast channels (3 sites)",
+      "county": "hillsborough-county",
+      "control_channels": [],
+      "frequencies": [
+        851050000,
+        851600000,
+        851775000,
+        851975000,
+        852362500,
+        852550000,
+        852750000,
+        853262500,
+        853450000,
+        853512500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.merrimacknh.gov/DocumentCenter/View/3619/Merrimack---Nashua-Bda-Policy---Procedure-Updated-4-25-2025-a#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Merrimack and Nashua BDA policy, updated April 25, 2025, frequency list. The text says the control channel is highlighted, but no highlight shows in the published copy, so none is marked."
+        }
+      ]
+    },
+    {
+      "id": "four-hills-landfill",
+      "name": "Four Hills Landfill",
+      "lat": 42.728056,
+      "lon": -71.510556,
+      "county": "hillsborough-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.merrimacknh.gov/DocumentCenter/View/3619/Merrimack---Nashua-Bda-Policy---Procedure-Updated-4-25-2025-a#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Merrimack and Nashua BDA policy, updated April 25, 2025, host sites."
+        }
+      ]
+    },
+    {
+      "id": "5-shakespeare-road",
+      "name": "5 Shakespeare Road",
+      "lat": 42.722583,
+      "lon": -71.461167,
+      "county": "hillsborough-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.merrimacknh.gov/DocumentCenter/View/3619/Merrimack---Nashua-Bda-Policy---Procedure-Updated-4-25-2025-a#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Merrimack and Nashua BDA policy, updated April 25, 2025, host sites."
+        }
+      ]
+    },
+    {
+      "id": "69-kessler-farm-drive",
+      "name": "69 Kessler Farm Drive",
+      "lat": 42.794806,
+      "lon": -71.507278,
+      "county": "hillsborough-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.merrimacknh.gov/DocumentCenter/View/3619/Merrimack---Nashua-Bda-Policy---Procedure-Updated-4-25-2025-a#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 90,
+          "notes": "Merrimack and Nashua BDA policy, updated April 25, 2025, host sites."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

@@ -9,7 +9,7 @@
     "multnomah-county"
   ],
   "operator": "City of Portland",
-  "description": "A Motorola P25 trunked radio system in the 700 and 800 MHz bands, with two simulcast rings covering most of the Portland metro area and several fill-in repeater sites. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "A Motorola P25 trunked radio system in the 700 and 800 MHz bands, with two simulcast rings covering most of the Portland metro area and several fill-in repeater sites. Tower locations are listed; frequencies and talkgroups are not published.",
   "verification": "official_source",
   "provenance": [
     {
@@ -27,6 +27,307 @@
     "City of Portland",
     "PORTLAND, CITY OF"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "biddle-butte",
+      "name": "Biddle Butte",
+      "lat": 45.58064,
+      "lon": -122.207352,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "forest-heights",
+      "name": "Forest Heights",
+      "lat": 45.541458,
+      "lon": -122.759112,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "portland-international-airport",
+      "name": "Portland International Airport",
+      "lat": 45.589766,
+      "lon": -122.592294,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "walters-hill",
+      "name": "Walters Hill",
+      "lat": 45.488615,
+      "lon": -122.435894,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "goat-mountain",
+      "name": "Goat Mountain",
+      "lat": 45.129176,
+      "lon": -122.292706,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "arrowood",
+      "name": "Arrowood",
+      "lat": 45.435692,
+      "lon": -122.712583,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "lookout-point",
+      "name": "Lookout Point",
+      "lat": 45.483863,
+      "lon": -122.129589,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "mount-scott",
+      "name": "Mount Scott",
+      "lat": 45.454743,
+      "lon": -122.551014,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "headworks",
+      "name": "Headworks",
+      "lat": 45.448712,
+      "lon": -122.154366,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "prune-hill",
+      "name": "Prune Hill",
+      "lat": 45.592063,
+      "lon": -122.438662,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "willaltin-tank",
+      "name": "Willaltin Tank",
+      "lat": 45.580497,
+      "lon": -122.795652,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "council-crest",
+      "name": "Council Crest",
+      "lat": 45.499354,
+      "lon": -122.708702,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "corn-pass",
+      "name": "Corn Pass",
+      "lat": 45.60777,
+      "lon": -122.856133,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "pcc",
+      "name": "PCC",
+      "lat": 45.440054,
+      "lon": -122.727704,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    },
+    {
+      "id": "mount-hood",
+      "name": "Mount Hood",
+      "lat": 45.333344,
+      "lon": -121.714272,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.greshamoregon.gov/globalassets/city-departments/fire-department/emergency-responder-radio-guidelines.pdf?id=12277#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Gresham Fire Department emergency responder radio coverage memo, 2022 fire code edition, radio sites used by Gresham Fire and Portland Fire and Rescue."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

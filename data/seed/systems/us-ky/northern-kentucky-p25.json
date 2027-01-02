@@ -1,0 +1,678 @@
+{
+  "id": "us-ky-northern-kentucky-p25",
+  "slug": "northern-kentucky-p25",
+  "name": "Northern Kentucky Regional Radio System",
+  "region": "US-KY",
+  "scope": "regional",
+  "protocol": "p25_phase2",
+  "counties": [
+    "boone-county",
+    "kenton-county",
+    "campbell-county"
+  ],
+  "operator": "Northern Kentucky Regional Radio System Board",
+  "description": "A 700/800 MHz P25 Phase 2 trunked radio system for Boone, Kenton and Campbell counties, with 27 tower sites including several across the river in Ohio and Indiana. Each county has its own set of six channels. Control channels are not published. An analog VHF system is used for paging.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "confidence": 80,
+      "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, frequency table."
+    }
+  ],
+  "license_holders": [
+    "KY - Campbell Consolidated Communications"
+  ],
+  "sites": [
+    {
+      "id": "boone-county-channels",
+      "name": "Boone County channels",
+      "county": "boone-county",
+      "control_channels": [],
+      "frequencies": [
+        770006250,
+        771156250,
+        771906250,
+        772156250,
+        772931250,
+        773631250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, frequency table."
+        }
+      ]
+    },
+    {
+      "id": "kenton-county-channels",
+      "name": "Kenton County channels",
+      "county": "kenton-county",
+      "control_channels": [],
+      "frequencies": [
+        769306250,
+        770618750,
+        771268750,
+        773406250,
+        774156250,
+        774631250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, frequency table. One downlink is printed as 771.61875; its uplink and the FCC licence both give 770.61875, which is recorded here."
+        }
+      ]
+    },
+    {
+      "id": "campbell-county-channels",
+      "name": "Campbell County channels",
+      "county": "campbell-county",
+      "control_channels": [],
+      "frequencies": [
+        770781250,
+        771581250,
+        772556250,
+        772818750,
+        774431250,
+        774681250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, frequency table."
+        }
+      ]
+    },
+    {
+      "id": "tanners-lane",
+      "name": "Tanners Lane",
+      "site_number": "101",
+      "lat": 38.998611,
+      "lon": -84.643611,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "conrad-burlington",
+      "name": "Conrad (Burlington)",
+      "site_number": "102",
+      "lat": 39.034722,
+      "lon": -84.728528,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "lassing",
+      "name": "Lassing",
+      "site_number": "103",
+      "lat": 38.934139,
+      "lon": -84.684583,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "beaverlick",
+      "name": "Beaverlick",
+      "site_number": "104",
+      "lat": 38.868417,
+      "lon": -84.703028,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "verona",
+      "name": "Verona",
+      "site_number": "105",
+      "lat": 38.829806,
+      "lon": -84.687194,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "potters-ranch",
+      "name": "Potters Ranch",
+      "site_number": "106",
+      "lat": 38.925583,
+      "lon": -84.806,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "hand-rd",
+      "name": "Hand Rd",
+      "site_number": "107",
+      "lat": 39.015083,
+      "lon": -84.80275,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "lawrenceburg-asr",
+      "name": "Lawrenceburg ASR",
+      "site_number": "108",
+      "lat": 39.093611,
+      "lon": -84.884167,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "creation-museum",
+      "name": "Creation Museum",
+      "site_number": "109",
+      "lat": 39.087111,
+      "lon": -84.780833,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "mt-st-joseph",
+      "name": "Mt. St. Joseph",
+      "site_number": "110",
+      "lat": 39.094083,
+      "lon": -84.641056,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "eden-park",
+      "name": "Eden Park",
+      "site_number": "301",
+      "lat": 39.117278,
+      "lon": -84.493528,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "sweetwine",
+      "name": "Sweetwine",
+      "site_number": "302",
+      "lat": 39.048306,
+      "lon": -84.368667,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "johns-hill-wt",
+      "name": "Johns Hill WT",
+      "site_number": "303",
+      "lat": 39.026639,
+      "lon": -84.461444,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "new-richmond-wt",
+      "name": "New Richmond WT",
+      "site_number": "304",
+      "lat": 38.954028,
+      "lon": -84.265528,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "california",
+      "name": "California",
+      "site_number": "305",
+      "lat": 38.910556,
+      "lon": -84.275556,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "flagg-springs",
+      "name": "Flagg Springs",
+      "site_number": "306",
+      "lat": 38.856944,
+      "lon": -84.264639,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "road-department",
+      "name": "Road Department",
+      "site_number": "307",
+      "lat": 38.890556,
+      "lon": -84.377972,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "alexandria-courthouse",
+      "name": "Alexandria Courthouse",
+      "site_number": "308",
+      "lat": 38.959222,
+      "lon": -84.386611,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "fort-thomas",
+      "name": "Fort Thomas",
+      "site_number": "309",
+      "lat": 39.081111,
+      "lon": -84.448611,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "11777-madison",
+      "name": "11777 Madison",
+      "site_number": "201",
+      "lat": 38.910139,
+      "lon": -84.54525,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "fox-run-golf-course",
+      "name": "Fox Run Golf Course",
+      "site_number": "202",
+      "lat": 38.964889,
+      "lon": -84.569139,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "ryland",
+      "name": "Ryland",
+      "site_number": "203",
+      "lat": 38.954278,
+      "lon": -84.464722,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "fiskburg",
+      "name": "Fiskburg",
+      "site_number": "204",
+      "lat": 38.819083,
+      "lon": -84.483972,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "piner",
+      "name": "Piner",
+      "site_number": "205",
+      "lat": 38.830444,
+      "lon": -84.536444,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "visalia",
+      "name": "Visalia",
+      "site_number": "206",
+      "lat": 38.911444,
+      "lon": -84.460944,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "taylor-mill",
+      "name": "Taylor Mill",
+      "site_number": "207",
+      "lat": 39.02975,
+      "lon": -84.505917,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    },
+    {
+      "id": "devou-park-hole-6-childrens-home",
+      "name": "Devou Park Hole #6 (Children's Home)",
+      "site_number": "208",
+      "lat": 39.083,
+      "lon": -84.541083,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/edgewood-bda-sog.pdf#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-02",
+          "verified_at": "2027-01-02",
+          "confidence": 80,
+          "notes": "Northern Kentucky public safety radio compliance testing guideline, January 2022; copy hosted by the Safer Buildings Coalition, site table."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}
