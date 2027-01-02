@@ -31,6 +31,7 @@
       "name": "Cheltenham (WRCZ966)",
       "lat": 40.05944,
       "lon": -75.10942,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -270,6 +271,7 @@
       "name": "Graterford (WRCZ967)",
       "lat": 40.23647,
       "lon": -75.42581,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -311,6 +313,7 @@
       "name": "Green Lane (WRCZ967)",
       "lat": 40.34306,
       "lon": -75.49333,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -352,6 +355,7 @@
       "name": "Gulph Mills (WRCZ966)",
       "lat": 40.07283,
       "lon": -75.35806,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -443,6 +447,7 @@
       "name": "Horsham (WRCZ966)",
       "lat": 40.21717,
       "lon": -75.21678,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -636,6 +641,7 @@
       "name": "Phoenixville (WRCZ967)",
       "lat": 40.08842,
       "lon": -75.47961,
+      "county": "chester-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -727,6 +733,7 @@
       "name": "Pottstown (WRCZ967)",
       "lat": 40.25703,
       "lon": -75.66267,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -768,6 +775,7 @@
       "name": "Pottstown (WRCZ967, location 2)",
       "lat": 40.29497,
       "lon": -75.64033,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -809,6 +817,7 @@
       "name": "Roxborough (WRCZ966)",
       "lat": 40.06011,
       "lon": -75.24044,
+      "county": "philadelphia-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -995,6 +1004,7 @@
       "name": "Southampton (WRCZ966)",
       "lat": 40.16878,
       "lon": -75.05003,
+      "county": "bucks-county",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -1133,6 +1143,7 @@
       "name": "Upper Merion (WRCZ966)",
       "lat": 40.08806,
       "lon": -75.40483,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         769306250,

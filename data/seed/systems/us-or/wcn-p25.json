@@ -127,6 +127,7 @@
       "name": "Beaverton (WRCF623)",
       "lat": 45.45144,
       "lon": -122.86375,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         852962500,
@@ -163,6 +164,7 @@
       "name": "Beaverton (WRCC451)",
       "lat": 45.53664,
       "lon": -122.85978,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         770831250,
@@ -426,6 +428,7 @@
       "name": "Damascus (WRBC928)",
       "lat": 45.45547,
       "lon": -122.45422,
+      "county": "clackamas-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -581,6 +584,7 @@
       "name": "Forest Grove (WQES436)",
       "lat": 45.53803,
       "lon": -123.21192,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         852700000,
@@ -718,6 +722,7 @@
       "name": "Happy Valley (WRBC928)",
       "lat": 45.45442,
       "lon": -122.55108,
+      "county": "clackamas-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -750,6 +755,7 @@
       "name": "Hillsboro (WRDL297)",
       "lat": 45.38914,
       "lon": -123.05072,
+      "county": "yamhill-county",
       "control_channels": [],
       "frequencies": [
         852700000,
@@ -809,6 +815,7 @@
       "name": "Hillsboro (WRDL297, location 2)",
       "lat": 45.52375,
       "lon": -122.98886,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         852700000,
@@ -868,6 +875,7 @@
       "name": "Lake Oswego (WRBC928)",
       "lat": 45.39414,
       "lon": -122.70017,
+      "county": "clackamas-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -1029,6 +1037,7 @@
       "name": "Newberg (WRCF623)",
       "lat": 45.30644,
       "lon": -122.89308,
+      "county": "yamhill-county",
       "control_channels": [],
       "frequencies": [
         852962500,
@@ -1197,6 +1206,7 @@
       "name": "Oregon City (WRBC928)",
       "lat": 45.344,
       "lon": -122.59717,
+      "county": "clackamas-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -1229,6 +1239,7 @@
       "name": "Oregon City (WRBC928, location 2)",
       "lat": 45.36322,
       "lon": -122.42814,
+      "county": "clackamas-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -1261,6 +1272,7 @@
       "name": "Portland (WRCF623)",
       "lat": 45.50775,
       "lon": -122.78014,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         852962500,
@@ -1297,6 +1309,7 @@
       "name": "Portland (WRDL297)",
       "lat": 45.54153,
       "lon": -122.75908,
+      "county": "multnomah-county",
       "control_channels": [],
       "frequencies": [
         852962500,
@@ -1458,6 +1471,7 @@
       "name": "Sherwood (WRCF623)",
       "lat": 45.33217,
       "lon": -122.84914,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         852962500,
@@ -1494,6 +1508,7 @@
       "name": "Tigard (WRCF623)",
       "lat": 45.41361,
       "lon": -122.78442,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         852962500,
@@ -1598,6 +1613,7 @@
       "name": "Tualatin (WRBC928)",
       "lat": 45.34236,
       "lon": -122.761,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851487500,

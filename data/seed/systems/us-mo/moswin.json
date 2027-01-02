@@ -811,6 +811,7 @@
       "name": "Holts Summit (WSFI528)",
       "lat": 38.64131,
       "lon": -92.12103,
+      "county": "callaway-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -972,6 +973,7 @@
       "name": "Jefferson City (WSFI528)",
       "lat": 38.53167,
       "lon": -92.08844,
+      "county": "cole-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -1030,6 +1032,7 @@
       "name": "Jefferson City (WSFI528, location 2)",
       "lat": 38.55167,
       "lon": -92.21333,
+      "county": "cole-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -1063,6 +1066,7 @@
       "name": "Jefferson City (WSFI528, location 3)",
       "lat": 38.55528,
       "lon": -92.2575,
+      "county": "cole-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -1096,6 +1100,7 @@
       "name": "Jefferson City (WSFI528, location 4)",
       "lat": 38.57753,
       "lon": -92.17133,
+      "county": "cole-county",
       "control_channels": [],
       "frequencies": [
         851112500,

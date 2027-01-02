@@ -30,6 +30,7 @@
       "name": "Aguada (WQEY620)",
       "lat": 18.3165,
       "lon": -67.18064,
+      "county": "aguada-municipio",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -95,6 +96,7 @@
       "name": "Aibonito (WQER853)",
       "lat": 18.09578,
       "lon": -66.23267,
+      "county": "aibonito-municipio",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -152,6 +154,7 @@
       "name": "Bayamon (WPEM247)",
       "lat": 18.28533,
       "lon": -66.17969,
+      "county": "bayam-n-municipio",
       "control_channels": [],
       "frequencies": [
         855487500,
@@ -185,6 +188,7 @@
       "name": "Bayamon (WPEM247, location 2)",
       "lat": 18.29161,
       "lon": -66.16656,
+      "county": "bayam-n-municipio",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -234,6 +238,7 @@
       "name": "Camuy (WRVX722)",
       "lat": 18.48633,
       "lon": -66.84739,
+      "county": "camuy-municipio",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -263,6 +268,7 @@
       "name": "Carolina (WQRB369)",
       "lat": 18.43939,
       "lon": -66.00183,
+      "county": "carolina-municipio",
       "control_channels": [],
       "frequencies": [
         851062500,
@@ -288,6 +294,7 @@
       "name": "Cayey (WQFG484)",
       "lat": 18.05278,
       "lon": -66.13061,
+      "county": "cayey-municipio",
       "control_channels": [],
       "frequencies": [
         851125000,
@@ -317,6 +324,7 @@
       "name": "Ceiba (WQFG484)",
       "lat": 18.2805,
       "lon": -65.67375,
+      "county": "ceiba-municipio",
       "control_channels": [],
       "frequencies": [
         851087500,
@@ -347,6 +355,7 @@
       "name": "Corozal (WQER853)",
       "lat": 18.2505,
       "lon": -66.33239,
+      "county": "corozal-municipio",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -409,6 +418,7 @@
       "name": "Gurabo (WPEM247)",
       "lat": 18.27967,
       "lon": -65.94461,
+      "county": "gurabo-municipio",
       "control_channels": [],
       "frequencies": [
         851100000,
@@ -467,6 +477,7 @@
       "name": "Isabela (WQEY620)",
       "lat": 18.39028,
       "lon": -66.99556,
+      "county": "isabela-municipio",
       "control_channels": [],
       "frequencies": [
         851275000,
@@ -527,6 +538,7 @@
       "name": "Jayuya (WQER853)",
       "lat": 18.1725,
       "lon": -66.59167,
+      "county": "jayuya-municipio",
       "control_channels": [],
       "frequencies": [
         851212500,
@@ -560,6 +572,7 @@
       "name": "Las Piedras (WQFG484)",
       "lat": 18.19111,
       "lon": -65.83819,
+      "county": "las-piedras-municipio",
       "control_channels": [],
       "frequencies": [
         851100000,
@@ -594,6 +607,7 @@
       "name": "Maricao (WQEY620)",
       "lat": 18.14889,
       "lon": -66.98333,
+      "county": "maricao-municipio",
       "control_channels": [],
       "frequencies": [
         851325000,
@@ -628,6 +642,7 @@
       "name": "Maunabo (WQFG484)",
       "lat": 18.03667,
       "lon": -65.925,
+      "county": "maunabo-municipio",
       "control_channels": [],
       "frequencies": [
         851187500,
@@ -658,6 +673,7 @@
       "name": "Morovis (WQER853)",
       "lat": 18.27417,
       "lon": -66.39972,
+      "county": "morovis-municipio",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -688,6 +704,7 @@
       "name": "Ponce (WQRB369)",
       "lat": 18.00464,
       "lon": -66.58494,
+      "county": "ponce-municipio",
       "control_channels": [],
       "frequencies": [
         851337500,
@@ -717,6 +734,7 @@
       "name": "Ponce (WQER853)",
       "lat": 18.15275,
       "lon": -66.55933,
+      "county": "ponce-municipio",
       "control_channels": [],
       "frequencies": [
         852487500,
@@ -750,6 +768,7 @@
       "name": "Ponce (WQER853, location 2)",
       "lat": 18.15339,
       "lon": -66.56964,
+      "county": "ponce-municipio",
       "control_channels": [],
       "frequencies": [
         851400000,
@@ -775,6 +794,7 @@
       "name": "Quebradillas (WQEY620)",
       "lat": 18.48217,
       "lon": -66.941,
+      "county": "quebradillas-municipio",
       "control_channels": [],
       "frequencies": [
         851275000,
@@ -800,6 +820,7 @@
       "name": "Rio Grande (WQFU672)",
       "lat": 18.3005,
       "lon": -65.791,
+      "county": "r-o-grande-municipio",
       "control_channels": [],
       "frequencies": [
         851312500,
@@ -826,6 +847,7 @@
       "name": "Rio Grande (WQFG484)",
       "lat": 18.3105,
       "lon": -65.791,
+      "county": "r-o-grande-municipio",
       "control_channels": [],
       "frequencies": [
         851050000,
@@ -855,6 +877,7 @@
       "name": "San Juan (WQFU672)",
       "lat": 18.41717,
       "lon": -66.07778,
+      "county": "san-juan-municipio",
       "control_channels": [],
       "frequencies": [
         851300000,
@@ -889,6 +912,7 @@
       "name": "San Juan (WQRB369)",
       "lat": 18.465,
       "lon": -66.1175,
+      "county": "san-juan-municipio",
       "control_channels": [],
       "frequencies": [
         851387500,
@@ -919,6 +943,7 @@
       "name": "San Lorenzo (WQFU672)",
       "lat": 18.11222,
       "lon": -66.05083,
+      "county": "san-lorenzo-municipio",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -945,6 +970,7 @@
       "name": "Utuado (WQEY620)",
       "lat": 18.233,
       "lon": -66.75961,
+      "county": "utuado-municipio",
       "control_channels": [],
       "frequencies": [
         851737500,
@@ -976,6 +1002,7 @@
       "name": "Utuado (WQEY620, location 2)",
       "lat": 18.28919,
       "lon": -66.66036,
+      "county": "utuado-municipio",
       "control_channels": [],
       "frequencies": [
         851262500,
@@ -1007,6 +1034,7 @@
       "name": "Vieques (WQFG484)",
       "lat": 18.14611,
       "lon": -65.44278,
+      "county": "vieques-municipio",
       "control_channels": [],
       "frequencies": [
         851337500,

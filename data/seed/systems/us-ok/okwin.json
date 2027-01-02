@@ -38,6 +38,7 @@
       "name": "Anadarko (WRKT430)",
       "lat": 35.07653,
       "lon": -98.24289,
+      "county": "caddo-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -65,6 +66,7 @@
       "name": "Ardmore (WRKT430)",
       "lat": 34.20278,
       "lon": -97.15278,
+      "county": "carter-county",
       "control_channels": [],
       "frequencies": [
         856987500,
@@ -91,6 +93,7 @@
       "name": "Blackwell (WQDS599)",
       "lat": 36.84706,
       "lon": -97.34264,
+      "county": "kay-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -154,6 +157,7 @@
       "name": "Carney (WPIP618)",
       "lat": 35.81033,
       "lon": -97.06642,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         852200000,
@@ -239,6 +243,7 @@
       "name": "Crescent (KNBU457)",
       "lat": 35.92528,
       "lon": -97.37972,
+      "county": "logan-county",
       "control_channels": [],
       "frequencies": [
         853637500,
@@ -292,6 +297,7 @@
       "name": "Durant (WQDS599)",
       "lat": 34.02139,
       "lon": -96.38639,
+      "county": "bryan-county",
       "control_channels": [],
       "frequencies": [
         851375000,
@@ -416,6 +422,7 @@
       "name": "Elk City (WROF224)",
       "lat": 35.45944,
       "lon": -99.47947,
+      "county": "beckham-county",
       "control_channels": [],
       "frequencies": [
         852537500,
@@ -468,6 +475,7 @@
       "name": "Geary (KNBU457)",
       "lat": 35.52911,
       "lon": -98.23575,
+      "county": "canadian-county",
       "control_channels": [],
       "frequencies": [
         856487500,
@@ -705,6 +713,7 @@
       "name": "Lexington (KNBU457)",
       "lat": 35.01417,
       "lon": -97.18778,
+      "county": "cleveland-county",
       "control_channels": [],
       "frequencies": [
         853650000,
@@ -788,6 +797,7 @@
       "name": "Moore (KNBU457)",
       "lat": 35.34933,
       "lon": -97.464,
+      "county": "cleveland-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -822,6 +832,7 @@
       "name": "Muskogee (WPIP618)",
       "lat": 35.71289,
       "lon": -95.25247,
+      "county": "muskogee-county",
       "control_channels": [],
       "frequencies": [
         856237500,
@@ -915,6 +926,7 @@
       "name": "Oklahoma City (KNBU457)",
       "lat": 35.50614,
       "lon": -97.47269,
+      "county": "oklahoma-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -949,6 +961,7 @@
       "name": "Okmulgee (WPIP618)",
       "lat": 35.72483,
       "lon": -95.98833,
+      "county": "okmulgee-county",
       "control_channels": [],
       "frequencies": [
         856437500,
@@ -1100,6 +1113,7 @@
       "name": "Tecumseh (KNBU457)",
       "lat": 35.28672,
       "lon": -97.06364,
+      "county": "pottawatomie-county",
       "control_channels": [],
       "frequencies": [
         851675000,
@@ -1214,6 +1228,7 @@
       "name": "Weatherford (WROF224)",
       "lat": 35.52181,
       "lon": -98.78483,
+      "county": "custer-county",
       "control_channels": [],
       "frequencies": [
         855987500,

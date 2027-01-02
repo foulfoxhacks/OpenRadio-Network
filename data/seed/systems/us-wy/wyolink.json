@@ -39,6 +39,7 @@
       "name": "Afton (WQJA303)",
       "lat": 42.72269,
       "lon": -110.96161,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         150882500,
@@ -121,6 +122,7 @@
       "name": "Banner (WQJA236)",
       "lat": 44.60803,
       "lon": -106.92358,
+      "county": "sheridan-county",
       "control_channels": [],
       "frequencies": [
         150972500,
@@ -154,6 +156,7 @@
       "name": "Basin (WQJA243)",
       "lat": 44.38164,
       "lon": -108.03761,
+      "county": "big-horn-county",
       "control_channels": [],
       "frequencies": [
         150882500,
@@ -181,6 +184,7 @@
       "name": "Basin (WQJA434)",
       "lat": 44.38217,
       "lon": -107.98814,
+      "county": "big-horn-county",
       "control_channels": [],
       "frequencies": [
         161850000
@@ -203,6 +207,7 @@
       "name": "Basin (WQJA243, location 2)",
       "lat": 44.39139,
       "lon": -107.98911,
+      "county": "big-horn-county",
       "control_channels": [],
       "frequencies": [
         151347500,
@@ -229,6 +234,7 @@
       "name": "Bill (WQJA236)",
       "lat": 43.39192,
       "lon": -105.40025,
+      "county": "converse-county",
       "control_channels": [],
       "frequencies": [
         151040000,
@@ -290,6 +296,7 @@
       "name": "Boulder (WQJF491)",
       "lat": 42.42406,
       "lon": -109.56086,
+      "county": "sublette-county",
       "control_channels": [],
       "frequencies": [
         154332500,
@@ -316,6 +323,7 @@
       "name": "Boundurant (WRFF946)",
       "lat": 43.10594,
       "lon": -110.23106,
+      "county": "sublette-county",
       "control_channels": [],
       "frequencies": [
         154107500,
@@ -342,6 +350,7 @@
       "name": "Buffalo (WQJA439)",
       "lat": 44.23358,
       "lon": -106.70058,
+      "county": "johnson-county",
       "control_channels": [],
       "frequencies": [
         151047500,
@@ -371,6 +380,7 @@
       "name": "Buffalo (WREM300)",
       "lat": 44.33186,
       "lon": -106.68053,
+      "county": "johnson-county",
       "control_channels": [],
       "frequencies": [
         154160000,
@@ -397,6 +407,7 @@
       "name": "Buffalo (WQJA439, location 2)",
       "lat": 44.34722,
       "lon": -106.72417,
+      "county": "johnson-county",
       "control_channels": [],
       "frequencies": [
         150882500,
@@ -426,6 +437,7 @@
       "name": "Casper (WRFG720)",
       "lat": 42.53214,
       "lon": -106.81433,
+      "county": "natrona-county",
       "control_channels": [],
       "frequencies": [
         154437500,
@@ -452,6 +464,7 @@
       "name": "Casper (WQJA236)",
       "lat": 42.74019,
       "lon": -106.30628,
+      "county": "natrona-county",
       "control_channels": [],
       "frequencies": [
         152510000,
@@ -578,6 +591,7 @@
       "name": "Cheyenne (WQJA319)",
       "lat": 41.16361,
       "lon": -104.8425,
+      "county": "laramie-county",
       "control_channels": [],
       "frequencies": [
         161825000,
@@ -602,6 +616,7 @@
       "name": "Cheyenne (WQLG401)",
       "lat": 41.17664,
       "lon": -104.79508,
+      "county": "laramie-county",
       "control_channels": [],
       "frequencies": [
         169625000,
@@ -655,6 +670,7 @@
       "name": "Cody (WQJA244)",
       "lat": 44.49744,
       "lon": -109.15347,
+      "county": "park-county",
       "control_channels": [],
       "frequencies": [
         155692500,
@@ -682,6 +698,7 @@
       "name": "Cody (WQJA244, location 2)",
       "lat": 44.52522,
       "lon": -109.06236,
+      "county": "park-county",
       "control_channels": [],
       "frequencies": [
         150875000,
@@ -709,6 +726,7 @@
       "name": "Cody (WQJA236)",
       "lat": 44.58722,
       "lon": -108.85167,
+      "county": "park-county",
       "control_channels": [],
       "frequencies": [
         150957500,
@@ -741,6 +759,7 @@
       "name": "Cody (WQJA244, location 3)",
       "lat": 44.755,
       "lon": -109.37444,
+      "county": "park-county",
       "control_channels": [],
       "frequencies": [
         153252500,
@@ -768,6 +787,7 @@
       "name": "Cora (WQJA299)",
       "lat": 43.05689,
       "lon": -110.13628,
+      "county": "sublette-county",
       "control_channels": [],
       "frequencies": [
         151017500,
@@ -794,6 +814,7 @@
       "name": "Dayton (WRFF946)",
       "lat": 44.96364,
       "lon": -107.52642,
+      "county": "sheridan-county",
       "control_channels": [],
       "frequencies": [
         154085000,
@@ -820,6 +841,7 @@
       "name": "Douglas (WQJA455)",
       "lat": 42.74375,
       "lon": -105.36019,
+      "county": "converse-county",
       "control_channels": [],
       "frequencies": [
         161825000,
@@ -844,6 +866,7 @@
       "name": "Douglas (WQJA239)",
       "lat": 42.76367,
       "lon": -105.41811,
+      "county": "converse-county",
       "control_channels": [],
       "frequencies": [
         151362500,
@@ -870,6 +893,7 @@
       "name": "Douglas (WQJA239, location 2)",
       "lat": 42.91014,
       "lon": -105.33044,
+      "county": "converse-county",
       "control_channels": [],
       "frequencies": [
         150775000,
@@ -961,6 +985,7 @@
       "name": "Evanston (WQJA323)",
       "lat": 41.26578,
       "lon": -110.96881,
+      "county": "uinta-county",
       "control_channels": [],
       "frequencies": [
         153867500,
@@ -988,6 +1013,7 @@
       "name": "Evanston (WQJA323, location 2)",
       "lat": 41.27389,
       "lon": -110.78083,
+      "county": "uinta-county",
       "control_channels": [],
       "frequencies": [
         154085000,
@@ -1014,6 +1040,7 @@
       "name": "Evanston (WQJA236)",
       "lat": 41.28217,
       "lon": -110.78156,
+      "county": "uinta-county",
       "control_channels": [],
       "frequencies": [
         152060000
@@ -1036,6 +1063,7 @@
       "name": "Evanston (WRFG720)",
       "lat": 41.35336,
       "lon": -110.90978,
+      "county": "uinta-county",
       "control_channels": [],
       "frequencies": [
         154122500,
@@ -1062,6 +1090,7 @@
       "name": "Gillette (WQJA302)",
       "lat": 44.27892,
       "lon": -105.51792,
+      "county": "campbell-county",
       "control_channels": [],
       "frequencies": [
         154137500,
@@ -1089,6 +1118,7 @@
       "name": "Gillette (WQJA441)",
       "lat": 44.30278,
       "lon": -105.45056,
+      "county": "campbell-county",
       "control_channels": [],
       "frequencies": [
         161825000,
@@ -1113,6 +1143,7 @@
       "name": "Glendo (WQJA242)",
       "lat": 42.34636,
       "lon": -105.03664,
+      "county": "platte-county",
       "control_channels": [],
       "frequencies": [
         150920000,
@@ -1169,6 +1200,7 @@
       "name": "Greybull (WRFG720)",
       "lat": 44.44372,
       "lon": -108.09261,
+      "county": "big-horn-county",
       "control_channels": [],
       "frequencies": [
         154445000,
@@ -1195,6 +1227,7 @@
       "name": "Hulett (WRFF946)",
       "lat": 44.71303,
       "lon": -104.49464,
+      "county": "crook-county",
       "control_channels": [],
       "frequencies": [
         155707500,
@@ -1221,6 +1254,7 @@
       "name": "Hyattville (WQJA236)",
       "lat": 44.65222,
       "lon": -107.457,
+      "county": "sheridan-county",
       "control_channels": [],
       "frequencies": [
         152060000,
@@ -1247,6 +1281,7 @@
       "name": "Jackson (WQJA303)",
       "lat": 43.46167,
       "lon": -110.75328,
+      "county": "teton-county",
       "control_channels": [],
       "frequencies": [
         150890000,
@@ -1276,6 +1311,7 @@
       "name": "Jackson (WQJA303, location 2)",
       "lat": 43.47797,
       "lon": -110.75936,
+      "county": "teton-county",
       "control_channels": [],
       "frequencies": [
         150882500,
@@ -1303,6 +1339,7 @@
       "name": "Jay Em (WRFG720)",
       "lat": 42.53719,
       "lon": -104.36989,
+      "county": "goshen-county",
       "control_channels": [],
       "frequencies": [
         154860000,
@@ -1366,6 +1403,7 @@
       "name": "Kaycee (WQJA236)",
       "lat": 43.50111,
       "lon": -106.57639,
+      "county": "johnson-county",
       "control_channels": [],
       "frequencies": [
         152540000
@@ -1388,6 +1426,7 @@
       "name": "Kaycee (WQJA439)",
       "lat": 43.67806,
       "lon": -106.58611,
+      "county": "johnson-county",
       "control_channels": [],
       "frequencies": [
         151407500,
@@ -1417,6 +1456,7 @@
       "name": "Kemmerer (WQJA438)",
       "lat": 41.79083,
       "lon": -110.50833,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         153747500,
@@ -1484,6 +1524,7 @@
       "name": "Labarge (WQJA236)",
       "lat": 42.32583,
       "lon": -110.31889,
+      "county": "sublette-county",
       "control_channels": [],
       "frequencies": [
         152030000,
@@ -1601,6 +1642,7 @@
       "name": "Laramie (WQJA458)",
       "lat": 41.28331,
       "lon": -105.58942,
+      "county": "albany-county",
       "control_channels": [],
       "frequencies": [
         161825000,
@@ -1625,6 +1667,7 @@
       "name": "Laramie (WQJA458, location 2)",
       "lat": 41.31119,
       "lon": -105.59156,
+      "county": "albany-county",
       "control_channels": [],
       "frequencies": [
         161825000,
@@ -1649,6 +1692,7 @@
       "name": "Laramie (WQJA242)",
       "lat": 41.31661,
       "lon": -105.57672,
+      "county": "albany-county",
       "control_channels": [],
       "frequencies": [
         150882500,
@@ -1679,6 +1723,7 @@
       "name": "Laramie (WQJA242, location 2)",
       "lat": 41.48828,
       "lon": -106.05,
+      "county": "albany-county",
       "control_channels": [],
       "frequencies": [
         150890000,
@@ -1708,6 +1753,7 @@
       "name": "Lovell (WRFG720)",
       "lat": 44.794,
       "lon": -108.26083,
+      "county": "big-horn-county",
       "control_channels": [],
       "frequencies": [
         154182500,
@@ -1734,6 +1780,7 @@
       "name": "Lusk (WREM300)",
       "lat": 42.76458,
       "lon": -104.45744,
+      "county": "niobrara-county",
       "control_channels": [],
       "frequencies": [
         154107500,
@@ -1787,6 +1834,7 @@
       "name": "Lusk (WQJA299)",
       "lat": 42.77389,
       "lon": -104.45111,
+      "county": "niobrara-county",
       "control_channels": [],
       "frequencies": [
         150875000,
@@ -1816,6 +1864,7 @@
       "name": "Lyman (WQJA323)",
       "lat": 41.41522,
       "lon": -110.08264,
+      "county": "uinta-county",
       "control_channels": [],
       "frequencies": [
         151362500,
@@ -1878,6 +1927,7 @@
       "name": "Meadow Lark Lake (WRFF946)",
       "lat": 44.15828,
       "lon": -107.22483,
+      "county": "washakie-county",
       "control_channels": [],
       "frequencies": [
         155325000,
@@ -1934,6 +1984,7 @@
       "name": "Meeteese (WQJA244)",
       "lat": 44.13972,
       "lon": -108.82194,
+      "county": "park-county",
       "control_channels": [],
       "frequencies": [
         151257500,
@@ -1988,6 +2039,7 @@
       "name": "Moran Junction (WQJA303)",
       "lat": 43.84881,
       "lon": -110.56739,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         151182500,
@@ -2045,6 +2097,7 @@
       "name": "New Castle (WREM300)",
       "lat": 43.84042,
       "lon": -104.19919,
+      "county": "weston-county",
       "control_channels": [],
       "frequencies": [
         154152500,
@@ -2071,6 +2124,7 @@
       "name": "Newcastle (WQJA439)",
       "lat": 43.85275,
       "lon": -104.21022,
+      "county": "weston-county",
       "control_channels": [],
       "frequencies": [
         150897500,
@@ -2100,6 +2154,7 @@
       "name": "Newcastle (WQJA439, location 2)",
       "lat": 43.99386,
       "lon": -104.15022,
+      "county": "weston-county",
       "control_channels": [],
       "frequencies": [
         151925000,
@@ -2129,6 +2184,7 @@
       "name": "Orin (WREM300)",
       "lat": 42.65475,
       "lon": -105.19856,
+      "county": "converse-county",
       "control_channels": [],
       "frequencies": [
         154025000,
@@ -2182,6 +2238,7 @@
       "name": "Pinedale (WQJF491)",
       "lat": 42.86581,
       "lon": -109.86022,
+      "county": "sublette-county",
       "control_channels": [],
       "frequencies": [
         150882500,
@@ -2208,6 +2265,7 @@
       "name": "Pinedale (WQJA425)",
       "lat": 42.86694,
       "lon": -109.88253,
+      "county": "sublette-county",
       "control_channels": [],
       "frequencies": [
         161850000
@@ -2230,6 +2288,7 @@
       "name": "Pinedale (WQJF491, location 2)",
       "lat": 42.96761,
       "lon": -109.74767,
+      "county": "sublette-county",
       "control_channels": [],
       "frequencies": [
         150882500,
@@ -2373,6 +2432,7 @@
       "name": "Riverside (WRFF946)",
       "lat": 41.28567,
       "lon": -106.73367,
+      "county": "carbon-county",
       "control_channels": [],
       "frequencies": [
         154025000,
@@ -2426,6 +2486,7 @@
       "name": "Rock Springs (WQJA323)",
       "lat": 41.42611,
       "lon": -109.12778,
+      "county": "sweetwater-county",
       "control_channels": [],
       "frequencies": [
         150830000,
@@ -2454,6 +2515,7 @@
       "name": "Rock Springs (WQJA323, location 2)",
       "lat": 41.62444,
       "lon": -109.23133,
+      "county": "sweetwater-county",
       "control_channels": [],
       "frequencies": [
         151040000,
@@ -2481,6 +2543,7 @@
       "name": "Rock Springs (WRFG720)",
       "lat": 41.73486,
       "lon": -109.34256,
+      "county": "sweetwater-county",
       "control_channels": [],
       "frequencies": [
         154762500,
@@ -2507,6 +2570,7 @@
       "name": "Rozet (WQJA302)",
       "lat": 44.33858,
       "lon": -105.24886,
+      "county": "campbell-county",
       "control_channels": [],
       "frequencies": [
         153777500,
@@ -2537,6 +2601,7 @@
       "name": "Sage (WQJA236)",
       "lat": 41.84883,
       "lon": -110.84853,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         150980000,
@@ -2571,6 +2636,7 @@
       "name": "Sheridan (WQJA434)",
       "lat": 44.77303,
       "lon": -106.95672,
+      "county": "sheridan-county",
       "control_channels": [],
       "frequencies": [
         161825000,
@@ -2595,6 +2661,7 @@
       "name": "Sheridan (WQJA243)",
       "lat": 44.80261,
       "lon": -106.94233,
+      "county": "sheridan-county",
       "control_channels": [],
       "frequencies": [
         151317500,
@@ -2658,6 +2725,7 @@
       "name": "Smoot (WQJA438)",
       "lat": 42.48889,
       "lon": -110.89281,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         151257500,
@@ -2742,6 +2810,7 @@
       "name": "Spotted Horse (WQJA236)",
       "lat": 44.70975,
       "lon": -105.75925,
+      "county": "campbell-county",
       "control_channels": [],
       "frequencies": [
         152660000,
@@ -2772,6 +2841,7 @@
       "name": "Spotted Horse (WQJA244)",
       "lat": 44.85,
       "lon": -105.86439,
+      "county": "campbell-county",
       "control_channels": [],
       "frequencies": [
         154717500,
@@ -2800,6 +2870,7 @@
       "name": "Sundance (WQJA302)",
       "lat": 44.40608,
       "lon": -104.378,
+      "county": "crook-county",
       "control_channels": [],
       "frequencies": [
         150875000,
@@ -2829,6 +2900,7 @@
       "name": "Sundance (WQJA302, location 2)",
       "lat": 44.47158,
       "lon": -104.44308,
+      "county": "crook-county",
       "control_channels": [],
       "frequencies": [
         153657500
@@ -2851,6 +2923,7 @@
       "name": "Sundance (WQJA441)",
       "lat": 44.48053,
       "lon": -104.45883,
+      "county": "crook-county",
       "control_channels": [],
       "frequencies": [
         161825000,
@@ -2879,6 +2952,7 @@
       "name": "Thane (WQJF492)",
       "lat": 42.85086,
       "lon": -110.86617,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         151070000,
@@ -2905,6 +2979,7 @@
       "name": "Thane (WQJA438)",
       "lat": 42.85972,
       "lon": -110.94219,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         161850000
@@ -2927,6 +3002,7 @@
       "name": "Thermopolis (WQJA425)",
       "lat": 43.6505,
       "lon": -108.20511,
+      "county": "hot-springs-county",
       "control_channels": [],
       "frequencies": [
         161850000
@@ -2949,6 +3025,7 @@
       "name": "Thermopolis (WQJF491)",
       "lat": 43.65189,
       "lon": -108.25281,
+      "county": "hot-springs-county",
       "control_channels": [],
       "frequencies": [
         150875000,
@@ -2975,6 +3052,7 @@
       "name": "Tipton (WQJA323)",
       "lat": 41.56417,
       "lon": -108.28306,
+      "county": "sweetwater-county",
       "control_channels": [],
       "frequencies": [
         151047500,
@@ -3002,6 +3080,7 @@
       "name": "Torrington (WQJA446)",
       "lat": 42.06472,
       "lon": -104.18528,
+      "county": "goshen-county",
       "control_channels": [],
       "frequencies": [
         161825000,
@@ -3026,6 +3105,7 @@
       "name": "Torrington (WQJA299)",
       "lat": 42.07386,
       "lon": -104.18981,
+      "county": "goshen-county",
       "control_channels": [],
       "frequencies": [
         150882500,
@@ -3088,6 +3168,7 @@
       "name": "Wheatland (WQJA236)",
       "lat": 42.04353,
       "lon": -104.69675,
+      "county": "platte-county",
       "control_channels": [],
       "frequencies": [
         151257500,
@@ -3123,6 +3204,7 @@
       "name": "Wheatland (WQJA242)",
       "lat": 42.05386,
       "lon": -104.97386,
+      "county": "platte-county",
       "control_channels": [],
       "frequencies": [
         150972500,
@@ -3150,6 +3232,7 @@
       "name": "Wilson (WRFF946)",
       "lat": 43.47356,
       "lon": -110.89678,
+      "county": "teton-county",
       "control_channels": [],
       "frequencies": [
         155317500,
@@ -3176,6 +3259,7 @@
       "name": "Worland (WQJA243)",
       "lat": 44.03189,
       "lon": -107.94925,
+      "county": "washakie-county",
       "control_channels": [],
       "frequencies": [
         150897500,
@@ -3203,6 +3287,7 @@
       "name": "Worland (WQJA438)",
       "lat": 44.06667,
       "lon": -107.86389,
+      "county": "washakie-county",
       "control_channels": [],
       "frequencies": [
         150920000,
@@ -3230,6 +3315,7 @@
       "name": "Wright (WQJA236)",
       "lat": 43.72303,
       "lon": -105.88333,
+      "county": "campbell-county",
       "control_channels": [],
       "frequencies": [
         152570000
@@ -3252,6 +3338,7 @@
       "name": "Wright (WQJA302)",
       "lat": 43.7325,
       "lon": -105.88333,
+      "county": "campbell-county",
       "control_channels": [],
       "frequencies": [
         151017500,
@@ -3283,6 +3370,7 @@
       "name": "Wright (WREM300)",
       "lat": 43.74481,
       "lon": -105.46794,
+      "county": "campbell-county",
       "control_channels": [],
       "frequencies": [
         154130000,

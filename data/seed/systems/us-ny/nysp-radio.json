@@ -30,6 +30,7 @@
       "name": "Bronx (WNNU667)",
       "lat": 40.86314,
       "lon": -73.8215,
+      "county": "bronx-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -56,6 +57,7 @@
       "name": "Brooklyn (WPZQ258)",
       "lat": 40.67556,
       "lon": -73.91311,
+      "county": "kings-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -136,6 +138,7 @@
       "name": "New York (WPZQ258)",
       "lat": 40.713,
       "lon": -74.01314,
+      "county": "new-york-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -162,6 +165,7 @@
       "name": "New York (WNNU667)",
       "lat": 40.75178,
       "lon": -73.97542,
+      "county": "new-york-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -188,6 +192,7 @@
       "name": "New York (WNNU667, location 2)",
       "lat": 40.78917,
       "lon": -73.92972,
+      "county": "new-york-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -214,6 +219,7 @@
       "name": "New York (WNNU667, location 3)",
       "lat": 40.85497,
       "lon": -73.92706,
+      "county": "new-york-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -240,6 +246,7 @@
       "name": "Queens Village (WNNU667)",
       "lat": 40.74142,
       "lon": -73.73211,
+      "county": "queens-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -266,6 +273,7 @@
       "name": "Staten Island (WNNU667)",
       "lat": 40.60122,
       "lon": -74.11514,
+      "county": "richmond-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -318,6 +326,7 @@
       "name": "Willmington (WSMP389)",
       "lat": 44.36586,
       "lon": -73.90275,
+      "county": "essex-county",
       "control_channels": [],
       "frequencies": [
         769518750,

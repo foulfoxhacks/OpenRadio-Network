@@ -65,6 +65,7 @@
       "name": "Charlestown (WQQL452)",
       "lat": 41.37497,
       "lon": -71.66814,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851237500,
@@ -126,6 +127,7 @@
       "name": "Little Compton (WQZW800)",
       "lat": 41.54583,
       "lon": -71.14167,
+      "county": "newport-county",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -172,6 +174,7 @@
       "name": "Middletown (WRFL804)",
       "lat": 41.52133,
       "lon": -71.27331,
+      "county": "newport-county",
       "control_channels": [],
       "frequencies": [
         851650000,
@@ -203,6 +206,7 @@
       "name": "Narragansett (WQZW800)",
       "lat": 41.48611,
       "lon": -71.43806,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -239,6 +243,7 @@
       "name": "North Kingstown (WRFL804)",
       "lat": 41.52428,
       "lon": -71.42481,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851650000,
@@ -356,6 +361,7 @@
       "name": "Portsmouth (WRFL804)",
       "lat": 41.55761,
       "lon": -71.25647,
+      "county": "newport-county",
       "control_channels": [],
       "frequencies": [
         851650000,
@@ -557,6 +563,7 @@
       "name": "Tiverton (WQZW800)",
       "lat": 41.65389,
       "lon": -71.19083,
+      "county": "newport-county",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -603,6 +610,7 @@
       "name": "Warren (WQZW800)",
       "lat": 41.72889,
       "lon": -71.28222,
+      "county": "bristol-county",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -639,6 +647,7 @@
       "name": "Warwick (WQZW800)",
       "lat": 41.71278,
       "lon": -71.48139,
+      "county": "kent-county",
       "control_channels": [],
       "frequencies": [
         851012500,

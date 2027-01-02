@@ -109,6 +109,7 @@
       "name": "Avon (WQRJ466)",
       "lat": 44.72806,
       "lon": -70.33917,
+      "county": "franklin-county",
       "control_channels": [],
       "frequencies": [
         172675000
@@ -401,6 +402,7 @@
       "name": "Greenville (WQQN989)",
       "lat": 45.48447,
       "lon": -69.71172,
+      "county": "piscataquis-county",
       "control_channels": [],
       "frequencies": [
         160350000
@@ -451,6 +453,7 @@
       "name": "Houlton (WQRQ542)",
       "lat": 46.1625,
       "lon": -67.841,
+      "county": "aroostook-county",
       "control_channels": [],
       "frequencies": [
         160800000
@@ -762,6 +765,7 @@
       "name": "Upper Cupsuptic Town (WQRJ583)",
       "lat": 45.10778,
       "lon": -70.81667,
+      "county": "oxford-county",
       "control_channels": [],
       "frequencies": [
         161340000,

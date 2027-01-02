@@ -316,6 +316,7 @@
       "name": "Blue Mounds (WQLQ257)",
       "lat": 43.02667,
       "lon": -89.85472,
+      "county": "iowa-county",
       "control_channels": [],
       "frequencies": [
         154695000
@@ -444,6 +445,7 @@
       "name": "Brighton Township (WSMZ382)",
       "lat": 44.82639,
       "lon": -90.24111,
+      "county": "marathon-county",
       "control_channels": [],
       "frequencies": [
         854037500,
@@ -763,6 +765,7 @@
       "name": "Dancy (KQN911)",
       "lat": 44.71944,
       "lon": -89.81944,
+      "county": "marathon-county",
       "control_channels": [],
       "frequencies": [
         151460000,
@@ -1130,6 +1133,7 @@
       "name": "Elmwood (WQMM960)",
       "lat": 44.77278,
       "lon": -92.11639,
+      "county": "dunn-county",
       "control_channels": [],
       "frequencies": [
         151220000,
@@ -1153,6 +1157,7 @@
       "name": "Elroy (WQPR259)",
       "lat": 43.70953,
       "lon": -90.21878,
+      "county": "juneau-county",
       "control_channels": [],
       "frequencies": [
         151370000,
@@ -1177,6 +1182,7 @@
       "name": "Elroy (WQPR259, location 2)",
       "lat": 43.79983,
       "lon": -90.22064,
+      "county": "juneau-county",
       "control_channels": [],
       "frequencies": [
         151370000,
@@ -1257,6 +1263,7 @@
       "name": "Florence (WSMX201)",
       "lat": 45.87989,
       "lon": -88.12897,
+      "county": "florence-county",
       "control_channels": [],
       "frequencies": [
         854287500,
@@ -1312,6 +1319,7 @@
       "name": "Florence (WSMZ382)",
       "lat": 45.89708,
       "lon": -88.24558,
+      "county": "florence-county",
       "control_channels": [],
       "frequencies": [
         854537500,
@@ -1337,6 +1345,7 @@
       "name": "Florence (WSMX201, location 2)",
       "lat": 45.90589,
       "lon": -88.34456,
+      "county": "florence-county",
       "control_channels": [],
       "frequencies": [
         854237500,
@@ -1592,6 +1601,7 @@
       "name": "Green Bay (WSMV636)",
       "lat": 44.47094,
       "lon": -88.03553,
+      "county": "brown-county",
       "control_channels": [],
       "frequencies": [
         854612500,
@@ -1854,6 +1864,7 @@
       "name": "Homestead (WSMX201)",
       "lat": 45.79431,
       "lon": -88.23564,
+      "county": "florence-county",
       "control_channels": [],
       "frequencies": [
         854387500,
@@ -1879,6 +1890,7 @@
       "name": "Irma (WSMZ655)",
       "lat": 45.325,
       "lon": -89.63972,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         854162500,
@@ -1978,6 +1990,7 @@
       "name": "Kewaunee (WSMX757)",
       "lat": 44.45722,
       "lon": -87.50667,
+      "county": "kewaunee-county",
       "control_channels": [],
       "frequencies": [
         856737500,
@@ -2089,6 +2102,7 @@
       "name": "Madison (WPLV685)",
       "lat": 43.13444,
       "lon": -89.39881,
+      "county": "dane-county",
       "control_channels": [],
       "frequencies": [
         856137500,
@@ -2190,6 +2204,7 @@
       "name": "Mather (WSOS303)",
       "lat": 44.17189,
       "lon": -90.27872,
+      "county": "juneau-county",
       "control_channels": [],
       "frequencies": [
         854112500,
@@ -2215,6 +2230,7 @@
       "name": "Mauston (WQPR259)",
       "lat": 43.79514,
       "lon": -90.07639,
+      "county": "juneau-county",
       "control_channels": [],
       "frequencies": [
         151370000,
@@ -2239,6 +2255,7 @@
       "name": "Mauston (WPLV685)",
       "lat": 43.80911,
       "lon": -90.10039,
+      "county": "juneau-county",
       "control_channels": [],
       "frequencies": [
         856137500,
@@ -2481,6 +2498,7 @@
       "name": "Milwaukee (WQKB482)",
       "lat": 43.04389,
       "lon": -87.9275,
+      "county": "milwaukee-county",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -2669,6 +2687,7 @@
       "name": "Nekoosa (WQPR259)",
       "lat": 44.22733,
       "lon": -89.9485,
+      "county": "juneau-county",
       "control_channels": [],
       "frequencies": [
         151370000,
@@ -2720,6 +2739,7 @@
       "name": "Oshkosh (WQKB482)",
       "lat": 44.06275,
       "lon": -88.564,
+      "county": "winnebago-county",
       "control_channels": [],
       "frequencies": [
         851425000,
@@ -2849,6 +2869,7 @@
       "name": "Phelps (KQN911)",
       "lat": 46.04147,
       "lon": -89.09728,
+      "county": "vilas-county",
       "control_channels": [],
       "frequencies": [
         151040000,
@@ -2882,6 +2903,7 @@
       "name": "Pleasant Prairie (WSLU853)",
       "lat": 42.50044,
       "lon": -87.95019,
+      "county": "kenosha-county",
       "control_channels": [],
       "frequencies": [
         773168750,
@@ -2932,6 +2954,7 @@
       "name": "Portage (WQKB482)",
       "lat": 43.56775,
       "lon": -89.49289,
+      "county": "columbia-county",
       "control_channels": [],
       "frequencies": [
         851387500,
@@ -2957,6 +2980,7 @@
       "name": "Prescott (WQLI443)",
       "lat": 44.77889,
       "lon": -92.75639,
+      "county": "pierce-county",
       "control_channels": [],
       "frequencies": [
         154415000
@@ -3032,6 +3056,7 @@
       "name": "Redgranite (WNUX451)",
       "lat": 44.05414,
       "lon": -89.10594,
+      "county": "waushara-county",
       "control_channels": [],
       "frequencies": [
         854187500,
@@ -3061,6 +3086,7 @@
       "name": "Reedsburg (WQPR259)",
       "lat": 43.64333,
       "lon": -90.00194,
+      "county": "juneau-county",
       "control_channels": [],
       "frequencies": [
         150852500,
@@ -3089,6 +3115,7 @@
       "name": "Rhinelander (KQN911)",
       "lat": 45.64892,
       "lon": -89.37825,
+      "county": "vilas-county",
       "control_channels": [],
       "frequencies": [
         151460000,
@@ -3514,6 +3541,7 @@
       "name": "Tomahawk (KQN911)",
       "lat": 45.4725,
       "lon": -89.7375,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         151460000,
@@ -3781,6 +3809,7 @@
       "name": "Westboro (WSMZ382)",
       "lat": 45.35844,
       "lon": -90.22747,
+      "county": "taylor-county",
       "control_channels": [],
       "frequencies": [
         854087500,
@@ -3837,6 +3866,7 @@
       "name": "Winnebago (WPLV685)",
       "lat": 44.07358,
       "lon": -88.50706,
+      "county": "winnebago-county",
       "control_channels": [],
       "frequencies": [
         856137500,

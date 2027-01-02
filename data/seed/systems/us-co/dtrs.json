@@ -1604,6 +1604,7 @@
       "name": "Debuque (WQRY460)",
       "lat": 39.59944,
       "lon": -108.7965,
+      "county": "garfield-county",
       "control_channels": [],
       "frequencies": [
         851037500,

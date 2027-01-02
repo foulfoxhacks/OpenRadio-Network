@@ -495,6 +495,7 @@
       "name": "Pine Bluff (WQPU442)",
       "lat": 34.28372,
       "lon": -92.03486,
+      "county": "jefferson-county",
       "control_channels": [],
       "frequencies": [
         854987500
@@ -517,6 +518,7 @@
       "name": "Ramsey (WQPU442)",
       "lat": 33.89722,
       "lon": -92.55028,
+      "county": "dallas-county",
       "control_channels": [],
       "frequencies": [
         854987500,
@@ -543,6 +545,7 @@
       "name": "Warren (WQPU442)",
       "lat": 33.63417,
       "lon": -92.06417,
+      "county": "bradley-county",
       "control_channels": [],
       "frequencies": [
         854062500,

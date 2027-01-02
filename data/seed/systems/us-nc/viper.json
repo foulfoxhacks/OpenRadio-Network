@@ -2798,6 +2798,7 @@
       "name": "Gastonia (WRDU882)",
       "lat": 35.26667,
       "lon": -81.17806,
+      "county": "gaston-county",
       "control_channels": [],
       "frequencies": [
         770293750,

@@ -59,6 +59,7 @@
       "name": "Alva (WPTX613)",
       "lat": 26.70794,
       "lon": -81.55953,
+      "county": "hendry-county",
       "control_channels": [],
       "frequencies": [
         853437500,
@@ -117,6 +118,7 @@
       "name": "Arcadia (WPTW644)",
       "lat": 27.22675,
       "lon": -81.85464,
+      "county": "desoto-county",
       "control_channels": [],
       "frequencies": [
         851987500,
@@ -170,6 +172,7 @@
       "name": "Barberville (WPVC310)",
       "lat": 29.19828,
       "lon": -81.43508,
+      "county": "volusia-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -198,6 +201,7 @@
       "name": "Bascom (WPXD893)",
       "lat": 30.93531,
       "lon": -85.05442,
+      "county": "jackson-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -224,6 +228,7 @@
       "name": "Belle Glade (WQBP283)",
       "lat": 26.66556,
       "lon": -80.64389,
+      "county": "palm-beach-county",
       "control_channels": [],
       "frequencies": [
         851937500,
@@ -249,6 +254,7 @@
       "name": "Bermont (WPTW644)",
       "lat": 26.94431,
       "lon": -81.53144,
+      "county": "glades-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -335,6 +341,7 @@
       "name": "Bonifay (WPXD899)",
       "lat": 30.94286,
       "lon": -85.72411,
+      "county": "holmes-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -361,6 +368,7 @@
       "name": "Bonita Springs (WPTW644)",
       "lat": 26.35861,
       "lon": -81.74083,
+      "county": "lee-county",
       "control_channels": [],
       "frequencies": [
         853487500,
@@ -526,6 +534,7 @@
       "name": "Bunnell (WQBP281)",
       "lat": 29.53542,
       "lon": -81.26367,
+      "county": "flagler-county",
       "control_channels": [],
       "frequencies": [
         852975000,
@@ -554,6 +563,7 @@
       "name": "Bushnell (WPTX370)",
       "lat": 28.61664,
       "lon": -82.21397,
+      "county": "sumter-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -613,6 +623,7 @@
       "name": "Callaway (WPXD840)",
       "lat": 30.168,
       "lon": -85.52544,
+      "county": "bay-county",
       "control_channels": [],
       "frequencies": [
         854037500,
@@ -640,6 +651,7 @@
       "name": "Cape Coral (WPTW264)",
       "lat": 26.64028,
       "lon": -82.02528,
+      "county": "lee-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -720,6 +732,7 @@
       "name": "Caryville (WPXC738)",
       "lat": 30.78556,
       "lon": -85.80694,
+      "county": "holmes-county",
       "control_channels": [],
       "frequencies": [
         853450000,
@@ -828,6 +841,7 @@
       "name": "Chipley (WPXD893)",
       "lat": 30.56172,
       "lon": -85.52661,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -853,6 +867,7 @@
       "name": "Chipley (WPXC738)",
       "lat": 30.77778,
       "lon": -85.53417,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         852487500,
@@ -879,6 +894,7 @@
       "name": "Clarksville (WPXQ821)",
       "lat": 30.43633,
       "lon": -85.20803,
+      "county": "calhoun-county",
       "control_channels": [],
       "frequencies": [
         852437500,
@@ -904,6 +920,7 @@
       "name": "Clearwater (WPTV910)",
       "lat": 28.03194,
       "lon": -82.70417,
+      "county": "pinellas-county",
       "control_channels": [],
       "frequencies": [
         852450000,
@@ -990,6 +1007,7 @@
       "name": "Clewiston (WPTW311)",
       "lat": 26.30508,
       "lon": -80.95964,
+      "county": "hendry-county",
       "control_channels": [],
       "frequencies": [
         854262500
@@ -1225,6 +1243,7 @@
       "name": "Cross City (WPVU590)",
       "lat": 29.64122,
       "lon": -83.15056,
+      "county": "dixie-county",
       "control_channels": [],
       "frequencies": [
         853487500,
@@ -1402,6 +1421,7 @@
       "name": "Delray Beach (WQBP283)",
       "lat": 26.43397,
       "lon": -80.09175,
+      "county": "palm-beach-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -1430,6 +1450,7 @@
       "name": "Destin (WPXD889)",
       "lat": 30.40164,
       "lon": -86.42831,
+      "county": "okaloosa-county",
       "control_channels": [],
       "frequencies": [
         854012500,
@@ -1607,6 +1628,7 @@
       "name": "Ellisville (WPVU961)",
       "lat": 29.94842,
       "lon": -82.55811,
+      "county": "columbia-county",
       "control_channels": [],
       "frequencies": [
         852475000,
@@ -1663,6 +1685,7 @@
       "name": "Falmouth (WPVU590)",
       "lat": 30.3425,
       "lon": -83.09028,
+      "county": "suwannee-county",
       "control_channels": [],
       "frequencies": [
         851200000,
@@ -1715,6 +1738,7 @@
       "name": "Fernandina Beach (WPTX661)",
       "lat": 30.65944,
       "lon": -81.46444,
+      "county": "nassau-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -1829,6 +1853,7 @@
       "name": "Fort Lauderdale (WQBP310)",
       "lat": 26.12139,
       "lon": -80.15958,
+      "county": "broward-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -1862,6 +1887,7 @@
       "name": "Fort Myers (WPTW644)",
       "lat": 26.50528,
       "lon": -81.85361,
+      "county": "lee-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -1890,6 +1916,7 @@
       "name": "Fort Pierce (WQBP298)",
       "lat": 27.39278,
       "lon": -80.3375,
+      "county": "st-lucie-county",
       "control_channels": [],
       "frequencies": [
         851950000,
@@ -1918,6 +1945,7 @@
       "name": "Fort White (WPVU961)",
       "lat": 29.9785,
       "lon": -82.75014,
+      "county": "columbia-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -1972,6 +2000,7 @@
       "name": "Frostproof (WPTW466)",
       "lat": 27.75694,
       "lon": -81.56889,
+      "county": "polk-county",
       "control_channels": [],
       "frequencies": [
         853950000,
@@ -2053,6 +2082,7 @@
       "name": "Green Acres City (WQBP283)",
       "lat": 26.63775,
       "lon": -80.17489,
+      "county": "palm-beach-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -2081,6 +2111,7 @@
       "name": "Green Cove Springs (WPVU961)",
       "lat": 30.02939,
       "lon": -81.70917,
+      "county": "clay-county",
       "control_channels": [],
       "frequencies": [
         851937500,
@@ -2204,6 +2235,7 @@
       "name": "Highland (WPZP466)",
       "lat": 30.10822,
       "lon": -82.05128,
+      "county": "bradford-county",
       "control_channels": [],
       "frequencies": [
         851987500,
@@ -2233,6 +2265,7 @@
       "name": "Hilliard (WPUP348)",
       "lat": 30.64861,
       "lon": -81.87056,
+      "county": "nassau-county",
       "control_channels": [],
       "frequencies": [
         851950000,
@@ -2259,6 +2292,7 @@
       "name": "Hollywood (WQBP310)",
       "lat": 25.98611,
       "lon": -80.19342,
+      "county": "broward-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -2319,6 +2353,7 @@
       "name": "Hosford (WPXD839)",
       "lat": 30.39219,
       "lon": -84.79653,
+      "county": "liberty-county",
       "control_channels": [],
       "frequencies": [
         851975000,
@@ -2345,6 +2380,7 @@
       "name": "Hudson (WPTV359)",
       "lat": 28.39231,
       "lon": -82.63219,
+      "county": "pasco-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -2457,6 +2493,7 @@
       "name": "Indiantown (WQBP283)",
       "lat": 27.02764,
       "lon": -80.54247,
+      "county": "martin-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -2606,6 +2643,7 @@
       "name": "Jasper (WPVC323)",
       "lat": 30.47569,
       "lon": -82.95239,
+      "county": "hamilton-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -2636,6 +2674,7 @@
       "name": "Jupiter (WQBP283)",
       "lat": 26.93972,
       "lon": -80.15778,
+      "county": "palm-beach-county",
       "control_channels": [],
       "frequencies": [
         853450000,
@@ -2663,6 +2702,7 @@
       "name": "Kenansville (WQBP284)",
       "lat": 27.86556,
       "lon": -81.01528,
+      "county": "osceola-county",
       "control_channels": [],
       "frequencies": [
         851937500,
@@ -2691,6 +2731,7 @@
       "name": "Key Biscayne (WQBP310)",
       "lat": 25.67128,
       "lon": -80.15742,
+      "county": "miami-dade-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -2779,6 +2820,7 @@
       "name": "Lake Butler (WPZP466)",
       "lat": 30.01561,
       "lon": -82.32658,
+      "county": "union-county",
       "control_channels": [],
       "frequencies": [
         851987500,
@@ -2808,6 +2850,7 @@
       "name": "Lake City (WPVC323)",
       "lat": 30.23822,
       "lon": -82.63683,
+      "county": "columbia-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -2838,6 +2881,7 @@
       "name": "Lake Placid (WPTW644)",
       "lat": 27.31958,
       "lon": -81.36739,
+      "county": "highlands-county",
       "control_channels": [],
       "frequencies": [
         854237500,
@@ -2864,6 +2908,7 @@
       "name": "Lakeland (WPTW466)",
       "lat": 28.04889,
       "lon": -81.94167,
+      "county": "polk-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -2893,6 +2938,7 @@
       "name": "Land O Lakes, (WQQU694)",
       "lat": 28.25278,
       "lon": -82.54683,
+      "county": "pasco-county",
       "control_channels": [],
       "frequencies": [
         856587500,
@@ -2942,6 +2988,7 @@
       "name": "Lecanto (WPTV359)",
       "lat": 28.87928,
       "lon": -82.48767,
+      "county": "citrus-county",
       "control_channels": [],
       "frequencies": [
         851937500,
@@ -2975,6 +3022,7 @@
       "name": "Live Oak (WPVU768)",
       "lat": 30.22881,
       "lon": -82.96778,
+      "county": "suwannee-county",
       "control_channels": [],
       "frequencies": [
         854050000,
@@ -3002,6 +3050,7 @@
       "name": "Longwood (WQBP465)",
       "lat": 28.7225,
       "lon": -81.34389,
+      "county": "seminole-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -3089,6 +3138,7 @@
       "name": "Madison (WPVU668)",
       "lat": 30.48186,
       "lon": -83.44858,
+      "county": "madison-county",
       "control_channels": [],
       "frequencies": [
         851937500,
@@ -3168,6 +3218,7 @@
       "name": "Marianna (WPXC738)",
       "lat": 30.78367,
       "lon": -85.29483,
+      "county": "jackson-county",
       "control_channels": [],
       "frequencies": [
         851987500,
@@ -3196,6 +3247,7 @@
       "name": "Mayo (WPVU668)",
       "lat": 30.05606,
       "lon": -83.16164,
+      "county": "lafayette-county",
       "control_channels": [],
       "frequencies": [
         851375000,
@@ -3222,6 +3274,7 @@
       "name": "Mayo (WPVU590)",
       "lat": 30.1375,
       "lon": -83.30028,
+      "county": "lafayette-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -3249,6 +3302,7 @@
       "name": "Melbourne (WQBP284)",
       "lat": 28.05322,
       "lon": -80.70619,
+      "county": "brevard-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -3311,6 +3365,7 @@
       "name": "Miami (WQBP310)",
       "lat": 25.84861,
       "lon": -80.16631,
+      "county": "miami-dade-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -3515,6 +3570,7 @@
       "name": "N. Ft. Myers (WPTW264)",
       "lat": 26.68411,
       "lon": -81.90914,
+      "county": "lee-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -3749,6 +3805,7 @@
       "name": "Okeechobee (WQBP296)",
       "lat": 27.399,
       "lon": -80.77972,
+      "county": "okeechobee-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -3833,6 +3890,7 @@
       "name": "Okeechobee City (WQBS507)",
       "lat": 27.19814,
       "lon": -80.84278,
+      "county": "okeechobee-county",
       "control_channels": [],
       "frequencies": [
         854387500
@@ -3913,6 +3971,7 @@
       "name": "Orlando (WQBP465)",
       "lat": 28.42972,
       "lon": -81.40194,
+      "county": "orange-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -3981,6 +4040,7 @@
       "name": "Orlando (WQBP465, location 3)",
       "lat": 28.55042,
       "lon": -81.45717,
+      "county": "orange-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -4040,6 +4100,7 @@
       "name": "Oveido (WQBP465)",
       "lat": 28.62028,
       "lon": -81.22,
+      "county": "seminole-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -4073,6 +4134,7 @@
       "name": "Palatka (WPVU809)",
       "lat": 29.64389,
       "lon": -81.60806,
+      "county": "putnam-county",
       "control_channels": [],
       "frequencies": [
         851975000,
@@ -4161,6 +4223,7 @@
       "name": "Palmetto (WPTX574)",
       "lat": 27.54528,
       "lon": -82.57389,
+      "county": "manatee-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -4394,7 +4457,7 @@
       "name": "Placida (WPTX574)",
       "lat": 26.89,
       "lon": -82.23828,
-      "county": "charlotte-county",
+      "county": "lee-county",
       "control_channels": [],
       "frequencies": [
         852950000,
@@ -4448,6 +4511,7 @@
       "name": "Pompano Beach (WQBP310)",
       "lat": 26.24819,
       "lon": -80.16589,
+      "county": "broward-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -4481,6 +4545,7 @@
       "name": "Port Charlotte (WPTX574)",
       "lat": 26.98406,
       "lon": -82.04244,
+      "county": "charlotte-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -4509,6 +4574,7 @@
       "name": "Port St. Joe (WPXD899)",
       "lat": 29.81919,
       "lon": -85.25942,
+      "county": "gulf-county",
       "control_channels": [],
       "frequencies": [
         852487500,
@@ -4535,6 +4601,7 @@
       "name": "Port St. Joe (WPXD840)",
       "lat": 29.90844,
       "lon": -85.13639,
+      "county": "gulf-county",
       "control_channels": [],
       "frequencies": [
         854112500,
@@ -4560,6 +4627,7 @@
       "name": "Port St. Lucie (WQBP298)",
       "lat": 27.30681,
       "lon": -80.303,
+      "county": "st-lucie-county",
       "control_channels": [],
       "frequencies": [
         851950000,
@@ -4588,6 +4656,7 @@
       "name": "Punta Gorda (WPTW264)",
       "lat": 26.82956,
       "lon": -81.96733,
+      "county": "charlotte-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -4615,6 +4684,7 @@
       "name": "Quincy (WPXD839)",
       "lat": 30.55283,
       "lon": -84.58794,
+      "county": "gadsden-county",
       "control_channels": [],
       "frequencies": [
         854100000,
@@ -4678,6 +4748,7 @@
       "name": "Riverview (WPXK818)",
       "lat": 27.84764,
       "lon": -82.26372,
+      "county": "hillsborough-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -4707,6 +4778,7 @@
       "name": "Ruskin (WPXK818)",
       "lat": 27.69772,
       "lon": -82.39703,
+      "county": "hillsborough-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -4736,6 +4808,7 @@
       "name": "Saint Cloud (WQBP284)",
       "lat": 28.08956,
       "lon": -81.26733,
+      "county": "osceola-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -4851,6 +4924,7 @@
       "name": "Sarasota (WPTX574)",
       "lat": 27.33411,
       "lon": -82.41969,
+      "county": "sarasota-county",
       "control_channels": [],
       "frequencies": [
         852937500,
@@ -4880,6 +4954,7 @@
       "name": "Scottsmoor (WQBP282)",
       "lat": 28.77747,
       "lon": -80.88833,
+      "county": "brevard-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -4906,6 +4981,7 @@
       "name": "Sebastian (WQBS507)",
       "lat": 27.78778,
       "lon": -80.46528,
+      "county": "indian-river-county",
       "control_channels": [],
       "frequencies": [
         854100000,
@@ -4932,6 +5008,7 @@
       "name": "Shady Grove (WPVU668)",
       "lat": 30.30275,
       "lon": -83.63764,
+      "county": "taylor-county",
       "control_channels": [],
       "frequencies": [
         853462500,
@@ -4962,6 +5039,7 @@
       "name": "Sneads (WPXD895)",
       "lat": 30.63917,
       "lon": -84.98028,
+      "county": "jackson-county",
       "control_channels": [],
       "frequencies": [
         851950000,
@@ -5044,6 +5122,7 @@
       "name": "Spring Lake (WPTX370)",
       "lat": 28.47306,
       "lon": -82.29564,
+      "county": "hernando-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -5071,6 +5150,7 @@
       "name": "St. Augustine (WQBP281)",
       "lat": 29.6625,
       "lon": -81.28683,
+      "county": "st-johns-county",
       "control_channels": [],
       "frequencies": [
         852975000,
@@ -5099,6 +5179,7 @@
       "name": "St. Augustine (WPVU809)",
       "lat": 29.91544,
       "lon": -81.36003,
+      "county": "st-johns-county",
       "control_channels": [],
       "frequencies": [
         852487500,
@@ -5128,6 +5209,7 @@
       "name": "St. Augustine (WPVU809, location 2)",
       "lat": 30.06111,
       "lon": -81.50444,
+      "county": "st-johns-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -5157,6 +5239,7 @@
       "name": "Starke (WPZP466)",
       "lat": 29.96256,
       "lon": -82.09364,
+      "county": "bradford-county",
       "control_channels": [],
       "frequencies": [
         851987500,
@@ -5186,6 +5269,7 @@
       "name": "Sumatra (WPXD895)",
       "lat": 30.02797,
       "lon": -84.9745,
+      "county": "liberty-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -5213,6 +5297,7 @@
       "name": "Sunrise (WQBP310)",
       "lat": 26.145,
       "lon": -80.34528,
+      "county": "broward-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -5432,6 +5517,7 @@
       "name": "Tampa (WPTV910)",
       "lat": 28.05225,
       "lon": -82.41369,
+      "county": "hillsborough-county",
       "control_channels": [],
       "frequencies": [
         852450000,
@@ -5460,6 +5546,7 @@
       "name": "Tampa (WPTV910, location 2)",
       "lat": 28.05481,
       "lon": -82.58942,
+      "county": "hillsborough-county",
       "control_channels": [],
       "frequencies": [
         852450000,
@@ -5488,6 +5575,7 @@
       "name": "Taylor (WPVU961)",
       "lat": 30.44814,
       "lon": -82.29592,
+      "county": "baker-county",
       "control_channels": [],
       "frequencies": [
         852487500,
@@ -5515,6 +5603,7 @@
       "name": "Tennille (WPVU590)",
       "lat": 29.77861,
       "lon": -83.32783,
+      "county": "taylor-county",
       "control_channels": [],
       "frequencies": [
         852462500,
@@ -5542,6 +5631,7 @@
       "name": "Thonotosassa (WQQU694)",
       "lat": 28.14417,
       "lon": -82.22583,
+      "county": "hillsborough-county",
       "control_channels": [],
       "frequencies": [
         857037500,
@@ -5597,6 +5687,7 @@
       "name": "Venice (WPTX574)",
       "lat": 27.13286,
       "lon": -82.39356,
+      "county": "sarasota-county",
       "control_channels": [],
       "frequencies": [
         851950000,
@@ -5632,6 +5723,7 @@
       "name": "Vero Beach (WQBP296)",
       "lat": 27.53931,
       "lon": -80.60286,
+      "county": "st-lucie-county",
       "control_channels": [],
       "frequencies": [
         851987500,
@@ -5659,6 +5751,7 @@
       "name": "Wacahoota (WPTW466)",
       "lat": 29.53667,
       "lon": -82.39972,
+      "county": "alachua-county",
       "control_channels": [],
       "frequencies": [
         853987500,
@@ -5793,6 +5886,7 @@
       "name": "Webster (WPTW866)",
       "lat": 28.47992,
       "lon": -82.06583,
+      "county": "hernando-county",
       "control_channels": [],
       "frequencies": [
         852675000,
@@ -5849,6 +5943,7 @@
       "name": "Wewahitchka (WPXD840)",
       "lat": 30.10469,
       "lon": -85.19383,
+      "county": "gulf-county",
       "control_channels": [],
       "frequencies": [
         854137500,
@@ -5880,6 +5975,7 @@
       "name": "Wewahitchka (WPXM817)",
       "lat": 30.1075,
       "lon": -85.20194,
+      "county": "gulf-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -5903,6 +5999,7 @@
       "name": "White Springs (WPVC323)",
       "lat": 30.35203,
       "lon": -82.78086,
+      "county": "hamilton-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -5933,6 +6030,7 @@
       "name": "Wildwood (WPTX370)",
       "lat": 28.77511,
       "lon": -82.08403,
+      "county": "sumter-county",
       "control_channels": [],
       "frequencies": [
         851487500,

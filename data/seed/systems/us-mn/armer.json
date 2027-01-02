@@ -39,6 +39,7 @@
       "name": "Ada (WQLQ269)",
       "lat": 47.29647,
       "lon": -96.64822,
+      "county": "norman-county",
       "control_channels": [],
       "frequencies": [
         851950000,
@@ -194,6 +195,7 @@
       "name": "Amherst (WQHE600)",
       "lat": 43.66619,
       "lon": -91.93103,
+      "county": "fillmore-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -220,6 +222,7 @@
       "name": "Andover (WPKG278)",
       "lat": 45.21806,
       "lon": -93.30444,
+      "county": "anoka-county",
       "control_channels": [],
       "frequencies": [
         851137500,
@@ -283,6 +286,7 @@
       "name": "Anoka (WQMZ724)",
       "lat": 45.19942,
       "lon": -93.38689,
+      "county": "anoka-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -347,6 +351,7 @@
       "name": "Apple Valley (WQJY487)",
       "lat": 44.76333,
       "lon": -93.225,
+      "county": "dakota-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -375,6 +380,7 @@
       "name": "Ashby (WQLK721)",
       "lat": 46.01075,
       "lon": -95.84261,
+      "county": "grant-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -577,6 +583,7 @@
       "name": "Backus (WQKW694)",
       "lat": 46.80936,
       "lon": -94.64008,
+      "county": "cass-county",
       "control_channels": [],
       "frequencies": [
         851562500,
@@ -604,6 +611,7 @@
       "name": "Bagley (WQLN665)",
       "lat": 47.60514,
       "lon": -95.42581,
+      "county": "clearwater-county",
       "control_channels": [],
       "frequencies": [
         852100000,
@@ -712,6 +720,7 @@
       "name": "Baxter (WQKW694)",
       "lat": 46.34708,
       "lon": -94.23947,
+      "county": "crow-wing-county",
       "control_channels": [],
       "frequencies": [
         852387500,
@@ -803,6 +812,7 @@
       "name": "Beaver Creek (WQKZ788)",
       "lat": 43.57325,
       "lon": -96.37539,
+      "county": "rock-county",
       "control_channels": [],
       "frequencies": [
         852100000,
@@ -829,6 +839,7 @@
       "name": "Bemidji (WQLN665)",
       "lat": 47.47017,
       "lon": -94.82175,
+      "county": "beltrami-county",
       "control_channels": [],
       "frequencies": [
         852437500,
@@ -856,6 +867,7 @@
       "name": "Bemidji (WQLN665, location 2)",
       "lat": 47.50119,
       "lon": -94.93842,
+      "county": "beltrami-county",
       "control_channels": [],
       "frequencies": [
         851400000,
@@ -910,6 +922,7 @@
       "name": "Benson (WQDG878)",
       "lat": 45.31833,
       "lon": -95.56111,
+      "county": "swift-county",
       "control_channels": [],
       "frequencies": [
         856437500,
@@ -936,6 +949,7 @@
       "name": "Bethel (WPKG278)",
       "lat": 45.39831,
       "lon": -93.27078,
+      "county": "anoka-county",
       "control_channels": [],
       "frequencies": [
         851137500,
@@ -1122,6 +1136,7 @@
       "name": "Blooming Prairie (WQSK907)",
       "lat": 43.87508,
       "lon": -93.04958,
+      "county": "steele-county",
       "control_channels": [],
       "frequencies": [
         851400000,
@@ -1181,6 +1196,7 @@
       "name": "Brewster (WQKR260)",
       "lat": 43.72067,
       "lon": -95.43972,
+      "county": "jackson-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -1266,6 +1282,7 @@
       "name": "Brookston (WQKP286)",
       "lat": 46.83394,
       "lon": -92.71508,
+      "county": "st-louis-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -1292,6 +1309,7 @@
       "name": "Browns Valley (WQDJ508)",
       "lat": 45.60031,
       "lon": -96.81589,
+      "county": "traverse-county",
       "control_channels": [],
       "frequencies": [
         854987500,
@@ -1319,6 +1337,7 @@
       "name": "Browns Valley (WQKH256)",
       "lat": 45.63869,
       "lon": -96.73942,
+      "county": "traverse-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -1345,6 +1364,7 @@
       "name": "Buffalo (WQKG816)",
       "lat": 45.11239,
       "lon": -93.90875,
+      "county": "wright-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -1481,6 +1501,7 @@
       "name": "Cambridge (WPKG360)",
       "lat": 45.55528,
       "lon": -93.23056,
+      "county": "isanti-county",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -1542,6 +1563,7 @@
       "name": "Canby (WQLB958)",
       "lat": 44.79078,
       "lon": -96.22511,
+      "county": "yellow-medicine-county",
       "control_channels": [],
       "frequencies": [
         852462500,
@@ -1658,6 +1680,7 @@
       "name": "Chandler (WQKZ777)",
       "lat": 43.94333,
       "lon": -95.98222,
+      "county": "murray-county",
       "control_channels": [],
       "frequencies": [
         851425000,
@@ -1684,6 +1707,7 @@
       "name": "Chanhassen (WPKG241)",
       "lat": 44.85744,
       "lon": -93.59511,
+      "county": "carver-county",
       "control_channels": [],
       "frequencies": [
         851125000,
@@ -1780,6 +1804,7 @@
       "name": "Clarkfield (WQLB958)",
       "lat": 44.78414,
       "lon": -95.79389,
+      "county": "yellow-medicine-county",
       "control_channels": [],
       "frequencies": [
         851912500,
@@ -1833,6 +1858,7 @@
       "name": "Climax (WQLJ412)",
       "lat": 47.64019,
       "lon": -96.81569,
+      "county": "polk-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -1859,6 +1885,7 @@
       "name": "Cloquet (WQKP287)",
       "lat": 46.72089,
       "lon": -92.27056,
+      "county": "st-louis-county",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -2014,6 +2041,7 @@
       "name": "Comfrey (WQKR529)",
       "lat": 44.10756,
       "lon": -94.86039,
+      "county": "cottonwood-county",
       "control_channels": [],
       "frequencies": [
         851937500,
@@ -2068,6 +2096,7 @@
       "name": "Corcoran (WQMZ724)",
       "lat": 45.12417,
       "lon": -93.63333,
+      "county": "hennepin-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -2095,6 +2124,7 @@
       "name": "Correll (WQKH256)",
       "lat": 45.29756,
       "lon": -96.17861,
+      "county": "big-stone-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -2259,6 +2289,7 @@
       "name": "Day (WPKG360)",
       "lat": 45.73461,
       "lon": -93.36806,
+      "county": "kanabec-county",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -2317,6 +2348,7 @@
       "name": "Denmark Township (WPKG276)",
       "lat": 44.8275,
       "lon": -92.79889,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -2413,6 +2445,7 @@
       "name": "Dodge Center (WQSK907)",
       "lat": 44.05228,
       "lon": -92.90103,
+      "county": "dodge-county",
       "control_channels": [],
       "frequencies": [
         851400000,
@@ -2444,6 +2477,7 @@
       "name": "Duelm (WQLJ410)",
       "lat": 45.57547,
       "lon": -93.92361,
+      "county": "benton-county",
       "control_channels": [],
       "frequencies": [
         851425000,
@@ -2473,6 +2507,7 @@
       "name": "Duluth (WQKP287)",
       "lat": 46.66314,
       "lon": -92.24533,
+      "county": "st-louis-county",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -2500,6 +2535,7 @@
       "name": "Duluth (WQKP287, location 2)",
       "lat": 46.79056,
       "lon": -92.11417,
+      "county": "st-louis-county",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -2529,6 +2565,7 @@
       "name": "Duluth (WQKP287, location 3)",
       "lat": 46.84611,
       "lon": -92.07722,
+      "county": "st-louis-county",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -2556,6 +2593,7 @@
       "name": "Duluth (WQKP287, location 4)",
       "lat": 46.975,
       "lon": -92.17667,
+      "county": "st-louis-county",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -2697,6 +2735,7 @@
       "name": "Echo (WQLB958)",
       "lat": 44.644,
       "lon": -95.44964,
+      "county": "yellow-medicine-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -2812,6 +2851,7 @@
       "name": "Elkton (WQHE600)",
       "lat": 43.65836,
       "lon": -92.68869,
+      "county": "mower-county",
       "control_channels": [],
       "frequencies": [
         852100000,
@@ -2866,6 +2906,7 @@
       "name": "Elsworth (WQKZ788)",
       "lat": 43.54608,
       "lon": -96.09392,
+      "county": "rock-county",
       "control_channels": [],
       "frequencies": [
         853462500,
@@ -2919,6 +2960,7 @@
       "name": "Emily (WQKW694)",
       "lat": 46.68083,
       "lon": -93.93833,
+      "county": "crow-wing-county",
       "control_channels": [],
       "frequencies": [
         855712500,
@@ -2973,6 +3015,7 @@
       "name": "Evan (WQKR226)",
       "lat": 44.39861,
       "lon": -94.81625,
+      "county": "brown-county",
       "control_channels": [],
       "frequencies": [
         851250000,
@@ -3027,6 +3070,7 @@
       "name": "Fairmont (WQKR529)",
       "lat": 43.63017,
       "lon": -94.53667,
+      "county": "martin-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -3054,6 +3098,7 @@
       "name": "Faribault (WQNH985)",
       "lat": 44.28456,
       "lon": -93.25347,
+      "county": "rice-county",
       "control_channels": [],
       "frequencies": [
         856237500,
@@ -3261,6 +3306,7 @@
       "name": "Flaming (WQLQ269)",
       "lat": 47.46772,
       "lon": -96.34564,
+      "county": "norman-county",
       "control_channels": [],
       "frequencies": [
         852462500,
@@ -3322,6 +3368,7 @@
       "name": "Flom (WQLQ269)",
       "lat": 47.17758,
       "lon": -96.15336,
+      "county": "norman-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -3377,6 +3424,7 @@
       "name": "Forest Lake (WQJP244)",
       "lat": 45.23333,
       "lon": -92.98028,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -3478,6 +3526,7 @@
       "name": "Freeport (WQDJ490)",
       "lat": 45.70333,
       "lon": -94.70456,
+      "county": "stearns-county",
       "control_channels": [],
       "frequencies": [
         856262500,
@@ -3505,6 +3554,7 @@
       "name": "Garfield (WQLK721)",
       "lat": 45.92586,
       "lon": -95.47372,
+      "county": "douglas-county",
       "control_channels": [],
       "frequencies": [
         851987500,
@@ -3531,6 +3581,7 @@
       "name": "Garrison (WQKW694)",
       "lat": 46.27867,
       "lon": -93.85747,
+      "county": "crow-wing-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -3557,6 +3608,7 @@
       "name": "Gatzke (WQLV685)",
       "lat": 48.49481,
       "lon": -95.73214,
+      "county": "marshall-county",
       "control_channels": [],
       "frequencies": [
         851137500,
@@ -3583,6 +3635,7 @@
       "name": "Gaylord (WQKR226)",
       "lat": 44.55319,
       "lon": -94.2085,
+      "county": "sibley-county",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -3637,6 +3690,7 @@
       "name": "Gibbon (WQKR226)",
       "lat": 44.58536,
       "lon": -94.58194,
+      "county": "sibley-county",
       "control_channels": [],
       "frequencies": [
         851625000,
@@ -3664,6 +3718,7 @@
       "name": "Gilman (WQLJ410)",
       "lat": 45.78167,
       "lon": -93.93556,
+      "county": "benton-county",
       "control_channels": [],
       "frequencies": [
         851425000,
@@ -3749,6 +3804,7 @@
       "name": "Glenwood (WQDG878)",
       "lat": 45.66847,
       "lon": -95.38186,
+      "county": "pope-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -3776,6 +3832,7 @@
       "name": "Gonvick (WQLN665)",
       "lat": 47.80383,
       "lon": -95.42833,
+      "county": "clearwater-county",
       "control_channels": [],
       "frequencies": [
         856462500,
@@ -3802,6 +3859,7 @@
       "name": "Goodridge (WQLV685)",
       "lat": 48.241,
       "lon": -95.89639,
+      "county": "marshall-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -4202,6 +4260,7 @@
       "name": "Grygla (WQLV685)",
       "lat": 48.20208,
       "lon": -95.61461,
+      "county": "marshall-county",
       "control_channels": [],
       "frequencies": [
         851237500,
@@ -4283,6 +4342,7 @@
       "name": "Hallock (WQLQ237)",
       "lat": 48.83833,
       "lon": -96.93161,
+      "county": "kittson-county",
       "control_channels": [],
       "frequencies": [
         851237500,
@@ -4346,6 +4406,7 @@
       "name": "Hardwick (WQKZ788)",
       "lat": 43.77675,
       "lon": -96.32258,
+      "county": "rock-county",
       "control_channels": [],
       "frequencies": [
         851912500,
@@ -4372,6 +4433,7 @@
       "name": "Harmony (WQPT587)",
       "lat": 43.54439,
       "lon": -92.00917,
+      "county": "fillmore-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -4425,6 +4487,7 @@
       "name": "Hastings (WQJY487)",
       "lat": 44.61483,
       "lon": -92.76192,
+      "county": "goodhue-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -4453,6 +4516,7 @@
       "name": "Hastings (WPKG276)",
       "lat": 44.72692,
       "lon": -92.83547,
+      "county": "dakota-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -4499,6 +4563,7 @@
       "name": "Hasty (WQKG816)",
       "lat": 45.34842,
       "lon": -93.90881,
+      "county": "wright-county",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -4556,6 +4621,7 @@
       "name": "Hector (WQKR471)",
       "lat": 44.81856,
       "lon": -94.75272,
+      "county": "renville-county",
       "control_channels": [],
       "frequencies": [
         851425000,
@@ -4583,6 +4649,7 @@
       "name": "Herman (WQDJ508)",
       "lat": 45.79367,
       "lon": -96.12914,
+      "county": "grant-county",
       "control_channels": [],
       "frequencies": [
         855462500,
@@ -4697,6 +4764,7 @@
       "name": "Hines (WQLN665)",
       "lat": 47.69211,
       "lon": -94.62264,
+      "county": "beltrami-county",
       "control_channels": [],
       "frequencies": [
         852875000,
@@ -4723,6 +4791,7 @@
       "name": "Hoffman (WQDG878)",
       "lat": 45.83167,
       "lon": -95.72111,
+      "county": "douglas-county",
       "control_channels": [],
       "frequencies": [
         856462500,
@@ -4777,6 +4846,7 @@
       "name": "Holland (WQKZ777)",
       "lat": 44.11378,
       "lon": -96.10219,
+      "county": "pipestone-county",
       "control_channels": [],
       "frequencies": [
         851750000,
@@ -4803,6 +4873,7 @@
       "name": "Holloway (WQDG878)",
       "lat": 45.34108,
       "lon": -95.91044,
+      "county": "swift-county",
       "control_channels": [],
       "frequencies": [
         855712500,
@@ -4954,6 +5025,7 @@
       "name": "Hugo (WQJP244)",
       "lat": 45.16564,
       "lon": -92.93975,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -5204,6 +5276,7 @@
       "name": "Ivanhoe (WQKZ779)",
       "lat": 44.53094,
       "lon": -96.26125,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         851937500,
@@ -5231,6 +5304,7 @@
       "name": "Janesville (WQKR254)",
       "lat": 44.08778,
       "lon": -93.70167,
+      "county": "waseca-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -5259,6 +5333,7 @@
       "name": "Jeffers (WQKR260)",
       "lat": 44.05292,
       "lon": -95.19878,
+      "county": "cottonwood-county",
       "control_channels": [],
       "frequencies": [
         851400000,
@@ -5285,6 +5360,7 @@
       "name": "Johnson (WQDJ508)",
       "lat": 45.54878,
       "lon": -96.32414,
+      "county": "big-stone-county",
       "control_channels": [],
       "frequencies": [
         854962500,
@@ -5349,6 +5425,7 @@
       "name": "Jordon (WPKG241)",
       "lat": 44.615,
       "lon": -93.70556,
+      "county": "scott-county",
       "control_channels": [],
       "frequencies": [
         851125000,
@@ -5446,6 +5523,7 @@
       "name": "Kimball (WQDJ482)",
       "lat": 45.31333,
       "lon": -94.31528,
+      "county": "stearns-county",
       "control_channels": [],
       "frequencies": [
         851725000,
@@ -5476,6 +5554,7 @@
       "name": "La Crescent (WQMY549)",
       "lat": 43.80472,
       "lon": -91.36861,
+      "county": "houston-county",
       "control_channels": [],
       "frequencies": [
         852462500,
@@ -5533,6 +5612,7 @@
       "name": "Lake Benton (WQKZ779)",
       "lat": 44.26883,
       "lon": -96.31019,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         852912500,
@@ -5560,6 +5640,7 @@
       "name": "Lake Bronson (WQLQ237)",
       "lat": 48.71725,
       "lon": -96.60536,
+      "county": "kittson-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -5586,6 +5667,7 @@
       "name": "Lake City (WQHF462)",
       "lat": 44.43306,
       "lon": -92.30972,
+      "county": "wabasha-county",
       "control_channels": [],
       "frequencies": [
         851387500,
@@ -5614,6 +5696,7 @@
       "name": "Lake Crystal (WQKR439)",
       "lat": 44.12283,
       "lon": -94.21497,
+      "county": "blue-earth-county",
       "control_channels": [],
       "frequencies": [
         851587500,
@@ -5641,6 +5724,7 @@
       "name": "Lakefield (WQKR260)",
       "lat": 43.68797,
       "lon": -95.13347,
+      "county": "jackson-county",
       "control_channels": [],
       "frequencies": [
         851375000,
@@ -5723,6 +5807,7 @@
       "name": "Lancaster (WQLQ237)",
       "lat": 48.91858,
       "lon": -96.65364,
+      "county": "kittson-county",
       "control_channels": [],
       "frequencies": [
         851837500,
@@ -5749,6 +5834,7 @@
       "name": "Laporte (WQLI746)",
       "lat": 47.22397,
       "lon": -94.88292,
+      "county": "hubbard-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -5802,6 +5888,7 @@
       "name": "Le Sueur (WQOW863)",
       "lat": 44.46039,
       "lon": -93.89972,
+      "county": "le-sueur-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -5833,6 +5920,7 @@
       "name": "Lecenter (WQOW863)",
       "lat": 44.35244,
       "lon": -93.67981,
+      "county": "le-sueur-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -5864,6 +5952,7 @@
       "name": "Lengby (WQLJ412)",
       "lat": 47.46986,
       "lon": -95.74875,
+      "county": "mahnomen-county",
       "control_channels": [],
       "frequencies": [
         852450000,
@@ -5890,6 +5979,7 @@
       "name": "Leonard (WQLN665)",
       "lat": 47.76942,
       "lon": -95.00214,
+      "county": "beltrami-county",
       "control_channels": [],
       "frequencies": [
         852387500,
@@ -5916,6 +6006,7 @@
       "name": "Leroy (WQPT587)",
       "lat": 43.54561,
       "lon": -92.47,
+      "county": "mower-county",
       "control_channels": [],
       "frequencies": [
         852387500,
@@ -5996,6 +6087,7 @@
       "name": "Lino Lakes (WPKG278)",
       "lat": 45.17917,
       "lon": -93.13056,
+      "county": "anoka-county",
       "control_channels": [],
       "frequencies": [
         851137500,
@@ -6186,6 +6278,7 @@
       "name": "Long Prairie (WQDJ490)",
       "lat": 45.99636,
       "lon": -94.89828,
+      "county": "todd-county",
       "control_channels": [],
       "frequencies": [
         853500000,
@@ -6310,6 +6403,7 @@
       "name": "Madelia (WQKR439)",
       "lat": 44.03889,
       "lon": -94.41831,
+      "county": "watonwan-county",
       "control_channels": [],
       "frequencies": [
         854112500,
@@ -6337,6 +6431,7 @@
       "name": "Madelia (WQKR529)",
       "lat": 44.05208,
       "lon": -94.5255,
+      "county": "watonwan-county",
       "control_channels": [],
       "frequencies": [
         851287500,
@@ -6364,6 +6459,7 @@
       "name": "Madison (WQLB958)",
       "lat": 45.00917,
       "lon": -96.17778,
+      "county": "lac-qui-parle-county",
       "control_channels": [],
       "frequencies": [
         851425000,
@@ -6428,6 +6524,7 @@
       "name": "Mahtowa (WQKP286)",
       "lat": 46.592,
       "lon": -92.65881,
+      "county": "carlton-county",
       "control_channels": [],
       "frequencies": [
         852462500,
@@ -6454,6 +6551,7 @@
       "name": "Mankato (WQKZ485)",
       "lat": 44.14192,
       "lon": -94.00167,
+      "county": "blue-earth-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -6494,6 +6592,7 @@
       "name": "Mankato (WQKZ485, location 2)",
       "lat": 44.16194,
       "lon": -93.94122,
+      "county": "blue-earth-county",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -6536,6 +6635,7 @@
       "name": "Mapelton (WQKR439)",
       "lat": 43.91047,
       "lon": -94.05283,
+      "county": "blue-earth-county",
       "control_channels": [],
       "frequencies": [
         851175000,
@@ -6563,6 +6663,7 @@
       "name": "Maple Plain (WQMZ724)",
       "lat": 45.00886,
       "lon": -93.65525,
+      "county": "hennepin-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -6648,6 +6749,7 @@
       "name": "Marshall (WQKZ779)",
       "lat": 44.44872,
       "lon": -95.74669,
+      "county": "lyon-county",
       "control_channels": [],
       "frequencies": [
         851987500,
@@ -6675,6 +6777,7 @@
       "name": "Mayer (WPKG241)",
       "lat": 44.94028,
       "lon": -93.92889,
+      "county": "carver-county",
       "control_channels": [],
       "frequencies": [
         851125000,
@@ -6765,6 +6868,7 @@
       "name": "Meadowlands (WQKP286)",
       "lat": 47.05472,
       "lon": -92.9265,
+      "county": "st-louis-county",
       "control_channels": [],
       "frequencies": [
         853412500,
@@ -6791,6 +6895,7 @@
       "name": "Medina (WQMZ724)",
       "lat": 45.05164,
       "lon": -93.57056,
+      "county": "hennepin-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -6818,6 +6923,7 @@
       "name": "Mentor (WQLJ412)",
       "lat": 47.759,
       "lon": -96.25697,
+      "county": "polk-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -6844,6 +6950,7 @@
       "name": "Middle River (WQLV685)",
       "lat": 48.44333,
       "lon": -96.07944,
+      "county": "marshall-county",
       "control_channels": [],
       "frequencies": [
         851087500,
@@ -6870,6 +6977,7 @@
       "name": "Milaca (WQLJ410)",
       "lat": 45.68294,
       "lon": -93.60372,
+      "county": "mille-lacs-county",
       "control_channels": [],
       "frequencies": [
         851425000,
@@ -6926,6 +7034,7 @@
       "name": "Millville (WQHF462)",
       "lat": 44.26592,
       "lon": -92.18939,
+      "county": "wabasha-county",
       "control_channels": [],
       "frequencies": [
         851387500,
@@ -6954,6 +7063,7 @@
       "name": "Milroy (WQKR471)",
       "lat": 44.47317,
       "lon": -95.48275,
+      "county": "redwood-county",
       "control_channels": [],
       "frequencies": [
         852375000,
@@ -6980,6 +7090,7 @@
       "name": "Minneapolis (WPER943)",
       "lat": 44.97581,
       "lon": -93.26661,
+      "county": "hennepin-county",
       "control_channels": [],
       "frequencies": [
         856237500,
@@ -7027,6 +7138,7 @@
       "name": "Minneapolis (WPER943, location 2)",
       "lat": 44.97831,
       "lon": -93.27272,
+      "county": "hennepin-county",
       "control_channels": [],
       "frequencies": [
         856237500,
@@ -7102,6 +7214,7 @@
       "name": "Minnetrista (WPKG241)",
       "lat": 44.92639,
       "lon": -93.73639,
+      "county": "hennepin-county",
       "control_channels": [],
       "frequencies": [
         851125000,
@@ -7256,6 +7369,7 @@
       "name": "Moose Lake (WQKP286)",
       "lat": 46.44753,
       "lon": -92.80994,
+      "county": "carlton-county",
       "control_channels": [],
       "frequencies": [
         851387500,
@@ -7282,6 +7396,7 @@
       "name": "Morris (WQDG878)",
       "lat": 45.59869,
       "lon": -95.92475,
+      "county": "stevens-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -7309,6 +7424,7 @@
       "name": "Morton (WQKR471)",
       "lat": 44.59808,
       "lon": -94.99481,
+      "county": "renville-county",
       "control_channels": [],
       "frequencies": [
         851387500,
@@ -7336,6 +7452,7 @@
       "name": "Mountain Lake (WQKR260)",
       "lat": 43.94297,
       "lon": -94.9095,
+      "county": "cottonwood-county",
       "control_channels": [],
       "frequencies": [
         852100000,
@@ -7476,6 +7593,7 @@
       "name": "Nevis (WQLI746)",
       "lat": 46.90789,
       "lon": -94.91775,
+      "county": "hubbard-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -7502,6 +7620,7 @@
       "name": "New London (WQDJ490)",
       "lat": 45.34278,
       "lon": -95.00833,
+      "county": "kandiyohi-county",
       "control_channels": [],
       "frequencies": [
         856762500,
@@ -7630,6 +7749,7 @@
       "name": "New Sweden (WQKZ485)",
       "lat": 44.35119,
       "lon": -94.20989,
+      "county": "nicollet-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -7670,6 +7790,7 @@
       "name": "New Ulm (WQKR226)",
       "lat": 44.27722,
       "lon": -94.44089,
+      "county": "brown-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -7698,6 +7819,7 @@
       "name": "New York Mills (WQLI321)",
       "lat": 46.54278,
       "lon": -95.44933,
+      "county": "otter-tail-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -7792,6 +7914,7 @@
       "name": "North Branch (WPKG360)",
       "lat": 45.50914,
       "lon": -93.01092,
+      "county": "chisago-county",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -7848,6 +7971,7 @@
       "name": "Norwood (WPKG241)",
       "lat": 44.78889,
       "lon": -93.90722,
+      "county": "carver-county",
       "control_channels": [],
       "frequencies": [
         851125000,
@@ -7910,6 +8034,7 @@
       "name": "Oakdale (WPKG276)",
       "lat": 44.99917,
       "lon": -92.96278,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -7970,6 +8095,7 @@
       "name": "Ogilvie (WQKA507)",
       "lat": 45.8905,
       "lon": -93.44142,
+      "county": "kanabec-county",
       "control_channels": [],
       "frequencies": [
         851375000,
@@ -7997,6 +8123,7 @@
       "name": "Oklee (WQLR228)",
       "lat": 48.01939,
       "lon": -95.78892,
+      "county": "pennington-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -8023,6 +8150,7 @@
       "name": "Onamia (WQKA507)",
       "lat": 46.02697,
       "lon": -93.77439,
+      "county": "mille-lacs-county",
       "control_channels": [],
       "frequencies": [
         856462500,
@@ -8129,6 +8257,7 @@
       "name": "Ortonville (WQDJ508)",
       "lat": 45.37008,
       "lon": -96.43003,
+      "county": "big-stone-county",
       "control_channels": [],
       "frequencies": [
         856487500,
@@ -8155,6 +8284,7 @@
       "name": "Osakis (WQDJ490)",
       "lat": 45.82886,
       "lon": -95.07778,
+      "county": "todd-county",
       "control_channels": [],
       "frequencies": [
         854962500,
@@ -8182,6 +8312,7 @@
       "name": "Owatonna (WQSK907)",
       "lat": 44.0135,
       "lon": -93.30614,
+      "county": "steele-county",
       "control_channels": [],
       "frequencies": [
         851400000,
@@ -8213,6 +8344,7 @@
       "name": "Owatonna (WQDH377)",
       "lat": 44.09361,
       "lon": -93.25389,
+      "county": "steele-county",
       "control_channels": [],
       "frequencies": [
         851575000,
@@ -8238,6 +8370,7 @@
       "name": "Owatonna (WQSK907, location 2)",
       "lat": 44.1095,
       "lon": -93.19936,
+      "county": "steele-county",
       "control_channels": [],
       "frequencies": [
         851400000,
@@ -8269,6 +8402,7 @@
       "name": "Park Rapids (WQLI746)",
       "lat": 47.15258,
       "lon": -95.141,
+      "county": "hubbard-county",
       "control_channels": [],
       "frequencies": [
         852200000,
@@ -8295,6 +8429,7 @@
       "name": "Parker Prairie (WQLI321)",
       "lat": 46.14308,
       "lon": -95.38431,
+      "county": "otter-tail-county",
       "control_channels": [],
       "frequencies": [
         851900000,
@@ -8321,6 +8456,7 @@
       "name": "Pequot Lakes (WQKW694)",
       "lat": 46.61631,
       "lon": -94.30489,
+      "county": "crow-wing-county",
       "control_channels": [],
       "frequencies": [
         851375000,
@@ -8347,6 +8483,7 @@
       "name": "Pequot Lakes 56472 (WQKW694)",
       "lat": 46.55186,
       "lon": -94.52069,
+      "county": "cass-county",
       "control_channels": [],
       "frequencies": [
         851350000,
@@ -8374,6 +8511,7 @@
       "name": "Perth (WQKR439)",
       "lat": 44.0515,
       "lon": -94.29997,
+      "county": "blue-earth-county",
       "control_channels": [],
       "frequencies": [
         851587500,
@@ -8467,6 +8605,7 @@
       "name": "Pipestone (WQKZ777)",
       "lat": 43.90731,
       "lon": -96.25494,
+      "county": "pipestone-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -8519,6 +8658,7 @@
       "name": "Plummer (WQLR228)",
       "lat": 47.89928,
       "lon": -96.09625,
+      "county": "red-lake-county",
       "control_channels": [],
       "frequencies": [
         851900000,
@@ -8619,6 +8759,7 @@
       "name": "Randolph (WQJY487)",
       "lat": 44.57583,
       "lon": -92.95833,
+      "county": "dakota-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -8674,6 +8815,7 @@
       "name": "Red Lake Falls (WQLR228)",
       "lat": 47.93472,
       "lon": -96.33231,
+      "county": "red-lake-county",
       "control_channels": [],
       "frequencies": [
         855212500,
@@ -8798,6 +8940,7 @@
       "name": "Red Wing (WQNH985)",
       "lat": 44.56139,
       "lon": -92.49703,
+      "county": "goodhue-county",
       "control_channels": [],
       "frequencies": [
         854962500,
@@ -8910,6 +9053,7 @@
       "name": "Renville (WQKR471)",
       "lat": 44.86158,
       "lon": -95.19017,
+      "county": "renville-county",
       "control_channels": [],
       "frequencies": [
         851925000,
@@ -9019,6 +9163,7 @@
       "name": "Rogers (WQMZ724)",
       "lat": 45.20117,
       "lon": -93.56514,
+      "county": "hennepin-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -9155,6 +9300,7 @@
       "name": "Rosemount (WQJY487)",
       "lat": 44.71483,
       "lon": -93.12478,
+      "county": "dakota-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -9183,6 +9329,7 @@
       "name": "Rush City (WPKG360)",
       "lat": 45.70672,
       "lon": -92.94725,
+      "county": "chisago-county",
       "control_channels": [],
       "frequencies": [
         851775000,
@@ -9215,6 +9362,7 @@
       "name": "Rushmore (WQKZ788)",
       "lat": 43.70386,
       "lon": -95.85125,
+      "county": "nobles-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -9241,6 +9389,7 @@
       "name": "Russell (WQKZ779)",
       "lat": 44.31361,
       "lon": -95.9575,
+      "county": "lyon-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -9267,6 +9416,7 @@
       "name": "Saint Cloud (WQNH985)",
       "lat": 45.54194,
       "lon": -94.11889,
+      "county": "sherburne-county",
       "control_channels": [],
       "frequencies": [
         856237500,
@@ -9292,6 +9442,7 @@
       "name": "Saint Paul (WPER943)",
       "lat": 44.95053,
       "lon": -93.09578,
+      "county": "ramsey-county",
       "control_channels": [],
       "frequencies": [
         856237500,
@@ -9339,6 +9490,7 @@
       "name": "Sauk Rapids (WQMB421)",
       "lat": 45.59639,
       "lon": -94.15639,
+      "county": "benton-county",
       "control_channels": [],
       "frequencies": [
         851950000,
@@ -9428,6 +9580,7 @@
       "name": "Scandia (WPKG276)",
       "lat": 45.21464,
       "lon": -92.79711,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -9508,6 +9661,7 @@
       "name": "Sebeka (WQLI321)",
       "lat": 46.65331,
       "lon": -95.01775,
+      "county": "wadena-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -9534,6 +9688,7 @@
       "name": "Shakopee (WPKG241)",
       "lat": 44.75167,
       "lon": -93.55028,
+      "county": "scott-county",
       "control_channels": [],
       "frequencies": [
         851125000,
@@ -9570,6 +9725,7 @@
       "name": "Shakopee (WQOE324)",
       "lat": 44.78997,
       "lon": -93.53711,
+      "county": "scott-county",
       "control_channels": [],
       "frequencies": [
         854962500,
@@ -9622,6 +9778,7 @@
       "name": "Sherburn (WQKR529)",
       "lat": 43.65283,
       "lon": -94.75369,
+      "county": "martin-county",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -9649,6 +9806,7 @@
       "name": "Shevlin (WQLI746)",
       "lat": 47.42044,
       "lon": -95.22653,
+      "county": "clearwater-county",
       "control_channels": [],
       "frequencies": [
         851950000,
@@ -9735,6 +9893,7 @@
       "name": "Slayton (WQKZ777)",
       "lat": 43.97756,
       "lon": -95.73369,
+      "county": "murray-county",
       "control_channels": [],
       "frequencies": [
         851875000,
@@ -9912,6 +10071,7 @@
       "name": "St Paul Park (WPKG276)",
       "lat": 44.83414,
       "lon": -92.98328,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -9954,6 +10114,7 @@
       "name": "St. Cloud (WQMB421)",
       "lat": 45.54,
       "lon": -94.17694,
+      "county": "stearns-county",
       "control_channels": [],
       "frequencies": [
         851950000,
@@ -9979,6 +10140,7 @@
       "name": "St. Cloud (WQMB421, location 2)",
       "lat": 45.57728,
       "lon": -94.20469,
+      "county": "stearns-county",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -10080,6 +10242,7 @@
       "name": "St. Peter (WQKZ485)",
       "lat": 44.30661,
       "lon": -93.98508,
+      "county": "nicollet-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -10120,6 +10283,7 @@
       "name": "Stacy (WPKG278)",
       "lat": 45.37639,
       "lon": -92.99194,
+      "county": "chisago-county",
       "control_channels": [],
       "frequencies": [
         851137500,
@@ -10156,6 +10320,7 @@
       "name": "Starbuck (WQKH256)",
       "lat": 45.57025,
       "lon": -95.56272,
+      "county": "pope-county",
       "control_channels": [],
       "frequencies": [
         851387500,
@@ -10182,6 +10347,7 @@
       "name": "Stephen (WQLQ237)",
       "lat": 48.54292,
       "lon": -96.83036,
+      "county": "marshall-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -10234,6 +10400,7 @@
       "name": "Strandquist (WQLV685)",
       "lat": 48.43425,
       "lon": -96.498,
+      "county": "marshall-county",
       "control_channels": [],
       "frequencies": [
         851787500,
@@ -10260,6 +10427,7 @@
       "name": "Terrace (WQDJ508)",
       "lat": 45.50722,
       "lon": -95.27272,
+      "county": "pope-county",
       "control_channels": [],
       "frequencies": [
         851462500,
@@ -10287,6 +10455,7 @@
       "name": "Thief River Falls (WQLV685)",
       "lat": 48.12031,
       "lon": -96.20517,
+      "county": "pennington-county",
       "control_channels": [],
       "frequencies": [
         851312500,
@@ -10407,6 +10576,7 @@
       "name": "Tracy (WQKZ777)",
       "lat": 44.16653,
       "lon": -95.62167,
+      "county": "murray-county",
       "control_channels": [],
       "frequencies": [
         852487500,
@@ -10433,6 +10603,7 @@
       "name": "Trail (WQLR228)",
       "lat": 47.768,
       "lon": -95.66528,
+      "county": "polk-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -10487,6 +10658,7 @@
       "name": "Truman (WQKR529)",
       "lat": 43.85044,
       "lon": -94.42903,
+      "county": "watonwan-county",
       "control_channels": [],
       "frequencies": [
         851425000,
@@ -10607,6 +10779,7 @@
       "name": "Verndale (WQLI321)",
       "lat": 46.43836,
       "lon": -94.90208,
+      "county": "wadena-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -10669,6 +10842,7 @@
       "name": "Wadena (WQLI321)",
       "lat": 46.35642,
       "lon": -95.10744,
+      "county": "todd-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -10697,6 +10871,7 @@
       "name": "Waldorf (WQKR254)",
       "lat": 43.92744,
       "lon": -93.66811,
+      "county": "waseca-county",
       "control_channels": [],
       "frequencies": [
         851312500,
@@ -10780,6 +10955,7 @@
       "name": "Waltham (WQHE600)",
       "lat": 43.84811,
       "lon": -92.86172,
+      "county": "mower-county",
       "control_channels": [],
       "frequencies": [
         851400000,
@@ -10815,6 +10991,7 @@
       "name": "Wanda (WQKR471)",
       "lat": 44.31428,
       "lon": -95.21717,
+      "county": "redwood-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -10871,6 +11048,7 @@
       "name": "Warren (WQLQ237)",
       "lat": 48.27925,
       "lon": -96.80439,
+      "county": "marshall-county",
       "control_channels": [],
       "frequencies": [
         852037500,
@@ -10980,6 +11158,7 @@
       "name": "Waterville (WQKR254)",
       "lat": 44.25392,
       "lon": -93.59983,
+      "county": "le-sueur-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -11008,6 +11187,7 @@
       "name": "Wauban (WQLQ269)",
       "lat": 47.22758,
       "lon": -95.78356,
+      "county": "mahnomen-county",
       "control_channels": [],
       "frequencies": [
         851375000,
@@ -11034,6 +11214,7 @@
       "name": "Waubun (WQLI746)",
       "lat": 47.14467,
       "lon": -95.45236,
+      "county": "becker-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -11089,6 +11270,7 @@
       "name": "Wheaton (WQDJ508)",
       "lat": 45.86636,
       "lon": -96.54636,
+      "county": "traverse-county",
       "control_channels": [],
       "frequencies": [
         855962500,
@@ -11150,6 +11332,7 @@
       "name": "Willmar (WQDJ490)",
       "lat": 45.14972,
       "lon": -95.01639,
+      "county": "kandiyohi-county",
       "control_channels": [],
       "frequencies": [
         856962500,
@@ -11204,6 +11387,7 @@
       "name": "Windom (WQKR260)",
       "lat": 43.8475,
       "lon": -95.12194,
+      "county": "jackson-county",
       "control_channels": [],
       "frequencies": [
         852175000,
@@ -11231,6 +11415,7 @@
       "name": "Winger (WQLJ412)",
       "lat": 47.55786,
       "lon": -96.01711,
+      "county": "polk-county",
       "control_channels": [],
       "frequencies": [
         851962500,
@@ -11289,6 +11474,7 @@
       "name": "Woodbury (WQJP244)",
       "lat": 44.92861,
       "lon": -92.96917,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -11326,6 +11512,7 @@
       "name": "Woodbury (WQJP244, location 2)",
       "lat": 44.94786,
       "lon": -92.91478,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         851112500,
@@ -11363,6 +11550,7 @@
       "name": "Woodland (WQKA507)",
       "lat": 46.11611,
       "lon": -93.28861,
+      "county": "kanabec-county",
       "control_channels": [],
       "frequencies": [
         852450000,
@@ -11390,6 +11578,7 @@
       "name": "Worthington (WQKZ788)",
       "lat": 43.65222,
       "lon": -95.67508,
+      "county": "nobles-county",
       "control_channels": [],
       "frequencies": [
         852937500,
@@ -11446,6 +11635,7 @@
       "name": "Wykoff (WQHE600)",
       "lat": 43.65931,
       "lon": -92.29967,
+      "county": "fillmore-county",
       "control_channels": [],
       "frequencies": [
         856937500,
@@ -11499,6 +11689,7 @@
       "name": "Zimmerman (WQKG816)",
       "lat": 45.4165,
       "lon": -93.54539,
+      "county": "sherburne-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -11526,6 +11717,7 @@
       "name": "Zumbro Falls (WQHF462)",
       "lat": 44.25561,
       "lon": -92.43794,
+      "county": "wabasha-county",
       "control_channels": [],
       "frequencies": [
         851387500,

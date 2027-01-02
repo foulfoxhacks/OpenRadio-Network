@@ -31,6 +31,7 @@
       "name": "Abingdon (WQFA919)",
       "lat": 36.82967,
       "lon": -82.07917,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         152540000,
@@ -77,6 +78,7 @@
       "name": "Appomattox (WQOG986)",
       "lat": 37.36194,
       "lon": -78.86806,
+      "county": "appomattox-county",
       "control_channels": [],
       "frequencies": [
         851762500,
@@ -303,6 +305,7 @@
       "name": "Culpeper (WQOG986)",
       "lat": 38.49472,
       "lon": -77.92611,
+      "county": "culpeper-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -456,6 +459,7 @@
       "name": "Glen Allen (WQOG986)",
       "lat": 37.65414,
       "lon": -77.46061,
+      "county": "henrico-county",
       "control_channels": [],
       "frequencies": [
         851275000,
@@ -555,6 +559,7 @@
       "name": "Honaker (WQFA919)",
       "lat": 37.05261,
       "lon": -82.03569,
+      "county": "buchanan-county",
       "control_channels": [],
       "frequencies": [
         152690000,
@@ -630,6 +635,7 @@
       "name": "Jonesville (WQFA919)",
       "lat": 36.62864,
       "lon": -83.08822,
+      "county": "lee-county",
       "control_channels": [],
       "frequencies": [
         152060000,
@@ -724,6 +730,7 @@
       "name": "Luray (WPMP845)",
       "lat": 38.76206,
       "lon": -78.27472,
+      "county": "warren-county",
       "control_channels": [],
       "frequencies": [
         159007500,
@@ -793,6 +800,7 @@
       "name": "Mineral (WPMP794)",
       "lat": 37.80778,
       "lon": -77.86417,
+      "county": "louisa-county",
       "control_channels": [],
       "frequencies": [
         158842500,
@@ -863,6 +871,7 @@
       "name": "Norton (WQFA919)",
       "lat": 36.89778,
       "lon": -82.62056,
+      "county": "wise-county",
       "control_channels": [],
       "frequencies": [
         152030000,
@@ -888,6 +897,7 @@
       "name": "Oakwood (WQFA919)",
       "lat": 37.22511,
       "lon": -81.97069,
+      "county": "buchanan-county",
       "control_channels": [],
       "frequencies": [
         152720000,
@@ -911,6 +921,7 @@
       "name": "Richmond (WPMP844)",
       "lat": 37.50333,
       "lon": -77.54139,
+      "county": "richmond-city",
       "control_channels": [],
       "frequencies": [
         158992500,
@@ -935,6 +946,7 @@
       "name": "Roanoke (WQOG986)",
       "lat": 37.27764,
       "lon": -80.12781,
+      "county": "roanoke-city",
       "control_channels": [],
       "frequencies": [
         851687500,
@@ -1106,6 +1118,7 @@
       "name": "Warsaw (WPMP794)",
       "lat": 37.98069,
       "lon": -76.73808,
+      "county": "richmond-county",
       "control_channels": [],
       "frequencies": [
         158782500,
@@ -1228,6 +1241,7 @@
       "name": "Wytheville (WQOG986)",
       "lat": 36.94039,
       "lon": -80.99675,
+      "county": "wythe-county",
       "control_channels": [],
       "frequencies": [
         851587500,

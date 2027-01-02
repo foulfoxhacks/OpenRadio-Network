@@ -231,6 +231,7 @@
       "name": "Bismarck (WRHU775)",
       "lat": 46.82083,
       "lon": -100.7825,
+      "county": "burleigh-county",
       "control_channels": [],
       "frequencies": [
         852887500,
@@ -257,6 +258,7 @@
       "name": "Bismarck (WRHU775, location 2)",
       "lat": 46.83722,
       "lon": -100.6875,
+      "county": "burleigh-county",
       "control_channels": [],
       "frequencies": [
         852887500,
@@ -1538,6 +1540,7 @@
       "name": "Mandan (WRHU775)",
       "lat": 46.79708,
       "lon": -100.86903,
+      "county": "morton-county",
       "control_channels": [],
       "frequencies": [
         852887500,
@@ -1564,6 +1567,7 @@
       "name": "Mandan (WRHU775, location 2)",
       "lat": 46.85781,
       "lon": -100.9225,
+      "county": "morton-county",
       "control_channels": [],
       "frequencies": [
         852887500,

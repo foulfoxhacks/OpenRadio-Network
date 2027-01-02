@@ -115,6 +115,7 @@
       "name": "Center Lisle (WQPV652)",
       "lat": 42.34358,
       "lon": -76.11775,
+      "county": "tioga-county",
       "control_channels": [],
       "frequencies": [
         453400000,
@@ -383,6 +384,7 @@
       "name": "Sanford (WQPV652)",
       "lat": 42.12914,
       "lon": -75.4295,
+      "county": "broome-county",
       "control_channels": [],
       "frequencies": [
         453400000,
@@ -495,6 +497,7 @@
       "name": "Windsor (WQPV652)",
       "lat": 42.06203,
       "lon": -75.57,
+      "county": "broome-county",
       "control_channels": [],
       "frequencies": [
         453400000,

@@ -156,6 +156,7 @@
       "name": "Arlington Heights (WQRV326)",
       "lat": 42.07278,
       "lon": -87.95972,
+      "county": "cook-county",
       "control_channels": [],
       "frequencies": [
         852887500,
@@ -179,6 +180,7 @@
       "name": "Arlington Heights (WQRV326, location 2)",
       "lat": 42.13714,
       "lon": -87.98256,
+      "county": "cook-county",
       "control_channels": [],
       "frequencies": [
         852887500,
@@ -440,6 +442,7 @@
       "name": "Bethalto (WSHU474)",
       "lat": 38.88989,
       "lon": -90.06014,
+      "county": "madison-county",
       "control_channels": [],
       "frequencies": [
         851350000,
@@ -922,6 +925,7 @@
       "name": "Collinsville (WSHU474)",
       "lat": 38.67861,
       "lon": -90.02056,
+      "county": "madison-county",
       "control_channels": [],
       "frequencies": [
         851350000,
@@ -1478,6 +1482,7 @@
       "name": "Edwardsville (WSHU474)",
       "lat": 38.90306,
       "lon": -89.93917,
+      "county": "madison-county",
       "control_channels": [],
       "frequencies": [
         851350000,
@@ -1582,6 +1587,7 @@
       "name": "Elgin (WQSJ773)",
       "lat": 42.01389,
       "lon": -88.28528,
+      "county": "kane-county",
       "control_channels": [],
       "frequencies": [
         852412500,
@@ -1607,6 +1613,7 @@
       "name": "Elgin (WQSJ773, location 2)",
       "lat": 42.01422,
       "lon": -88.33467,
+      "county": "kane-county",
       "control_channels": [],
       "frequencies": [
         852412500,
@@ -1632,6 +1639,7 @@
       "name": "Elgin (WQSJ773, location 3)",
       "lat": 42.02622,
       "lon": -88.23561,
+      "county": "cook-county",
       "control_channels": [],
       "frequencies": [
         852412500,
@@ -1717,6 +1725,7 @@
       "name": "Elk Grove (WQRV326)",
       "lat": 42.00364,
       "lon": -87.95808,
+      "county": "cook-county",
       "control_channels": [],
       "frequencies": [
         852887500,
@@ -2330,6 +2339,7 @@
       "name": "Highland (WSHU474)",
       "lat": 38.73553,
       "lon": -89.69478,
+      "county": "madison-county",
       "control_channels": [],
       "frequencies": [
         851350000,
@@ -2379,6 +2389,7 @@
       "name": "Hoffman Estates (WQRV326)",
       "lat": 42.06531,
       "lon": -88.14758,
+      "county": "cook-county",
       "control_channels": [],
       "frequencies": [
         852887500,
@@ -2428,6 +2439,7 @@
       "name": "Illiopolis (WSCG348)",
       "lat": 39.84578,
       "lon": -89.29303,
+      "county": "sangamon-county",
       "control_channels": [],
       "frequencies": [
         851312500,
@@ -3020,6 +3032,7 @@
       "name": "Maroa (WSCG348)",
       "lat": 40.04886,
       "lon": -89.08533,
+      "county": "macon-county",
       "control_channels": [],
       "frequencies": [
         851312500,
@@ -3462,6 +3475,7 @@
       "name": "Moweaqua (WSCG348)",
       "lat": 39.66028,
       "lon": -88.96594,
+      "county": "macon-county",
       "control_channels": [],
       "frequencies": [
         851312500,
@@ -3807,6 +3821,7 @@
       "name": "Palatine (WQRV326)",
       "lat": 42.12028,
       "lon": -88.04944,
+      "county": "cook-county",
       "control_channels": [],
       "frequencies": [
         852887500,

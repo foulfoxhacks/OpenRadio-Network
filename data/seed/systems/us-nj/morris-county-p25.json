@@ -143,6 +143,7 @@
       "name": "Chester Township (WQXD784)",
       "lat": 40.73375,
       "lon": -74.68844,
+      "county": "morris-county",
       "control_channels": [],
       "frequencies": [
         769281250,
@@ -264,6 +265,7 @@
       "name": "Livingston (WPWH261)",
       "lat": 40.80947,
       "lon": -74.32636,
+      "county": "essex-county",
       "control_channels": [],
       "frequencies": [
         477475000,
@@ -307,6 +309,7 @@
       "name": "Long Valley (WPWH261)",
       "lat": 40.78039,
       "lon": -74.81739,
+      "county": "morris-county",
       "control_channels": [],
       "frequencies": [
         477475000,
@@ -532,6 +535,7 @@
       "name": "Netcong (WQXD784)",
       "lat": 40.88722,
       "lon": -74.69833,
+      "county": "morris-county",
       "control_channels": [],
       "frequencies": [
         769281250,
@@ -653,6 +657,7 @@
       "name": "Warren (WQXD784)",
       "lat": 40.64744,
       "lon": -74.50436,
+      "county": "somerset-county",
       "control_channels": [],
       "frequencies": [
         769281250,

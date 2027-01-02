@@ -196,6 +196,7 @@
       "name": "Attica (WQBJ565)",
       "lat": 40.28253,
       "lon": -87.22194,
+      "county": "fountain-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -334,6 +335,7 @@
       "name": "Bedford (WQHB746)",
       "lat": 38.92817,
       "lon": -86.53811,
+      "county": "lawrence-county",
       "control_channels": [],
       "frequencies": [
         851675000,
@@ -361,6 +363,7 @@
       "name": "Birdseye (WQUS797)",
       "lat": 38.2935,
       "lon": -86.71336,
+      "county": "dubois-county",
       "control_channels": [],
       "frequencies": [
         851062500,
@@ -816,6 +819,7 @@
       "name": "Claypool (WQAC431)",
       "lat": 41.13889,
       "lon": -85.89194,
+      "county": "kosciusko-county",
       "control_channels": [],
       "frequencies": [
         851875000,
@@ -903,6 +907,7 @@
       "name": "Columbia City (WQAS981)",
       "lat": 41.15569,
       "lon": -85.47131,
+      "county": "whitley-county",
       "control_channels": [],
       "frequencies": [
         851212500,
@@ -990,6 +995,7 @@
       "name": "Covington (WQAC220)",
       "lat": 40.13614,
       "lon": -87.39778,
+      "county": "fountain-county",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -1191,6 +1197,7 @@
       "name": "Elizabeth (WRCJ231)",
       "lat": 38.17361,
       "lon": -85.91389,
+      "county": "harrison-county",
       "control_channels": [],
       "frequencies": [
         770031250,
@@ -1525,6 +1532,7 @@
       "name": "Franklin (WPUQ786)",
       "lat": 39.47722,
       "lon": -86.07611,
+      "county": "johnson-county",
       "control_channels": [],
       "frequencies": [
         851650000,
@@ -1648,6 +1656,7 @@
       "name": "Geetingsville (WQAC220)",
       "lat": 40.41583,
       "lon": -86.46556,
+      "county": "clinton-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -1675,6 +1684,7 @@
       "name": "Georgetown (WRCJ231)",
       "lat": 38.27886,
       "lon": -85.95653,
+      "county": "floyd-county",
       "control_channels": [],
       "frequencies": [
         769118750,
@@ -1883,6 +1893,7 @@
       "name": "Greensburg (WQDF992)",
       "lat": 39.31514,
       "lon": -85.48742,
+      "county": "decatur-county",
       "control_channels": [],
       "frequencies": [
         851412500,
@@ -1910,6 +1921,7 @@
       "name": "Greenwood (WNXG591)",
       "lat": 39.61553,
       "lon": -86.15664,
+      "county": "johnson-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -2028,6 +2040,7 @@
       "name": "Hartford City (WQEE661)",
       "lat": 40.42633,
       "lon": -85.36953,
+      "county": "blackford-county",
       "control_channels": [],
       "frequencies": [
         852037500,
@@ -2176,6 +2189,7 @@
       "name": "Huntington (WQAS981)",
       "lat": 40.91639,
       "lon": -85.45639,
+      "county": "huntington-county",
       "control_channels": [],
       "frequencies": [
         851012500,
@@ -2236,6 +2250,7 @@
       "name": "Indianapolis (WNXG591)",
       "lat": 39.79778,
       "lon": -86.01833,
+      "county": "marion-county",
       "control_channels": [],
       "frequencies": [
         851975000,
@@ -2468,6 +2483,7 @@
       "name": "Kokomo (WQBJ565)",
       "lat": 40.47286,
       "lon": -86.16369,
+      "county": "howard-county",
       "control_channels": [],
       "frequencies": [
         851862500,
@@ -2964,6 +2980,7 @@
       "name": "Marion (WQEE661)",
       "lat": 40.61553,
       "lon": -85.64647,
+      "county": "grant-county",
       "control_channels": [],
       "frequencies": [
         851137500,
@@ -2993,6 +3010,7 @@
       "name": "Marshall (WQAC220)",
       "lat": 39.92111,
       "lon": -87.15444,
+      "county": "parke-county",
       "control_channels": [],
       "frequencies": [
         851887500,
@@ -3347,6 +3365,7 @@
       "name": "Mooresville (WPUQ786)",
       "lat": 39.58028,
       "lon": -86.42083,
+      "county": "morgan-county",
       "control_channels": [],
       "frequencies": [
         851325000,
@@ -3759,6 +3778,7 @@
       "name": "North Madison (WPJP476)",
       "lat": 38.76083,
       "lon": -85.41056,
+      "county": "jefferson-county",
       "control_channels": [],
       "frequencies": [
         853862500,
@@ -4042,6 +4062,7 @@
       "name": "Peppertown (WPUQ786)",
       "lat": 39.39611,
       "lon": -85.17306,
+      "county": "franklin-county",
       "control_channels": [],
       "frequencies": [
         851862500,
@@ -4069,6 +4090,7 @@
       "name": "Peru (WQAC431)",
       "lat": 40.78056,
       "lon": -86.085,
+      "county": "miami-county",
       "control_channels": [],
       "frequencies": [
         851375000,
@@ -4414,6 +4436,7 @@
       "name": "Rochester (WQBH644)",
       "lat": 41.02528,
       "lon": -86.22528,
+      "county": "fulton-county",
       "control_channels": [],
       "frequencies": [
         851400000,
@@ -4552,6 +4575,7 @@
       "name": "Rushville (WQDF992)",
       "lat": 39.61972,
       "lon": -85.40664,
+      "county": "rush-county",
       "control_channels": [],
       "frequencies": [
         851487500,
@@ -4805,6 +4829,7 @@
       "name": "Solsbury (WQHB746)",
       "lat": 39.05281,
       "lon": -86.70853,
+      "county": "greene-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -5206,6 +5231,7 @@
       "name": "Versailles (WPUQ786)",
       "lat": 39.06194,
       "lon": -85.25528,
+      "county": "ripley-county",
       "control_channels": [],
       "frequencies": [
         851425000,
@@ -5285,6 +5311,7 @@
       "name": "Wabash (WQBH644)",
       "lat": 40.82053,
       "lon": -85.80247,
+      "county": "wabash-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -5371,6 +5398,7 @@
       "name": "West Lafayette (WQAC220)",
       "lat": 40.50306,
       "lon": -86.86722,
+      "county": "tippecanoe-county",
       "control_channels": [],
       "frequencies": [
         851387500,
@@ -5481,6 +5509,7 @@
       "name": "Winslow (WQFA384)",
       "lat": 38.32806,
       "lon": -87.18486,
+      "county": "pike-county",
       "control_channels": [],
       "frequencies": [
         851262500,

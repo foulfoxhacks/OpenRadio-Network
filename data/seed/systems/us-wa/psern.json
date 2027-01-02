@@ -31,6 +31,7 @@
       "name": "Auburn (WRER496)",
       "lat": 47.27931,
       "lon": -122.16575,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -68,6 +69,7 @@
       "name": "Auburn (WRER496, location 2)",
       "lat": 47.29858,
       "lon": -122.09997,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -257,6 +259,7 @@
       "name": "Deep Creek (WRCJ800)",
       "lat": 47.67611,
       "lon": -121.69056,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851062500,
@@ -294,6 +297,7 @@
       "name": "Duvall (WRCJ800)",
       "lat": 47.70656,
       "lon": -121.81714,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851062500,
@@ -369,6 +373,7 @@
       "name": "Enumclaw (WRES253)",
       "lat": 47.16869,
       "lon": -121.74558,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         854087500,
@@ -396,6 +401,7 @@
       "name": "Enumclaw (WRES253, location 2)",
       "lat": 47.20403,
       "lon": -121.79544,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         854087500,
@@ -423,6 +429,7 @@
       "name": "Federal Way (WRER496)",
       "lat": 47.27789,
       "lon": -122.2915,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -460,6 +467,7 @@
       "name": "Greenwater (WRES253)",
       "lat": 47.14078,
       "lon": -121.62639,
+      "county": "pierce-county",
       "control_channels": [],
       "frequencies": [
         854087500,
@@ -487,6 +495,7 @@
       "name": "Indianola (WRAT815)",
       "lat": 47.75975,
       "lon": -122.51767,
+      "county": "kitsap-county",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -714,6 +723,7 @@
       "name": "Kent (WRER496)",
       "lat": 47.36383,
       "lon": -122.29036,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -827,6 +837,7 @@
       "name": "Monroe (WRCJ800)",
       "lat": 47.81567,
       "lon": -121.92542,
+      "county": "snohomish-county",
       "control_channels": [],
       "frequencies": [
         851062500,
@@ -1014,6 +1025,7 @@
       "name": "Port Orchard (WRER230)",
       "lat": 47.47711,
       "lon": -122.53467,
+      "county": "kitsap-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -1089,6 +1101,7 @@
       "name": "Renton (WRER230)",
       "lat": 47.47461,
       "lon": -122.20483,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -1126,6 +1139,7 @@
       "name": "Seattle (WRER496)",
       "lat": 47.43244,
       "lon": -122.33336,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -1201,6 +1215,7 @@
       "name": "Seattle (WRER230)",
       "lat": 47.49236,
       "lon": -122.24878,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -1238,6 +1253,7 @@
       "name": "Seattle (WRAT815)",
       "lat": 47.54053,
       "lon": -122.37833,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -1465,6 +1481,7 @@
       "name": "Seattle (WRAT815, location 2)",
       "lat": 47.61583,
       "lon": -122.30889,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -1502,6 +1519,7 @@
       "name": "Seattle (WRAT815, location 3)",
       "lat": 47.63167,
       "lon": -122.35083,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -1539,6 +1557,7 @@
       "name": "Seattle (WRAT815, location 4)",
       "lat": 47.69122,
       "lon": -122.31736,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -1614,6 +1633,7 @@
       "name": "Seattle (WRAT815, location 5)",
       "lat": 47.76806,
       "lon": -122.35306,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851362500,
@@ -1847,6 +1867,7 @@
       "name": "Tacoma (WRER496)",
       "lat": 47.30461,
       "lon": -122.41189,
+      "county": "pierce-county",
       "control_channels": [],
       "frequencies": [
         851162500,
@@ -1884,6 +1905,7 @@
       "name": "Vashon Island (WRER230)",
       "lat": 47.435,
       "lon": -122.46764,
+      "county": "king-county",
       "control_channels": [],
       "frequencies": [
         851162500,

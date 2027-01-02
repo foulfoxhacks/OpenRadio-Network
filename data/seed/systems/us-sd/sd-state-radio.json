@@ -655,6 +655,7 @@
       "name": "Hot Springs (WPWF903)",
       "lat": 43.44192,
       "lon": -103.45361,
+      "county": "fall-river-county",
       "control_channels": [],
       "frequencies": [
         155572500,

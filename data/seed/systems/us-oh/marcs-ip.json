@@ -239,6 +239,7 @@
       "name": "Akron (WQTQ997)",
       "lat": 40.955,
       "lon": -81.52917,
+      "county": "summit-county",
       "control_channels": [],
       "frequencies": [
         852475000,
@@ -516,6 +517,7 @@
       "name": "Antioch (WQRI547)",
       "lat": 39.61742,
       "lon": -80.95989,
+      "county": "monroe-county",
       "control_channels": [],
       "frequencies": [
         771306250,
@@ -1314,6 +1316,7 @@
       "name": "Brunswick (WQNB583)",
       "lat": 41.27092,
       "lon": -81.84044,
+      "county": "medina-county",
       "control_channels": [],
       "frequencies": [
         769256250,
@@ -2048,6 +2051,7 @@
       "name": "Chesterhill (WQRI435)",
       "lat": 39.42758,
       "lon": -81.87442,
+      "county": "athens-county",
       "control_channels": [],
       "frequencies": [
         771306250,
@@ -2333,6 +2337,7 @@
       "name": "College Corner (WQTQ997)",
       "lat": 39.5575,
       "lon": -84.79333,
+      "county": "butler-county",
       "control_channels": [],
       "frequencies": [
         851875000
@@ -2971,6 +2976,7 @@
       "name": "Dayton (WPBE603)",
       "lat": 39.7245,
       "lon": -84.25467,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         851062500,
@@ -3056,6 +3062,7 @@
       "name": "Dayton (WPBE603, location 2)",
       "lat": 39.76083,
       "lon": -84.19111,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         851062500,
@@ -3349,6 +3356,7 @@
       "name": "Dillonvalle (WSLK381)",
       "lat": 40.20858,
       "lon": -80.79136,
+      "county": "jefferson-county",
       "control_channels": [],
       "frequencies": [
         851862500,
@@ -3562,6 +3570,7 @@
       "name": "East Springfield (WSLK381)",
       "lat": 40.48583,
       "lon": -80.87139,
+      "county": "jefferson-county",
       "control_channels": [],
       "frequencies": [
         851862500,
@@ -4430,6 +4439,7 @@
       "name": "Huber Heights (WPCW679)",
       "lat": 39.86986,
       "lon": -84.1155,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         851175000,
@@ -4685,6 +4695,7 @@
       "name": "Knoxville (WSLK381)",
       "lat": 40.49111,
       "lon": -80.67361,
+      "county": "jefferson-county",
       "control_channels": [],
       "frequencies": [
         851862500,
@@ -5077,6 +5088,7 @@
       "name": "London (WQQH916)",
       "lat": 39.87944,
       "lon": -83.495,
+      "county": "madison-county",
       "control_channels": [],
       "frequencies": [
         769806250,
@@ -6213,6 +6225,7 @@
       "name": "New Castle (WQTQ997)",
       "lat": 40.33194,
       "lon": -82.13978,
+      "county": "coshocton-county",
       "control_channels": [],
       "frequencies": [
         851662500,
@@ -7383,6 +7396,7 @@
       "name": "Richfield (WQNB583)",
       "lat": 41.26306,
       "lon": -81.61333,
+      "county": "summit-county",
       "control_channels": [],
       "frequencies": [
         769256250,
@@ -8010,6 +8024,7 @@
       "name": "Steubenville (WSLK381)",
       "lat": 40.35167,
       "lon": -80.65611,
+      "county": "jefferson-county",
       "control_channels": [],
       "frequencies": [
         851862500,
@@ -8324,6 +8339,7 @@
       "name": "Troy (WQTT580)",
       "lat": 40.0195,
       "lon": -84.24886,
+      "county": "miami-county",
       "control_channels": [],
       "frequencies": [
         852837500,
@@ -8622,6 +8638,7 @@
       "name": "Washington (WQQH916)",
       "lat": 39.51764,
       "lon": -83.41786,
+      "county": "fayette-county",
       "control_channels": [],
       "frequencies": [
         770506250,

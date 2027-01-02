@@ -41,6 +41,7 @@
       "name": "Alamo (WROI765)",
       "lat": 37.25275,
       "lon": -115.00372,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         854662500
@@ -63,6 +64,7 @@
       "name": "Alamo (WNZB252)",
       "lat": 37.33914,
       "lon": -115.26003,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         856712500,
@@ -88,6 +90,7 @@
       "name": "Alamo (WRHZ741)",
       "lat": 37.36925,
       "lon": -115.15944,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         854112500,
@@ -113,6 +116,7 @@
       "name": "Alamo (WRHZ741, location 2)",
       "lat": 37.60128,
       "lon": -115.64111,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         854212500,
@@ -268,6 +272,7 @@
       "name": "Battle Mountain (WRQD249)",
       "lat": 40.19361,
       "lon": -117.41097,
+      "county": "lander-county",
       "control_channels": [],
       "frequencies": [
         853862500
@@ -347,6 +352,7 @@
       "name": "Beatty (WPKB391)",
       "lat": 37.00903,
       "lon": -116.7925,
+      "county": "nye-county",
       "control_channels": [],
       "frequencies": [
         856262500,
@@ -512,6 +518,7 @@
       "name": "Carson City (WQCM682)",
       "lat": 39.26178,
       "lon": -119.70528,
+      "county": "washoe-county",
       "control_channels": [],
       "frequencies": [
         851550000,
@@ -569,6 +576,7 @@
       "name": "Coyote Springs (WQLP425)",
       "lat": 36.81056,
       "lon": -114.95628,
+      "county": "clark-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -676,6 +684,7 @@
       "name": "Dayton (WPBS788)",
       "lat": 39.19714,
       "lon": -119.48156,
+      "county": "lyon-county",
       "control_channels": [],
       "frequencies": [
         856712500,
@@ -727,6 +736,7 @@
       "name": "Denio (WPTR307)",
       "lat": 41.88683,
       "lon": -118.41014,
+      "county": "humboldt-county",
       "control_channels": [],
       "frequencies": [
         856262500,
@@ -782,6 +792,7 @@
       "name": "Ely (WPTR307)",
       "lat": 39.16353,
       "lon": -114.61417,
+      "county": "white-pine-county",
       "control_channels": [],
       "frequencies": [
         854712500,
@@ -808,6 +819,7 @@
       "name": "Ely (WPQZ715)",
       "lat": 39.26725,
       "lon": -114.89417,
+      "county": "white-pine-county",
       "control_channels": [],
       "frequencies": [
         855962500,
@@ -889,6 +901,7 @@
       "name": "Eureka (WPTR307)",
       "lat": 39.44964,
       "lon": -115.9845,
+      "county": "eureka-county",
       "control_channels": [],
       "frequencies": [
         856062500,
@@ -916,6 +929,7 @@
       "name": "Fallon (WPQZ376)",
       "lat": 39.22464,
       "lon": -118.15236,
+      "county": "churchill-county",
       "control_channels": [],
       "frequencies": [
         854012500,
@@ -970,6 +984,7 @@
       "name": "Glenbrook (WQKV372)",
       "lat": 39.09589,
       "lon": -119.91053,
+      "county": "douglas-county",
       "control_channels": [],
       "frequencies": [
         851212500,
@@ -998,6 +1013,7 @@
       "name": "Golconda (WPQD805)",
       "lat": 40.93992,
       "lon": -117.39428,
+      "county": "humboldt-county",
       "control_channels": [],
       "frequencies": [
         851437500,
@@ -1055,6 +1071,7 @@
       "name": "Hawthorne (WPQZ376)",
       "lat": 38.50936,
       "lon": -118.43597,
+      "county": "mineral-county",
       "control_channels": [],
       "frequencies": [
         854112500,
@@ -1083,6 +1100,7 @@
       "name": "Hiko (WRHZ744)",
       "lat": 37.52983,
       "lon": -115.21939,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         854037500,
@@ -1108,6 +1126,7 @@
       "name": "Hiko (WRHZ741)",
       "lat": 37.64489,
       "lon": -115.40139,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         854087500,
@@ -1161,6 +1180,7 @@
       "name": "Indian Springs (WRJR655)",
       "lat": 36.57081,
       "lon": -115.67139,
+      "county": "clark-county",
       "control_channels": [],
       "frequencies": [
         854362500,
@@ -1613,6 +1633,7 @@
       "name": "Lida (WPBS788)",
       "lat": 37.46214,
       "lon": -117.57331,
+      "county": "esmeralda-county",
       "control_channels": [],
       "frequencies": [
         855962500,
@@ -1640,6 +1661,7 @@
       "name": "Lovelock (WPQZ376)",
       "lat": 40.10686,
       "lon": -118.74294,
+      "county": "pershing-county",
       "control_channels": [],
       "frequencies": [
         858212500,
@@ -1665,6 +1687,7 @@
       "name": "Lovelock (WPQZ376, location 2)",
       "lat": 40.118,
       "lon": -118.72753,
+      "county": "pershing-county",
       "control_channels": [],
       "frequencies": [
         853812500,
@@ -1692,6 +1715,7 @@
       "name": "Lund (WRHZ744)",
       "lat": 37.94833,
       "lon": -114.97947,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         856087500,
@@ -1830,6 +1854,7 @@
       "name": "Mesquite (WQKV372)",
       "lat": 36.77233,
       "lon": -114.07833,
+      "county": "clark-county",
       "control_channels": [],
       "frequencies": [
         851087500,
@@ -1887,6 +1912,7 @@
       "name": "Mina (WPKB391)",
       "lat": 38.34297,
       "lon": -117.97372,
+      "county": "mineral-county",
       "control_channels": [],
       "frequencies": [
         854437500,
@@ -2001,6 +2027,7 @@
       "name": "Nixon (WPQZ376)",
       "lat": 39.76019,
       "lon": -119.46739,
+      "county": "washoe-county",
       "control_channels": [],
       "frequencies": [
         855737500,
@@ -2062,6 +2089,7 @@
       "name": "North Las Vegas (WNZB252)",
       "lat": 36.33386,
       "lon": -114.975,
+      "county": "clark-county",
       "control_channels": [],
       "frequencies": [
         854862500,
@@ -2288,6 +2316,7 @@
       "name": "Pioche (WRJR654)",
       "lat": 37.89386,
       "lon": -114.57861,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         854137500,
@@ -2314,6 +2343,7 @@
       "name": "Pioche (WRHZ744)",
       "lat": 38.23831,
       "lon": -114.38167,
+      "county": "lincoln-county",
       "control_channels": [],
       "frequencies": [
         856212500,
@@ -2395,6 +2425,7 @@
       "name": "Round Maountain (WPKB391)",
       "lat": 38.75244,
       "lon": -116.93397,
+      "county": "nye-county",
       "control_channels": [],
       "frequencies": [
         856712500,
@@ -2419,6 +2450,7 @@
       "name": "Schurz (WRNW882)",
       "lat": 39.04992,
       "lon": -118.79228,
+      "county": "mineral-county",
       "control_channels": [],
       "frequencies": [
         851062500,
@@ -2599,6 +2631,7 @@
       "name": "Tonopah (WPKB391)",
       "lat": 38.05161,
       "lon": -117.22592,
+      "county": "nye-county",
       "control_channels": [],
       "frequencies": [
         856737500,
@@ -2685,6 +2718,7 @@
       "name": "Warm Springs (WPKB391)",
       "lat": 38.19189,
       "lon": -116.41839,
+      "county": "nye-county",
       "control_channels": [],
       "frequencies": [
         856012500,
@@ -2883,6 +2917,7 @@
       "name": "Yerington (WPKJ526)",
       "lat": 38.68406,
       "lon": -119.18614,
+      "county": "lyon-county",
       "control_channels": [],
       "frequencies": [
         856437500,

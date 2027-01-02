@@ -74,6 +74,7 @@
       "name": "Government Camp (WQVA854)",
       "lat": 45.28231,
       "lon": -121.70958,
+      "county": "clackamas-county",
       "control_channels": [],
       "frequencies": [
         772381250
@@ -96,6 +97,7 @@
       "name": "Government Camp (WQVA854, location 2)",
       "lat": 45.33308,
       "lon": -121.7145,
+      "county": "clackamas-county",
       "control_channels": [],
       "frequencies": [
         771706250,
@@ -216,6 +218,7 @@
       "name": "Parkdale (WQVA854)",
       "lat": 45.57936,
       "lon": -121.59722,
+      "county": "hood-river-county",
       "control_channels": [],
       "frequencies": [
         771293750
@@ -264,6 +267,7 @@
       "name": "Tygh Valley (WQVB950)",
       "lat": 45.29897,
       "lon": -121.09122,
+      "county": "wasco-county",
       "control_channels": [],
       "frequencies": [
         771918750

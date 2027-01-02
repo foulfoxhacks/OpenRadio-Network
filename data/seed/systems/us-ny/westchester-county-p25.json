@@ -198,6 +198,7 @@
       "name": "Montrose (WREA947)",
       "lat": 41.24094,
       "lon": -73.93125,
+      "county": "westchester-county",
       "control_channels": [],
       "frequencies": [
         470325000,
@@ -225,6 +226,7 @@
       "name": "New York (KVN918)",
       "lat": 40.75567,
       "lon": -73.97486,
+      "county": "new-york-county",
       "control_channels": [],
       "frequencies": [
         478312500
@@ -294,6 +296,7 @@
       "name": "North Salem (WREA947)",
       "lat": 41.34964,
       "lon": -73.65533,
+      "county": "westchester-county",
       "control_channels": [],
       "frequencies": [
         470325000,
@@ -415,6 +418,7 @@
       "name": "Philipstown (WREA947)",
       "lat": 41.33833,
       "lon": -73.89417,
+      "county": "putnam-county",
       "control_channels": [],
       "frequencies": [
         470325000,
@@ -596,6 +600,7 @@
       "name": "White Plains (WREA950)",
       "lat": 41.02992,
       "lon": -73.76961,
+      "county": "westchester-county",
       "control_channels": [],
       "frequencies": [
         470200000,
@@ -627,6 +632,7 @@
       "name": "White Plains (WREA950, location 2)",
       "lat": 41.06319,
       "lon": -73.71167,
+      "county": "westchester-county",
       "control_channels": [],
       "frequencies": [
         470200000,

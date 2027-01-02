@@ -154,6 +154,7 @@
       "name": "Allendale (WQZT749)",
       "lat": 43.00111,
       "lon": -85.95972,
+      "county": "ottawa-county",
       "control_channels": [],
       "frequencies": [
         771006250,
@@ -336,6 +337,7 @@
       "name": "Alto (WREN773)",
       "lat": 42.85119,
       "lon": -85.37789,
+      "county": "kent-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -1386,6 +1388,7 @@
       "name": "Bryon Center (WREN773)",
       "lat": 42.79636,
       "lon": -85.64561,
+      "county": "kent-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -2128,6 +2131,7 @@
       "name": "Conklin (WQZT749)",
       "lat": 43.12758,
       "lon": -85.87586,
+      "county": "ottawa-county",
       "control_channels": [],
       "frequencies": [
         771006250,
@@ -2428,6 +2432,7 @@
       "name": "Detroit (WQCF332)",
       "lat": 42.27575,
       "lon": -83.15664,
+      "county": "wayne-county",
       "control_channels": [],
       "frequencies": [
         853437500,
@@ -2451,6 +2456,7 @@
       "name": "Detroit (WQCF332, location 2)",
       "lat": 42.31656,
       "lon": -83.11019,
+      "county": "wayne-county",
       "control_channels": [],
       "frequencies": [
         853437500,
@@ -2522,6 +2528,7 @@
       "name": "Detroit (WQCF332, location 3)",
       "lat": 42.3465,
       "lon": -83.09322,
+      "county": "wayne-county",
       "control_channels": [],
       "frequencies": [
         853437500,
@@ -2617,6 +2624,7 @@
       "name": "Detroit (WQCF332, location 4)",
       "lat": 42.42139,
       "lon": -83.11389,
+      "county": "wayne-county",
       "control_channels": [],
       "frequencies": [
         853437500,
@@ -2784,6 +2792,7 @@
       "name": "Dundee (WQBM334)",
       "lat": 41.96889,
       "lon": -83.58139,
+      "county": "monroe-county",
       "control_channels": [],
       "frequencies": [
         851050000,
@@ -3715,6 +3724,7 @@
       "name": "Grand Haven (WQZT749)",
       "lat": 43.056,
       "lon": -86.23725,
+      "county": "ottawa-county",
       "control_channels": [],
       "frequencies": [
         771006250,
@@ -3772,6 +3782,7 @@
       "name": "Grand Rapids (WREN773)",
       "lat": 42.93108,
       "lon": -85.59986,
+      "county": "kent-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -3807,6 +3818,7 @@
       "name": "Grand Rapids (WREN773, location 2)",
       "lat": 42.96122,
       "lon": -85.70683,
+      "county": "kent-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -4317,6 +4329,7 @@
       "name": "Holland (WQZT749)",
       "lat": 42.755,
       "lon": -86.08603,
+      "county": "allegan-county",
       "control_channels": [],
       "frequencies": [
         771006250,
@@ -4348,6 +4361,7 @@
       "name": "Holland (WQZT749, location 2)",
       "lat": 42.80781,
       "lon": -86.11533,
+      "county": "ottawa-county",
       "control_channels": [],
       "frequencies": [
         771006250,
@@ -4686,6 +4700,7 @@
       "name": "Huntington Woods (WQCF332)",
       "lat": 42.47503,
       "lon": -83.16317,
+      "county": "oakland-county",
       "control_channels": [],
       "frequencies": [
         853437500,
@@ -5717,6 +5732,7 @@
       "name": "Lowell (WREN773)",
       "lat": 42.95039,
       "lon": -85.38936,
+      "county": "kent-county",
       "control_channels": [],
       "frequencies": [
         851150000,
@@ -6392,6 +6408,7 @@
       "name": "Monroe (WQBM334)",
       "lat": 41.89375,
       "lon": -83.39533,
+      "county": "monroe-county",
       "control_channels": [],
       "frequencies": [
         851050000,
@@ -6867,6 +6884,7 @@
       "name": "Newport (WQBM334)",
       "lat": 42.01553,
       "lon": -83.29969,
+      "county": "monroe-county",
       "control_channels": [],
       "frequencies": [
         851050000,
@@ -7110,6 +7128,7 @@
       "name": "Ottawa Lake (WQBM334)",
       "lat": 41.73483,
       "lon": -83.74808,
+      "county": "monroe-county",
       "control_channels": [],
       "frequencies": [
         851050000,
@@ -9750,6 +9769,7 @@
       "name": "West Olive (WQZT749)",
       "lat": 42.93889,
       "lon": -86.08694,
+      "county": "ottawa-county",
       "control_channels": [],
       "frequencies": [
         771006250,

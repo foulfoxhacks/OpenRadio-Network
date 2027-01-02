@@ -265,6 +265,7 @@
       "name": "Fulton (WQRB480)",
       "lat": 39.77083,
       "lon": -76.24,
+      "county": "lancaster-county",
       "control_channels": [],
       "frequencies": [
         476462500,
@@ -573,6 +574,7 @@
       "name": "Marietta (WQRB480)",
       "lat": 40.07139,
       "lon": -76.64389,
+      "county": "lancaster-county",
       "control_channels": [],
       "frequencies": [
         478075000,
@@ -887,6 +889,7 @@
       "name": "Truce (WQRB480)",
       "lat": 39.89211,
       "lon": -76.23778,
+      "county": "lancaster-county",
       "control_channels": [],
       "frequencies": [
         476462500,

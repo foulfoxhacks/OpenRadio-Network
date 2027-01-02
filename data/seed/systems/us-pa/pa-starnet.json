@@ -56,6 +56,7 @@
       "name": "Allentown (WQOE238)",
       "lat": 40.57503,
       "lon": -75.51225,
+      "county": "lehigh-county",
       "control_channels": [],
       "frequencies": [
         852337500,
@@ -153,6 +154,7 @@
       "name": "Bally (WQOE333)",
       "lat": 40.42944,
       "lon": -75.59528,
+      "county": "berks-county",
       "control_channels": [],
       "frequencies": [
         851937500,
@@ -226,6 +228,7 @@
       "name": "Belleville (WQWD726)",
       "lat": 40.65672,
       "lon": -77.72028,
+      "county": "mifflin-county",
       "control_channels": [],
       "frequencies": [
         154205000,
@@ -249,6 +252,7 @@
       "name": "Benton (WQUS874)",
       "lat": 41.31422,
       "lon": -76.35039,
+      "county": "sullivan-county",
       "control_channels": [],
       "frequencies": [
         852887500
@@ -271,6 +275,7 @@
       "name": "Biglerville (WRAD754)",
       "lat": 39.98861,
       "lon": -77.40417,
+      "county": "adams-county",
       "control_channels": [],
       "frequencies": [
         854412500,
@@ -322,6 +327,7 @@
       "name": "Blooming Grove (WQWQ419)",
       "lat": 41.33867,
       "lon": -75.051,
+      "county": "pike-county",
       "control_channels": [],
       "frequencies": [
         851337500
@@ -395,6 +401,7 @@
       "name": "Bowmansville (WQOE458)",
       "lat": 40.21036,
       "lon": -76.04106,
+      "county": "lancaster-county",
       "control_channels": [],
       "frequencies": [
         852225000,
@@ -444,6 +451,7 @@
       "name": "Brandamore (WQOE339)",
       "lat": 40.03869,
       "lon": -75.84694,
+      "county": "chester-county",
       "control_channels": [],
       "frequencies": [
         853850000
@@ -466,6 +474,7 @@
       "name": "Broomall (WQOE458)",
       "lat": 39.97678,
       "lon": -75.33978,
+      "county": "delaware-county",
       "control_channels": [],
       "frequencies": [
         851187500
@@ -517,6 +526,7 @@
       "name": "Canonsburg (WRJN963)",
       "lat": 40.23486,
       "lon": -80.18833,
+      "county": "washington-county",
       "control_channels": [],
       "frequencies": [
         855312500,
@@ -541,6 +551,7 @@
       "name": "Canton (WQOE340)",
       "lat": 41.64761,
       "lon": -76.70231,
+      "county": "bradford-county",
       "control_channels": [],
       "frequencies": [
         852675000
@@ -586,6 +597,7 @@
       "name": "Carbondale (WQOF628)",
       "lat": 41.54478,
       "lon": -75.46092,
+      "county": "lackawanna-county",
       "control_channels": [],
       "frequencies": [
         853287500
@@ -681,6 +693,7 @@
       "name": "Clarks Summit (WQUS874)",
       "lat": 41.42014,
       "lon": -75.80025,
+      "county": "lackawanna-county",
       "control_channels": [],
       "frequencies": [
         852300000
@@ -753,6 +766,7 @@
       "name": "Coatsville (WQOE339)",
       "lat": 39.93569,
       "lon": -75.79786,
+      "county": "chester-county",
       "control_channels": [],
       "frequencies": [
         853037500
@@ -997,6 +1011,7 @@
       "name": "Drumore (WQOE758)",
       "lat": 39.77083,
       "lon": -76.24,
+      "county": "lancaster-county",
       "control_channels": [],
       "frequencies": [
         852475000
@@ -1019,6 +1034,7 @@
       "name": "Edinboro (WRAM426)",
       "lat": 41.88256,
       "lon": -80.19033,
+      "county": "erie-county",
       "control_channels": [],
       "frequencies": [
         851450000,
@@ -1068,6 +1084,7 @@
       "name": "Elverson (WRAD370)",
       "lat": 40.20139,
       "lon": -75.81303,
+      "county": "berks-county",
       "control_channels": [],
       "frequencies": [
         854462500,
@@ -1092,6 +1109,7 @@
       "name": "Emmus (WRAL448)",
       "lat": 40.51953,
       "lon": -75.48883,
+      "county": "lehigh-county",
       "control_channels": [],
       "frequencies": [
         854712500,
@@ -1140,6 +1158,7 @@
       "name": "Erie (WQWA746)",
       "lat": 42.02467,
       "lon": -80.10011,
+      "county": "erie-county",
       "control_channels": [],
       "frequencies": [
         151415000,
@@ -1193,6 +1212,7 @@
       "name": "Fairview Township (WRAJ230)",
       "lat": 40.19175,
       "lon": -76.86692,
+      "county": "york-county",
       "control_channels": [],
       "frequencies": [
         854862500,
@@ -1219,6 +1239,7 @@
       "name": "Feasterville (WQOF628)",
       "lat": 40.15875,
       "lon": -75.01436,
+      "county": "bucks-county",
       "control_channels": [],
       "frequencies": [
         851200000
@@ -1295,6 +1316,7 @@
       "name": "Fort Washington (WQOE238)",
       "lat": 40.13414,
       "lon": -75.18997,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         851975000
@@ -1344,6 +1366,7 @@
       "name": "Gatchellville (WRAJ230)",
       "lat": 39.76192,
       "lon": -76.48178,
+      "county": "york-county",
       "control_channels": [],
       "frequencies": [
         854637500,
@@ -1370,6 +1393,7 @@
       "name": "Georges Township (WPEF490)",
       "lat": 39.81092,
       "lon": -79.69183,
+      "county": "fayette-county",
       "control_channels": [],
       "frequencies": [
         854087500,
@@ -1395,6 +1419,7 @@
       "name": "Gradyville (WQOE339)",
       "lat": 39.95308,
       "lon": -75.45017,
+      "county": "delaware-county",
       "control_channels": [],
       "frequencies": [
         851987500
@@ -1443,6 +1468,7 @@
       "name": "Graterford (WQOE758)",
       "lat": 40.23567,
       "lon": -75.42656,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         851475000,
@@ -1495,6 +1521,7 @@
       "name": "Hanover (WRAJ230)",
       "lat": 39.86622,
       "lon": -76.93728,
+      "county": "york-county",
       "control_channels": [],
       "frequencies": [
         854612500,
@@ -1521,6 +1548,7 @@
       "name": "Harrisburg (WSLX611)",
       "lat": 40.24742,
       "lon": -76.846,
+      "county": "dauphin-county",
       "control_channels": [],
       "frequencies": [
         861700000
@@ -1543,6 +1571,7 @@
       "name": "Harrisburg (WRAD754)",
       "lat": 40.26275,
       "lon": -76.87997,
+      "county": "dauphin-county",
       "control_channels": [],
       "frequencies": [
         854362500,
@@ -1569,6 +1598,7 @@
       "name": "Harveys Lake (WQOE301)",
       "lat": 41.3505,
       "lon": -76.02247,
+      "county": "luzerne-county",
       "control_channels": [],
       "frequencies": [
         853500000
@@ -1591,6 +1621,7 @@
       "name": "Hawley (WQOE340)",
       "lat": 41.45753,
       "lon": -75.15522,
+      "county": "pike-county",
       "control_channels": [],
       "frequencies": [
         853262500
@@ -1710,6 +1741,7 @@
       "name": "Hershey (WRAL397)",
       "lat": 40.3025,
       "lon": -76.64361,
+      "county": "dauphin-county",
       "control_channels": [],
       "frequencies": [
         855012500,
@@ -1811,6 +1843,7 @@
       "name": "Jim Thorpe (WQWQ419)",
       "lat": 40.86706,
       "lon": -75.74353,
+      "county": "carbon-county",
       "control_channels": [],
       "frequencies": [
         853700000
@@ -1833,6 +1866,7 @@
       "name": "Jim Thorpe (WQOF628)",
       "lat": 40.88422,
       "lon": -75.67944,
+      "county": "carbon-county",
       "control_channels": [],
       "frequencies": [
         853037500
@@ -1855,6 +1889,7 @@
       "name": "Jim Thorpe (WQOE544)",
       "lat": 40.94053,
       "lon": -75.65492,
+      "county": "carbon-county",
       "control_channels": [],
       "frequencies": [
         852975000
@@ -1904,6 +1939,7 @@
       "name": "Jones (WRAD754)",
       "lat": 40.45603,
       "lon": -76.60608,
+      "county": "lebanon-county",
       "control_channels": [],
       "frequencies": [
         854712500,
@@ -1929,6 +1965,7 @@
       "name": "Juniata Gap (WQUV758)",
       "lat": 40.56797,
       "lon": -78.44128,
+      "county": "blair-county",
       "control_channels": [],
       "frequencies": [
         151212500
@@ -1977,6 +2014,7 @@
       "name": "Keffers (WQOE758)",
       "lat": 40.60833,
       "lon": -76.4625,
+      "county": "schuylkill-county",
       "control_channels": [],
       "frequencies": [
         151385000,
@@ -2075,6 +2113,7 @@
       "name": "Lancaster (WQOE458)",
       "lat": 40.03111,
       "lon": -76.23583,
+      "county": "lancaster-county",
       "control_channels": [],
       "frequencies": [
         851275000
@@ -2097,6 +2136,7 @@
       "name": "Lewistown (WQRJ856)",
       "lat": 40.57233,
       "lon": -77.51378,
+      "county": "mifflin-county",
       "control_channels": [],
       "frequencies": [
         154665000,
@@ -2148,6 +2188,7 @@
       "name": "Lionville (WRAL397)",
       "lat": 40.07039,
       "lon": -75.57131,
+      "county": "chester-county",
       "control_channels": [],
       "frequencies": [
         854812500,
@@ -2173,6 +2214,7 @@
       "name": "Mahanoy City (WQLP935)",
       "lat": 40.85,
       "lon": -76.11517,
+      "county": "schuylkill-county",
       "control_channels": [],
       "frequencies": [
         151295000
@@ -2220,6 +2262,7 @@
       "name": "Martinsburg (WQUV758)",
       "lat": 40.293,
       "lon": -78.26056,
+      "county": "bedford-county",
       "control_channels": [],
       "frequencies": [
         151227500,
@@ -2326,6 +2369,7 @@
       "name": "Middletown (WQOE339)",
       "lat": 40.19269,
       "lon": -76.74636,
+      "county": "dauphin-county",
       "control_channels": [],
       "frequencies": [
         851412500
@@ -2373,6 +2417,7 @@
       "name": "Milford (WQOE340)",
       "lat": 41.33972,
       "lon": -74.79139,
+      "county": "pike-county",
       "control_channels": [],
       "frequencies": [
         852737500
@@ -2418,6 +2463,7 @@
       "name": "Morgantown (WRAL397)",
       "lat": 40.13369,
       "lon": -75.86658,
+      "county": "chester-county",
       "control_channels": [],
       "frequencies": [
         856587500,
@@ -2496,6 +2542,7 @@
       "name": "Nesquehoning (WQOE544)",
       "lat": 40.8955,
       "lon": -75.82922,
+      "county": "carbon-county",
       "control_channels": [],
       "frequencies": [
         853400000
@@ -2543,6 +2590,7 @@
       "name": "New Castle (WQUX870)",
       "lat": 40.99292,
       "lon": -80.32042,
+      "county": "lawrence-county",
       "control_channels": [],
       "frequencies": [
         854962500,
@@ -2613,6 +2661,7 @@
       "name": "New Ringgold (WQUS874)",
       "lat": 40.68094,
       "lon": -76.01697,
+      "county": "schuylkill-county",
       "control_channels": [],
       "frequencies": [
         852812500
@@ -2635,6 +2684,7 @@
       "name": "Newfoundland (WQOE301)",
       "lat": 41.30147,
       "lon": -75.36867,
+      "county": "wayne-county",
       "control_channels": [],
       "frequencies": [
         853312500,
@@ -2684,6 +2734,7 @@
       "name": "Newtown Square (WRAL448)",
       "lat": 39.97472,
       "lon": -75.4225,
+      "county": "delaware-county",
       "control_channels": [],
       "frequencies": [
         854587500,
@@ -2738,6 +2789,7 @@
       "name": "Oakdale (WRAD370)",
       "lat": 40.42853,
       "lon": -80.24836,
+      "county": "allegheny-county",
       "control_channels": [],
       "frequencies": [
         854212500,
@@ -2763,6 +2815,7 @@
       "name": "Ohiopyle (WQUX870)",
       "lat": 39.87786,
       "lon": -79.50836,
+      "county": "fayette-county",
       "control_channels": [],
       "frequencies": [
         854050000,
@@ -2813,6 +2866,7 @@
       "name": "Oxford (WRAL397)",
       "lat": 39.80689,
       "lon": -75.96686,
+      "county": "chester-county",
       "control_channels": [],
       "frequencies": [
         854162500,
@@ -2888,6 +2942,7 @@
       "name": "Penn Hills (WRAD357)",
       "lat": 40.47858,
       "lon": -79.82367,
+      "county": "allegheny-county",
       "control_channels": [],
       "frequencies": [
         854037500,
@@ -2913,6 +2968,7 @@
       "name": "Philadelphia (WSLX611)",
       "lat": 39.88203,
       "lon": -75.25267,
+      "county": "philadelphia-county",
       "control_channels": [],
       "frequencies": [
         861050000,
@@ -2967,6 +3023,7 @@
       "name": "Philadelphia (WQOF628)",
       "lat": 40.04333,
       "lon": -75.16944,
+      "county": "philadelphia-county",
       "control_channels": [],
       "frequencies": [
         852975000
@@ -3012,6 +3069,7 @@
       "name": "Pittsburgh (WRAD370)",
       "lat": 40.472,
       "lon": -79.99433,
+      "county": "allegheny-county",
       "control_channels": [],
       "frequencies": [
         854112500,
@@ -3037,6 +3095,7 @@
       "name": "Plymouth Meeting (WQOE238)",
       "lat": 40.11289,
       "lon": -75.28133,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         853912500
@@ -3085,6 +3144,7 @@
       "name": "Port Clinton (WQLP935)",
       "lat": 40.60425,
       "lon": -75.99133,
+      "county": "berks-county",
       "control_channels": [],
       "frequencies": [
         155670000,
@@ -3134,6 +3194,7 @@
       "name": "Portland (WQOE544)",
       "lat": 40.91969,
       "lon": -75.09422,
+      "county": "northampton-county",
       "control_channels": [],
       "frequencies": [
         853275000
@@ -3156,6 +3217,7 @@
       "name": "Pottstown (WQOE238)",
       "lat": 40.24036,
       "lon": -75.57228,
+      "county": "montgomery-county",
       "control_channels": [],
       "frequencies": [
         853362500
@@ -3201,6 +3263,7 @@
       "name": "Pottsville (WSLX611)",
       "lat": 40.68264,
       "lon": -76.19178,
+      "county": "schuylkill-county",
       "control_channels": [],
       "frequencies": [
         861050000,
@@ -3280,6 +3343,7 @@
       "name": "Reading (WQOE333)",
       "lat": 40.35694,
       "lon": -75.89667,
+      "county": "berks-county",
       "control_channels": [],
       "frequencies": [
         853825000
@@ -3302,6 +3366,7 @@
       "name": "Red Lion (WRAJ230)",
       "lat": 39.90508,
       "lon": -76.58256,
+      "county": "york-county",
       "control_channels": [],
       "frequencies": [
         854112500,
@@ -3425,6 +3490,7 @@
       "name": "Rocky Grove (WRAJ230)",
       "lat": 41.40006,
       "lon": -79.81978,
+      "county": "venango-county",
       "control_channels": [],
       "frequencies": [
         854012500,
@@ -3475,6 +3541,7 @@
       "name": "Salisbury Twp. (WRAM426)",
       "lat": 40.59861,
       "lon": -75.41972,
+      "county": "lehigh-county",
       "control_channels": [],
       "frequencies": [
         857762500,
@@ -3524,6 +3591,7 @@
       "name": "Scranton (WRAD357)",
       "lat": 41.42667,
       "lon": -75.7475,
+      "county": "lackawanna-county",
       "control_channels": [],
       "frequencies": [
         854037500,
@@ -3548,6 +3616,7 @@
       "name": "Scranton (WQOE458)",
       "lat": 41.45811,
       "lon": -75.70156,
+      "county": "lackawanna-county",
       "control_channels": [],
       "frequencies": [
         853812500
@@ -3595,6 +3664,7 @@
       "name": "Seven Valleys (WQOF628)",
       "lat": 39.86844,
       "lon": -76.771,
+      "county": "york-county",
       "control_channels": [],
       "frequencies": [
         851262500
@@ -3617,6 +3687,7 @@
       "name": "Sewickley Heights (WRAD370)",
       "lat": 40.54611,
       "lon": -80.15917,
+      "county": "allegheny-county",
       "control_channels": [],
       "frequencies": [
         854162500,
@@ -3642,6 +3713,7 @@
       "name": "Shanksville (WSLX611)",
       "lat": 40.06681,
       "lon": -78.88675,
+      "county": "somerset-county",
       "control_channels": [],
       "frequencies": [
         861362500,
@@ -3715,6 +3787,7 @@
       "name": "Starlight (WQOE301)",
       "lat": 41.96175,
       "lon": -75.39444,
+      "county": "wayne-county",
       "control_channels": [],
       "frequencies": [
         853887500
@@ -3737,6 +3810,7 @@
       "name": "Starrucca (WQOE340)",
       "lat": 41.87842,
       "lon": -75.39183,
+      "county": "wayne-county",
       "control_channels": [],
       "frequencies": [
         853937500
@@ -3785,6 +3859,7 @@
       "name": "Susquehanna (WQWQ419)",
       "lat": 41.94394,
       "lon": -75.58686,
+      "county": "susquehanna-county",
       "control_channels": [],
       "frequencies": [
         851250000
@@ -3807,6 +3882,7 @@
       "name": "Sweet Valley (WQOE301)",
       "lat": 41.31083,
       "lon": -76.18056,
+      "county": "luzerne-county",
       "control_channels": [],
       "frequencies": [
         851987500
@@ -3829,6 +3905,7 @@
       "name": "Tarentum (WRAD357)",
       "lat": 40.60478,
       "lon": -79.76986,
+      "county": "allegheny-county",
       "control_channels": [],
       "frequencies": [
         854062500,
@@ -3976,6 +4053,7 @@
       "name": "Tunkhannock (WQOE301)",
       "lat": 41.53625,
       "lon": -75.89864,
+      "county": "wyoming-county",
       "control_channels": [],
       "frequencies": [
         853150000,
@@ -3999,6 +4077,7 @@
       "name": "Tuscarora Mountain (WQLN770)",
       "lat": 39.94897,
       "lon": -77.93722,
+      "county": "franklin-county",
       "control_channels": [],
       "frequencies": [
         151227500,
@@ -4048,6 +4127,7 @@
       "name": "Union Dale (WQOE340)",
       "lat": 41.70497,
       "lon": -75.56106,
+      "county": "susquehanna-county",
       "control_channels": [],
       "frequencies": [
         851700000
@@ -4220,6 +4300,7 @@
       "name": "Waynesburg (WRJN963)",
       "lat": 39.876,
       "lon": -80.13097,
+      "county": "greene-county",
       "control_channels": [],
       "frequencies": [
         854537500,
@@ -4244,6 +4325,7 @@
       "name": "Wells Tannery (WQUV758)",
       "lat": 40.01231,
       "lon": -78.14722,
+      "county": "fulton-county",
       "control_channels": [],
       "frequencies": [
         151227500,
@@ -4268,6 +4350,7 @@
       "name": "West Chester (WQOE339)",
       "lat": 39.90889,
       "lon": -75.66083,
+      "county": "chester-county",
       "control_channels": [],
       "frequencies": [
         851937500,
@@ -4296,6 +4379,7 @@
       "name": "West Mifflin (WRAD357)",
       "lat": 40.32917,
       "lon": -79.93,
+      "county": "allegheny-county",
       "control_channels": [],
       "frequencies": [
         854587500,
@@ -4345,6 +4429,7 @@
       "name": "Wexford (WRAD357)",
       "lat": 40.61972,
       "lon": -80.09306,
+      "county": "allegheny-county",
       "control_channels": [],
       "frequencies": [
         854237500,
@@ -4370,6 +4455,7 @@
       "name": "White Haven (WQWQ419)",
       "lat": 41.07822,
       "lon": -75.76169,
+      "county": "carbon-county",
       "control_channels": [],
       "frequencies": [
         853775000
@@ -4392,6 +4478,7 @@
       "name": "Wiconisco (WRAD754)",
       "lat": 40.58194,
       "lon": -76.69133,
+      "county": "dauphin-county",
       "control_channels": [],
       "frequencies": [
         856062500,
@@ -4418,6 +4505,7 @@
       "name": "Wilkes-Barre (WQUX870)",
       "lat": 41.19592,
       "lon": -75.82603,
+      "county": "luzerne-county",
       "control_channels": [],
       "frequencies": [
         856037500,
@@ -4442,6 +4530,7 @@
       "name": "Williamsport (WQOE458)",
       "lat": 41.20889,
       "lon": -76.95667,
+      "county": "lycoming-county",
       "control_channels": [],
       "frequencies": [
         852912500,
@@ -4468,6 +4557,7 @@
       "name": "Williamsport (WSLX611)",
       "lat": 41.24497,
       "lon": -77.07739,
+      "county": "lycoming-county",
       "control_channels": [],
       "frequencies": [
         861362500,
@@ -4491,6 +4581,7 @@
       "name": "Williamsport (WQOE544)",
       "lat": 41.26028,
       "lon": -76.98472,
+      "county": "lycoming-county",
       "control_channels": [],
       "frequencies": [
         852962500
@@ -4542,6 +4633,7 @@
       "name": "Wind Gap (WQUX870)",
       "lat": 40.85944,
       "lon": -75.30139,
+      "county": "monroe-county",
       "control_channels": [],
       "frequencies": [
         854050000,
@@ -4614,6 +4706,7 @@
       "name": "Yardley (WQOE333)",
       "lat": 40.25528,
       "lon": -74.86136,
+      "county": "bucks-county",
       "control_channels": [],
       "frequencies": [
         852600000

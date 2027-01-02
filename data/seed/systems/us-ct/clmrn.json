@@ -120,6 +120,7 @@
       "name": "Bethany (WQTR986)",
       "lat": 41.43372,
       "lon": -72.99428,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769331250,
@@ -149,6 +150,7 @@
       "name": "Bloomfield (WPPW600)",
       "lat": 41.82317,
       "lon": -72.79844,
+      "county": "hartford-county",
       "control_channels": [],
       "frequencies": [
         770293750,
@@ -248,6 +250,7 @@
       "name": "Branford (WQYA819)",
       "lat": 41.29481,
       "lon": -72.76189,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -315,6 +318,7 @@
       "name": "Bristol (WPPF755)",
       "lat": 41.64983,
       "lon": -72.94622,
+      "county": "hartford-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -465,6 +469,7 @@
       "name": "Danbury (WQYA369)",
       "lat": 41.35953,
       "lon": -73.46547,
+      "county": "fairfield-county",
       "control_channels": [],
       "frequencies": [
         769081250,
@@ -529,6 +534,7 @@
       "name": "East Haddam (WQYB620)",
       "lat": 41.47042,
       "lon": -72.411,
+      "county": "middlesex-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -570,6 +576,7 @@
       "name": "East Hartland (WQZI415)",
       "lat": 41.99428,
       "lon": -72.90744,
+      "county": "hartford-county",
       "control_channels": [],
       "frequencies": [
         851137500,
@@ -597,6 +604,7 @@
       "name": "East Lyme (WQYA819)",
       "lat": 41.36594,
       "lon": -72.26619,
+      "county": "new-london-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -628,6 +636,7 @@
       "name": "East Lyme (WQYA371)",
       "lat": 41.46594,
       "lon": -72.26619,
+      "county": "new-london-county",
       "control_channels": [],
       "frequencies": [
         769618750,
@@ -655,6 +664,7 @@
       "name": "Franklin (WQYU342)",
       "lat": 41.59767,
       "lon": -72.14497,
+      "county": "new-london-county",
       "control_channels": [],
       "frequencies": [
         769368750,
@@ -805,6 +815,7 @@
       "name": "Guilford (WQTR986)",
       "lat": 41.41956,
       "lon": -72.71206,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -844,6 +855,7 @@
       "name": "Haddam (WQYB620)",
       "lat": 41.44358,
       "lon": -72.56636,
+      "county": "middlesex-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -945,6 +957,7 @@
       "name": "Kent (WNSM668)",
       "lat": 41.78508,
       "lon": -73.45983,
+      "county": "litchfield-county",
       "control_channels": [],
       "frequencies": [
         851212500,
@@ -1031,6 +1044,7 @@
       "name": "Madison (WQYA819)",
       "lat": 41.29653,
       "lon": -72.57244,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -1062,6 +1076,7 @@
       "name": "Manchester (WQYN538)",
       "lat": 41.70894,
       "lon": -72.47344,
+      "county": "hartford-county",
       "control_channels": [],
       "frequencies": [
         769368750,
@@ -1128,6 +1143,7 @@
       "name": "Middlebury (WPPW600)",
       "lat": 41.51361,
       "lon": -73.12444,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769081250,
@@ -1170,6 +1186,7 @@
       "name": "Naugatuck (WPPF755)",
       "lat": 41.49742,
       "lon": -73.05431,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         854637500,
@@ -1221,6 +1238,7 @@
       "name": "New Haven (WQTR986)",
       "lat": 41.34539,
       "lon": -72.97067,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -1272,6 +1290,7 @@
       "name": "New Milford (WPPW600)",
       "lat": 41.60522,
       "lon": -73.36703,
+      "county": "litchfield-county",
       "control_channels": [],
       "frequencies": [
         769081250,
@@ -1341,6 +1360,7 @@
       "name": "North Branford (WQYB620)",
       "lat": 41.33289,
       "lon": -72.78975,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -1372,6 +1392,7 @@
       "name": "North Branford (WQYB620, location 2)",
       "lat": 41.39592,
       "lon": -72.79317,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -1522,6 +1543,7 @@
       "name": "Oxford (WQTR986)",
       "lat": 41.40897,
       "lon": -73.12956,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         772168750
@@ -1660,6 +1682,7 @@
       "name": "Rocky Hill (WQYA819)",
       "lat": 41.65789,
       "lon": -72.65203,
+      "county": "hartford-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -1849,6 +1872,7 @@
       "name": "Southbury (WPPW600)",
       "lat": 41.50675,
       "lon": -73.28344,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769081250,
@@ -2110,10 +2134,39 @@
       ]
     },
     {
+      "id": "torrington-wqzi415",
+      "name": "Torrington (WQZI415)",
+      "lat": 41.80153,
+      "lon": -73.18233,
+      "county": "litchfield-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851612500,
+        851862500,
+        852225000,
+        853037500,
+        853612500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQZI415. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
       "id": "torrington-wppw600",
       "name": "Torrington (WPPW600)",
       "lat": 41.80153,
       "lon": -73.17394,
+      "county": "litchfield-county",
       "control_channels": [],
       "frequencies": [
         770293750,
@@ -2137,33 +2190,6 @@
           "verified_at": "2027-01-02",
           "confidence": 60,
           "notes": "Licensed base station, FCC callsigns WPPW600, WRDS555, WSHA583. A licence does not prove the site or every channel is in use."
-        }
-      ]
-    },
-    {
-      "id": "torrington-wqzi415",
-      "name": "Torrington (WQZI415)",
-      "lat": 41.80153,
-      "lon": -73.18233,
-      "control_channels": [],
-      "frequencies": [
-        851137500,
-        851612500,
-        851862500,
-        852225000,
-        853037500,
-        853612500
-      ],
-      "verification": "official_source",
-      "provenance": [
-        {
-          "source_id": "fcc-uls",
-          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
-          "contributor": "openradio-maintainers",
-          "observed_at": "2026-12-27",
-          "verified_at": "2027-01-02",
-          "confidence": 60,
-          "notes": "Licensed base station, FCC callsign WQZI415. A licence does not prove the site or every channel is in use."
         }
       ]
     },
@@ -2215,6 +2241,7 @@
       "name": "Washington (WPPF755)",
       "lat": 41.70842,
       "lon": -73.38456,
+      "county": "litchfield-county",
       "control_channels": [],
       "frequencies": [
         855212500,
@@ -2264,6 +2291,7 @@
       "name": "Westbrook (WQYB620)",
       "lat": 41.29233,
       "lon": -72.43008,
+      "county": "middlesex-county",
       "control_channels": [],
       "frequencies": [
         769293750,
@@ -2385,6 +2413,7 @@
       "name": "Westport (WQYB928)",
       "lat": 41.17164,
       "lon": -73.32858,
+      "county": "fairfield-county",
       "control_channels": [],
       "frequencies": [
         769531250,
@@ -2454,6 +2483,7 @@
       "name": "Windsor Locks (WQYN538)",
       "lat": 41.93225,
       "lon": -72.67439,
+      "county": "hartford-county",
       "control_channels": [],
       "frequencies": [
         851037500,
@@ -2509,6 +2539,7 @@
       "name": "Wolcott (WQTR986)",
       "lat": 41.55956,
       "lon": -72.94678,
+      "county": "new-haven-county",
       "control_channels": [],
       "frequencies": [
         769081250,

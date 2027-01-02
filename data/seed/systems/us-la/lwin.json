@@ -39,6 +39,7 @@
       "name": "Abbeville (WQLM770)",
       "lat": 30.04361,
       "lon": -92.09639,
+      "county": "vermilion-parish",
       "control_channels": [],
       "frequencies": [
         771731250,
@@ -63,6 +64,7 @@
       "name": "Alexandria (WQKX872)",
       "lat": 31.31556,
       "lon": -92.47,
+      "county": "rapides-parish",
       "control_channels": [],
       "frequencies": [
         769756250,
@@ -94,6 +96,7 @@
       "name": "Arcadia (WQOR457)",
       "lat": 32.57492,
       "lon": -92.91756,
+      "county": "bienville-parish",
       "control_channels": [],
       "frequencies": [
         771981250,
@@ -120,6 +123,7 @@
       "name": "Bastrop (WQLM770)",
       "lat": 32.77194,
       "lon": -91.94694,
+      "county": "morehouse-parish",
       "control_channels": [],
       "frequencies": [
         770606250,
@@ -147,6 +151,7 @@
       "name": "Baton Rouge (WNII532)",
       "lat": 30.36339,
       "lon": -91.02844,
+      "county": "east-baton-rouge-parish",
       "control_channels": [],
       "frequencies": [
         854337500,
@@ -217,6 +222,7 @@
       "name": "Baton Rouge (WQKX384)",
       "lat": 30.41247,
       "lon": -91.18425,
+      "county": "east-baton-rouge-parish",
       "control_channels": [],
       "frequencies": [
         769568750,
@@ -254,6 +260,7 @@
       "name": "Baton Rouge (WQKX384, location 2)",
       "lat": 30.45028,
       "lon": -91.10917,
+      "county": "east-baton-rouge-parish",
       "control_channels": [],
       "frequencies": [
         770756250,
@@ -289,6 +296,7 @@
       "name": "Baton Rouge (WQNY567)",
       "lat": 30.56019,
       "lon": -91.04289,
+      "county": "east-baton-rouge-parish",
       "control_channels": [],
       "frequencies": [
         770756250,
@@ -319,6 +327,7 @@
       "name": "Bellevue (WQKX385)",
       "lat": 32.67278,
       "lon": -93.50889,
+      "county": "bossier-parish",
       "control_channels": [],
       "frequencies": [
         769831250,
@@ -347,6 +356,7 @@
       "name": "Berick (WQKX874)",
       "lat": 29.68306,
       "lon": -91.23167,
+      "county": "st-mary-parish",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -373,6 +383,7 @@
       "name": "Bernice (WQKX875)",
       "lat": 32.81472,
       "lon": -92.68806,
+      "county": "union-parish",
       "control_channels": [],
       "frequencies": [
         769856250,
@@ -397,6 +408,7 @@
       "name": "Blond (WQNY818)",
       "lat": 30.61511,
       "lon": -90.12103,
+      "county": "st-tammany-parish",
       "control_channels": [],
       "frequencies": [
         769331250,
@@ -436,6 +448,7 @@
       "name": "Bogalousa (WQKX875)",
       "lat": 30.88361,
       "lon": -89.94306,
+      "county": "washington-parish",
       "control_channels": [],
       "frequencies": [
         771331250,
@@ -463,6 +476,7 @@
       "name": "Bossier City (WQTH576)",
       "lat": 32.52472,
       "lon": -93.71333,
+      "county": "bossier-parish",
       "control_channels": [],
       "frequencies": [
         769106250,
@@ -496,6 +510,7 @@
       "name": "Bush (WQTR395)",
       "lat": 30.62064,
       "lon": -89.989,
+      "county": "st-tammany-parish",
       "control_channels": [],
       "frequencies": [
         769343750,
@@ -531,6 +546,7 @@
       "name": "Calhoun (WQKX873)",
       "lat": 32.49278,
       "lon": -92.39528,
+      "county": "ouachita-parish",
       "control_channels": [],
       "frequencies": [
         769593750,
@@ -557,6 +573,7 @@
       "name": "Chase (WQVU993)",
       "lat": 32.08444,
       "lon": -91.69361,
+      "county": "franklin-parish",
       "control_channels": [],
       "frequencies": [
         769568750,
@@ -581,6 +598,7 @@
       "name": "Chatham (WQTH576)",
       "lat": 32.32583,
       "lon": -92.47083,
+      "county": "jackson-parish",
       "control_channels": [],
       "frequencies": [
         771281250,
@@ -606,6 +624,7 @@
       "name": "Chopin (WQLL220)",
       "lat": 31.46483,
       "lon": -92.86147,
+      "county": "natchitoches-parish",
       "control_channels": [],
       "frequencies": [
         769556250,
@@ -630,6 +649,7 @@
       "name": "Clinton (WQVU993)",
       "lat": 30.87944,
       "lon": -90.97853,
+      "county": "east-feliciana-parish",
       "control_channels": [],
       "frequencies": [
         771018750,
@@ -657,6 +677,7 @@
       "name": "Columbia (WQKX385)",
       "lat": 32.08889,
       "lon": -92.0925,
+      "county": "caldwell-parish",
       "control_channels": [],
       "frequencies": [
         770256250,
@@ -682,6 +703,7 @@
       "name": "Convent (WQKX872)",
       "lat": 29.99464,
       "lon": -90.82008,
+      "county": "st-james-parish",
       "control_channels": [],
       "frequencies": [
         769606250,
@@ -707,6 +729,7 @@
       "name": "Coushatta (WQNY818)",
       "lat": 31.94056,
       "lon": -93.27822,
+      "county": "red-river-parish",
       "control_channels": [],
       "frequencies": [
         771631250,
@@ -731,6 +754,7 @@
       "name": "Covington (WQTR395)",
       "lat": 30.49122,
       "lon": -90.10767,
+      "county": "st-tammany-parish",
       "control_channels": [],
       "frequencies": [
         769343750,
@@ -766,6 +790,7 @@
       "name": "Delhi (WQLL220)",
       "lat": 32.44306,
       "lon": -91.58083,
+      "county": "richland-parish",
       "control_channels": [],
       "frequencies": [
         770306250,
@@ -794,6 +819,7 @@
       "name": "Denham Springs (WPIR927)",
       "lat": 30.48411,
       "lon": -90.95364,
+      "county": "livingston-parish",
       "control_channels": [],
       "frequencies": [
         769593750,
@@ -879,6 +905,7 @@
       "name": "Dry Creek (WQKX403)",
       "lat": 30.65031,
       "lon": -93.04914,
+      "county": "beauregard-parish",
       "control_channels": [],
       "frequencies": [
         771856250,
@@ -903,6 +930,7 @@
       "name": "Dulac (WQKX875)",
       "lat": 29.34667,
       "lon": -90.83039,
+      "county": "terrebonne-parish",
       "control_channels": [],
       "frequencies": [
         769256250,
@@ -926,6 +954,7 @@
       "name": "Enterprise (WQUJ343)",
       "lat": 31.89808,
       "lon": -91.89186,
+      "county": "catahoula-parish",
       "control_channels": [],
       "frequencies": [
         769256250,
@@ -953,6 +982,7 @@
       "name": "Eros (WNII532)",
       "lat": 32.30364,
       "lon": -92.29753,
+      "county": "ouachita-parish",
       "control_channels": [],
       "frequencies": [
         854337500,
@@ -980,6 +1010,7 @@
       "name": "Eunice (WQTH576)",
       "lat": 30.50222,
       "lon": -92.39342,
+      "county": "st-landry-parish",
       "control_channels": [],
       "frequencies": [
         769093750,
@@ -1010,6 +1041,7 @@
       "name": "Ferriday (WQKX385)",
       "lat": 31.65222,
       "lon": -91.55028,
+      "county": "concordia-parish",
       "control_channels": [],
       "frequencies": [
         770781250,
@@ -1036,6 +1068,7 @@
       "name": "Forest (WQLM768)",
       "lat": 32.76861,
       "lon": -91.4175,
+      "county": "west-carroll-parish",
       "control_channels": [],
       "frequencies": [
         770081250,
@@ -1060,6 +1093,7 @@
       "name": "Geismar (WQKX403)",
       "lat": 30.22444,
       "lon": -91.01056,
+      "county": "ascension-parish",
       "control_channels": [],
       "frequencies": [
         769756250,
@@ -1090,6 +1124,7 @@
       "name": "Gibson (WQUJ343)",
       "lat": 29.66811,
       "lon": -91.02169,
+      "county": "terrebonne-parish",
       "control_channels": [],
       "frequencies": [
         771193750,
@@ -1120,6 +1155,7 @@
       "name": "Grambling (WQLM770)",
       "lat": 32.53917,
       "lon": -92.68111,
+      "county": "lincoln-parish",
       "control_channels": [],
       "frequencies": [
         771193750,
@@ -1148,6 +1184,7 @@
       "name": "Greensburg (WQKX872)",
       "lat": 30.83703,
       "lon": -90.682,
+      "county": "st-helena-parish",
       "control_channels": [],
       "frequencies": [
         770256250,
@@ -1175,6 +1212,7 @@
       "name": "Greenwood (WQLL220)",
       "lat": 32.45111,
       "lon": -93.94778,
+      "county": "caddo-parish",
       "control_channels": [],
       "frequencies": [
         770506250,
@@ -1203,6 +1241,7 @@
       "name": "Hackberry (WQKX385)",
       "lat": 30.005,
       "lon": -93.4125,
+      "county": "cameron-parish",
       "control_channels": [],
       "frequencies": [
         770831250
@@ -1225,6 +1264,7 @@
       "name": "Hagewood (WQLL220)",
       "lat": 31.69472,
       "lon": -93.24889,
+      "county": "natchitoches-parish",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -1273,6 +1313,7 @@
       "name": "Hammond (WQKX874)",
       "lat": 30.5075,
       "lon": -90.48306,
+      "county": "tangipahoa-parish",
       "control_channels": [],
       "frequencies": [
         770356250,
@@ -1328,6 +1369,7 @@
       "name": "Hineston (WQLM768)",
       "lat": 31.18944,
       "lon": -92.74556,
+      "county": "rapides-parish",
       "control_channels": [],
       "frequencies": [
         770118750,
@@ -1356,6 +1398,7 @@
       "name": "Hodge (WQKX404)",
       "lat": 32.27694,
       "lon": -92.72139,
+      "county": "jackson-parish",
       "control_channels": [],
       "frequencies": [
         769768750
@@ -1378,6 +1421,7 @@
       "name": "Holloway (WQUJ343)",
       "lat": 31.41442,
       "lon": -92.20544,
+      "county": "rapides-parish",
       "control_channels": [],
       "frequencies": [
         769106250,
@@ -1406,6 +1450,7 @@
       "name": "Holly Beach (WQNY818)",
       "lat": 29.76778,
       "lon": -93.63917,
+      "county": "cameron-parish",
       "control_channels": [],
       "frequencies": [
         770831250
@@ -1428,6 +1473,7 @@
       "name": "Homer (WQKX385)",
       "lat": 32.81,
       "lon": -93.06667,
+      "county": "claiborne-parish",
       "control_channels": [],
       "frequencies": [
         770331250,
@@ -1452,6 +1498,7 @@
       "name": "Hornbeck (WQOR457)",
       "lat": 31.30878,
       "lon": -93.41253,
+      "county": "vernon-parish",
       "control_channels": [],
       "frequencies": [
         772656250,
@@ -1478,6 +1525,7 @@
       "name": "Houma (WQTH576)",
       "lat": 29.59928,
       "lon": -90.72942,
+      "county": "terrebonne-parish",
       "control_channels": [],
       "frequencies": [
         769531250,
@@ -1534,6 +1582,7 @@
       "name": "Jeanerette (WQKX384)",
       "lat": 29.92,
       "lon": -91.74611,
+      "county": "iberia-parish",
       "control_channels": [],
       "frequencies": [
         770081250,
@@ -1561,6 +1610,7 @@
       "name": "Jena (WQKX404)",
       "lat": 31.66611,
       "lon": -92.08972,
+      "county": "lasalle-parish",
       "control_channels": [],
       "frequencies": [
         769606250,
@@ -1587,6 +1637,7 @@
       "name": "Jennings (WQSK584)",
       "lat": 30.20325,
       "lon": -92.66122,
+      "county": "jefferson-davis-parish",
       "control_channels": [],
       "frequencies": [
         769856250,
@@ -1610,6 +1661,7 @@
       "name": "Kaplan (WQLL220)",
       "lat": 29.62806,
       "lon": -92.36667,
+      "county": "vermilion-parish",
       "control_channels": [],
       "frequencies": [
         769256250,
@@ -1634,6 +1686,7 @@
       "name": "Kenner (WNII533)",
       "lat": 30.02422,
       "lon": -90.274,
+      "county": "jefferson-parish",
       "control_channels": [],
       "frequencies": [
         857762500,
@@ -1657,6 +1710,7 @@
       "name": "Lacombe (WQVU993)",
       "lat": 30.42553,
       "lon": -89.90006,
+      "county": "st-tammany-parish",
       "control_channels": [],
       "frequencies": [
         769343750,
@@ -1692,6 +1746,7 @@
       "name": "Lafayette (WQKX404)",
       "lat": 30.20497,
       "lon": -92.07867,
+      "county": "lafayette-parish",
       "control_channels": [],
       "frequencies": [
         770768750,
@@ -1725,6 +1780,7 @@
       "name": "Lafayette (WQLM770)",
       "lat": 30.30089,
       "lon": -92.02997,
+      "county": "lafayette-parish",
       "control_channels": [],
       "frequencies": [
         769768750,
@@ -1777,6 +1833,7 @@
       "name": "Lake Charles (WQLL895)",
       "lat": 30.23028,
       "lon": -93.20556,
+      "county": "calcasieu-parish",
       "control_channels": [],
       "frequencies": [
         769781250,
@@ -1804,6 +1861,7 @@
       "name": "Lake Charles (WQTH576)",
       "lat": 30.34561,
       "lon": -93.22472,
+      "county": "calcasieu-parish",
       "control_channels": [],
       "frequencies": [
         769518750,
@@ -1835,6 +1893,7 @@
       "name": "Laplace (WQKX874)",
       "lat": 30.09972,
       "lon": -90.48278,
+      "county": "st-john-the-baptist-parish",
       "control_channels": [],
       "frequencies": [
         769368750,
@@ -1866,6 +1925,7 @@
       "name": "Larose (WQKX873)",
       "lat": 29.58889,
       "lon": -90.39306,
+      "county": "lafourche-parish",
       "control_channels": [],
       "frequencies": [
         769356250,
@@ -1893,6 +1953,7 @@
       "name": "Leesville (WQUJ343)",
       "lat": 31.13236,
       "lon": -93.518,
+      "county": "vernon-parish",
       "control_channels": [],
       "frequencies": [
         769256250,
@@ -1919,6 +1980,7 @@
       "name": "Leesville (WQKX875)",
       "lat": 31.16056,
       "lon": -93.26611,
+      "county": "vernon-parish",
       "control_channels": [],
       "frequencies": [
         770568750,
@@ -1947,6 +2009,7 @@
       "name": "Livingston (WQKX873)",
       "lat": 30.45806,
       "lon": -90.73806,
+      "county": "livingston-parish",
       "control_channels": [],
       "frequencies": [
         769281250,
@@ -1977,6 +2040,7 @@
       "name": "Livonia (WQRL926)",
       "lat": 30.54786,
       "lon": -91.55628,
+      "county": "pointe-coupee-parish",
       "control_channels": [],
       "frequencies": [
         770106250,
@@ -2008,6 +2072,7 @@
       "name": "Long Bridge (WQKX403)",
       "lat": 31.02222,
       "lon": -92.00889,
+      "county": "avoyelles-parish",
       "control_channels": [],
       "frequencies": [
         769806250,
@@ -2036,6 +2101,7 @@
       "name": "Longville (WSIA350)",
       "lat": 30.59853,
       "lon": -93.22903,
+      "county": "beauregard-parish",
       "control_channels": [],
       "frequencies": [
         854087500,
@@ -2063,6 +2129,7 @@
       "name": "Mandeville (WQKX874)",
       "lat": 30.42944,
       "lon": -90.04389,
+      "county": "st-tammany-parish",
       "control_channels": [],
       "frequencies": [
         769118750,
@@ -2101,6 +2168,7 @@
       "name": "Mansfield (WQOH838)",
       "lat": 32.04961,
       "lon": -93.65183,
+      "county": "de-soto-parish",
       "control_channels": [],
       "frequencies": [
         771181250,
@@ -2124,6 +2192,7 @@
       "name": "Many (WQKX872)",
       "lat": 31.53944,
       "lon": -93.40333,
+      "county": "sabine-parish",
       "control_channels": [],
       "frequencies": [
         769806250,
@@ -2148,6 +2217,7 @@
       "name": "Marion (WQKX875)",
       "lat": 32.84067,
       "lon": -92.18456,
+      "county": "union-parish",
       "control_channels": [],
       "frequencies": [
         769506250,
@@ -2172,6 +2242,7 @@
       "name": "Marksville (WQNY818)",
       "lat": 31.25639,
       "lon": -91.96125,
+      "county": "catahoula-parish",
       "control_channels": [],
       "frequencies": [
         769268750,
@@ -2198,6 +2269,7 @@
       "name": "Maxie (WQKX403)",
       "lat": 30.3225,
       "lon": -92.37778,
+      "county": "acadia-parish",
       "control_channels": [],
       "frequencies": [
         769618750,
@@ -2225,6 +2297,7 @@
       "name": "Mc Mannus (WQKX384)",
       "lat": 30.82556,
       "lon": -91.14222,
+      "county": "east-feliciana-parish",
       "control_channels": [],
       "frequencies": [
         769356250,
@@ -2253,6 +2326,7 @@
       "name": "Minden (WQLM770)",
       "lat": 32.66722,
       "lon": -93.24528,
+      "county": "webster-parish",
       "control_channels": [],
       "frequencies": [
         771081250,
@@ -2280,6 +2354,7 @@
       "name": "Monroe (WQLR972)",
       "lat": 32.52778,
       "lon": -92.10242,
+      "county": "ouachita-parish",
       "control_channels": [],
       "frequencies": [
         769081250,
@@ -2308,6 +2383,7 @@
       "name": "Montegut (WQTR395)",
       "lat": 29.48133,
       "lon": -90.55417,
+      "county": "terrebonne-parish",
       "control_channels": [],
       "frequencies": [
         770756250,
@@ -2331,6 +2407,7 @@
       "name": "Morganza (WQKX873)",
       "lat": 30.72253,
       "lon": -91.59611,
+      "county": "pointe-coupee-parish",
       "control_channels": [],
       "frequencies": [
         769818750,
@@ -2360,6 +2437,7 @@
       "name": "Napoleonville (WQLR972)",
       "lat": 30.00361,
       "lon": -91.11667,
+      "county": "assumption-parish",
       "control_channels": [],
       "frequencies": [
         769843750,
@@ -2386,6 +2464,7 @@
       "name": "New Iberia (WQSK584)",
       "lat": 30.00325,
       "lon": -91.81233,
+      "county": "iberia-parish",
       "control_channels": [],
       "frequencies": [
         769268750,
@@ -2416,6 +2495,7 @@
       "name": "New Orleans (WRYS573)",
       "lat": 29.95033,
       "lon": -90.07119,
+      "county": "orleans-parish",
       "control_channels": [],
       "frequencies": [
         769768750,
@@ -2468,6 +2548,7 @@
       "name": "Newellton (WQLL895)",
       "lat": 32.04028,
       "lon": -91.32556,
+      "county": "tensas-parish",
       "control_channels": [],
       "frequencies": [
         769856250,
@@ -2494,6 +2575,7 @@
       "name": "Oakdale (WQKX403)",
       "lat": 30.83303,
       "lon": -92.66839,
+      "county": "allen-parish",
       "control_channels": [],
       "frequencies": [
         770606250,
@@ -2519,6 +2601,7 @@
       "name": "Oberlin (WQUJ343)",
       "lat": 30.62514,
       "lon": -92.78589,
+      "county": "allen-parish",
       "control_channels": [],
       "frequencies": [
         769506250,
@@ -2546,6 +2629,7 @@
       "name": "Opelousas (WQKX872)",
       "lat": 30.5375,
       "lon": -92.02361,
+      "county": "st-landry-parish",
       "control_channels": [],
       "frequencies": [
         769281250,
@@ -2574,6 +2658,7 @@
       "name": "Parks (WQKX872)",
       "lat": 30.20194,
       "lon": -91.77694,
+      "county": "st-martin-parish",
       "control_channels": [],
       "frequencies": [
         769081250,
@@ -2600,6 +2685,7 @@
       "name": "Pearl River (WQVU993)",
       "lat": 30.41244,
       "lon": -89.78225,
+      "county": "st-tammany-parish",
       "control_channels": [],
       "frequencies": [
         769343750,
@@ -2635,6 +2721,7 @@
       "name": "Pine Island (WQKX404)",
       "lat": 30.33528,
       "lon": -92.80972,
+      "county": "jefferson-davis-parish",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -2660,6 +2747,7 @@
       "name": "Plaquemine (WQKX404)",
       "lat": 30.26825,
       "lon": -91.31844,
+      "county": "iberville-parish",
       "control_channels": [],
       "frequencies": [
         769331250,
@@ -2687,6 +2775,7 @@
       "name": "Port Allen (WQLL895)",
       "lat": 30.49933,
       "lon": -91.21731,
+      "county": "west-baton-rouge-parish",
       "control_channels": [],
       "frequencies": [
         769256250,
@@ -2752,6 +2841,7 @@
       "name": "Ramah (WQOJ239)",
       "lat": 30.33528,
       "lon": -91.52111,
+      "county": "iberville-parish",
       "control_channels": [],
       "frequencies": [
         771856250,
@@ -2775,6 +2865,7 @@
       "name": "Ringgold (WQKX385)",
       "lat": 32.27694,
       "lon": -93.35861,
+      "county": "bienville-parish",
       "control_channels": [],
       "frequencies": [
         771006250,
@@ -2801,6 +2892,7 @@
       "name": "Roseland (WQOH838)",
       "lat": 30.81014,
       "lon": -90.46389,
+      "county": "tangipahoa-parish",
       "control_channels": [],
       "frequencies": [
         769093750,
@@ -2830,6 +2922,7 @@
       "name": "Rosepine (WQOH838)",
       "lat": 30.89667,
       "lon": -93.28444,
+      "county": "vernon-parish",
       "control_channels": [],
       "frequencies": [
         770106250,
@@ -2854,6 +2947,7 @@
       "name": "Shreveport (WRYS573)",
       "lat": 32.49639,
       "lon": -93.75694,
+      "county": "caddo-parish",
       "control_channels": [],
       "frequencies": [
         769756250,
@@ -2878,6 +2972,7 @@
       "name": "Shreveport (WQLR972)",
       "lat": 32.60861,
       "lon": -93.77278,
+      "county": "caddo-parish",
       "control_channels": [],
       "frequencies": [
         770018750,
@@ -2903,6 +2998,7 @@
       "name": "Sibley (WQSK584)",
       "lat": 32.53203,
       "lon": -93.27022,
+      "county": "webster-parish",
       "control_channels": [],
       "frequencies": [
         769793750,
@@ -2962,6 +3058,7 @@
       "name": "Slidell (WQKX874)",
       "lat": 30.22222,
       "lon": -89.785,
+      "county": "st-tammany-parish",
       "control_channels": [],
       "frequencies": [
         772756250,
@@ -2986,6 +3083,7 @@
       "name": "Slidell (WQVU993)",
       "lat": 30.275,
       "lon": -89.78,
+      "county": "st-tammany-parish",
       "control_channels": [],
       "frequencies": [
         769343750,
@@ -3021,6 +3119,7 @@
       "name": "St Francisville (WQLM768)",
       "lat": 30.86967,
       "lon": -91.31908,
+      "county": "west-feliciana-parish",
       "control_channels": [],
       "frequencies": [
         769306250,
@@ -3049,6 +3148,7 @@
       "name": "St Francisville (WQLM768, location 2)",
       "lat": 30.97261,
       "lon": -91.49558,
+      "county": "west-feliciana-parish",
       "control_channels": [],
       "frequencies": [
         769568750,
@@ -3077,6 +3177,7 @@
       "name": "Starks (WQOH838)",
       "lat": 30.31475,
       "lon": -93.66778,
+      "county": "calcasieu-parish",
       "control_channels": [],
       "frequencies": [
         772168750,
@@ -3104,6 +3205,7 @@
       "name": "Stoney Point (WQKX874)",
       "lat": 30.81861,
       "lon": -90.30897,
+      "county": "tangipahoa-parish",
       "control_channels": [],
       "frequencies": [
         769081250,
@@ -3132,6 +3234,7 @@
       "name": "Talisheek (WQTR395)",
       "lat": 30.53594,
       "lon": -89.8645,
+      "county": "st-tammany-parish",
       "control_channels": [],
       "frequencies": [
         769343750,
@@ -3167,6 +3270,7 @@
       "name": "Tallulah (WQKX873)",
       "lat": 32.34833,
       "lon": -91.31417,
+      "county": "madison-parish",
       "control_channels": [],
       "frequencies": [
         769356250,
@@ -3191,6 +3295,7 @@
       "name": "Thibodaux (WQKX875)",
       "lat": 29.72194,
       "lon": -90.77583,
+      "county": "lafourche-parish",
       "control_channels": [],
       "frequencies": [
         769781250,
@@ -3222,6 +3327,7 @@
       "name": "Transylvania (WQLR972)",
       "lat": 32.68611,
       "lon": -91.21139,
+      "county": "east-carroll-parish",
       "control_channels": [],
       "frequencies": [
         771643750,
@@ -3247,6 +3353,7 @@
       "name": "Ville Platte (WQLL895)",
       "lat": 30.71325,
       "lon": -92.28378,
+      "county": "evangeline-parish",
       "control_channels": [],
       "frequencies": [
         770093750,
@@ -3274,6 +3381,7 @@
       "name": "Vinton (WQOH838)",
       "lat": 30.19883,
       "lon": -93.6285,
+      "county": "calcasieu-parish",
       "control_channels": [],
       "frequencies": [
         770318750,
@@ -3298,6 +3406,7 @@
       "name": "Vivian (WQLL220)",
       "lat": 32.90067,
       "lon": -94.00003,
+      "county": "caddo-parish",
       "control_channels": [],
       "frequencies": [
         769281250,
@@ -3322,6 +3431,7 @@
       "name": "West Monroe (WQTR395)",
       "lat": 32.51656,
       "lon": -92.15272,
+      "county": "ouachita-parish",
       "control_channels": [],
       "frequencies": [
         770793750,
@@ -3350,6 +3460,7 @@
       "name": "Westlake (WQLR972)",
       "lat": 30.22122,
       "lon": -93.31136,
+      "county": "calcasieu-parish",
       "control_channels": [],
       "frequencies": [
         769106250,
@@ -3380,6 +3491,7 @@
       "name": "Wheeling (WQLM768)",
       "lat": 31.73611,
       "lon": -92.84917,
+      "county": "winn-parish",
       "control_channels": [],
       "frequencies": [
         770081250,
@@ -3405,6 +3517,7 @@
       "name": "Winnfield (WQOJ239)",
       "lat": 31.94058,
       "lon": -92.829,
+      "county": "winn-parish",
       "control_channels": [],
       "frequencies": [
         772631250,
@@ -3430,6 +3543,7 @@
       "name": "Youngsville (WSIA350)",
       "lat": 30.10331,
       "lon": -91.99231,
+      "county": "lafayette-parish",
       "control_channels": [],
       "frequencies": [
         851062500,
@@ -3457,6 +3571,7 @@
       "name": "Zachary (WQKX384)",
       "lat": 30.68303,
       "lon": -90.99547,
+      "county": "east-baton-rouge-parish",
       "control_channels": [],
       "frequencies": [
         769106250,
