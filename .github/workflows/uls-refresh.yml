@@ -1,6 +1,7 @@
 # Weekly FCC ULS refresh: downloads the Land Mobile Private licence file (published Sundays),
-# re-imports Ohio public-safety licences with tools/uls, and commits the result to main only when the
-# full test suite and the release audit pass (Ohio is the test fixture). The deploy workflow then
+# re-imports Ohio public-safety licences with tools/uls (Ohio is the test fixture), refreshes the
+# FCC-licensed sites of the systems in tools/uls/licensed_sites.json, and commits the result to main
+# only when the full test suite and the release audit pass. The deploy workflow then
 # rebuilds the national licence data from the same weekly file and deploys it, every week (called
 # directly, because pushes made with GITHUB_TOKEN do not trigger workflows).
 name: uls-refresh
@@ -24,6 +25,11 @@ jobs:
         with:
           toolchain: stable
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install Census spatial dependencies
+        run: python -m pip install --disable-pip-version-check pyshp "shapely>=2.0"
       - name: Download FCC ULS l_LMpriv.zip
         run: |
           mkdir -p "$RUNNER_TEMP/uls" && cd "$RUNNER_TEMP/uls"
@@ -34,6 +40,13 @@ jobs:
           ls -l
       - name: Import Ohio public-safety licences
         run: cargo run -q --release -p openradio-uls -- "$RUNNER_TEMP/uls" --state OH --region us-oh --as-of "$AS_OF"
+      - name: Refresh FCC-licensed sites
+        run: |
+          set -o pipefail
+          tools/uls/national.sh "$RUNNER_TEMP/uls" "$RUNNER_TEMP/uls-out" "$AS_OF"
+          python tools/uls/licensed_sites.py "$RUNNER_TEMP/uls-out/licenses" | tee sites.log
+          { echo "### FCC-licensed sites"; echo '```'; sed 's/^::[a-z]*:://' sites.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          rm sites.log
       - name: Gate on tests and release audit
         run: |
           cargo test -q --workspace
@@ -41,13 +54,13 @@ jobs:
       - name: Commit to main
         id: commit
         run: |
-          if git diff --quiet -- data/seed/licenses; then
+          if git diff --quiet -- data/seed/licenses data/seed/systems; then
             echo "No licence changes in the $AS_OF file." | tee -a "$GITHUB_STEP_SUMMARY"
             echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/seed/licenses
+          git add data/seed/licenses data/seed/systems
           { echo "Refresh FCC ULS licences (weekly file of $AS_OF)"; echo; git diff --cached --shortstat; } > msg.txt
           git commit -q -F msg.txt
           git push origin HEAD:main

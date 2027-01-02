@@ -72,3 +72,12 @@ test suite and release audit, commits changed files straight to `main`, and then
 deploy workflow, which rebuilds the national data from the new file. If branch protection is enabled on `main`, allow `github-actions[bot]` to push or the
 commit step will fail.
 
+The same run refreshes the sites labelled "FCC licence" (`tools/uls/licensed_sites.py`). The systems
+it manages are listed in `tools/uls/licensed_sites.json`; each needs `license_holders` in its seed
+file. Add a system only when the holder is the network's own operator, or when the site count agrees
+with the number the agency publishes. Sites from other sources are never changed. If a system's count
+falls below 80% or rises above 125% of last week's, or its licences disappear, its sites stay as they
+were and the run shows a warning; if most systems are held back, the run fails and nothing is
+committed. To accept a real change of that size, clear the system's `sites` in its seed file and run
+the workflow again.
+
