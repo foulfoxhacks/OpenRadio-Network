@@ -1,0 +1,30 @@
+{
+  "id": "us-ny-broome-county-p25",
+  "slug": "broome-county-p25",
+  "name": "Broome County Interoperable Communications System",
+  "region": "US-NY",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "broome-county"
+  ],
+  "operator": "Broome County",
+  "description": "A countywide UHF trunked radio system built by Motorola Solutions to APCO P25 standards. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://broomecountyny.gov/wp-content/uploads/dept/e911/pdfs/Public%20Service%20User%20Guide.pdf#page=5",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Broome County Interoperable Communications System guide for public service agencies: UHF digitally trunked system using APCO P25 standards."
+    }
+  ],
+  "license_holders": [
+    "BROOME, COUNTY OF"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

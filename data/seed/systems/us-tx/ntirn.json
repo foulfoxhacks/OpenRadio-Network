@@ -1,0 +1,1688 @@
+{
+  "id": "us-tx-ntirn",
+  "slug": "ntirn",
+  "name": "North Texas Interoperable Radio Network (NTIRN)",
+  "region": "US-TX",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "tarrant-county",
+    "johnson-county",
+    "ellis-county",
+    "parker-county"
+  ],
+  "operator": "City of Fort Worth",
+  "description": "A network of trunked P25 systems in North Texas joined through common cores. The talkgroups listed are the shared law, fire, EMS, public works and hospital interoperability talkgroups in the 2022 plan, which the City of Fort Worth still links as its current resource. Agencies' own talkgroups, frequencies and sites are not published in it.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "tx-fort-worth-ntirn",
+      "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, network introduction."
+    }
+  ],
+  "license_holders": [
+    "CITY OF FORT WORTH",
+    "FORT WORTH, CITY OF"
+  ],
+  "sites": [],
+  "talkgroups": [
+    {
+      "id": 5495,
+      "alpha_tag": "LAW IO CALL",
+      "description": "Law Interoperability Calling Talk Group",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5496,
+      "alpha_tag": "FIRE IO CALL",
+      "description": "Fire Interoperability Calling Talk Group",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5497,
+      "alpha_tag": "LAW IO IC-1",
+      "description": "Law Interoperability Incident Command 1",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5498,
+      "alpha_tag": "FIRE IO IC-1",
+      "description": "Fire Interoperability Incident Command 1",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5499,
+      "alpha_tag": "LAW IO IC-2",
+      "description": "Law Interoperability Incident Command 2",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5500,
+      "alpha_tag": "FIRE IO IC-2",
+      "description": "Fire Interoperability Incident Command 2",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5501,
+      "alpha_tag": "LAW IO 1",
+      "description": "Law Interoperability Talk Group 1",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5502,
+      "alpha_tag": "FIRE IO 1",
+      "description": "Fire Interoperability Talk Group 1",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5503,
+      "alpha_tag": "LAW IO 2",
+      "description": "Law Interoperability Talk Group 2",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5504,
+      "alpha_tag": "FIRE IO 2",
+      "description": "Fire Interoperability Talk Group 2",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5505,
+      "alpha_tag": "LAW IO 3",
+      "description": "Law Interoperability Talk Group 3",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5506,
+      "alpha_tag": "FIRE IO 3",
+      "description": "Fire Interoperability Talk Group 3",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5507,
+      "alpha_tag": "LAW IO 4",
+      "description": "Law Interoperability Talk Group 4",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5508,
+      "alpha_tag": "FIRE IO 4",
+      "description": "Fire Interoperability Talk Group 4",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5509,
+      "alpha_tag": "LAW IO 5",
+      "description": "Law Interoperability Talk Group 5",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5510,
+      "alpha_tag": "FIRE IO 5",
+      "description": "Fire Interoperability Talk Group 5",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5511,
+      "alpha_tag": "LAW IO 6",
+      "description": "Law Interoperability Talk Group 6",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5512,
+      "alpha_tag": "FIRE IO 6",
+      "description": "Fire Interoperability Talk Group 6",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5513,
+      "alpha_tag": "LAW IO 7",
+      "description": "Law Interoperability Talk Group 7",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5514,
+      "alpha_tag": "FIRE IO 7",
+      "description": "Fire Interoperability Talk Group 7",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5515,
+      "alpha_tag": "LAW IO 8",
+      "description": "Law Interoperability Talk Group 8",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5516,
+      "alpha_tag": "FIRE IO 8",
+      "description": "Fire Interoperability Talk Group 8",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5517,
+      "alpha_tag": "LAW IO 9",
+      "description": "Law Interoperability Talk Group 9",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5518,
+      "alpha_tag": "FIRE IO 9",
+      "description": "Fire Interoperability Talk Group 9",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5519,
+      "alpha_tag": "LAW IO 10",
+      "description": "Law Interoperability Talk Group 10",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5520,
+      "alpha_tag": "FIRE IO 10",
+      "description": "Fire Interoperability Talk Group 10",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5521,
+      "alpha_tag": "EMS IO CALL",
+      "description": "EMS Interoperability Calling Talk Group",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5522,
+      "alpha_tag": "PW IO CALL",
+      "description": "Public Works Interoperability Calling Talk Group",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5523,
+      "alpha_tag": "EMS IO IC-1",
+      "description": "EMS Interoperability Incident Command 1",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5524,
+      "alpha_tag": "PW IO IC-1",
+      "description": "Public Works Interoperability Incident Command 1",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5525,
+      "alpha_tag": "EMS IO IC-2",
+      "description": "EMS Interoperability Incident Command 2",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5526,
+      "alpha_tag": "PW IO IC-2",
+      "description": "Public Works Interoperability Incident Command 2",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5527,
+      "alpha_tag": "EMS IO 1",
+      "description": "EMS Interoperability Talk Group 1",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5528,
+      "alpha_tag": "PW IO 1",
+      "description": "Public Works Interoperability Talk Group 1",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5529,
+      "alpha_tag": "EMS IO 2",
+      "description": "EMS Interoperability Talk Group 2",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5530,
+      "alpha_tag": "PW IO 2",
+      "description": "Public Works Interoperability Talk Group 2",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5531,
+      "alpha_tag": "EMS IO 3",
+      "description": "EMS Interoperability Talk Group 3",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5532,
+      "alpha_tag": "PW IO 3",
+      "description": "Public Works Interoperability Talk Group 3",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5533,
+      "alpha_tag": "EMS IO 4",
+      "description": "EMS Interoperability Talk Group 4",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5534,
+      "alpha_tag": "PW IO 4",
+      "description": "Public Works Interoperability Talk Group 4",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5535,
+      "alpha_tag": "EMS IO 5",
+      "description": "EMS Interoperability Talk Group 5",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5536,
+      "alpha_tag": "PW IO 5",
+      "description": "Public Works Interoperability Talk Group 5",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5537,
+      "alpha_tag": "EMS IO 6",
+      "description": "EMS Interoperability Talk Group 6",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5538,
+      "alpha_tag": "PW IO 6",
+      "description": "Public Works Interoperability Talk Group 6",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5539,
+      "alpha_tag": "EMS IO 7",
+      "description": "EMS Interoperability Talk Group 7",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5540,
+      "alpha_tag": "PW IO 7",
+      "description": "Public Works Interoperability Talk Group 7",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5541,
+      "alpha_tag": "EMS IO 8",
+      "description": "EMS Interoperability Talk Group 8",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5542,
+      "alpha_tag": "PW IO 8",
+      "description": "Public Works Interoperability Talk Group 8",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5543,
+      "alpha_tag": "EMS IO 9",
+      "description": "EMS Interoperability Talk Group 9",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 5544,
+      "alpha_tag": "EMS IO 10",
+      "description": "EMS Interoperability Talk Group 10",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6744,
+      "alpha_tag": "HSP JPS",
+      "description": "John Peter Smith",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6746,
+      "alpha_tag": "HSP THR FW",
+      "description": "THR Fort Worth",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6748,
+      "alpha_tag": "HSP BSW MCFW",
+      "description": "BSW Medical City Fort Worth",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6750,
+      "alpha_tag": "HSP HCA PMC",
+      "description": "HCA Plaza Medical Center",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6752,
+      "alpha_tag": "HSP Cook",
+      "description": "Cook Children's",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6754,
+      "alpha_tag": "HSP THR SW",
+      "description": "THR Southwest",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6756,
+      "alpha_tag": "HSP THRAlli",
+      "description": "THR Alliance",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6758,
+      "alpha_tag": "HSP THRHugly",
+      "description": "THR Huguley",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6760,
+      "alpha_tag": "HSP THRB",
+      "description": "THR Burleson",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6762,
+      "alpha_tag": "HSP THR HEB",
+      "description": "THR HEB",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6764,
+      "alpha_tag": "HSP BSW MCG",
+      "description": "BSW Medical City Grapevine",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6766,
+      "alpha_tag": "HSP HCANhills",
+      "description": "HCA North Hills",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6768,
+      "alpha_tag": "HSP HCAAlli",
+      "description": "HCA Alliance",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6770,
+      "alpha_tag": "HSP THR AMH",
+      "description": "THR Arlington Memorial Hospital",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6772,
+      "alpha_tag": "HSP HCA MCA",
+      "description": "HCA Medical Center Arlington",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6774,
+      "alpha_tag": "HSP MethMans",
+      "description": "Methodist Mansfield",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6776,
+      "alpha_tag": "HSP THRCleb",
+      "description": "THR Cleburne",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6778,
+      "alpha_tag": "HSP USMD Arl",
+      "description": "USMD Arlington",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 6990,
+      "alpha_tag": "HSP HCAB",
+      "description": "HCA Burleson",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7358,
+      "alpha_tag": "HSP MCSag",
+      "description": "Medical City Saginaw",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7569,
+      "alpha_tag": "LAW IO 11",
+      "description": "Law Interoperability Talk Group 11",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7570,
+      "alpha_tag": "FIRE IO 11",
+      "description": "Fire Interoperability Talk Group 11",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7571,
+      "alpha_tag": "LAW IO 12",
+      "description": "Law Interoperability Talk Group 12",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7572,
+      "alpha_tag": "FIRE IO 12",
+      "description": "Fire Interoperability Talk Group 12",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7573,
+      "alpha_tag": "LAW IO 13",
+      "description": "Law Interoperability Talk Group 13",
+      "category": "Law Enforcement Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=7",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7574,
+      "alpha_tag": "FIRE IO 13",
+      "description": "Fire Interoperability Talk Group 13",
+      "category": "Fire Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7575,
+      "alpha_tag": "EMS IO 11",
+      "description": "EMS Interoperability Talk Group 11",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7576,
+      "alpha_tag": "PW IO 9",
+      "description": "Public Works Interoperability Talk Group 9",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7577,
+      "alpha_tag": "EMS IO 12",
+      "description": "EMS Interoperability Talk Group 12",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7578,
+      "alpha_tag": "PW IO 10",
+      "description": "Public Works Interoperability Talk Group 10",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7579,
+      "alpha_tag": "EMS IO 13",
+      "description": "EMS Interoperability Talk Group 13",
+      "category": "EMS Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=8",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7580,
+      "alpha_tag": "PW IO 11",
+      "description": "Public Works Interoperability Talk Group 11",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7581,
+      "alpha_tag": "PW IO 12",
+      "description": "Public Works Interoperability Talk Group 12",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7582,
+      "alpha_tag": "PW IO 13",
+      "description": "Public Works Interoperability Talk Group 13",
+      "category": "Public Works Interop",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=10",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7689,
+      "alpha_tag": "HSP MC WS",
+      "description": "Medical City White Settlement",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7798,
+      "alpha_tag": "HSP MIDMETH",
+      "description": "Midlothian Methodist",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    },
+    {
+      "id": 7837,
+      "alpha_tag": "HSP THRMSFLD",
+      "description": "THR Mansfield",
+      "category": "Hospital",
+      "encrypted": false,
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "tx-fort-worth-ntirn",
+          "source_ref": "https://www.fortworthtexas.gov/files/assets/public/v/2/it-solutions/documents/its-radio-march2022ntirnplan.pdf#page=9",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "NTIRN Interoperable Communications Plan, March 1, 2022, channel designations."
+        }
+      ]
+    }
+  ]
+}

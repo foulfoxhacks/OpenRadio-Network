@@ -1,0 +1,31 @@
+{
+  "id": "us-ny-westchester-county-p25",
+  "slug": "westchester-county-p25",
+  "name": "Westchester County P25 Radio System",
+  "region": "US-NY",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "westchester-county"
+  ],
+  "operator": "Westchester County Department of Emergency Services",
+  "description": "A P25 trunked radio system for county-authorized fire and EMS agencies. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://emergencyservices.westchestercountyny.gov/images/stories/pdfs/communications/p25trunkradio.pdf#page=1",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Westchester County P25 Trunk Radio System Policies and Procedures, revised November 9, 2023."
+    }
+  ],
+  "license_holders": [
+    "WESTCHESTER, COUNTY OF",
+    "Westchester, County of"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

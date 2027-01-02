@@ -1,0 +1,30 @@
+{
+  "id": "us-nj-morris-county-p25",
+  "slug": "morris-county-p25",
+  "name": "Morris County P25 Radio System",
+  "region": "US-NJ",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "morris-county"
+  ],
+  "operator": "Morris County",
+  "description": "A 700 MHz P25 Phase II trunked radio system. Fire and EMS dispatch is also sent out by UHF paging on 476.2875 MHz from all 14 tower sites. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.morriscountynj.gov/files/sharedassets/public/v/2/departments/office-of-emergency-mngmt/radio-for-fire-ems.pdf#page=45",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Morris County radio communications training for fire and EMS, June 2021: County P25 Phase II 700 MHz trunking system (page 47); paging from all 14 tower sites (page 45)."
+    }
+  ],
+  "license_holders": [
+    "MORRIS, COUNTY OF"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

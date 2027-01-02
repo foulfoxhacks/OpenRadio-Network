@@ -1,0 +1,31 @@
+{
+  "id": "us-fl-flagler-county-p25",
+  "slug": "flagler-county-p25",
+  "name": "Flagler County P25 Radio System",
+  "region": "US-FL",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "flagler-county"
+  ],
+  "operator": "Flagler County",
+  "description": "A six-site Motorola P25 Phase 2 800 MHz simulcast trunked radio system with nearly 2,000 radios, in service since 2020. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.flaglercounty.gov/County-Services/Public-Safety/Public-Safety-Communications-System",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Flagler County public safety communications page: 6-site Motorola P25 Phase 2 800 MHz simulcast trunked system, upgraded in 2020."
+    }
+  ],
+  "license_holders": [
+    "FLAGLER COUNTY BOARD OF COUNTY COMMISSIONERS",
+    "Flagler County Board of County Commissioners"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

@@ -325,6 +325,41 @@
     "last_policy_review": "2026-12-25"
   },
   {
+    "id": "tx-fort-worth-ntirn",
+    "name": "City of Fort Worth, North Texas Interoperable Radio Network",
+    "class": "public_record",
+    "acquisition": "manual_transcription",
+    "authorization": {
+      "status": "not_required",
+      "basis": "Facts from the interoperability plan the City of Fort Worth publishes for the North Texas Interoperable Radio Network; the document itself is not copied"
+    },
+    "homepage": "https://www.fortworthtexas.gov/departments/it-solutions/cfwradios",
+    "license": "Facts from official publications (cite each document)",
+    "permitted_fields": [
+      "name",
+      "operator",
+      "scope",
+      "protocol",
+      "county",
+      "description",
+      "frequency",
+      "control_channel",
+      "site_name",
+      "site_number",
+      "location",
+      "talkgroup",
+      "alpha_tag",
+      "category",
+      "encrypted"
+    ],
+    "storage_permitted": true,
+    "redistribution": "attribution_required",
+    "retention_days": null,
+    "attribution": "City of Fort Worth, Texas",
+    "rate_limit_per_minute": null,
+    "last_policy_review": "2027-01-01"
+  },
+  {
     "id": "il-iema-swit",
     "name": "Illinois IEMA-OHS interoperability publications",
     "class": "public_record",

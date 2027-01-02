@@ -1,0 +1,31 @@
+{
+  "id": "us-pa-chester-county-p25",
+  "slug": "chester-county-p25",
+  "name": "Chester County P25 Radio System",
+  "region": "US-PA",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "chester-county"
+  ],
+  "operator": "Chester County Department of Emergency Services",
+  "description": "An L3Harris P25 countywide radio system with 33 remote tower sites. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.chesco.org/5722/Technical-Services",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Chester County Technical Services page: L3Harris P25 countywide radio system, thirty-three remote tower sites."
+    }
+  ],
+  "license_holders": [
+    "CHESTER, COUNTY OF",
+    "Chester, County of"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

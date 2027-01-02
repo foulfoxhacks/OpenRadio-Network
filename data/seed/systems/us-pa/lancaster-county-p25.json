@@ -1,0 +1,31 @@
+{
+  "id": "us-pa-lancaster-county-p25",
+  "slug": "lancaster-county-p25",
+  "name": "Lancaster County P25 Radio System",
+  "region": "US-PA",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "lancaster-county"
+  ],
+  "operator": "Lancaster County",
+  "description": "A UHF T-Band (470 to 512 MHz) P25 trunked radio system deployed in 2013. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://co.lancaster.pa.us/2972/P-25-Radio-System-FAQs",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Lancaster County P-25 radio system FAQ: Project 25 UHF T-Band digital trunked radio system, deployed 2013."
+    }
+  ],
+  "license_holders": [
+    "LANCASTER, COUNTY OF",
+    "Lancaster, County of"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

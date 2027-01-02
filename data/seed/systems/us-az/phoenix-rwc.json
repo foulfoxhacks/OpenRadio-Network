@@ -1,0 +1,27 @@
+{
+  "id": "us-az-phoenix-rwc",
+  "slug": "phoenix-rwc",
+  "name": "Regional Wireless Cooperative (RWC)",
+  "region": "US-AZ",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "maricopa-county"
+  ],
+  "operator": "Regional Wireless Cooperative",
+  "description": "A 700 MHz Motorola ASTRO 25 trunked radio system shared by 21 cities, towns, fire districts and other agencies across 5,000 square miles of south-central Arizona. A separate VHF simplex system serves fire hazard zones. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://rwcaz.org/about-the-rwc",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "RWC about page: Motorola ASTRO 25 700 MHz digital trunked system, 21 members. ASTRO 25 is Motorola's Project 25 product line."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

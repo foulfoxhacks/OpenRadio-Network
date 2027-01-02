@@ -1,0 +1,221 @@
+{
+  "id": "us-va-city-of-richmond-p25",
+  "slug": "city-of-richmond-p25",
+  "name": "City of Richmond P25 Radio System",
+  "region": "US-VA",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "richmond-city"
+  ],
+  "operator": "City of Richmond",
+  "description": "The City of Richmond's 800 MHz P25 simulcast radio system, listed by the city with seven sites and 30 channels. It was scheduled to replace a three-site, 25-channel Motorola trunked system in June 2025. No control channels are published.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.rva.gov/sites/default/files/2025-02/City%20of%20Richmond%20Communications%20Enhancement%20System%20Requirements.pdf#page=17",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "City of Richmond communications enhancement system requirements, Table 3, channels of the new P25 seven-site system. The document predates the planned June 2025 cutover."
+    }
+  ],
+  "license_holders": [
+    "RICHMOND, CITY OF"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels-7-sites",
+      "name": "Simulcast channels (7 sites)",
+      "county": "richmond-city",
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851137500,
+        851237500,
+        851387500,
+        851662500,
+        851787500,
+        851912500,
+        852050000,
+        852087500,
+        852187500,
+        852337500,
+        852612500,
+        852725000,
+        852862500,
+        852962500,
+        853075000,
+        853125000,
+        853237500,
+        853312500,
+        853412500,
+        853512500,
+        853700000,
+        853825000,
+        853950000,
+        853975000,
+        856087500,
+        856537500,
+        857087500,
+        857537500,
+        859537500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.rva.gov/sites/default/files/2025-02/City%20of%20Richmond%20Communications%20Enhancement%20System%20Requirements.pdf#page=17",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "City of Richmond communications enhancement system requirements, Table 3, channels of the new P25 seven-site system. The document predates the planned June 2025 cutover."
+        }
+      ]
+    },
+    {
+      "id": "city-hall",
+      "name": "City Hall",
+      "lat": 37.541111,
+      "lon": -77.433056,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.rva.gov/sites/default/files/2025-02/City%20of%20Richmond%20Communications%20Enhancement%20System%20Requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "City of Richmond communications enhancement system requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "east-end",
+      "name": "East End",
+      "lat": 37.528722,
+      "lon": -77.400556,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.rva.gov/sites/default/files/2025-02/City%20of%20Richmond%20Communications%20Enhancement%20System%20Requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "City of Richmond communications enhancement system requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "fire-station-23",
+      "name": "Fire Station 23",
+      "lat": 37.499306,
+      "lon": -77.507333,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.rva.gov/sites/default/files/2025-02/City%20of%20Richmond%20Communications%20Enhancement%20System%20Requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "City of Richmond communications enhancement system requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "fire-station-25",
+      "name": "Fire Station 25",
+      "lat": 37.539361,
+      "lon": -77.560194,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.rva.gov/sites/default/files/2025-02/City%20of%20Richmond%20Communications%20Enhancement%20System%20Requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "City of Richmond communications enhancement system requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "hopkins-prime",
+      "name": "Hopkins Prime",
+      "lat": 37.499167,
+      "lon": -77.455278,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.rva.gov/sites/default/files/2025-02/City%20of%20Richmond%20Communications%20Enhancement%20System%20Requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "City of Richmond communications enhancement system requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "port-of-richmond",
+      "name": "Port of Richmond",
+      "lat": 37.464833,
+      "lon": -77.422583,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.rva.gov/sites/default/files/2025-02/City%20of%20Richmond%20Communications%20Enhancement%20System%20Requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "City of Richmond communications enhancement system requirements, Table 4 site information."
+        }
+      ]
+    },
+    {
+      "id": "wtvr",
+      "name": "WTVR",
+      "lat": 37.566278,
+      "lon": -77.476111,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.rva.gov/sites/default/files/2025-02/City%20of%20Richmond%20Communications%20Enhancement%20System%20Requirements.pdf#page=18",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 80,
+          "notes": "City of Richmond communications enhancement system requirements, Table 4 site information."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

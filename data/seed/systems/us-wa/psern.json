@@ -1,0 +1,30 @@
+{
+  "id": "us-wa-psern",
+  "slug": "psern",
+  "name": "Puget Sound Emergency Radio Network (PSERN)",
+  "region": "US-WA",
+  "scope": "regional",
+  "protocol": "p25_phase2",
+  "counties": [
+    "king-county"
+  ],
+  "operator": "PSERN Operator",
+  "description": "An 800 MHz P25 Phase II simulcast trunked radio system covering all 39 cities and the unincorporated areas of King County from more than 60 radio sites. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://psern.org/about/",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "PSERN about page: 800 MHz simulcast trunked system using P25 Phase II, more than 60 transmission sites, all of King County."
+    }
+  ],
+  "license_holders": [
+    "Puget Sound Emergency Radio Network"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

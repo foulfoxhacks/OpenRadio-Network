@@ -1,0 +1,31 @@
+{
+  "id": "us-or-wcn-p25",
+  "slug": "wcn-p25",
+  "name": "Washington County Network (WCN)",
+  "region": "US-OR",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "washington-county",
+    "clackamas-county"
+  ],
+  "operator": "WCCCA and Clackamas 800 Radio Group",
+  "description": "A P25 trunked radio system shared by Washington and Clackamas counties and the city of Newberg, planned with 16 radio cells and a cutover date of December 8, 2021. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.wccca.com/files/69fcd61bd/CEO+Packet+10.21.2021.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "WCCCA CEO Board packet, October 21, 2021: P25 trunked system cutover set for December 8, 2021 (page 6); 15 of 16 digital radio cells operational (page 4)."
+    }
+  ],
+  "license_holders": [
+    "Washington County Network (WCN/WCCCA-C800-Newburg)"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

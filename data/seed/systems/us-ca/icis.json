@@ -1,0 +1,163 @@
+{
+  "id": "us-ca-icis",
+  "slug": "icis",
+  "name": "Interagency Communications Interoperability System (ICIS)",
+  "region": "US-CA",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "los-angeles-county"
+  ],
+  "operator": "ICIS Joint Powers Authority",
+  "description": "A UHF P25 trunked radio system shared by cities in Los Angeles County. The City of Monterey Park, an ICIS subscriber, publishes the channels of the Montebello and Glendale trunking cells; other cells are not covered here. Control channels are not marked.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.montereypark.ca.gov/DocumentCenter/View/14896/2023-ERRCS-#page=2",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 85,
+      "notes": "City of Monterey Park ERRCS technical specification, 2023 revision, Glendale trunking cell."
+    }
+  ],
+  "license_holders": [
+    "INTERAGENCY COMMUNICATIONS INTEROPERABILITY SYSTEM JOINT POWERS AGENCY"
+  ],
+  "sites": [
+    {
+      "id": "montebello-trunking-cell",
+      "name": "Montebello trunking cell",
+      "county": "los-angeles-county",
+      "control_channels": [],
+      "frequencies": [
+        470337500,
+        482037500,
+        482112500,
+        482150000,
+        482212500,
+        482275000,
+        482375000,
+        482412500,
+        482475000,
+        482512500,
+        482612500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.montereypark.ca.gov/DocumentCenter/View/14896/2023-ERRCS-#page=1",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Monterey Park ERRCS technical specification, 2023 revision, Montebello trunking cell. A twelfth channel is left out because its printed downlink (428.3125) does not match its uplink (485.3125)."
+        }
+      ]
+    },
+    {
+      "id": "glendale-trunking-cell",
+      "name": "Glendale trunking cell",
+      "county": "los-angeles-county",
+      "control_channels": [],
+      "frequencies": [
+        470087500,
+        470137500,
+        470212500,
+        470262500,
+        482087500,
+        482137500,
+        482187500,
+        482237500,
+        482287500,
+        482337500,
+        482387500,
+        482437500,
+        482487500,
+        482537500,
+        482587500,
+        482637500,
+        484187500,
+        484262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.montereypark.ca.gov/DocumentCenter/View/14896/2023-ERRCS-#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Monterey Park ERRCS technical specification, 2023 revision, Glendale trunking cell."
+        }
+      ]
+    },
+    {
+      "id": "mount-thom",
+      "name": "Mount Thom",
+      "lat": 34.187167,
+      "lon": -118.256278,
+      "county": "los-angeles-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.montereypark.ca.gov/DocumentCenter/View/14896/2023-ERRCS-#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Monterey Park ERRCS technical specification, 2023 revision, required donor sites."
+        }
+      ]
+    },
+    {
+      "id": "montebello-reservoir",
+      "name": "Montebello Reservoir",
+      "lat": 34.0325,
+      "lon": -118.098056,
+      "county": "los-angeles-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.montereypark.ca.gov/DocumentCenter/View/14896/2023-ERRCS-#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Monterey Park ERRCS technical specification, 2023 revision, required donor sites."
+        }
+      ]
+    },
+    {
+      "id": "quiet-cannon",
+      "name": "Quiet Cannon",
+      "lat": 34.027778,
+      "lon": -118.132861,
+      "county": "los-angeles-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.montereypark.ca.gov/DocumentCenter/View/14896/2023-ERRCS-#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Monterey Park ERRCS technical specification, 2023 revision, required donor sites."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

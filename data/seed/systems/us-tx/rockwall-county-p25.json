@@ -1,0 +1,54 @@
+{
+  "id": "us-tx-rockwall-county-p25",
+  "slug": "rockwall-county-p25",
+  "name": "Rockwall County Interoperable Radio Network",
+  "region": "US-TX",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "rockwall-county"
+  ],
+  "operator": "Rockwall County",
+  "description": "Rockwall County's 700 MHz P25 Phase II radio network, with six channels. Sites and the control channel are not published.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.roysecity.com/DocumentCenter/View/923#page=2",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 85,
+      "notes": "Royse City Fire Department emergency responder radio coverage guidelines, updated May 2026, frequency allocation (pages 2 and 3). The document lists frequencies from the portable radio side; the tower transmit frequencies are recorded here."
+    }
+  ],
+  "sites": [
+    {
+      "id": "countywide-channels",
+      "name": "Countywide channels",
+      "county": "rockwall-county",
+      "control_channels": [],
+      "frequencies": [
+        770018750,
+        771068750,
+        772068750,
+        772768750,
+        773243750,
+        774431250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.roysecity.com/DocumentCenter/View/923#page=2",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "Royse City Fire Department emergency responder radio coverage guidelines, updated May 2026, frequency allocation (pages 2 and 3). The document lists frequencies from the portable radio side; the tower transmit frequencies are recorded here."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

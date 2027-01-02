@@ -1,0 +1,25 @@
+{
+  "id": "us-mo-marrs-kansas-city",
+  "slug": "marrs-kansas-city",
+  "name": "Metropolitan Area Regional Radio System (MARRS)",
+  "region": "US-MO",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [],
+  "operator": "Mid-America Regional Council (coordination)",
+  "description": "A consortium of 700 and 800 MHz trunked P25 radio systems serving law enforcement, fire, emergency medical, state and federal agencies in the Kansas City area of Missouri and Kansas. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.marc.org/safety-security/public-safety-communications/radio-systems",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Mid-America Regional Council radio systems page: consortium of 700 and 800 MHz trunked systems that comply with APCO Project 25."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

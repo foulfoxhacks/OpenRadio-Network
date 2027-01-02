@@ -1,0 +1,62 @@
+{
+  "id": "us-fl-hillsborough-sheriff-p25",
+  "slug": "hillsborough-sheriff-p25",
+  "name": "Hillsborough County Sheriff's Office 700 MHz P25 System",
+  "region": "US-FL",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "hillsborough-county"
+  ],
+  "operator": "Hillsborough County Sheriff's Office",
+  "description": "A five-site, ten-channel 700 MHz P25 simulcast system run by the Hillsborough County Sheriff's Office. The channels come from a 2018 City of Tampa document and may have changed. The office's two older 800 MHz systems in the same document are not listed.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://sbc.memberclicks.net/assets/docs/Tampa-2way-requirements-April%202018.pdf#page=29",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 65,
+      "notes": "City of Tampa in-building two-way radio requirements, April 2, 2018, 700 MHz P25 simulcast system repeaters; copy hosted by the Safer Buildings Coalition."
+    }
+  ],
+  "license_holders": [
+    "HILLSBOROUGH COUNTY SHERIFFS OFFICE",
+    "Hillsborough County Sheriff's Office"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels-5-sites",
+      "name": "Simulcast channels (5 sites)",
+      "county": "hillsborough-county",
+      "control_channels": [],
+      "frequencies": [
+        769281250,
+        769806250,
+        770331250,
+        771006250,
+        771731250,
+        772231250,
+        772906250,
+        773481250,
+        773981250,
+        774631250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/docs/Tampa-2way-requirements-April%202018.pdf#page=29",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 65,
+          "notes": "City of Tampa in-building two-way radio requirements, April 2, 2018, 700 MHz P25 simulcast system repeaters; copy hosted by the Safer Buildings Coalition."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

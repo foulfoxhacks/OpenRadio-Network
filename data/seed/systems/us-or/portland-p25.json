@@ -1,0 +1,32 @@
+{
+  "id": "us-or-portland-p25",
+  "slug": "portland-p25",
+  "name": "City of Portland P25 Radio System",
+  "region": "US-OR",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "multnomah-county"
+  ],
+  "operator": "City of Portland",
+  "description": "A Motorola P25 trunked radio system in the 700 and 800 MHz bands, with two simulcast rings covering most of the Portland metro area and several fill-in repeater sites. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.portland.gov/sites/default/files/2022/AnnexB_Communications_2019_final.pdf#page=14",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "City of Portland Annex B - Communications, 2019: Motorola SmartZone Project 25 trunked network, 700 and 800 MHz, two simulcast rings."
+    }
+  ],
+  "license_holders": [
+    "CITY OF PORTLAND",
+    "City of Portland",
+    "PORTLAND, CITY OF"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

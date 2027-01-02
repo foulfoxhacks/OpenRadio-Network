@@ -1,0 +1,30 @@
+{
+  "id": "us-nc-wayne-county-p25",
+  "slug": "wayne-county-p25",
+  "name": "Wayne County P25 Radio System",
+  "region": "US-NC",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "wayne-county"
+  ],
+  "operator": "Wayne County Office of Emergency Services",
+  "description": "An L3Harris VHF P25 Phase 2 simulcast radio system with eight sites and six channels. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://waynegov.com/DocumentCenter/View/7379/2023-RFP-Radio-System-Improvements?bidId=#page=2",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Wayne County RFP 001-23-04-03, 2023: L3Harris 8-site, 6-channel, Phase 2 P25 digital VHF simulcast system."
+    }
+  ],
+  "license_holders": [
+    "County of Wayne"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

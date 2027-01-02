@@ -1,0 +1,31 @@
+{
+  "id": "us-tn-nashville-davidson-p25",
+  "slug": "nashville-davidson-p25",
+  "name": "Metro Nashville P25 Radio System",
+  "region": "US-TN",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "davidson-county"
+  ],
+  "operator": "Metropolitan Government of Nashville and Davidson County",
+  "description": "An 800 MHz P25 trunked radio system run by Metro Nashville in partnership with the Nashville Electric Service. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.nashville.gov/departments/information-technology-services/it-services/radio-communications/metropolitan-radio-management-committee",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Metropolitan Radio Management Committee page, updated November 19, 2025: 800 MHz P25 trunked radio system."
+    }
+  ],
+  "license_holders": [
+    "Metropolitan Nashville & Davidson County Government",
+    "Metropolitan Nashville & Davidson  County Government"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

@@ -1,0 +1,212 @@
+{
+  "id": "us-ca-san-francisco-p25",
+  "slug": "san-francisco-p25",
+  "name": "San Francisco Public Safety Radio System",
+  "region": "US-CA",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "san-francisco-county"
+  ],
+  "operator": "San Francisco Department of Technology",
+  "description": "San Francisco's 700/800 MHz P25 public safety radio system. The city lists nine radio sites: Twin Peaks, One Market, Forest Hill and South Hill carry both bands, and the other five carry 800 MHz only. The city publishes amplifier filter ranges instead of exact channels, so no frequencies are listed.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 85,
+      "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+    }
+  ],
+  "license_holders": [
+    "SAN FRANCISCO, CITY AND COUNTY OF",
+    "San Francisco, City and County of"
+  ],
+  "sites": [
+    {
+      "id": "twin-peaks",
+      "name": "Twin Peaks",
+      "lat": 37.7545,
+      "lon": -122.4467,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+        }
+      ]
+    },
+    {
+      "id": "one-market",
+      "name": "One Market",
+      "lat": 37.7932,
+      "lon": -122.3945,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+        }
+      ]
+    },
+    {
+      "id": "forest-hill",
+      "name": "Forest Hill",
+      "lat": 37.7485,
+      "lon": -122.4673,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+        }
+      ]
+    },
+    {
+      "id": "south-hill",
+      "name": "South Hill",
+      "lat": 37.7041,
+      "lon": -122.4303,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+        }
+      ]
+    },
+    {
+      "id": "clay-jones",
+      "name": "Clay Jones",
+      "lat": 37.7931,
+      "lon": -122.4142,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+        }
+      ]
+    },
+    {
+      "id": "bernal-heights",
+      "name": "Bernal Heights",
+      "lat": 37.7431,
+      "lon": -122.4149,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+        }
+      ]
+    },
+    {
+      "id": "fort-miley",
+      "name": "Fort Miley",
+      "lat": 37.7826,
+      "lon": -122.5073,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+        }
+      ]
+    },
+    {
+      "id": "sfsu",
+      "name": "SFSU",
+      "lat": 37.7236,
+      "lon": -122.4766,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+        }
+      ]
+    },
+    {
+      "id": "bayview",
+      "name": "Bayview",
+      "lat": 37.7164,
+      "lon": -122.395,
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://sbc.memberclicks.net/assets/Useful_Links/2024/errcs-technical-requirementsv2.0-12-12-2023.pdf#page=24",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "San Francisco Department of Technology ERRCS Technical Requirements, Version 2.0, effective January 1, 2024, Exhibit A donor radio site map; copy hosted by the Safer Buildings Coalition. Coordinates as published, to four decimals."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "us-pa-montgomery-county-radio",
+  "slug": "montgomery-county-radio",
+  "name": "Montgomery County Radio System",
+  "region": "US-PA",
+  "scope": "local",
+  "protocol": "unknown",
+  "counties": [
+    "montgomery-county"
+  ],
+  "operator": "Montgomery County Department of Public Safety",
+  "description": "A countywide 700/800 MHz radio system that went into service in December 2020 with 30 tower sites. The county page does not say which digital standard it uses. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.montgomerycountypa.gov/departments/department-public-safety/technology-division/radio-system",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Montgomery County radio system page: new countywide 700/800 MHz system, cutover December 8, 2020, 30 tower sites."
+    }
+  ],
+  "license_holders": [
+    "Montgomery County"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

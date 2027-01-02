@@ -1,0 +1,27 @@
+{
+  "id": "us-az-topaz-rwc",
+  "slug": "topaz-rwc",
+  "name": "TOPAZ Regional Wireless Cooperative (TRWC)",
+  "region": "US-AZ",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "maricopa-county"
+  ],
+  "operator": "TOPAZ Regional Wireless Cooperative",
+  "description": "A P25 voice radio network shared by East Valley public safety agencies, including Mesa, Gilbert, Apache Junction and Queen Creek. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://topazrwc.org/wp-content/uploads/2026/06/TRWC_Board_Meeting_SupportingDocs_12.12.24-1.pdf#page=2",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "TRWC board meeting supporting documents, December 12, 2024: capital projects for the TOPAZ P25 Voice Radio Network. Members are named on the TRWC website."
+    }
+  ],
+  "sites": [],
+  "talkgroups": []
+}

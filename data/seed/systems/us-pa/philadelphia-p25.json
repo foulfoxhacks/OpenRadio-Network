@@ -1,0 +1,304 @@
+{
+  "id": "us-pa-philadelphia-p25",
+  "slug": "philadelphia-p25",
+  "name": "Philadelphia Public Safety Radio System",
+  "region": "US-PA",
+  "scope": "local",
+  "protocol": "p25_phase2",
+  "counties": [
+    "philadelphia-county"
+  ],
+  "operator": "City of Philadelphia",
+  "description": "Philadelphia's 800 MHz P25 Phase II simulcast radio system, with ten radio sites and 42 frequency pairs. The city does not say which channels carry control data, so none are marked.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=3",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 85,
+      "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, operating frequencies (pages 3 and 4). Five of the listed frequencies are also national interoperability channels."
+    }
+  ],
+  "license_holders": [
+    "PHILADELPHIA, CITY OF",
+    "Philadelphia, City of"
+  ],
+  "sites": [
+    {
+      "id": "simulcast-channels-10-sites",
+      "name": "Simulcast channels (10 sites)",
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [
+        851012500,
+        851100000,
+        851287500,
+        851337500,
+        851362500,
+        851512500,
+        851587500,
+        851687500,
+        851787500,
+        851800000,
+        851812500,
+        851837500,
+        852012500,
+        852062500,
+        852087500,
+        852100000,
+        852112500,
+        852350000,
+        852512500,
+        852562500,
+        852575000,
+        852587500,
+        852812500,
+        852837500,
+        852862500,
+        852937500,
+        853012500,
+        853050000,
+        853062500,
+        853087500,
+        853287500,
+        853312500,
+        853337500,
+        853537500,
+        853550000,
+        853562500,
+        853587500,
+        853787500,
+        853812500,
+        853837500,
+        857737500,
+        858737500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=3",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, operating frequencies (pages 3 and 4). Five of the listed frequencies are also national interoperability channels."
+        }
+      ]
+    },
+    {
+      "id": "city-hall",
+      "name": "City Hall",
+      "lat": 39.952222,
+      "lon": -75.163611,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    },
+    {
+      "id": "329-domino-lane",
+      "name": "329 Domino Lane",
+      "lat": 40.041917,
+      "lon": -75.239417,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    },
+    {
+      "id": "4040-whitaker-avenue",
+      "name": "4040 Whitaker Avenue",
+      "lat": 40.011472,
+      "lon": -75.121333,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    },
+    {
+      "id": "2689-southampton-road",
+      "name": "2689 Southampton Road",
+      "lat": 40.114944,
+      "lon": -74.989722,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    },
+    {
+      "id": "8501-state-road",
+      "name": "8501 State Road",
+      "lat": 40.036694,
+      "lon": -75.006639,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    },
+    {
+      "id": "3059-grays-ferry-avenue",
+      "name": "3059 Grays Ferry Avenue",
+      "lat": 39.939639,
+      "lon": -75.194806,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    },
+    {
+      "id": "4925-fort-mifflin-road",
+      "name": "4925 Fort Mifflin Road",
+      "lat": 39.892944,
+      "lon": -75.207556,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    },
+    {
+      "id": "6900-germantown-avenue",
+      "name": "6900 Germantown Avenue",
+      "lat": 40.054444,
+      "lon": -75.187222,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    },
+    {
+      "id": "4300-ford-road",
+      "name": "4300 Ford Road",
+      "lat": 40.001361,
+      "lon": -75.218333,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    },
+    {
+      "id": "8225-bustleton-avenue",
+      "name": "8225 Bustleton Avenue",
+      "lat": 40.06475,
+      "lon": -75.0515,
+      "county": "philadelphia-county",
+      "control_channels": [],
+      "frequencies": [],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "us-local-gov",
+          "source_ref": "https://www.phila.gov/media/20250521093206/PB_009_INF_Emergency-Responder-Radio-Coverage-System-2021-Code.pdf#page=4",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2027-01-01",
+          "verified_at": "2027-01-01",
+          "confidence": 85,
+          "notes": "City of Philadelphia information sheet PB_009_INF (2021 Code), Exhibit A, site information."
+        }
+      ]
+    }
+  ],
+  "talkgroups": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "us-fl-osceola-county-p25",
+  "slug": "osceola-county-p25",
+  "name": "Osceola County P25 Radio System",
+  "region": "US-FL",
+  "scope": "local",
+  "protocol": "p25",
+  "counties": [
+    "osceola-county"
+  ],
+  "operator": "Osceola County",
+  "description": "A Motorola ASTRO P25 800 MHz radio system. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://www.osceola.org/files/assets/county/v/1/services/fire-rescue-and-ems/documents/fire-permits-and-guidelines/2024-06-13_erces-current.pdf#page=15",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "Osceola County ERCES guidelines, June 2024: the county operates a Motorola ASTRO P25 800 MHz radio system."
+    }
+  ],
+  "license_holders": [
+    "OSCEOLA, COUNTY OF"
+  ],
+  "sites": [],
+  "talkgroups": []
+}

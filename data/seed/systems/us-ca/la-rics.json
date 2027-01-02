@@ -1,0 +1,30 @@
+{
+  "id": "us-ca-la-rics",
+  "slug": "la-rics",
+  "name": "Los Angeles Regional Interoperable Communications System (LA-RICS)",
+  "region": "US-CA",
+  "scope": "regional",
+  "protocol": "p25",
+  "counties": [
+    "los-angeles-county"
+  ],
+  "operator": "LA-RICS Authority",
+  "description": "A regional land mobile radio system covering Los Angeles County. Its trunked voice subsystem uses P25 in the UHF and 700 MHz bands, with Phase 2 TDMA required on 700 MHz. Frequencies, sites and talkgroups are not recorded here.",
+  "verification": "official_source",
+  "provenance": [
+    {
+      "source_id": "us-local-gov",
+      "source_ref": "https://la-rics.org/wp-content/uploads/LA-RICS-User-Agreement-Affiliate_07-09-26.pdf#page=6",
+      "contributor": "openradio-maintainers",
+      "observed_at": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "confidence": 80,
+      "notes": "LA-RICS affiliate user agreement: P25 equipment is required for the trunked voice subsystem, with P25 Phase 2 (TDMA) for 700 MHz. A 2024 County letter describes the subsystem as UHF/700 MHz P25."
+    }
+  ],
+  "license_holders": [
+    "LOS ANGELES, COUNTY OF (LARICS_LASD)"
+  ],
+  "sites": [],
+  "talkgroups": []
+}
