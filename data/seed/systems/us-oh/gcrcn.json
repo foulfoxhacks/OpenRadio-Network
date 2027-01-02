@@ -9,7 +9,7 @@
     "cuyahoga-county"
   ],
   "operator": "City of Cleveland, Office of Radio Communications",
-  "description": "A regional 800 MHz two-way radio network operated and maintained by the City of Cleveland Office of Radio Communications for city-wide agencies and outside entities. Cuyahoga County's Office of Emergency Management identifies GCRCN as one of the three main radio systems used by public-safety forces in the county. The cited official sources do not provide a complete site inventory or public talkgroup list; none are inferred.",
+  "description": "A regional 800 MHz two-way radio network operated and maintained by the City of Cleveland Office of Radio Communications for city-wide agencies and outside entities. Cuyahoga County's Office of Emergency Management identifies GCRCN as one of the three main radio systems used by public-safety forces in the county. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked. Talkgroups are not recorded here.",
   "verification": "official_source",
   "provenance": [
     {
@@ -31,6 +31,528 @@
       "notes": "The City of Cleveland 2026 Mayor's Estimate describes the Office of Radio Communications' operation and oversight of GCRCN and its 800 MHz two-way radio services for city-wide agencies and outside entities."
     }
   ],
-  "sites": [],
+  "license_holders": [
+    "CLEVELAND, CITY OF"
+  ],
+  "sites": [
+    {
+      "id": "beachwood-wpff205",
+      "name": "Beachwood (WPFF205)",
+      "lat": 41.457,
+      "lon": -81.49206,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854562500,
+        854612500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854912500,
+        854962500,
+        855612500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WPFF205. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bedford-wqux333",
+      "name": "Bedford (WQUX333)",
+      "lat": 41.37892,
+      "lon": -81.57867,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        855137500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUX333. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "brecksville-wngk825",
+      "name": "Brecksville (WNGK825)",
+      "lat": 41.30514,
+      "lon": -81.6615,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854137500,
+        854187500,
+        854237500,
+        854287500,
+        854337500,
+        854562500,
+        854612500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854912500,
+        854962500,
+        855137500,
+        855187500,
+        855237500,
+        855287500,
+        855337500,
+        855612500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNGK825. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "brooklyn-heights-wngk825",
+      "name": "Brooklyn Heights (WNGK825)",
+      "lat": 41.42283,
+      "lon": -81.68347,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854562500,
+        854612500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854912500,
+        854962500,
+        855612500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNGK825. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "chagrin-falls-wqux333",
+      "name": "Chagrin Falls (WQUX333)",
+      "lat": 41.41528,
+      "lon": -81.36861,
+      "county": "geauga-county",
+      "control_channels": [],
+      "frequencies": [
+        854287500,
+        855237500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUX333. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cleveland-wpff205",
+      "name": "Cleveland (WPFF205)",
+      "lat": 41.41117,
+      "lon": -81.83319,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854562500,
+        854612500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854912500,
+        854962500,
+        855612500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WPFF205. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cleveland-wngk825",
+      "name": "Cleveland (WNGK825)",
+      "lat": 41.447,
+      "lon": -81.77903,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854562500,
+        854612500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854912500,
+        854962500,
+        855612500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNGK825. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cleveland-wngk825-location-2",
+      "name": "Cleveland (WNGK825, location 2)",
+      "lat": 41.49006,
+      "lon": -81.60236,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854562500,
+        854612500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854912500,
+        854962500,
+        855612500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNGK825. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cleveland-wngk825-location-3",
+      "name": "Cleveland (WNGK825, location 3)",
+      "lat": 41.502,
+      "lon": -81.69792,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854562500,
+        854612500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854912500,
+        854962500,
+        855612500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNGK825. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "euclid-wngk825",
+      "name": "Euclid (WNGK825)",
+      "lat": 41.57339,
+      "lon": -81.53567,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854562500,
+        854612500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854912500,
+        854962500,
+        855612500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNGK825. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-royalton-wqux333",
+      "name": "North Royalton (WQUX333)",
+      "lat": 41.31475,
+      "lon": -81.75928,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854137500,
+        854187500,
+        854237500,
+        854287500,
+        854337500,
+        854562500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854962500,
+        855137500,
+        855187500,
+        855237500,
+        855287500,
+        855337500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUX333. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "strongsville-wqux333",
+      "name": "Strongsville (WQUX333)",
+      "lat": 41.27631,
+      "lon": -81.83386,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854137500,
+        854187500,
+        854237500,
+        854287500,
+        854337500,
+        854562500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854962500,
+        855137500,
+        855187500,
+        855237500,
+        855287500,
+        855337500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUX333. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "westlake-wqux333",
+      "name": "Westlake (WQUX333)",
+      "lat": 41.47503,
+      "lon": -81.93769,
+      "county": "cuyahoga-county",
+      "control_channels": [],
+      "frequencies": [
+        854137500,
+        854187500,
+        854237500,
+        854287500,
+        854337500,
+        854562500,
+        854687500,
+        854712500,
+        854737500,
+        854837500,
+        854962500,
+        855137500,
+        855187500,
+        855237500,
+        855287500,
+        855337500,
+        855662500,
+        855712500,
+        855737500,
+        855837500,
+        855887500,
+        855962500,
+        855987500,
+        856137500,
+        856162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUX333. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

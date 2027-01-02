@@ -4,6 +4,7 @@
     "any_digital": true
   },
   "us-ct/clmrn": {},
+  "us-de/delaware-p25": {},
   "us-fl/flagler-county-p25": {},
   "us-fl/osceola-county-p25": {},
   "us-fl/slers": {},
@@ -24,7 +25,9 @@
   "us-ny/broome-county-p25": {},
   "us-ny/nysp-radio": {},
   "us-ny/westchester-county-p25": {},
+  "us-oh/gcrcn": {},
   "us-oh/marcs-ip": {},
+  "us-oh/sca8rrs": {},
   "us-ok/okwin": {},
   "us-or/or-state-radio": {},
   "us-or/wcn-p25": {},
@@ -42,5 +45,6 @@
   "us-wa/psern": {},
   "us-wa/wsdot-lmr": {},
   "us-wi/wiscom": {},
+  "us-wv/sirn": {},
   "us-wy/wyolink": {}
 }
