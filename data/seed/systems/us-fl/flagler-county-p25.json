@@ -9,7 +9,7 @@
     "flagler-county"
   ],
   "operator": "Flagler County",
-  "description": "A six-site Motorola P25 Phase 2 800 MHz simulcast trunked radio system with nearly 2,000 radios, in service since 2020. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "A six-site Motorola P25 Phase 2 800 MHz simulcast trunked radio system with nearly 2,000 radios, in service since 2020. Talkgroups are not recorded here. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -26,6 +26,263 @@
     "FLAGLER COUNTY BOARD OF COUNTY COMMISSIONERS",
     "Flagler County Board of County Commissioners"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "bunnell-wqek508",
+      "name": "Bunnell (WQEK508)",
+      "lat": 29.34447,
+      "lon": -81.30967,
+      "county": "flagler-county",
+      "control_channels": [],
+      "frequencies": [
+        851275000,
+        851575000,
+        851825000,
+        852062500,
+        852312500,
+        852362500,
+        852612500,
+        852862500,
+        853112500,
+        853237500,
+        853362500,
+        853612500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQEK508, WREP611. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bunnell-wrep611",
+      "name": "Bunnell (WREP611)",
+      "lat": 29.40306,
+      "lon": -81.1775,
+      "county": "flagler-county",
+      "control_channels": [],
+      "frequencies": [
+        851275000,
+        851575000,
+        851825000,
+        852062500,
+        852312500,
+        852362500,
+        852612500,
+        852862500,
+        853112500,
+        853237500,
+        853362500,
+        853612500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREP611. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bunnell-wrep611-location-2",
+      "name": "Bunnell (WREP611, location 2)",
+      "lat": 29.45347,
+      "lon": -81.25572,
+      "county": "flagler-county",
+      "control_channels": [],
+      "frequencies": [
+        851275000,
+        851575000,
+        851825000,
+        852062500,
+        852312500,
+        852362500,
+        852612500,
+        852862500,
+        853112500,
+        853237500,
+        853362500,
+        853612500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREP611. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bunnell-wqek508-location-2",
+      "name": "Bunnell (WQEK508, location 2)",
+      "lat": 29.45833,
+      "lon": -81.25833,
+      "county": "flagler-county",
+      "control_channels": [],
+      "frequencies": [
+        851575000,
+        851825000,
+        852062500,
+        852312500,
+        853237500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQEK508. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bunnell-wrep611-location-3",
+      "name": "Bunnell (WREP611, location 3)",
+      "lat": 29.47919,
+      "lon": -81.36856,
+      "county": "flagler-county",
+      "control_channels": [],
+      "frequencies": [
+        851275000,
+        851575000,
+        851825000,
+        852062500,
+        852312500,
+        852362500,
+        852612500,
+        852862500,
+        853112500,
+        853237500,
+        853362500,
+        853612500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREP611. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bunnell-wqek508-location-3",
+      "name": "Bunnell (WQEK508, location 3)",
+      "lat": 29.60247,
+      "lon": -81.24569,
+      "county": "flagler-county",
+      "control_channels": [],
+      "frequencies": [
+        851275000,
+        851575000,
+        851825000,
+        852062500,
+        852312500,
+        852362500,
+        852612500,
+        852862500,
+        853112500,
+        853237500,
+        853362500,
+        853612500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQEK508, WREP611. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "espanola-wqek508",
+      "name": "Espanola (WQEK508)",
+      "lat": 29.51889,
+      "lon": -81.31694,
+      "county": "flagler-county",
+      "control_channels": [],
+      "frequencies": [
+        851575000,
+        851825000,
+        852062500,
+        852312500,
+        853237500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQEK508. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "flagler-beach-wqek508",
+      "name": "Flagler Beach (WQEK508)",
+      "lat": 29.46781,
+      "lon": -81.14322,
+      "county": "flagler-county",
+      "control_channels": [],
+      "frequencies": [
+        851575000,
+        851825000,
+        852062500,
+        852312500,
+        853237500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQEK508. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

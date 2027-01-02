@@ -7,7 +7,7 @@
   "protocol": "p25",
   "counties": [],
   "operator": "Puerto Rico Police Bureau",
-  "description": "The Police Bureau's P25 trunked and P25 conventional radio system. The Department of Public Safety's 2025 engineering RFP lists it among the systems handling critical radio communications across Puerto Rico, which the Department plans to integrate into a unified territory-wide P25 system.",
+  "description": "The Police Bureau's P25 trunked and P25 conventional radio system. The Department of Public Safety's 2025 engineering RFP lists it among the systems handling critical radio communications across Puerto Rico, which the Department plans to integrate into a unified territory-wide P25 system. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -24,6 +24,1013 @@
     "PUERTO RICO STATE POLICE",
     "Puerto Rico State Police"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "aguada-wqey620",
+      "name": "Aguada (WQEY620)",
+      "lat": 18.3165,
+      "lon": -67.18064,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851600000,
+        852562500,
+        852812500,
+        852925000,
+        853062500,
+        853425000,
+        853562500,
+        853812500,
+        854637500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQEY620, WQFU672. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "aguas-buenas-wpem247",
+      "name": "Aguas Buenas (WPEM247)",
+      "lat": 18.27853,
+      "lon": -66.11014,
+      "county": "aguas-buenas-municipio",
+      "control_channels": [],
+      "frequencies": [
+        851350000,
+        851650000,
+        851962500,
+        852275000,
+        852575000,
+        854312500,
+        854737500,
+        854987500,
+        855237500,
+        856212500,
+        856712500,
+        857512500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPEM247, WSNF571. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "aibonito-wqer853",
+      "name": "Aibonito (WQER853)",
+      "lat": 18.09578,
+      "lon": -66.23267,
+      "control_channels": [],
+      "frequencies": [
+        851112500,
+        852362500,
+        852862500,
+        853050000,
+        854362500,
+        856012500,
+        857012500,
+        858662500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQER853. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "barranquitas-wqrs248",
+      "name": "Barranquitas (WQRS248)",
+      "lat": 18.23583,
+      "lon": -66.33097,
+      "county": "barranquitas-municipio",
+      "control_channels": [],
+      "frequencies": [
+        852075000,
+        852450000,
+        852950000,
+        854462500,
+        856187500,
+        858162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQRS248, WSNF577. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bayamon-wpem247",
+      "name": "Bayamon (WPEM247)",
+      "lat": 18.28533,
+      "lon": -66.17969,
+      "control_channels": [],
+      "frequencies": [
+        855487500,
+        855737500,
+        855987500,
+        856462500,
+        857237500,
+        857762500,
+        858087500,
+        858237500,
+        858462500,
+        858762500,
+        859237500,
+        859762500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WPEM247. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bayamon-wpem247-location-2",
+      "name": "Bayamon (WPEM247, location 2)",
+      "lat": 18.29161,
+      "lon": -66.16656,
+      "control_channels": [],
+      "frequencies": [
+        851012500,
+        851350000,
+        851650000,
+        851962500,
+        852275000,
+        852575000,
+        854737500,
+        854812500,
+        854987500,
+        855237500,
+        855487500,
+        855737500,
+        855987500,
+        856212500,
+        856462500,
+        856487500,
+        856712500,
+        856762500,
+        857212500,
+        857237500,
+        857512500,
+        857762500,
+        858212500,
+        858237500,
+        858462500,
+        858762500,
+        859237500,
+        859762500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPEM247, WQRB369, WQRS248, WQSG942. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "camuy-wrvx722",
+      "name": "Camuy (WRVX722)",
+      "lat": 18.48633,
+      "lon": -66.84739,
+      "control_channels": [],
+      "frequencies": [
+        851487500,
+        851987500,
+        852750000,
+        853475000,
+        855737500,
+        856050000,
+        857462500,
+        857762500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRVX722. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "carolina-wqrb369",
+      "name": "Carolina (WQRB369)",
+      "lat": 18.43939,
+      "lon": -66.00183,
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        853062500,
+        853550000,
+        853825000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB369. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cayey-wqfg484",
+      "name": "Cayey (WQFG484)",
+      "lat": 18.05278,
+      "lon": -66.13061,
+      "control_channels": [],
+      "frequencies": [
+        851125000,
+        851512500,
+        851825000,
+        852462500,
+        852612500,
+        852775000,
+        853075000,
+        853112500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQFG484. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "ceiba-wqfg484",
+      "name": "Ceiba (WQFG484)",
+      "lat": 18.2805,
+      "lon": -65.67375,
+      "control_channels": [],
+      "frequencies": [
+        851087500,
+        851550000,
+        851900000,
+        852212500,
+        852562500,
+        852850000,
+        853150000,
+        853537500,
+        854637500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQFG484. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "corozal-wqer853",
+      "name": "Corozal (WQER853)",
+      "lat": 18.2505,
+      "lon": -66.33239,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        852075000,
+        852425000,
+        852450000,
+        852950000,
+        853687500,
+        854362500,
+        854462500,
+        856187500,
+        858162500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQER853. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "guayama-wsnp655",
+      "name": "Guayama (WSNP655)",
+      "lat": 17.98303,
+      "lon": -66.11044,
+      "county": "guayama-municipio",
+      "control_channels": [],
+      "frequencies": [
+        854012500,
+        854587500,
+        855712500,
+        856212500,
+        857737500,
+        858962500,
+        859487500,
+        859712500,
+        859937500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSNP655. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "gurabo-wpem247",
+      "name": "Gurabo (WPEM247)",
+      "lat": 18.27967,
+      "lon": -65.94461,
+      "control_channels": [],
+      "frequencies": [
+        851100000,
+        851462500,
+        851775000,
+        852400000,
+        852712500,
+        853012500,
+        853325000,
+        854212500,
+        854312500,
+        854687500,
+        855212500,
+        855462500,
+        856062500,
+        856237500,
+        856262500,
+        856737500,
+        856937500,
+        857262500,
+        857462500,
+        857737500,
+        857937500,
+        858012500,
+        858087500,
+        858262500,
+        858437500,
+        858487500,
+        858712500,
+        858737500,
+        858937500,
+        858987500,
+        859012500,
+        859262500,
+        859437500,
+        859462500,
+        859487500,
+        859737500,
+        859937500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPEM247, WQRB369, WQRS248, WQSG942. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "isabela-wqey620",
+      "name": "Isabela (WQEY620)",
+      "lat": 18.39028,
+      "lon": -66.99556,
+      "control_channels": [],
+      "frequencies": [
+        851275000,
+        852287500,
+        852900000,
+        853300000,
+        853537500,
+        853862500,
+        854262500,
+        854587500,
+        855987500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQEY620. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "jayuya-wslc738",
+      "name": "Jayuya (WSLC738)",
+      "lat": 18.16778,
+      "lon": -66.57694,
+      "county": "ponce-municipio",
+      "control_channels": [],
+      "frequencies": [
+        851212500,
+        851675000,
+        852150000,
+        852600000,
+        852900000,
+        853175000,
+        853487500,
+        854337500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WSLC738, WSNF573. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "jayuya-wqer853",
+      "name": "Jayuya (WQER853)",
+      "lat": 18.1725,
+      "lon": -66.59167,
+      "control_channels": [],
+      "frequencies": [
+        851212500,
+        851675000,
+        851762500,
+        851850000,
+        852100000,
+        852150000,
+        852600000,
+        852762500,
+        852900000,
+        853175000,
+        853487500,
+        854337500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQER853, WQFU672. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "las-piedras-wqfg484",
+      "name": "Las Piedras (WQFG484)",
+      "lat": 18.19111,
+      "lon": -65.83819,
+      "control_channels": [],
+      "frequencies": [
+        851100000,
+        851462500,
+        851775000,
+        852400000,
+        852712500,
+        852987500,
+        853287500,
+        854387500,
+        854437500,
+        854487500,
+        856087500,
+        857087500,
+        857187500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQFG484. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "maricao-wqey620",
+      "name": "Maricao (WQEY620)",
+      "lat": 18.14889,
+      "lon": -66.98333,
+      "control_channels": [],
+      "frequencies": [
+        851325000,
+        851350000,
+        851375000,
+        851575000,
+        851625000,
+        851825000,
+        852125000,
+        852375000,
+        852625000,
+        852737500,
+        852962500,
+        853037500,
+        853350000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQEY620, WQFU672. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "maunabo-wqfg484",
+      "name": "Maunabo (WQFG484)",
+      "lat": 18.03667,
+      "lon": -65.925,
+      "control_channels": [],
+      "frequencies": [
+        851187500,
+        851587500,
+        852087500,
+        852587500,
+        853087500,
+        853400000,
+        854387500,
+        854487500,
+        857187500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQFG484. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "morovis-wqer853",
+      "name": "Morovis (WQER853)",
+      "lat": 18.27417,
+      "lon": -66.39972,
+      "control_channels": [],
+      "frequencies": [
+        851775000,
+        852487500,
+        852800000,
+        853100000,
+        853275000,
+        853462500,
+        853712500,
+        853962500,
+        854387500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQER853. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "ponce-wqrb369",
+      "name": "Ponce (WQRB369)",
+      "lat": 18.00464,
+      "lon": -66.58494,
+      "control_channels": [],
+      "frequencies": [
+        851337500,
+        851837500,
+        852262500,
+        852762500,
+        853262500,
+        853750000,
+        856437500,
+        857487500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQRB369, WRVX722. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "ponce-wqer853",
+      "name": "Ponce (WQER853)",
+      "lat": 18.15275,
+      "lon": -66.55933,
+      "control_channels": [],
+      "frequencies": [
+        852487500,
+        852800000,
+        853100000,
+        853275000,
+        853512500,
+        853837500,
+        857437500,
+        857487500,
+        857662500,
+        858137500,
+        859212500,
+        859662500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQER853. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "ponce-wqer853-location-2",
+      "name": "Ponce (WQER853, location 2)",
+      "lat": 18.15339,
+      "lon": -66.56964,
+      "control_channels": [],
+      "frequencies": [
+        851400000,
+        851712500,
+        852325000,
+        852650000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQER853. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "quebradillas-wqey620",
+      "name": "Quebradillas (WQEY620)",
+      "lat": 18.48217,
+      "lon": -66.941,
+      "control_channels": [],
+      "frequencies": [
+        851275000,
+        852287500,
+        853300000,
+        853537500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQEY620. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "rio-grande-wqfu672",
+      "name": "Rio Grande (WQFU672)",
+      "lat": 18.3005,
+      "lon": -65.791,
+      "control_channels": [],
+      "frequencies": [
+        851312500,
+        852075000,
+        852562500,
+        853075000,
+        853425000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQFU672. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "rio-grande-wqfg484",
+      "name": "Rio Grande (WQFG484)",
+      "lat": 18.3105,
+      "lon": -65.791,
+      "control_channels": [],
+      "frequencies": [
+        851050000,
+        851425000,
+        851750000,
+        852050000,
+        852350000,
+        852675000,
+        852987500,
+        853287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQFG484. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "san-juan-wqfu672",
+      "name": "San Juan (WQFU672)",
+      "lat": 18.41717,
+      "lon": -66.07778,
+      "control_channels": [],
+      "frequencies": [
+        851300000,
+        851637500,
+        851800000,
+        851912500,
+        852037500,
+        852087500,
+        852137500,
+        852300000,
+        852537500,
+        852850000,
+        853300000,
+        854537500,
+        856662500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQFU672, WQRB369. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "san-juan-wqrb369",
+      "name": "San Juan (WQRB369)",
+      "lat": 18.465,
+      "lon": -66.1175,
+      "control_channels": [],
+      "frequencies": [
+        851387500,
+        851912500,
+        852412500,
+        852737500,
+        853037500,
+        853387500,
+        853700000,
+        856162500,
+        856437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQRB369, WQSG942. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "san-lorenzo-wqfu672",
+      "name": "San Lorenzo (WQFU672)",
+      "lat": 18.11222,
+      "lon": -66.05083,
+      "control_channels": [],
+      "frequencies": [
+        851362500,
+        851612500,
+        851862500,
+        853437500,
+        853787500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQFU672. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "utuado-wqey620",
+      "name": "Utuado (WQEY620)",
+      "lat": 18.233,
+      "lon": -66.75961,
+      "control_channels": [],
+      "frequencies": [
+        851737500,
+        851925000,
+        852225000,
+        852850000,
+        853787500,
+        853975000,
+        854375000,
+        855475000,
+        856475000,
+        859225000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQEY620. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "utuado-wqey620-location-2",
+      "name": "Utuado (WQEY620, location 2)",
+      "lat": 18.28919,
+      "lon": -66.66036,
+      "control_channels": [],
+      "frequencies": [
+        851262500,
+        851300000,
+        851800000,
+        852262500,
+        852300000,
+        852725000,
+        853250000,
+        853587500,
+        853900000,
+        854512500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQEY620. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "vieques-wqfg484",
+      "name": "Vieques (WQFG484)",
+      "lat": 18.14611,
+      "lon": -65.44278,
+      "control_channels": [],
+      "frequencies": [
+        851337500,
+        851837500,
+        852337500,
+        852837500,
+        853337500,
+        853650000,
+        853950000,
+        854487500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQFG484. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

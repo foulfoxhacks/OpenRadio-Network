@@ -9,7 +9,7 @@
     "broome-county"
   ],
   "operator": "Broome County",
-  "description": "A countywide UHF trunked radio system built by Motorola Solutions to APCO P25 standards. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "A countywide UHF trunked radio system built by Motorola Solutions to APCO P25 standards. Talkgroups are not recorded here. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -25,6 +25,523 @@
   "license_holders": [
     "BROOME, COUNTY OF"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "binghamton-wrej647",
+      "name": "Binghamton (WREJ647)",
+      "lat": 42.06181,
+      "lon": -75.95031,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453837500,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ647. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "binghamton-wrej647-location-2",
+      "name": "Binghamton (WREJ647, location 2)",
+      "lat": 42.11997,
+      "lon": -75.91928,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453837500,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ647. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "binghamton-wrej651",
+      "name": "Binghamton (WREJ651)",
+      "lat": 42.13686,
+      "lon": -75.87561,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453837500,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ651. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "center-lisle-wqpv652",
+      "name": "Center Lisle (WQPV652)",
+      "lat": 42.34358,
+      "lon": -76.11775,
+      "control_channels": [],
+      "frequencies": [
+        453400000,
+        453725000,
+        453837500,
+        453875000,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQPV652, WQRN496. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "deposit-wrej493",
+      "name": "Deposit (WREJ493)",
+      "lat": 42.01003,
+      "lon": -75.48642,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453587500,
+        453725000,
+        453875000,
+        460437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ493. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "deposit-wrej493-location-2",
+      "name": "Deposit (WREJ493, location 2)",
+      "lat": 42.07844,
+      "lon": -75.45639,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453587500,
+        453725000,
+        453875000,
+        460437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ493. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "endicott-wrej651",
+      "name": "Endicott (WREJ651)",
+      "lat": 42.15014,
+      "lon": -76.03583,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453837500,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ651. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "kirkwood-wrej647",
+      "name": "Kirkwood (WREJ647)",
+      "lat": 42.06022,
+      "lon": -75.772,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453837500,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ647. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "lisle-wrej647",
+      "name": "Lisle (WREJ647)",
+      "lat": 42.38269,
+      "lon": -76.02908,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453837500,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ647. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "newark-valley-wrej651",
+      "name": "Newark Valley (WREJ651)",
+      "lat": 42.21644,
+      "lon": -76.07972,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453837500,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ651. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "nineveh-wrej493",
+      "name": "Nineveh (WREJ493)",
+      "lat": 42.17144,
+      "lon": -75.56475,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453587500,
+        453725000,
+        453875000,
+        460437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ493. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "port-crane-wrej493",
+      "name": "Port Crane (WREJ493)",
+      "lat": 42.20667,
+      "lon": -75.762,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453587500,
+        453725000,
+        453875000,
+        460437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ493. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "sanford-wrej493",
+      "name": "Sanford (WREJ493)",
+      "lat": 42.11692,
+      "lon": -75.50883,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453587500,
+        453725000,
+        453875000,
+        460437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ493. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "sanford-wqpv652",
+      "name": "Sanford (WQPV652)",
+      "lat": 42.12914,
+      "lon": -75.4295,
+      "control_channels": [],
+      "frequencies": [
+        453400000,
+        453725000,
+        453837500,
+        453875000,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQPV652, WQRN496. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "vestal-wrej647",
+      "name": "Vestal (WREJ647)",
+      "lat": 42.00242,
+      "lon": -76.0325,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453837500,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ647. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "vestal-wqpv652",
+      "name": "Vestal (WQPV652)",
+      "lat": 42.08083,
+      "lon": -76.01867,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453725000,
+        453837500,
+        453875000,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQPV652, WQRN496, WREJ647. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "whitney-point-wrej651",
+      "name": "Whitney Point (WREJ651)",
+      "lat": 42.29708,
+      "lon": -75.94931,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453400000,
+        453425000,
+        453675000,
+        453837500,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ651. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "windsor-wqpv652",
+      "name": "Windsor (WQPV652)",
+      "lat": 42.06203,
+      "lon": -75.57,
+      "control_channels": [],
+      "frequencies": [
+        453400000,
+        453725000,
+        453837500,
+        453875000,
+        460287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQPV652, WQRN496. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "windsor-wrej493",
+      "name": "Windsor (WREJ493)",
+      "lat": 42.09958,
+      "lon": -75.60994,
+      "county": "broome-county",
+      "control_channels": [],
+      "frequencies": [
+        453587500,
+        453725000,
+        453875000,
+        460437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREJ493. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

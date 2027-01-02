@@ -9,7 +9,7 @@
     "westchester-county"
   ],
   "operator": "Westchester County Department of Emergency Services",
-  "description": "A P25 trunked radio system for county-authorized fire and EMS agencies. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "A P25 trunked radio system for county-authorized fire and EMS agencies. Talkgroups are not recorded here. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -26,6 +26,735 @@
     "WESTCHESTER, COUNTY OF",
     "Westchester, County of"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "alpine-wrea950",
+      "name": "Alpine (WREA950)",
+      "lat": 40.97925,
+      "lon": -73.91486,
+      "control_channels": [],
+      "frequencies": [
+        470200000,
+        472550000,
+        472575000,
+        476075000,
+        476112500,
+        476212500,
+        476237500,
+        478187500,
+        478312500,
+        478362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WREA950, WSJL455, WSJL456. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bedford-wqdw263",
+      "name": "Bedford (WQDW263)",
+      "lat": 41.18586,
+      "lon": -73.67761,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        477412500,
+        477612500,
+        477687500,
+        771256250,
+        771481250,
+        771493750,
+        771506250,
+        771756250,
+        772418750,
+        772743750,
+        772781250,
+        772793750,
+        773193750,
+        773731250,
+        773981250,
+        774431250,
+        774693750,
+        774718750,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQDW263, WQSU957, WQUJ898, WSJL797. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bedford-wrea947",
+      "name": "Bedford (WREA947)",
+      "lat": 41.2055,
+      "lon": -73.70125,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        477412500,
+        477612500,
+        477687500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WREA947, WSJL797. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "chappaqua-wrea947",
+      "name": "Chappaqua (WREA947)",
+      "lat": 41.15217,
+      "lon": -73.78575,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        477412500,
+        477612500,
+        477687500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WREA947, WSJL797. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "mamaroneck-wsjl482",
+      "name": "Mamaroneck (WSJL482)",
+      "lat": 40.9615,
+      "lon": -73.74986,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        472550000,
+        472575000,
+        478187500,
+        478362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WSJL482, WSJL484. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "montrose-wrea947",
+      "name": "Montrose (WREA947)",
+      "lat": 41.24094,
+      "lon": -73.93125,
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREA947. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "new-york-kvn918",
+      "name": "New York (KVN918)",
+      "lat": 40.75567,
+      "lon": -73.97486,
+      "control_channels": [],
+      "frequencies": [
+        478312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign KVN918. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-salem-wpva646",
+      "name": "North Salem (WPVA646)",
+      "lat": 41.31897,
+      "lon": -73.56431,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        476862500,
+        477050000,
+        477075000,
+        771256250,
+        771481250,
+        771493750,
+        771506250,
+        771756250,
+        772418750,
+        772743750,
+        772781250,
+        772793750,
+        773193750,
+        773731250,
+        773981250,
+        774431250,
+        774693750,
+        774718750,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPVA646, WQDW263, WQSU957, WQUJ898. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-salem-wrea947",
+      "name": "North Salem (WREA947)",
+      "lat": 41.34964,
+      "lon": -73.65533,
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREA947. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "ossining-wqdw263",
+      "name": "Ossining (WQDW263)",
+      "lat": 41.18308,
+      "lon": -73.83014,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        477412500,
+        477612500,
+        477687500,
+        771256250,
+        771481250,
+        771493750,
+        771506250,
+        771756250,
+        772418750,
+        772743750,
+        772781250,
+        772793750,
+        773193750,
+        773731250,
+        773981250,
+        774431250,
+        774693750,
+        774718750,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQDW263, WQSU957, WQUJ898, WSJL797. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "peekskill-wqdw263",
+      "name": "Peekskill (WQDW263)",
+      "lat": 41.30142,
+      "lon": -73.89547,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        477412500,
+        477612500,
+        477687500,
+        771256250,
+        771481250,
+        771493750,
+        771506250,
+        771756250,
+        772418750,
+        772743750,
+        772781250,
+        772793750,
+        773193750,
+        773731250,
+        773981250,
+        774431250,
+        774693750,
+        774718750,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQDW263, WQSU957, WQUJ898, WSJL797. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "philipstown-wrea947",
+      "name": "Philipstown (WREA947)",
+      "lat": 41.33833,
+      "lon": -73.89417,
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WREA947. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "port-chester-kvn918",
+      "name": "Port Chester (KVN918)",
+      "lat": 41.00281,
+      "lon": -73.67342,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470075000,
+        470100000,
+        470200000,
+        472550000,
+        472575000,
+        476075000,
+        476112500,
+        476212500,
+        476237500,
+        478187500,
+        478312500,
+        478362500,
+        769843750,
+        770318750,
+        770843750,
+        771256250,
+        771343750,
+        771481250,
+        771493750,
+        771506250,
+        771756250,
+        772743750,
+        772781250,
+        772793750,
+        773731250,
+        773981250,
+        774431250,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns KVN918, WQBR539, WQHV394, WQSU958, WQUJ897, WSJL455, WSJL456. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "pound-ridge-wqdw263",
+      "name": "Pound Ridge (WQDW263)",
+      "lat": 41.22194,
+      "lon": -73.57222,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        477412500,
+        477612500,
+        477687500,
+        771256250,
+        771481250,
+        771493750,
+        771506250,
+        771756250,
+        772418750,
+        772743750,
+        772781250,
+        772793750,
+        773193750,
+        773731250,
+        773981250,
+        774431250,
+        774693750,
+        774718750,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQDW263, WQSU957, WQUJ898, WSJL797. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "vahalla-kvn918",
+      "name": "Vahalla (KVN918)",
+      "lat": 41.08028,
+      "lon": -73.80667,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470075000,
+        470100000,
+        470200000,
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        470600000,
+        472550000,
+        472575000,
+        476075000,
+        476112500,
+        476212500,
+        476237500,
+        478187500,
+        478312500,
+        478362500,
+        769843750,
+        770318750,
+        770843750,
+        771256250,
+        771343750,
+        771481250,
+        771493750,
+        771506250,
+        771756250,
+        772743750,
+        772781250,
+        772793750,
+        773731250,
+        773981250,
+        774431250,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns KVN918, WPVA646, WQBR539, WQHV394, WQSU958, WQUJ897, WSJL455, WSJL456. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "white-plains-wrea950",
+      "name": "White Plains (WREA950)",
+      "lat": 41.02992,
+      "lon": -73.76961,
+      "control_channels": [],
+      "frequencies": [
+        470200000,
+        472550000,
+        472575000,
+        476075000,
+        476112500,
+        476212500,
+        476237500,
+        478187500,
+        478312500,
+        478362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WREA950, WSJL455, WSJL456. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "white-plains-wrea950-location-2",
+      "name": "White Plains (WREA950, location 2)",
+      "lat": 41.06319,
+      "lon": -73.71167,
+      "control_channels": [],
+      "frequencies": [
+        470200000,
+        472550000,
+        472575000,
+        476075000,
+        476112500,
+        476212500,
+        476237500,
+        478187500,
+        478312500,
+        478362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WREA950, WSJL455, WSJL456. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "yonkers-kvn918",
+      "name": "Yonkers (KVN918)",
+      "lat": 40.93672,
+      "lon": -73.87383,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470075000,
+        470100000,
+        470200000,
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        472550000,
+        472575000,
+        476075000,
+        476112500,
+        476212500,
+        476237500,
+        478187500,
+        478312500,
+        478362500,
+        769843750,
+        770318750,
+        770843750,
+        771256250,
+        771343750,
+        771481250,
+        771493750,
+        771506250,
+        771756250,
+        772743750,
+        772781250,
+        772793750,
+        773731250,
+        773981250,
+        774431250,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns KVN918, WPVA646, WQBR539, WQHV394, WQSU958, WQUJ897, WSJL455, WSJL456. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "yorktown-wpva646",
+      "name": "Yorktown (WPVA646)",
+      "lat": 41.27203,
+      "lon": -73.80903,
+      "county": "westchester-county",
+      "control_channels": [],
+      "frequencies": [
+        470325000,
+        470350000,
+        470375000,
+        470525000,
+        470550000,
+        470575000,
+        476412500,
+        477025000,
+        771256250,
+        771481250,
+        771493750,
+        771506250,
+        771756250,
+        772418750,
+        772743750,
+        772781250,
+        772793750,
+        773193750,
+        773731250,
+        773981250,
+        774431250,
+        774693750,
+        774718750,
+        774881250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPVA646, WQDW263, WQSU957, WQUJ898. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

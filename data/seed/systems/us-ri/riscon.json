@@ -7,7 +7,7 @@
   "protocol": "unknown",
   "counties": [],
   "operator": "Rhode Island Emergency Management Agency",
-  "description": "A statewide communications system providing voice and data services for emergency responders, government organizations and public safety agencies, and the communications foundation for Rhode Island's emergency operations centers. The air interface and band are not yet recorded from an official source.",
+  "description": "A statewide communications system providing voice and data services for emergency responders, government organizations and public safety agencies, and the communications foundation for Rhode Island's emergency operations centers. The air interface and band are not yet recorded from an official source. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -27,6 +27,649 @@
     "RHODE ISLAND, STATE OF- EMERGENCY MANAGEMENT AGENCY",
     "Rhode Island, State of - Emergency Management Agency"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "burrillville-wqqb403",
+      "name": "Burrillville (WQQB403)",
+      "lat": 41.97422,
+      "lon": -71.77994,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        851150000,
+        851487500,
+        851850000,
+        852400000,
+        852675000,
+        852950000,
+        853237500,
+        853450000,
+        853512500,
+        853687500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQQB403, WQQB660. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "charlestown-wqql452",
+      "name": "Charlestown (WQQL452)",
+      "lat": 41.37497,
+      "lon": -71.66814,
+      "control_channels": [],
+      "frequencies": [
+        851237500,
+        851462500,
+        851662500,
+        852087500,
+        852237500,
+        852450000,
+        852925000,
+        853175000,
+        853412500,
+        853875000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQQL452. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cumberland-wqqb403",
+      "name": "Cumberland (WQQB403)",
+      "lat": 41.98397,
+      "lon": -71.44633,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        851487500,
+        851850000,
+        852400000,
+        852675000,
+        852950000,
+        853237500,
+        853450000,
+        853687500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQQB403, WQQB660. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "little-compton-wqzw800",
+      "name": "Little Compton (WQZW800)",
+      "lat": 41.54583,
+      "lon": -71.14167,
+      "control_channels": [],
+      "frequencies": [
+        851012500,
+        851237500,
+        851462500,
+        851512500,
+        851650000,
+        851925000,
+        852012500,
+        852087500,
+        852150000,
+        852212500,
+        852237500,
+        852450000,
+        852512500,
+        852925000,
+        853012500,
+        853175000,
+        853412500,
+        853737500,
+        853875000,
+        854287500,
+        856100000,
+        857337500,
+        858312500,
+        859312500,
+        860312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQZW800, WRFL804. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "middletown-wrfl804",
+      "name": "Middletown (WRFL804)",
+      "lat": 41.52133,
+      "lon": -71.27331,
+      "control_channels": [],
+      "frequencies": [
+        851650000,
+        851925000,
+        852212500,
+        853737500,
+        854287500,
+        856100000,
+        857337500,
+        858312500,
+        859312500,
+        860312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRFL804. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "narragansett-wqzw800",
+      "name": "Narragansett (WQZW800)",
+      "lat": 41.48611,
+      "lon": -71.43806,
+      "control_channels": [],
+      "frequencies": [
+        851012500,
+        851237500,
+        851462500,
+        851512500,
+        852012500,
+        852087500,
+        852150000,
+        852237500,
+        852450000,
+        852512500,
+        852925000,
+        853012500,
+        853175000,
+        853412500,
+        853875000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQZW800. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-kingstown-wrfl804",
+      "name": "North Kingstown (WRFL804)",
+      "lat": 41.52428,
+      "lon": -71.42481,
+      "control_channels": [],
+      "frequencies": [
+        851650000,
+        851925000,
+        852212500,
+        853737500,
+        854287500,
+        856100000,
+        857337500,
+        858312500,
+        859312500,
+        860312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRFL804. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-providence-wqqb403",
+      "name": "North Providence (WQQB403)",
+      "lat": 41.87083,
+      "lon": -71.47556,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        852950000,
+        853237500,
+        853450000,
+        853687500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQQB403. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-smithfield-wqqb403",
+      "name": "North Smithfield (WQQB403)",
+      "lat": 41.97778,
+      "lon": -71.55389,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        851487500,
+        851850000,
+        852400000,
+        852675000,
+        852950000,
+        853237500,
+        853450000,
+        853687500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQQB403, WQQB660. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "pawtucket-wqqb403",
+      "name": "Pawtucket (WQQB403)",
+      "lat": 41.88214,
+      "lon": -71.38567,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        851487500,
+        851850000,
+        852400000,
+        852675000,
+        852950000,
+        853237500,
+        853450000,
+        853687500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQQB403, WQQB660. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "portsmouth-wrfl804",
+      "name": "Portsmouth (WRFL804)",
+      "lat": 41.55761,
+      "lon": -71.25647,
+      "control_channels": [],
+      "frequencies": [
+        851650000,
+        851925000,
+        852212500,
+        853737500,
+        854287500,
+        856100000,
+        857337500,
+        858312500,
+        859312500,
+        860312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRFL804. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "providence-wqpm830",
+      "name": "Providence (WQPM830)",
+      "lat": 41.79119,
+      "lon": -71.42172,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        851087500,
+        851612500,
+        852425000,
+        852637500,
+        852700000,
+        853037500,
+        853150000,
+        853275000,
+        853375000,
+        853550000,
+        853712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQPM830, WQZW806. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "providence-wqpm830-location-2",
+      "name": "Providence (WQPM830, location 2)",
+      "lat": 41.81814,
+      "lon": -71.45361,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        851087500,
+        851612500,
+        852425000,
+        852637500,
+        852700000,
+        853037500,
+        853150000,
+        853275000,
+        853375000,
+        853550000,
+        853712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQPM830. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "providence-wqpm830-location-3",
+      "name": "Providence (WQPM830, location 3)",
+      "lat": 41.81972,
+      "lon": -71.42164,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        851087500,
+        851612500,
+        852425000,
+        852637500,
+        852700000,
+        853037500,
+        853150000,
+        853275000,
+        853375000,
+        853550000,
+        853712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQPM830, WQZW806. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "providence-wqpm830-location-4",
+      "name": "Providence (WQPM830, location 4)",
+      "lat": 41.82594,
+      "lon": -71.39903,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        851087500,
+        851612500,
+        852425000,
+        852637500,
+        852700000,
+        853037500,
+        853150000,
+        853275000,
+        853375000,
+        853550000,
+        853712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQPM830, WQZW806. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "providence-wqpm830-location-5",
+      "name": "Providence (WQPM830, location 5)",
+      "lat": 41.84411,
+      "lon": -71.43594,
+      "county": "providence-county",
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        851087500,
+        851612500,
+        852425000,
+        852637500,
+        852700000,
+        853037500,
+        853150000,
+        853275000,
+        853375000,
+        853550000,
+        853712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQPM830, WQZW806. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "tiverton-wqzw800",
+      "name": "Tiverton (WQZW800)",
+      "lat": 41.65389,
+      "lon": -71.19083,
+      "control_channels": [],
+      "frequencies": [
+        851012500,
+        851237500,
+        851462500,
+        851512500,
+        851650000,
+        851925000,
+        852012500,
+        852087500,
+        852150000,
+        852212500,
+        852237500,
+        852450000,
+        852512500,
+        852925000,
+        853012500,
+        853175000,
+        853412500,
+        853737500,
+        853875000,
+        854287500,
+        856100000,
+        857337500,
+        858312500,
+        859312500,
+        860312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQZW800, WRFL804. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "warren-wqzw800",
+      "name": "Warren (WQZW800)",
+      "lat": 41.72889,
+      "lon": -71.28222,
+      "control_channels": [],
+      "frequencies": [
+        851012500,
+        851237500,
+        851462500,
+        851512500,
+        852012500,
+        852087500,
+        852150000,
+        852237500,
+        852450000,
+        852512500,
+        852925000,
+        853012500,
+        853175000,
+        853412500,
+        853875000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQZW800. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "warwick-wqzw800",
+      "name": "Warwick (WQZW800)",
+      "lat": 41.71278,
+      "lon": -71.48139,
+      "control_channels": [],
+      "frequencies": [
+        851012500,
+        851237500,
+        851462500,
+        851512500,
+        852012500,
+        852087500,
+        852150000,
+        852237500,
+        852450000,
+        852512500,
+        852925000,
+        853012500,
+        853175000,
+        853412500,
+        853875000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQZW800. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

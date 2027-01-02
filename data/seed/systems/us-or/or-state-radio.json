@@ -7,7 +7,7 @@
   "protocol": "p25_phase2",
   "counties": [],
   "operator": "Oregon Department of Transportation",
-  "description": "The ODOT state radio system used by ODOT, the Oregon State Police and other state agencies. The Statewide Communications Interoperability Plan describes it as a P25 Phase 2 system of 49 radio sites, linked to several large local trunked systems through ISSI connections.",
+  "description": "The ODOT state radio system used by ODOT, the Oregon State Police and other state agencies. The Statewide Communications Interoperability Plan describes it as a P25 Phase 2 system of 49 radio sites, linked to several large local trunked systems through ISSI connections. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked. The list is partial.",
   "verification": "official_source",
   "provenance": [
     {
@@ -23,6 +23,289 @@
   "license_holders": [
     "OREGON, STATE OF, DEPT. OF TRANS"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "cook-wqva854",
+      "name": "Cook (WQVA854)",
+      "lat": 45.73686,
+      "lon": -121.68133,
+      "control_channels": [],
+      "frequencies": [
+        771293750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVA854. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "eola-wquv683",
+      "name": "Eola (WQUV683)",
+      "lat": 44.98278,
+      "lon": -123.14333,
+      "county": "polk-county",
+      "control_channels": [],
+      "frequencies": [
+        771531250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUV683. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "government-camp-wqva854",
+      "name": "Government Camp (WQVA854)",
+      "lat": 45.28231,
+      "lon": -121.70958,
+      "control_channels": [],
+      "frequencies": [
+        772381250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVA854. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "government-camp-wqva854-location-2",
+      "name": "Government Camp (WQVA854, location 2)",
+      "lat": 45.33308,
+      "lon": -121.7145,
+      "control_channels": [],
+      "frequencies": [
+        771706250,
+        772156250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVA854. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "klickitat-wqvb950",
+      "name": "Klickitat (WQVB950)",
+      "lat": 45.71169,
+      "lon": -121.11761,
+      "control_channels": [],
+      "frequencies": [
+        771181250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVB950. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "lyle-wqvb950",
+      "name": "Lyle (WQVB950)",
+      "lat": 45.67939,
+      "lon": -121.19128,
+      "control_channels": [],
+      "frequencies": [
+        771181250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVB950. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "mcminnville-wquv375",
+      "name": "Mcminnville (WQUV375)",
+      "lat": 45.26444,
+      "lon": -123.30964,
+      "county": "yamhill-county",
+      "control_channels": [],
+      "frequencies": [
+        769781250,
+        771443750,
+        771906250,
+        774168750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUV375. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "newberg-wquv375",
+      "name": "Newberg (WQUV375)",
+      "lat": 45.35461,
+      "lon": -122.98978,
+      "county": "yamhill-county",
+      "control_channels": [],
+      "frequencies": [
+        770031250,
+        771431250,
+        771918750,
+        772468750,
+        774668750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUV375. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "parkdale-wqva854",
+      "name": "Parkdale (WQVA854)",
+      "lat": 45.57936,
+      "lon": -121.59722,
+      "control_channels": [],
+      "frequencies": [
+        771293750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVA854. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "peedee-wquv683",
+      "name": "Peedee (WQUV683)",
+      "lat": 44.79708,
+      "lon": -123.54322,
+      "county": "polk-county",
+      "control_channels": [],
+      "frequencies": [
+        770806250,
+        771231250,
+        771543750,
+        773181250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUV683. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "tygh-valley-wqvb950",
+      "name": "Tygh Valley (WQVB950)",
+      "lat": 45.29897,
+      "lon": -121.09122,
+      "control_channels": [],
+      "frequencies": [
+        771918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVB950. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "valley-junction-wquv683",
+      "name": "Valley Junction (WQUV683)",
+      "lat": 45.02333,
+      "lon": -123.51172,
+      "county": "polk-county",
+      "control_channels": [],
+      "frequencies": [
+        770818750,
+        771243750,
+        773193750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQUV683. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

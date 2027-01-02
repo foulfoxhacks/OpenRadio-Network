@@ -9,7 +9,7 @@
     "king-county"
   ],
   "operator": "PSERN Operator",
-  "description": "An 800 MHz P25 Phase II simulcast trunked radio system covering all 39 cities and the unincorporated areas of King County from more than 60 radio sites. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "An 800 MHz P25 Phase II simulcast trunked radio system covering all 39 cities and the unincorporated areas of King County from more than 60 radio sites. Talkgroups are not recorded here. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -25,6 +25,1897 @@
   "license_holders": [
     "Puget Sound Emergency Radio Network"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "auburn-wrer496",
+      "name": "Auburn (WRER496)",
+      "lat": 47.27931,
+      "lon": -122.16575,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER496. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "auburn-wrer496-location-2",
+      "name": "Auburn (WRER496, location 2)",
+      "lat": 47.29858,
+      "lon": -122.09997,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER496. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bellevue-wraw971",
+      "name": "Bellevue (WRAW971)",
+      "lat": 47.54181,
+      "lon": -122.17461,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAW971. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bellevue-wraw971-location-2",
+      "name": "Bellevue (WRAW971, location 2)",
+      "lat": 47.61431,
+      "lon": -122.1925,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAW971. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bothell-wraw971",
+      "name": "Bothell (WRAW971)",
+      "lat": 47.74639,
+      "lon": -122.20153,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAW971. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "buckley-wrdq506",
+      "name": "Buckley (WRDQ506)",
+      "lat": 47.11728,
+      "lon": -121.89308,
+      "county": "pierce-county",
+      "control_channels": [],
+      "frequencies": [
+        852762500,
+        853650000,
+        855212500,
+        856237500,
+        856487500,
+        856812500,
+        856912500,
+        856987500,
+        857237500,
+        857487500,
+        858237500,
+        858487500,
+        858787500,
+        858937500,
+        859237500,
+        859712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRDQ506. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "deep-creek-wrcj800",
+      "name": "Deep Creek (WRCJ800)",
+      "lat": 47.67611,
+      "lon": -121.69056,
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        851087500,
+        851437500,
+        851937500,
+        851987500,
+        852287500,
+        852437500,
+        852837500,
+        852887500,
+        853225000,
+        853425000,
+        853450000,
+        853900000,
+        854237500,
+        854512500,
+        854637500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRCJ800. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "duvall-wrcj800",
+      "name": "Duvall (WRCJ800)",
+      "lat": 47.70656,
+      "lon": -121.81714,
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        851087500,
+        851437500,
+        851937500,
+        851987500,
+        852287500,
+        852437500,
+        852837500,
+        852887500,
+        853225000,
+        853425000,
+        853450000,
+        853900000,
+        854237500,
+        854512500,
+        854637500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRCJ800. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "duvall-wraw971",
+      "name": "Duvall (WRAW971)",
+      "lat": 47.75286,
+      "lon": -122.03539,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAW971. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "enumclaw-wres253",
+      "name": "Enumclaw (WRES253)",
+      "lat": 47.16869,
+      "lon": -121.74558,
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRES253. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "enumclaw-wres253-location-2",
+      "name": "Enumclaw (WRES253, location 2)",
+      "lat": 47.20403,
+      "lon": -121.79544,
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRES253. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "federal-way-wrer496",
+      "name": "Federal Way (WRER496)",
+      "lat": 47.27789,
+      "lon": -122.2915,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER496. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "greenwater-wres253",
+      "name": "Greenwater (WRES253)",
+      "lat": 47.14078,
+      "lon": -121.62639,
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRES253. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "indianola-wrat815",
+      "name": "Indianola (WRAT815)",
+      "lat": 47.75975,
+      "lon": -122.51767,
+      "control_channels": [],
+      "frequencies": [
+        851362500,
+        851412500,
+        851537500,
+        852787500,
+        853475000,
+        853675000,
+        853875000,
+        854487500,
+        854837500,
+        854987500,
+        855387500,
+        856012500,
+        857312500,
+        858312500,
+        858812500,
+        859312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAT815. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "issaquah-wrbm426",
+      "name": "Issaquah (WRBM426)",
+      "lat": 47.4885,
+      "lon": -121.94692,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRBM426. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "issaquah-wrbm426-location-2",
+      "name": "Issaquah (WRBM426, location 2)",
+      "lat": 47.50433,
+      "lon": -122.04767,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRBM426. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "issaquah-wrbm426-location-3",
+      "name": "Issaquah (WRBM426, location 3)",
+      "lat": 47.50486,
+      "lon": -121.97153,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRBM426. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "issaquah-wraw971",
+      "name": "Issaquah (WRAW971)",
+      "lat": 47.53983,
+      "lon": -122.09928,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAW971. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "kangley-wrbn634",
+      "name": "Kangley (WRBN634)",
+      "lat": 47.33619,
+      "lon": -121.85844,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        855712500,
+        855987500,
+        856437500,
+        856712500,
+        856937500,
+        857262500,
+        857437500,
+        857712500,
+        857937500,
+        858262500,
+        858887500,
+        858912500,
+        859437500,
+        859937500,
+        860262500,
+        860712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRBN634. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "kent-wrer496",
+      "name": "Kent (WRER496)",
+      "lat": 47.36383,
+      "lon": -122.29036,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER496. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "mercer-island-wrkn407",
+      "name": "Mercer Island (WRKN407)",
+      "lat": 47.59022,
+      "lon": -122.25022,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        852762500,
+        853650000,
+        854962500,
+        855212500,
+        855587500,
+        856137500,
+        856462500,
+        856637500,
+        856862500,
+        857062500,
+        857537500,
+        858237500,
+        858962500,
+        859462500,
+        860462500,
+        860962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRKN407. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "mercer-island-wrkn407-location-2",
+      "name": "Mercer Island (WRKN407, location 2)",
+      "lat": 47.59083,
+      "lon": -122.23961,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        852762500,
+        853650000,
+        854962500,
+        855212500,
+        855587500,
+        856137500,
+        856462500,
+        856637500,
+        856862500,
+        857062500,
+        857537500,
+        858237500,
+        858962500,
+        859462500,
+        860462500,
+        860962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRKN407. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "monroe-wrcj800",
+      "name": "Monroe (WRCJ800)",
+      "lat": 47.81567,
+      "lon": -121.92542,
+      "control_channels": [],
+      "frequencies": [
+        851062500,
+        851087500,
+        851437500,
+        851937500,
+        851987500,
+        852287500,
+        852437500,
+        852837500,
+        852887500,
+        853225000,
+        853425000,
+        853450000,
+        853900000,
+        854237500,
+        854512500,
+        854637500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRCJ800. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-bend-wred916",
+      "name": "North Bend (WRED916)",
+      "lat": 47.39483,
+      "lon": -121.45286,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        856137500,
+        856462500,
+        856962500,
+        857462500,
+        858962500,
+        859462500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRED916. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-bend-wred916-location-2",
+      "name": "North Bend (WRED916, location 2)",
+      "lat": 47.41589,
+      "lon": -121.58875,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        856137500,
+        856462500,
+        856962500,
+        857462500,
+        858962500,
+        859462500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRED916. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-bend-wred916-location-3",
+      "name": "North Bend (WRED916, location 3)",
+      "lat": 47.42033,
+      "lon": -121.42758,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        856137500,
+        856462500,
+        856962500,
+        857462500,
+        858962500,
+        859462500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRED916. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-bend-wred916-location-4",
+      "name": "North Bend (WRED916, location 4)",
+      "lat": 47.43058,
+      "lon": -121.63669,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        856137500,
+        856462500,
+        856962500,
+        857462500,
+        858962500,
+        859462500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRED916. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "north-bend-wrbm426",
+      "name": "North Bend (WRBM426)",
+      "lat": 47.45025,
+      "lon": -121.69122,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRBM426. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "port-orchard-wrer230",
+      "name": "Port Orchard (WRER230)",
+      "lat": 47.47711,
+      "lon": -122.53467,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER230. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "redmond-wraw971",
+      "name": "Redmond (WRAW971)",
+      "lat": 47.69197,
+      "lon": -122.11133,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAW971. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "renton-wrer230",
+      "name": "Renton (WRER230)",
+      "lat": 47.47461,
+      "lon": -122.20483,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER230. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrer496",
+      "name": "Seattle (WRER496)",
+      "lat": 47.43244,
+      "lon": -122.33336,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER496. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrbm426",
+      "name": "Seattle (WRBM426)",
+      "lat": 47.46967,
+      "lon": -121.82114,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        851137500,
+        851187500,
+        851487500,
+        851637500,
+        851887500,
+        852162500,
+        852212500,
+        852412500,
+        852862500,
+        853525000,
+        853775000,
+        853825000,
+        854112500,
+        854187500,
+        854287500,
+        854412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRBM426. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrer230",
+      "name": "Seattle (WRER230)",
+      "lat": 47.49236,
+      "lon": -122.24878,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER230. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrat815",
+      "name": "Seattle (WRAT815)",
+      "lat": 47.54053,
+      "lon": -122.37833,
+      "control_channels": [],
+      "frequencies": [
+        851362500,
+        851412500,
+        851537500,
+        852787500,
+        853475000,
+        853675000,
+        853875000,
+        854487500,
+        854837500,
+        854987500,
+        855387500,
+        856012500,
+        857312500,
+        858312500,
+        858812500,
+        859312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAT815. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrcv951",
+      "name": "Seattle (WRCV951)",
+      "lat": 47.57742,
+      "lon": -122.31989,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        852762500,
+        853650000,
+        854962500,
+        855212500,
+        855587500,
+        856137500,
+        856462500,
+        856637500,
+        856862500,
+        857062500,
+        857537500,
+        858237500,
+        858962500,
+        859462500,
+        860462500,
+        860962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRCV951. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrcv951-location-2",
+      "name": "Seattle (WRCV951, location 2)",
+      "lat": 47.578,
+      "lon": -122.30017,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        852762500,
+        853650000,
+        854962500,
+        855212500,
+        855587500,
+        856137500,
+        856462500,
+        856637500,
+        856862500,
+        857062500,
+        857537500,
+        858237500,
+        858962500,
+        859462500,
+        860462500,
+        860962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRCV951. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrcv951-location-3",
+      "name": "Seattle (WRCV951, location 3)",
+      "lat": 47.59019,
+      "lon": -122.28847,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        852762500,
+        853650000,
+        854962500,
+        855212500,
+        855587500,
+        856137500,
+        856462500,
+        856637500,
+        856862500,
+        857062500,
+        857537500,
+        858237500,
+        858962500,
+        859462500,
+        860462500,
+        860962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRCV951. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrcv951-location-4",
+      "name": "Seattle (WRCV951, location 4)",
+      "lat": 47.59036,
+      "lon": -122.30272,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        852762500,
+        853650000,
+        854962500,
+        855212500,
+        855587500,
+        856137500,
+        856462500,
+        856637500,
+        856862500,
+        857062500,
+        857537500,
+        858237500,
+        858962500,
+        859462500,
+        860462500,
+        860962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRCV951. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrcv951-location-5",
+      "name": "Seattle (WRCV951, location 5)",
+      "lat": 47.59639,
+      "lon": -122.32811,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        852762500,
+        853650000,
+        854962500,
+        855212500,
+        855587500,
+        856137500,
+        856462500,
+        856637500,
+        856862500,
+        857062500,
+        857537500,
+        858237500,
+        858962500,
+        859462500,
+        860462500,
+        860962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRCV951. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrat815-location-2",
+      "name": "Seattle (WRAT815, location 2)",
+      "lat": 47.61583,
+      "lon": -122.30889,
+      "control_channels": [],
+      "frequencies": [
+        851362500,
+        851412500,
+        851537500,
+        852787500,
+        853475000,
+        853675000,
+        853875000,
+        854487500,
+        854837500,
+        854987500,
+        855387500,
+        856012500,
+        857312500,
+        858312500,
+        858812500,
+        859312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAT815. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrat815-location-3",
+      "name": "Seattle (WRAT815, location 3)",
+      "lat": 47.63167,
+      "lon": -122.35083,
+      "control_channels": [],
+      "frequencies": [
+        851362500,
+        851412500,
+        851537500,
+        852787500,
+        853475000,
+        853675000,
+        853875000,
+        854487500,
+        854837500,
+        854987500,
+        855387500,
+        856012500,
+        857312500,
+        858312500,
+        858812500,
+        859312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAT815. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrat815-location-4",
+      "name": "Seattle (WRAT815, location 4)",
+      "lat": 47.69122,
+      "lon": -122.31736,
+      "control_channels": [],
+      "frequencies": [
+        851362500,
+        851412500,
+        851537500,
+        852787500,
+        853475000,
+        853675000,
+        853875000,
+        854487500,
+        854837500,
+        854987500,
+        855387500,
+        856012500,
+        857312500,
+        858312500,
+        858812500,
+        859312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAT815. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrcv951-location-6",
+      "name": "Seattle (WRCV951, location 6)",
+      "lat": 47.69683,
+      "lon": -122.32872,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        852762500,
+        853650000,
+        854962500,
+        855212500,
+        855587500,
+        856137500,
+        856462500,
+        856637500,
+        856862500,
+        857062500,
+        857537500,
+        858237500,
+        858962500,
+        859462500,
+        860462500,
+        860962500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRCV951. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "seattle-wrat815-location-5",
+      "name": "Seattle (WRAT815, location 5)",
+      "lat": 47.76806,
+      "lon": -122.35306,
+      "control_channels": [],
+      "frequencies": [
+        851362500,
+        851412500,
+        851537500,
+        852787500,
+        853475000,
+        853675000,
+        853875000,
+        854487500,
+        854837500,
+        854987500,
+        855387500,
+        856012500,
+        857312500,
+        858312500,
+        858812500,
+        859312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRAT815. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "skykomish-wrfq558",
+      "name": "Skykomish (WRFQ558)",
+      "lat": 47.68211,
+      "lon": -121.32878,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRFQ558. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "skykomish-wrfq558-location-2",
+      "name": "Skykomish (WRFQ558, location 2)",
+      "lat": 47.6945,
+      "lon": -121.33753,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRFQ558. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "skykomish-wrfq558-location-3",
+      "name": "Skykomish (WRFQ558, location 3)",
+      "lat": 47.71053,
+      "lon": -121.151,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRFQ558. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "skykomish-wrfq558-location-4",
+      "name": "Skykomish (WRFQ558, location 4)",
+      "lat": 47.71378,
+      "lon": -121.19311,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRFQ558. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "skykomish-wrfq558-location-5",
+      "name": "Skykomish (WRFQ558, location 5)",
+      "lat": 47.73322,
+      "lon": -121.10881,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRFQ558. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "skykomish-wrhv785",
+      "name": "Skykomish (WRHV785)",
+      "lat": 47.74719,
+      "lon": -121.09061,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHV785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "skykomish-wrhv785-location-2",
+      "name": "Skykomish (WRHV785, location 2)",
+      "lat": 47.75011,
+      "lon": -121.123,
+      "county": "king-county",
+      "control_channels": [],
+      "frequencies": [
+        854087500,
+        855237500,
+        855587500,
+        856862500,
+        858462500,
+        858712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHV785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "tacoma-wrer496",
+      "name": "Tacoma (WRER496)",
+      "lat": 47.30461,
+      "lon": -122.41189,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER496. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "vashon-island-wrer230",
+      "name": "Vashon Island (WRER230)",
+      "lat": 47.435,
+      "lon": -122.46764,
+      "control_channels": [],
+      "frequencies": [
+        851162500,
+        851462500,
+        851687500,
+        851812500,
+        851962500,
+        852812500,
+        853175000,
+        853200000,
+        855512500,
+        856087500,
+        856612500,
+        856887500,
+        857087500,
+        858837500,
+        859837500,
+        859912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRER230. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

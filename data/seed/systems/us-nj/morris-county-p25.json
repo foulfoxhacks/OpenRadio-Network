@@ -9,7 +9,7 @@
     "morris-county"
   ],
   "operator": "Morris County",
-  "description": "A 700 MHz P25 Phase II trunked radio system. Fire and EMS dispatch is also sent out by UHF paging on 476.2875 MHz from all 14 tower sites. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "A 700 MHz P25 Phase II trunked radio system. Fire and EMS dispatch is also sent out by UHF paging on 476.2875 MHz from all 14 tower sites. Talkgroups are not recorded here. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -25,6 +25,660 @@
   "license_holders": [
     "MORRIS, COUNTY OF"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "boonton-wpwh261",
+      "name": "Boonton (WPWH261)",
+      "lat": 40.91919,
+      "lon": -74.40711,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPWH261, WQXD782. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "chester-wqxd782",
+      "name": "Chester (WQXD782)",
+      "lat": 40.78664,
+      "lon": -74.68722,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQXD782. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "chester-wpmp739",
+      "name": "Chester (WPMP739)",
+      "lat": 40.79428,
+      "lon": -74.69267,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        476550000,
+        477000000,
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WPMP739. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "chester-township-wqxd784",
+      "name": "Chester Township (WQXD784)",
+      "lat": 40.73375,
+      "lon": -74.68844,
+      "control_channels": [],
+      "frequencies": [
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQXD784. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "dover-wpmp739",
+      "name": "Dover (WPMP739)",
+      "lat": 40.88114,
+      "lon": -74.57031,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        476550000,
+        477000000,
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPMP739, WQXD782. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "kinnelon-wpwh261",
+      "name": "Kinnelon (WPWH261)",
+      "lat": 40.97808,
+      "lon": -74.33661,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPWH261, WQXD782. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "livingston-wpwh261",
+      "name": "Livingston (WPWH261)",
+      "lat": 40.80947,
+      "lon": -74.32636,
+      "control_channels": [],
+      "frequencies": [
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPWH261, WQXD785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "long-valley-wpwh261",
+      "name": "Long Valley (WPWH261)",
+      "lat": 40.78039,
+      "lon": -74.81739,
+      "control_channels": [],
+      "frequencies": [
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPWH261, WQXD785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "long-valley-wpmp739",
+      "name": "Long Valley (WPMP739)",
+      "lat": 40.82053,
+      "lon": -74.80328,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        476750000,
+        477325000,
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPMP739, WQXD784. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "milton-wpwh261",
+      "name": "Milton (WPWH261)",
+      "lat": 41.00878,
+      "lon": -74.54058,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPWH261, WQXD782. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "morristown-wpmp739",
+      "name": "Morristown (WPMP739)",
+      "lat": 40.79731,
+      "lon": -74.48397,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        476550000,
+        477000000,
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPMP739, WQXD785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "netcong-wpmp739",
+      "name": "Netcong (WPMP739)",
+      "lat": 40.87667,
+      "lon": -74.67694,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        476550000,
+        477000000,
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPMP739, WQXD785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "netcong-wqxd784",
+      "name": "Netcong (WQXD784)",
+      "lat": 40.88722,
+      "lon": -74.69833,
+      "control_channels": [],
+      "frequencies": [
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQXD784. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "randolph-wpmp739",
+      "name": "Randolph (WPMP739)",
+      "lat": 40.83122,
+      "lon": -74.53514,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        476550000,
+        477000000,
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WPMP739, WQXD785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "rockaway-wqpv814",
+      "name": "Rockaway (WQPV814)",
+      "lat": 41.01675,
+      "lon": -74.46253,
+      "county": "morris-county",
+      "control_channels": [],
+      "frequencies": [
+        477475000,
+        477800000,
+        477825000,
+        477875000,
+        477925000,
+        478000000,
+        478075000,
+        478150000,
+        478450000,
+        478475000,
+        478625000,
+        478675000,
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQPV814, WQXD782. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "warren-wqxd784",
+      "name": "Warren (WQXD784)",
+      "lat": 40.64744,
+      "lon": -74.50436,
+      "control_channels": [],
+      "frequencies": [
+        769281250,
+        769293750,
+        770368750,
+        770781250,
+        770793750,
+        771281250,
+        772006250,
+        772381250,
+        772393750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQXD784. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

@@ -9,7 +9,7 @@
     "osceola-county"
   ],
   "operator": "Osceola County",
-  "description": "A Motorola ASTRO P25 800 MHz radio system. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "A Motorola ASTRO P25 800 MHz radio system. Talkgroups are not recorded here. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -25,6 +25,141 @@
   "license_holders": [
     "OSCEOLA, COUNTY OF"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "kenansville-wqvm213",
+      "name": "Kenansville (WQVM213)",
+      "lat": 27.99778,
+      "lon": -81.02,
+      "county": "osceola-county",
+      "control_channels": [],
+      "frequencies": [
+        770343750,
+        771131250,
+        771431250,
+        771706250,
+        773468750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVM213. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "kissimmee-wqvm213",
+      "name": "Kissimmee (WQVM213)",
+      "lat": 28.24342,
+      "lon": -81.48819,
+      "county": "osceola-county",
+      "control_channels": [],
+      "frequencies": [
+        771668750,
+        771906250,
+        772193750,
+        774393750,
+        774643750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVM213. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "saint-cloud-wqvm213",
+      "name": "Saint Cloud (WQVM213)",
+      "lat": 28.07722,
+      "lon": -81.25583,
+      "county": "osceola-county",
+      "control_channels": [],
+      "frequencies": [
+        769506250,
+        771143750,
+        772993750,
+        773456250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVM213. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "saint-cloud-wqvm213-location-2",
+      "name": "Saint Cloud (WQVM213, location 2)",
+      "lat": 28.27778,
+      "lon": -81.0825,
+      "county": "osceola-county",
+      "control_channels": [],
+      "frequencies": [
+        772031250,
+        772281250,
+        772706250,
+        772981250,
+        774381250
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVM213. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "yeehaw-junction-wqvm213",
+      "name": "Yeehaw Junction (WQVM213)",
+      "lat": 27.71778,
+      "lon": -80.94778,
+      "county": "osceola-county",
+      "control_channels": [],
+      "frequencies": [
+        771443750,
+        771718750,
+        772043750,
+        772293750,
+        772718750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVM213. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

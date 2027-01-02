@@ -488,6 +488,9 @@ async fn licence_pages_merge_counties_and_link_back() {
     assert!(sm.contains("/licenses/wpky337/"));
     let (_, _, marcs) = get("/systems/marcs-ip/").await;
     assert!(marcs.contains("Related FCC trunked licences") && marcs.contains("not as confirmed"));
+    assert!(marcs.contains(r#"<span class="badge neutral">FCC licence</span>"#));
+    let (_, _, rwc) = get("/systems/phoenix-rwc/").await;
+    assert!(!rwc.contains(r#"<span class="badge neutral">FCC licence</span>"#));
 }
 
 #[tokio::test]

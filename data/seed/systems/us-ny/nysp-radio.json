@@ -7,7 +7,7 @@
   "protocol": "unknown",
   "counties": [],
   "operator": "New York State Police, Division Communications (Radio Services Unit)",
-  "description": "The State Police's statewide radio system, managed with its supporting infrastructure by the Radio Services Unit of Division Communications, which operates 14 dispatch centers across the state. In New York City the Division uses the Metro-21 Radio System, which in 2024 received a new system core enabling roaming onto the MTA Police regional radio network. The air interface is not yet recorded from an official source.",
+  "description": "The State Police's statewide radio system, managed with its supporting infrastructure by the Radio Services Unit of Division Communications, which operates 14 dispatch centers across the state. In New York City the Division uses the Metro-21 Radio System, which in 2024 received a new system core enabling roaming onto the MTA Police regional radio network. The air interface is not yet recorded from an official source. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked. The list is partial.",
   "verification": "official_source",
   "provenance": [
     {
@@ -24,6 +24,321 @@
     "NEW YORK STATE POLICE",
     "STATE OF NEW YORK, DIVISION OF STATE POLICE"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "bronx-wnnu667",
+      "name": "Bronx (WNNU667)",
+      "lat": 40.86314,
+      "lon": -73.8215,
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851537500,
+        852037500,
+        852537500,
+        853037500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNNU667. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "brooklyn-wpzq258",
+      "name": "Brooklyn (WPZQ258)",
+      "lat": 40.67556,
+      "lon": -73.91311,
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851537500,
+        852037500,
+        852537500,
+        853037500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WPZQ258. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "buffalo-wsgq705",
+      "name": "Buffalo (WSGQ705)",
+      "lat": 42.88014,
+      "lon": -78.87642,
+      "county": "erie-county",
+      "control_channels": [],
+      "frequencies": [
+        851150000,
+        851412500,
+        851737500,
+        852537500,
+        852900000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSGQ705. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "jamaica-wqzi687",
+      "name": "Jamaica (WQZI687)",
+      "lat": 40.69894,
+      "lon": -73.808,
+      "county": "queens-county",
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851537500,
+        852037500,
+        852537500,
+        853037500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQZI687. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "new-york-wpzq258",
+      "name": "New York (WPZQ258)",
+      "lat": 40.713,
+      "lon": -74.01314,
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851537500,
+        852037500,
+        852537500,
+        853037500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WPZQ258. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "new-york-wnnu667",
+      "name": "New York (WNNU667)",
+      "lat": 40.75178,
+      "lon": -73.97542,
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851537500,
+        852037500,
+        852537500,
+        853037500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNNU667. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "new-york-wnnu667-location-2",
+      "name": "New York (WNNU667, location 2)",
+      "lat": 40.78917,
+      "lon": -73.92972,
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851537500,
+        852037500,
+        852537500,
+        853037500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNNU667. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "new-york-wnnu667-location-3",
+      "name": "New York (WNNU667, location 3)",
+      "lat": 40.85497,
+      "lon": -73.92706,
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851537500,
+        852037500,
+        852537500,
+        853037500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNNU667. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "queens-village-wnnu667",
+      "name": "Queens Village (WNNU667)",
+      "lat": 40.74142,
+      "lon": -73.73211,
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851537500,
+        852037500,
+        852537500,
+        853037500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNNU667. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "staten-island-wnnu667",
+      "name": "Staten Island (WNNU667)",
+      "lat": 40.60122,
+      "lon": -74.11514,
+      "control_channels": [],
+      "frequencies": [
+        851037500,
+        851537500,
+        852037500,
+        852537500,
+        853037500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WNNU667. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "syracuse-wsgw898",
+      "name": "Syracuse (WSGW898)",
+      "lat": 43.07047,
+      "lon": -76.21858,
+      "county": "onondaga-county",
+      "control_channels": [],
+      "frequencies": [
+        773968750,
+        774218750,
+        774468750,
+        774918750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSGW898. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "willmington-wsmp389",
+      "name": "Willmington (WSMP389)",
+      "lat": 44.36586,
+      "lon": -73.90275,
+      "control_channels": [],
+      "frequencies": [
+        769518750,
+        769768750,
+        770043750,
+        774231250,
+        774693750
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSMP389. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

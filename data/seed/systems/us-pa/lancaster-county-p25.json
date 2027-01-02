@@ -9,7 +9,7 @@
     "lancaster-county"
   ],
   "operator": "Lancaster County",
-  "description": "A UHF T-Band (470 to 512 MHz) P25 trunked radio system deployed in 2013. Frequencies, sites and talkgroups are not recorded here.",
+  "description": "A UHF T-Band (470 to 512 MHz) P25 trunked radio system deployed in 2013. Talkgroups are not recorded here. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -26,6 +26,917 @@
     "LANCASTER, COUNTY OF",
     "Lancaster, County of"
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "bart-twp-wqrb485",
+      "name": "Bart Twp (WQRB485)",
+      "lat": 39.90272,
+      "lon": -76.08086,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476462500,
+        476725000,
+        477362500,
+        477662500,
+        477812500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB485. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "christiana-wqrb480",
+      "name": "Christiana (WQRB480)",
+      "lat": 39.95214,
+      "lon": -75.98464,
+      "county": "chester-county",
+      "control_channels": [],
+      "frequencies": [
+        453275000,
+        453837500,
+        460300000,
+        460550000,
+        476462500,
+        476725000,
+        477362500,
+        477662500,
+        477812500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQRB480, WQXS560. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "columbia-wqrb483",
+      "name": "Columbia (WQRB483)",
+      "lat": 40.02017,
+      "lon": -76.48664,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476275000,
+        476350000,
+        476537500,
+        476612500,
+        476800000,
+        476875000,
+        477062500,
+        477212500,
+        477475000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB483. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "conestoga-wqni284",
+      "name": "Conestoga (WQNI284)",
+      "lat": 39.90192,
+      "lon": -76.34647,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476125000,
+        476162500,
+        476200000,
+        476237500,
+        476275000,
+        476350000,
+        476425000,
+        476462500,
+        476537500,
+        476612500,
+        476687500,
+        476725000,
+        476800000,
+        476875000,
+        477062500,
+        477137500,
+        477212500,
+        477287500,
+        477362500,
+        477400000,
+        477475000,
+        477550000,
+        477662500,
+        477775000,
+        477812500,
+        477850000,
+        477887500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQNI284, WQRB480. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cornwall-wqrb478",
+      "name": "Cornwall (WQRB478)",
+      "lat": 40.24122,
+      "lon": -76.37158,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        478075000,
+        478150000,
+        478337500,
+        478412500,
+        478600000,
+        478787500,
+        478862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB478. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "elizabethtown-wqrb478",
+      "name": "Elizabethtown (WQRB478)",
+      "lat": 40.16594,
+      "lon": -76.60803,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        478075000,
+        478150000,
+        478337500,
+        478412500,
+        478600000,
+        478787500,
+        478862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB478. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "ephrata-wqrb478",
+      "name": "Ephrata (WQRB478)",
+      "lat": 40.17483,
+      "lon": -76.15833,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476162500,
+        476425000,
+        476687500,
+        477137500,
+        477287500,
+        477400000,
+        477550000,
+        477850000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB478. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "fulton-wqrb480",
+      "name": "Fulton (WQRB480)",
+      "lat": 39.77083,
+      "lon": -76.24,
+      "control_channels": [],
+      "frequencies": [
+        476462500,
+        476725000,
+        477362500,
+        477662500,
+        477812500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB480. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "fulton-wqni284",
+      "name": "Fulton (WQNI284)",
+      "lat": 39.79389,
+      "lon": -76.17722,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476125000,
+        476162500,
+        476200000,
+        476237500,
+        476275000,
+        476350000,
+        476425000,
+        476462500,
+        476537500,
+        476612500,
+        476687500,
+        476725000,
+        476800000,
+        476875000,
+        477062500,
+        477137500,
+        477212500,
+        477287500,
+        477362500,
+        477400000,
+        477475000,
+        477550000,
+        477662500,
+        477775000,
+        477812500,
+        477850000,
+        477887500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQNI284. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "gap-wqni287",
+      "name": "Gap (WQNI287)",
+      "lat": 39.9775,
+      "lon": -76.05444,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476462500,
+        476725000,
+        477362500,
+        477662500,
+        477812500,
+        477925000,
+        500400000,
+        500450000,
+        500475000,
+        500500000,
+        500525000,
+        500725000,
+        500750000,
+        500762500,
+        500775000,
+        500800000,
+        500825000,
+        500975000,
+        501000000,
+        501175000,
+        501250000,
+        501425000,
+        501450000,
+        501500000,
+        501525000,
+        501625000,
+        501700000,
+        501825000,
+        501900000,
+        502200000,
+        502250000,
+        502300000,
+        502325000,
+        502350000,
+        502375000,
+        502387500,
+        502425000,
+        502462500,
+        502475000,
+        502500000,
+        502550000,
+        502600000,
+        502625000,
+        502650000,
+        502675000,
+        502700000,
+        502725000,
+        502800000,
+        502837500,
+        502900000,
+        502975000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQNI287, WQRB485. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "holtwood-wqrb485",
+      "name": "Holtwood (WQRB485)",
+      "lat": 39.84261,
+      "lon": -76.31536,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476462500,
+        476725000,
+        477362500,
+        477662500,
+        477812500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB485. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "lancaster-wqrb483",
+      "name": "Lancaster (WQRB483)",
+      "lat": 40.01886,
+      "lon": -76.28469,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476275000,
+        476350000,
+        476537500,
+        476612500,
+        476800000,
+        476875000,
+        477062500,
+        477212500,
+        477475000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB483. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "lancaster-wqrb483-location-2",
+      "name": "Lancaster (WQRB483, location 2)",
+      "lat": 40.039,
+      "lon": -76.30386,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476275000,
+        476350000,
+        476537500,
+        476612500,
+        476800000,
+        476875000,
+        477062500,
+        477212500,
+        477475000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB483. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "lancaster-wqrb483-location-3",
+      "name": "Lancaster (WQRB483, location 3)",
+      "lat": 40.09064,
+      "lon": -76.31914,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476275000,
+        476350000,
+        476537500,
+        476612500,
+        476800000,
+        476875000,
+        477062500,
+        477212500,
+        477475000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB483. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "manheim-wqrb478",
+      "name": "Manheim (WQRB478)",
+      "lat": 40.16181,
+      "lon": -76.39653,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        478075000,
+        478150000,
+        478337500,
+        478412500,
+        478600000,
+        478787500,
+        478862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB478. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "marietta-wqrb480",
+      "name": "Marietta (WQRB480)",
+      "lat": 40.07139,
+      "lon": -76.64389,
+      "control_channels": [],
+      "frequencies": [
+        478075000,
+        478150000,
+        478337500,
+        478412500,
+        478600000,
+        478787500,
+        478862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB480. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "millersville-wqrb483",
+      "name": "Millersville (WQRB483)",
+      "lat": 40.00431,
+      "lon": -76.35558,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476275000,
+        476350000,
+        476537500,
+        476612500,
+        476800000,
+        476875000,
+        477062500,
+        477212500,
+        477475000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB483. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "mount-joy-wqrb478",
+      "name": "Mount Joy (WQRB478)",
+      "lat": 40.10842,
+      "lon": -76.50936,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        478075000,
+        478150000,
+        478337500,
+        478412500,
+        478600000,
+        478787500,
+        478862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB478. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "peach-bottom-wqrb485",
+      "name": "Peach Bottom (WQRB485)",
+      "lat": 39.73056,
+      "lon": -76.15561,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476462500,
+        476725000,
+        477362500,
+        477662500,
+        477812500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB485. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "peach-bottom-wqvs780",
+      "name": "Peach Bottom (WQVS780)",
+      "lat": 39.79583,
+      "lon": -76.19097,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476462500,
+        476725000,
+        477362500,
+        477662500,
+        477812500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQVS780. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "reinholds-wqni284",
+      "name": "Reinholds (WQNI284)",
+      "lat": 40.27092,
+      "lon": -76.10364,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476125000,
+        476162500,
+        476200000,
+        476237500,
+        476275000,
+        476350000,
+        476425000,
+        476462500,
+        476537500,
+        476612500,
+        476687500,
+        476725000,
+        476800000,
+        476875000,
+        477062500,
+        477100000,
+        477137500,
+        477212500,
+        477287500,
+        477362500,
+        477400000,
+        477475000,
+        477550000,
+        477662500,
+        477775000,
+        477812500,
+        477850000,
+        477887500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQNI284. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "safe-harbor-wqrb483",
+      "name": "Safe Harbor (WQRB483)",
+      "lat": 39.92953,
+      "lon": -76.39711,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476275000,
+        476350000,
+        476537500,
+        476612500,
+        476800000,
+        476875000,
+        477062500,
+        477212500,
+        477475000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB483. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "salisbury-wqni284",
+      "name": "Salisbury (WQNI284)",
+      "lat": 40.07272,
+      "lon": -76.02108,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476012500,
+        476087500,
+        476125000,
+        476162500,
+        476200000,
+        476237500,
+        476275000,
+        476350000,
+        476425000,
+        476462500,
+        476537500,
+        476612500,
+        476687500,
+        476725000,
+        476800000,
+        476875000,
+        477062500,
+        477137500,
+        477212500,
+        477287500,
+        477362500,
+        477400000,
+        477475000,
+        477550000,
+        477662500,
+        477775000,
+        477812500,
+        477850000,
+        477887500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsigns WQNI284, WQRB480. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "terre-hill-wqtj905",
+      "name": "Terre Hill (WQTJ905)",
+      "lat": 40.16214,
+      "lon": -76.05925,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476162500,
+        476425000,
+        476687500,
+        477137500,
+        477287500,
+        477400000,
+        477550000,
+        477850000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQTJ905. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "truce-wqrb480",
+      "name": "Truce (WQRB480)",
+      "lat": 39.89211,
+      "lon": -76.23778,
+      "control_channels": [],
+      "frequencies": [
+        476462500,
+        476725000,
+        477362500,
+        477662500,
+        477812500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB480. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "union-wqrb485",
+      "name": "Union (WQRB485)",
+      "lat": 39.83692,
+      "lon": -76.05669,
+      "county": "lancaster-county",
+      "control_channels": [],
+      "frequencies": [
+        476462500,
+        476725000,
+        477362500,
+        477662500,
+        477812500,
+        477925000
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WQRB485. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }

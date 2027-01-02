@@ -359,6 +359,14 @@ pub fn missing() -> Response {
     (StatusCode::NOT_FOUND, Html(page)).into_response()
 }
 
+/// A site known only from FCC licences is authorised, not confirmed on the air, so it says so.
+fn site_badge(x: &openradio_types::Site) -> String {
+    if !x.provenance.is_empty() && x.provenance.iter().all(|p| p.source_id == "fcc-uls") {
+        return r#"<span class="badge neutral">FCC licence</span>"#.into();
+    }
+    badge(x.verification)
+}
+
 fn badge<T: serde::Serialize>(v: T) -> String {
     let s = serde_json::to_value(v)
         .ok()
@@ -1879,7 +1887,7 @@ async fn system(State(st): State<AppState>, Path(slug): Path<String>) -> Respons
                 esc(&x.name),
                 list(x.control_channels.iter().collect()),
                 list(other),
-                badge(x.verification)
+                site_badge(x)
             );
         }
         body.push_str("</tbody></table></div>");

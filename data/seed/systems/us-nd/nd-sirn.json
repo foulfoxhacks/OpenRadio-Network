@@ -7,7 +7,7 @@
   "protocol": "p25",
   "counties": [],
   "operator": "North Dakota Information Technology",
-  "description": "North Dakota's statewide interoperable radio network, created through legislative action and adopting APCO Project 25. NDIT says the network is set for completion in 2027, so statewide coverage is not yet in place; county-level buildout is not recorded here.",
+  "description": "North Dakota's statewide interoperable radio network, created through legislative action and adopting APCO Project 25. NDIT says the network is set for completion in 2027, so statewide coverage is not yet in place; county-level buildout is not recorded here. Sites and channels listed here come from FCC licences held by the operator. They show where it may transmit, not which sites or channels are on the air, and no control channels are marked.",
   "verification": "official_source",
   "provenance": [
     {
@@ -25,6 +25,2671 @@
     "NORTH DAKOTA INFORMATION TECHNOLOGY DEPT",
     "NORTH DAKOTA INFORMATION TECHNOLOGY DEPT."
   ],
-  "sites": [],
+  "sites": [
+    {
+      "id": "3-miles-ene-of-selfr-wrpw335",
+      "name": "3 Miles Ene Of Selfr (WRPW335)",
+      "lat": 46.06064,
+      "lon": -100.86489,
+      "county": "sioux-county",
+      "control_channels": [],
+      "frequencies": [
+        853462500,
+        853687500,
+        853912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW335. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "alamo-wrhu467",
+      "name": "Alamo (WRHU467)",
+      "lat": 48.59061,
+      "lon": -103.32211,
+      "county": "williams-county",
+      "control_channels": [],
+      "frequencies": [
+        851762500,
+        852037500,
+        852262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU467. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "arnold-wrhu785",
+      "name": "Arnold (WRHU785)",
+      "lat": 46.84928,
+      "lon": -100.45517,
+      "county": "burleigh-county",
+      "control_channels": [],
+      "frequencies": [
+        853287500,
+        853512500,
+        853737500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "beach-wrhz785",
+      "name": "Beach (WRHZ785)",
+      "lat": 47.14864,
+      "lon": -103.67078,
+      "county": "golden-valley-county",
+      "control_channels": [],
+      "frequencies": [
+        851962500,
+        852237500,
+        852462500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "belcourt-wrpw332",
+      "name": "Belcourt (WRPW332)",
+      "lat": 48.86083,
+      "lon": -99.87983,
+      "county": "rolette-county",
+      "control_channels": [],
+      "frequencies": [
+        851837500,
+        852112500,
+        852337500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW332. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "belfield-wsas354",
+      "name": "Belfield (WSAS354)",
+      "lat": 46.86472,
+      "lon": -103.30939,
+      "county": "billings-county",
+      "control_channels": [],
+      "frequencies": [
+        851862500,
+        852137500,
+        852362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSAS354. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "beulah-wrpw330",
+      "name": "Beulah (WRPW330)",
+      "lat": 47.08292,
+      "lon": -101.845,
+      "county": "mercer-county",
+      "control_channels": [],
+      "frequencies": [
+        851787500,
+        852062500,
+        852287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW330. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "beulah-wrpw330-location-2",
+      "name": "Beulah (WRPW330, location 2)",
+      "lat": 47.45931,
+      "lon": -101.77528,
+      "county": "mercer-county",
+      "control_channels": [],
+      "frequencies": [
+        851937500,
+        852212500,
+        852437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW330. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bismarck-wrhu775",
+      "name": "Bismarck (WRHU775)",
+      "lat": 46.82083,
+      "lon": -100.7825,
+      "control_channels": [],
+      "frequencies": [
+        852887500,
+        853162500,
+        853387500,
+        853612500,
+        853837500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU775. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bismarck-wrhu775-location-2",
+      "name": "Bismarck (WRHU775, location 2)",
+      "lat": 46.83722,
+      "lon": -100.6875,
+      "control_channels": [],
+      "frequencies": [
+        852887500,
+        853162500,
+        853387500,
+        853612500,
+        853837500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU775. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "blaisdell-wrhx629",
+      "name": "Blaisdell (WRHX629)",
+      "lat": 48.41306,
+      "lon": -102.01556,
+      "county": "mountrail-county",
+      "control_channels": [],
+      "frequencies": [
+        851862500,
+        852137500,
+        852362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHX629. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bottineau-wrhy712",
+      "name": "Bottineau (WRHY712)",
+      "lat": 48.9525,
+      "lon": -100.46917,
+      "county": "bottineau-county",
+      "control_channels": [],
+      "frequencies": [
+        853412500,
+        853637500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY712. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bowman-wrhw557",
+      "name": "Bowman (WRHW557)",
+      "lat": 46.27361,
+      "lon": -103.35111,
+      "county": "bowman-county",
+      "control_channels": [],
+      "frequencies": [
+        851787500,
+        852062500,
+        852287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHW557. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "bowman-wrpu584",
+      "name": "Bowman (WRPU584)",
+      "lat": 46.48078,
+      "lon": -103.50406,
+      "county": "slope-county",
+      "control_channels": [],
+      "frequencies": [
+        853212500,
+        853437500,
+        853887500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPU584. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "butte-wsau340",
+      "name": "Butte (WSAU340)",
+      "lat": 47.81972,
+      "lon": -100.76083,
+      "county": "mclean-county",
+      "control_channels": [],
+      "frequencies": [
+        853312500,
+        853537500,
+        853762500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSAU340. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "carrington-wrhy719",
+      "name": "Carrington (WRHY719)",
+      "lat": 47.44517,
+      "lon": -99.12344,
+      "county": "foster-county",
+      "control_channels": [],
+      "frequencies": [
+        851762500,
+        852037500,
+        852262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY719. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cartwright-wrpu586",
+      "name": "Cartwright (WRPU586)",
+      "lat": 47.85728,
+      "lon": -103.86097,
+      "county": "mckenzie-county",
+      "control_channels": [],
+      "frequencies": [
+        851887500,
+        852162500,
+        852387500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPU586. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cayuga-wrhz827",
+      "name": "Cayuga (WRHZ827)",
+      "lat": 45.93722,
+      "lon": -97.47861,
+      "county": "sargent-county",
+      "control_channels": [],
+      "frequencies": [
+        851812500,
+        852087500,
+        852312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ827. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "center-wrhy720",
+      "name": "Center (WRHY720)",
+      "lat": 47.10667,
+      "lon": -101.30056,
+      "county": "oliver-county",
+      "control_channels": [],
+      "frequencies": [
+        851862500,
+        852137500,
+        852362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY720. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "cleveland-wrhy723",
+      "name": "Cleveland (WRHY723)",
+      "lat": 46.94833,
+      "lon": -99.11111,
+      "county": "stutsman-county",
+      "control_channels": [],
+      "frequencies": [
+        853462500,
+        853687500,
+        853912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY723. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "colfax-wrhz362",
+      "name": "Colfax (WRHZ362)",
+      "lat": 46.47189,
+      "lon": -96.86311,
+      "county": "richland-county",
+      "control_channels": [],
+      "frequencies": [
+        853262500,
+        853487500,
+        853712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ362. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "columbus-wrhz365",
+      "name": "Columbus (WRHZ365)",
+      "lat": 48.73125,
+      "lon": -102.75256,
+      "county": "burke-county",
+      "control_channels": [],
+      "frequencies": [
+        851812500,
+        852087500,
+        852312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ365. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "colvin-wrpr930",
+      "name": "Colvin (WRPR930)",
+      "lat": 47.686,
+      "lon": -98.63325,
+      "county": "eddy-county",
+      "control_channels": [],
+      "frequencies": [
+        851887500,
+        852162500,
+        852387500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPR930. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "crosby-wrhu638",
+      "name": "Crosby (WRHU638)",
+      "lat": 48.77789,
+      "lon": -103.20106,
+      "county": "divide-county",
+      "control_channels": [],
+      "frequencies": [
+        851937500,
+        852212500,
+        852437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU638. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "denhoff-wrhz398",
+      "name": "Denhoff (WRHZ398)",
+      "lat": 47.46083,
+      "lon": -100.25028,
+      "county": "sheridan-county",
+      "control_channels": [],
+      "frequencies": [
+        853362500,
+        853587500,
+        853812500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ398. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "devils-lake-wrhy962",
+      "name": "Devils Lake (WRHY962)",
+      "lat": 47.98444,
+      "lon": -98.93194,
+      "county": "benson-county",
+      "control_channels": [],
+      "frequencies": [
+        853387500,
+        853612500,
+        853837500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY962. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "dickinson-wrhu639",
+      "name": "Dickinson (WRHU639)",
+      "lat": 46.72472,
+      "lon": -102.91417,
+      "county": "stark-county",
+      "control_channels": [],
+      "frequencies": [
+        851812500,
+        852087500,
+        852312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU639. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "dickinson-wrpw334",
+      "name": "Dickinson (WRPW334)",
+      "lat": 46.88472,
+      "lon": -102.71775,
+      "county": "stark-county",
+      "control_channels": [],
+      "frequencies": [
+        853187500,
+        853412500,
+        853637500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW334. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "dickinson-wrpw334-location-2",
+      "name": "Dickinson (WRPW334, location 2)",
+      "lat": 46.90436,
+      "lon": -102.83669,
+      "county": "stark-county",
+      "control_channels": [],
+      "frequencies": [
+        853187500,
+        853412500,
+        853637500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW334. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "driscoll-wrhz363",
+      "name": "Driscoll (WRHZ363)",
+      "lat": 46.99778,
+      "lon": -100.09917,
+      "county": "kidder-county",
+      "control_channels": [],
+      "frequencies": [
+        853437500,
+        853662500,
+        853887500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ363. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "edmore-wrwf442",
+      "name": "Edmore (WRWF442)",
+      "lat": 48.412,
+      "lon": -98.42608,
+      "county": "ramsey-county",
+      "control_channels": [],
+      "frequencies": [
+        853437500,
+        853662500,
+        853887500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRWF442. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "egeland-wrwf441",
+      "name": "Egeland (WRWF441)",
+      "lat": 48.63278,
+      "lon": -99.10167,
+      "county": "towner-county",
+      "control_channels": [],
+      "frequencies": [
+        851862500,
+        852137500,
+        852362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRWF441. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "elgin-wrhu641",
+      "name": "Elgin (WRHU641)",
+      "lat": 46.306,
+      "lon": -101.90519,
+      "county": "grant-county",
+      "control_channels": [],
+      "frequencies": [
+        853262500,
+        853487500,
+        853712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU641. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "enderlin-wrpw606",
+      "name": "Enderlin (WRPW606)",
+      "lat": 46.61911,
+      "lon": -97.60122,
+      "county": "ransom-county",
+      "control_channels": [],
+      "frequencies": [
+        853462500,
+        853687500,
+        853912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW606. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "fargo-wrhu468",
+      "name": "Fargo (WRHU468)",
+      "lat": 46.87517,
+      "lon": -96.93869,
+      "county": "cass-county",
+      "control_channels": [],
+      "frequencies": [
+        851262500,
+        852037500,
+        852262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU468. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "finley-wsdv474",
+      "name": "Finley (WSDV474)",
+      "lat": 47.50028,
+      "lon": -97.81639,
+      "county": "steele-county",
+      "control_channels": [],
+      "frequencies": [
+        853262500,
+        853487500,
+        853712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSDV474. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "flasher-wrhu641",
+      "name": "Flasher (WRHU641)",
+      "lat": 46.19181,
+      "lon": -101.34919,
+      "county": "grant-county",
+      "control_channels": [],
+      "frequencies": [
+        853412500,
+        853637500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU641. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "flasher-wrhz394",
+      "name": "Flasher (WRHZ394)",
+      "lat": 46.56036,
+      "lon": -101.21336,
+      "county": "morton-county",
+      "control_channels": [],
+      "frequencies": [
+        851812500,
+        852087500,
+        852312500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ394. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "fordville-wrwf443",
+      "name": "Fordville (WRWF443)",
+      "lat": 48.20994,
+      "lon": -97.84675,
+      "county": "walsh-county",
+      "control_channels": [],
+      "frequencies": [
+        853337500,
+        853562500,
+        853787500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRWF443. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "fortuna-wrhy960",
+      "name": "Fortuna (WRHY960)",
+      "lat": 48.8175,
+      "lon": -103.77639,
+      "county": "divide-county",
+      "control_channels": [],
+      "frequencies": [
+        851912500,
+        852187500,
+        852412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY960. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "gladstone-wrhu639",
+      "name": "Gladstone (WRHU639)",
+      "lat": 46.73972,
+      "lon": -102.55906,
+      "county": "stark-county",
+      "control_channels": [],
+      "frequencies": [
+        851837500,
+        852112500,
+        852337500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU639. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "golden-valley-wrpw330",
+      "name": "Golden Valley (WRPW330)",
+      "lat": 47.2285,
+      "lon": -102.04653,
+      "county": "mercer-county",
+      "control_channels": [],
+      "frequencies": [
+        853312500,
+        853537500,
+        853762500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW330. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "grafton-wrwf443",
+      "name": "Grafton (WRWF443)",
+      "lat": 48.41686,
+      "lon": -97.43486,
+      "county": "walsh-county",
+      "control_channels": [],
+      "frequencies": [
+        853062500,
+        853287500,
+        853737500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRWF443. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "grand-forks-wrhu470",
+      "name": "Grand Forks (WRHU470)",
+      "lat": 47.91717,
+      "lon": -97.03986,
+      "county": "grand-forks-county",
+      "control_channels": [],
+      "frequencies": [
+        852687500,
+        852912500,
+        853187500,
+        853412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU470. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "grand-forks-wrhu470-location-2",
+      "name": "Grand Forks (WRHU470, location 2)",
+      "lat": 48.00472,
+      "lon": -97.10861,
+      "county": "grand-forks-county",
+      "control_channels": [],
+      "frequencies": [
+        852687500,
+        852912500,
+        853187500,
+        853412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU470. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "grenora-wrjw967",
+      "name": "Grenora (WRJW967)",
+      "lat": 48.54622,
+      "lon": -103.85819,
+      "county": "williams-county",
+      "control_channels": [],
+      "frequencies": [
+        853462500,
+        853687500,
+        853912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRJW967. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "halliday-wrja210",
+      "name": "Halliday (WRJA210)",
+      "lat": 47.14839,
+      "lon": -102.38742,
+      "county": "dunn-county",
+      "control_channels": [],
+      "frequencies": [
+        853362500,
+        853587500,
+        853812500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRJA210. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "hankinson-wrhz362",
+      "name": "Hankinson (WRHZ362)",
+      "lat": 46.07908,
+      "lon": -96.90272,
+      "county": "richland-county",
+      "control_channels": [],
+      "frequencies": [
+        853312500,
+        853537500,
+        853762500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ362. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "hannaford-wrhy722",
+      "name": "Hannaford (WRHY722)",
+      "lat": 47.32778,
+      "lon": -98.20981,
+      "county": "griggs-county",
+      "control_channels": [],
+      "frequencies": [
+        853437500,
+        853662500,
+        853887500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY722. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "hannover-wrhy720",
+      "name": "Hannover (WRHY720)",
+      "lat": 47.18583,
+      "lon": -101.42861,
+      "county": "oliver-county",
+      "control_channels": [],
+      "frequencies": [
+        851912500,
+        852187500,
+        852412500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY720. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "hebron-wrpu583",
+      "name": "Hebron (WRPU583)",
+      "lat": 46.85317,
+      "lon": -102.17817,
+      "county": "stark-county",
+      "control_channels": [],
+      "frequencies": [
+        853287500,
+        853512500,
+        853737500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPU583. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "hebron-wrhz394",
+      "name": "Hebron (WRHZ394)",
+      "lat": 46.85464,
+      "lon": -101.96783,
+      "county": "morton-county",
+      "control_channels": [],
+      "frequencies": [
+        853462500,
+        853687500,
+        853912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ394. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "jamestown-wsdv808",
+      "name": "Jamestown (WSDV808)",
+      "lat": 46.89189,
+      "lon": -98.71317,
+      "county": "stutsman-county",
+      "control_channels": [],
+      "frequencies": [
+        853137500,
+        853362500,
+        853587500,
+        853812500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSDV808. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "keene-wrhu478",
+      "name": "Keene (WRHU478)",
+      "lat": 47.98092,
+      "lon": -103.00661,
+      "county": "mckenzie-county",
+      "control_channels": [],
+      "frequencies": [
+        851787500,
+        852062500,
+        852287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU478. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "kensal-wrhy723",
+      "name": "Kensal (WRHY723)",
+      "lat": 47.30339,
+      "lon": -98.73556,
+      "county": "stutsman-county",
+      "control_channels": [],
+      "frequencies": [
+        853287500,
+        853512500,
+        853737500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY723. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "killdeer-wrja210",
+      "name": "Killdeer (WRJA210)",
+      "lat": 47.50667,
+      "lon": -102.89028,
+      "county": "dunn-county",
+      "control_channels": [],
+      "frequencies": [
+        853212500,
+        853437500,
+        853887500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRJA210. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "lakota-wrhz400",
+      "name": "Lakota (WRHZ400)",
+      "lat": 48.03731,
+      "lon": -98.37503,
+      "county": "nelson-county",
+      "control_channels": [],
+      "frequencies": [
+        853362500,
+        853587500,
+        853812500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ400. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "larimore-wrhu470",
+      "name": "Larimore (WRHU470)",
+      "lat": 47.91119,
+      "lon": -97.63019,
+      "county": "grand-forks-county",
+      "control_channels": [],
+      "frequencies": [
+        853237500,
+        853462500,
+        853687500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU470. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "lehr-wsns287",
+      "name": "Lehr (WSNS287)",
+      "lat": 46.39325,
+      "lon": -99.34853,
+      "county": "logan-county",
+      "control_channels": [],
+      "frequencies": [
+        851962500,
+        852237500,
+        852462500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSNS287. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "litchville-wrhu781",
+      "name": "Litchville (WRHU781)",
+      "lat": 46.64442,
+      "lon": -98.21961,
+      "county": "barnes-county",
+      "control_channels": [],
+      "frequencies": [
+        853162500,
+        853612500,
+        853837500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU781. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "mandan-wrhu775",
+      "name": "Mandan (WRHU775)",
+      "lat": 46.79708,
+      "lon": -100.86903,
+      "control_channels": [],
+      "frequencies": [
+        852887500,
+        853162500,
+        853387500,
+        853612500,
+        853837500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU775. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "mandan-wrhu775-location-2",
+      "name": "Mandan (WRHU775, location 2)",
+      "lat": 46.85781,
+      "lon": -100.9225,
+      "control_channels": [],
+      "frequencies": [
+        852887500,
+        853162500,
+        853387500,
+        853612500,
+        853837500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU775. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "mandaree-wrhu478",
+      "name": "Mandaree (WRHU478)",
+      "lat": 47.70614,
+      "lon": -102.71367,
+      "county": "mckenzie-county",
+      "control_channels": [],
+      "frequencies": [
+        851762500,
+        852037500,
+        852262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU478. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "marmarth-wrpu584",
+      "name": "Marmarth (WRPU584)",
+      "lat": 46.30389,
+      "lon": -103.94472,
+      "county": "slope-county",
+      "control_channels": [],
+      "frequencies": [
+        853287500,
+        853512500,
+        853737500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPU584. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "maxbass-wrhy712",
+      "name": "Maxbass (WRHY712)",
+      "lat": 48.66728,
+      "lon": -101.14606,
+      "county": "bottineau-county",
+      "control_channels": [],
+      "frequencies": [
+        851762500,
+        852037500,
+        852262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY712. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "medora-wsmd722",
+      "name": "Medora (WSMD722)",
+      "lat": 46.91267,
+      "lon": -103.52264,
+      "county": "billings-county",
+      "control_channels": [],
+      "frequencies": [
+        857987500,
+        858987500,
+        859987500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSMD722. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "merricourt-wrhy724",
+      "name": "Merricourt (WRHY724)",
+      "lat": 46.21389,
+      "lon": -98.85278,
+      "county": "dickey-county",
+      "control_channels": [],
+      "frequencies": [
+        853187500,
+        853412500,
+        853637500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY724. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "minot-wrhw870",
+      "name": "Minot (WRHW870)",
+      "lat": 48.18083,
+      "lon": -101.31611,
+      "county": "ward-county",
+      "control_channels": [],
+      "frequencies": [
+        851662500,
+        851887500,
+        852162500,
+        852387500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHW870. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "minot-wrhw870-location-2",
+      "name": "Minot (WRHW870, location 2)",
+      "lat": 48.26325,
+      "lon": -101.31825,
+      "county": "ward-county",
+      "control_channels": [],
+      "frequencies": [
+        851662500,
+        851887500,
+        852162500,
+        852387500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHW870. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "morristown-wrpw331",
+      "name": "Morristown (WRPW331)",
+      "lat": 46.04097,
+      "lon": -101.70625,
+      "county": "grant-county",
+      "control_channels": [],
+      "frequencies": [
+        853437500,
+        853662500,
+        853887500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW331. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "new-salem-wrhz394",
+      "name": "New Salem (WRHZ394)",
+      "lat": 46.785,
+      "lon": -101.40889,
+      "county": "morton-county",
+      "control_channels": [],
+      "frequencies": [
+        851762500,
+        852037500,
+        852262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ394. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "oakes-wrhy724",
+      "name": "Oakes (WRHY724)",
+      "lat": 46.12347,
+      "lon": -98.15117,
+      "county": "dickey-county",
+      "control_channels": [],
+      "frequencies": [
+        853437500,
+        853662500,
+        853887500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY724. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "parshall-wrhx629",
+      "name": "Parshall (WRHX629)",
+      "lat": 47.97281,
+      "lon": -102.13136,
+      "county": "mountrail-county",
+      "control_channels": [],
+      "frequencies": [
+        853462500,
+        853687500,
+        853912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHX629. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "petersburg-wrhz400",
+      "name": "Petersburg (WRHZ400)",
+      "lat": 48.00361,
+      "lon": -97.93528,
+      "county": "nelson-county",
+      "control_channels": [],
+      "frequencies": [
+        851737500,
+        851962500,
+        852462500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ400. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "pettibone-wrhy723",
+      "name": "Pettibone (WRHY723)",
+      "lat": 47.12114,
+      "lon": -99.46367,
+      "county": "stutsman-county",
+      "control_channels": [],
+      "frequencies": [
+        851862500,
+        852137500,
+        852362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY723. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "pickardville-wrhz398",
+      "name": "Pickardville (WRHZ398)",
+      "lat": 47.57769,
+      "lon": -100.60358,
+      "county": "sheridan-county",
+      "control_channels": [],
+      "frequencies": [
+        853462500,
+        853687500,
+        853912500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ398. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "raleigh-wrhy685",
+      "name": "Raleigh (WRHY685)",
+      "lat": 46.31417,
+      "lon": -101.29778,
+      "county": "grant-county",
+      "control_channels": [],
+      "frequencies": [
+        851937500,
+        852212500,
+        852437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY685. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "ray-wrhu465",
+      "name": "Ray (WRHU465)",
+      "lat": 48.34064,
+      "lon": -102.99494,
+      "county": "williams-county",
+      "control_channels": [],
+      "frequencies": [
+        853337500,
+        853562500,
+        853787500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU465. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "regent-wrpu585",
+      "name": "Regent (WRPU585)",
+      "lat": 46.23194,
+      "lon": -102.86561,
+      "county": "adams-county",
+      "control_channels": [],
+      "frequencies": [
+        851762500,
+        852037500,
+        852262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPU585. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "regent-wrhy721",
+      "name": "Regent (WRHY721)",
+      "lat": 46.24667,
+      "lon": -102.55639,
+      "county": "adams-county",
+      "control_channels": [],
+      "frequencies": [
+        852837500,
+        853337500,
+        853787500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY721. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "rock-lake-wrwf441",
+      "name": "Rock Lake (WRWF441)",
+      "lat": 48.78678,
+      "lon": -99.24386,
+      "county": "towner-county",
+      "control_channels": [],
+      "frequencies": [
+        851762500,
+        852037500,
+        852262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRWF441. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "ryder-wrhz732",
+      "name": "Ryder (WRHZ732)",
+      "lat": 47.94111,
+      "lon": -101.57083,
+      "county": "ward-county",
+      "control_channels": [],
+      "frequencies": [
+        853362500,
+        853587500,
+        853812500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ732. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "saint-anthony-wrhu792",
+      "name": "Saint Anthony (WRHU792)",
+      "lat": 46.58972,
+      "lon": -100.80083,
+      "county": "morton-county",
+      "control_channels": [],
+      "frequencies": [
+        851962500,
+        852237500,
+        852462500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU792. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "sentinel-butte-wrhz785",
+      "name": "Sentinel Butte (WRHZ785)",
+      "lat": 46.87639,
+      "lon": -103.8475,
+      "county": "golden-valley-county",
+      "control_channels": [],
+      "frequencies": [
+        853312500,
+        853537500,
+        853762500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ785. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "stanley-wrhx629",
+      "name": "Stanley (WRHX629)",
+      "lat": 48.31894,
+      "lon": -102.36561,
+      "county": "mountrail-county",
+      "control_channels": [],
+      "frequencies": [
+        853412500,
+        853637500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHX629. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "stirum-wrpz948",
+      "name": "Stirum (WRPZ948)",
+      "lat": 46.26861,
+      "lon": -97.84639,
+      "county": "sargent-county",
+      "control_channels": [],
+      "frequencies": [
+        852562500,
+        853512500,
+        853737500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPZ948. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "tappen-wrpw333",
+      "name": "Tappen (WRPW333)",
+      "lat": 46.79217,
+      "lon": -99.531,
+      "county": "kidder-county",
+      "control_channels": [],
+      "frequencies": [
+        851937500,
+        852212500,
+        852437500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW333. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "towner-wrpu588",
+      "name": "Towner (WRPU588)",
+      "lat": 48.4165,
+      "lon": -100.69128,
+      "county": "mchenry-county",
+      "control_channels": [],
+      "frequencies": [
+        853337500,
+        853562500,
+        853787500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPU588. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "trotters-wrhy705",
+      "name": "Trotters (WRHY705)",
+      "lat": 47.53083,
+      "lon": -103.85889,
+      "county": "mckenzie-county",
+      "control_channels": [],
+      "frequencies": [
+        853337500,
+        853562500,
+        853787500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY705. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "underwood-wsau340",
+      "name": "Underwood (WSAU340)",
+      "lat": 47.44456,
+      "lon": -101.13472,
+      "county": "mclean-county",
+      "control_channels": [],
+      "frequencies": [
+        853412500,
+        853637500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WSAU340. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "valley-city-wrhu781",
+      "name": "Valley City (WRHU781)",
+      "lat": 46.90917,
+      "lon": -97.89361,
+      "county": "barnes-county",
+      "control_channels": [],
+      "frequencies": [
+        853337500,
+        853562500,
+        853787500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU781. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "wahpeton-wrhz362",
+      "name": "Wahpeton (WRHZ362)",
+      "lat": 46.265,
+      "lon": -96.63583,
+      "county": "richland-county",
+      "control_channels": [],
+      "frequencies": [
+        852787500,
+        853062500,
+        853287500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ362. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "wales-wrhy967",
+      "name": "Wales (WRHY967)",
+      "lat": 48.74744,
+      "lon": -98.60706,
+      "county": "cavalier-county",
+      "control_channels": [],
+      "frequencies": [
+        853412500,
+        853637500,
+        853862500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY967. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "walhalla-wrpw329",
+      "name": "Walhalla (WRPW329)",
+      "lat": 48.915,
+      "lon": -97.93,
+      "county": "pembina-county",
+      "control_channels": [],
+      "frequencies": [
+        853262500,
+        853487500,
+        853712500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRPW329. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "watford-city-wrhz735",
+      "name": "Watford City (WRHZ735)",
+      "lat": 47.80503,
+      "lon": -103.29211,
+      "county": "mckenzie-county",
+      "control_channels": [],
+      "frequencies": [
+        851837500,
+        852112500,
+        852337500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ735. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "west-grant-wrhu641",
+      "name": "West Grant (WRHU641)",
+      "lat": 46.56269,
+      "lon": -101.84656,
+      "county": "grant-county",
+      "control_channels": [],
+      "frequencies": [
+        851887500,
+        852162500,
+        852387500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU641. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "williston-wrht918",
+      "name": "Williston (WRHT918)",
+      "lat": 48.11389,
+      "lon": -103.44056,
+      "county": "williams-county",
+      "control_channels": [],
+      "frequencies": [
+        851862500,
+        852137500,
+        852362500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHT918. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "williston-wrhx879",
+      "name": "Williston (WRHX879)",
+      "lat": 48.15631,
+      "lon": -103.61422,
+      "county": "williams-county",
+      "control_channels": [],
+      "frequencies": [
+        852862500,
+        853137500,
+        853262500,
+        853812500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHX879. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "williston-wrhx879-location-2",
+      "name": "Williston (WRHX879, location 2)",
+      "lat": 48.15667,
+      "lon": -103.49861,
+      "county": "williams-county",
+      "control_channels": [],
+      "frequencies": [
+        852862500,
+        853137500,
+        853262500,
+        853812500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHX879. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "williston-wrhx879-location-3",
+      "name": "Williston (WRHX879, location 3)",
+      "lat": 48.20056,
+      "lon": -103.63222,
+      "county": "williams-county",
+      "control_channels": [],
+      "frequencies": [
+        852862500,
+        853137500,
+        853262500,
+        853812500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHX879. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "willow-city-wrhy712",
+      "name": "Willow City (WRHY712)",
+      "lat": 48.6035,
+      "lon": -100.30356,
+      "county": "bottineau-county",
+      "control_channels": [],
+      "frequencies": [
+        853362500,
+        853587500,
+        853812500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY712. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "wilton-wrhu476",
+      "name": "Wilton (WRHU476)",
+      "lat": 47.13917,
+      "lon": -100.70611,
+      "county": "burleigh-county",
+      "control_channels": [],
+      "frequencies": [
+        851837500,
+        852112500,
+        852337500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU476. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "wing-wrhu477",
+      "name": "Wing (WRHU477)",
+      "lat": 47.14042,
+      "lon": -100.29769,
+      "county": "burleigh-county",
+      "control_channels": [],
+      "frequencies": [
+        851887500,
+        852162500,
+        852387500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHU477. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "wishek-wrhz393",
+      "name": "Wishek (WRHZ393)",
+      "lat": 46.255,
+      "lon": -99.73917,
+      "county": "mcintosh-county",
+      "control_channels": [],
+      "frequencies": [
+        851762500,
+        852037500,
+        852262500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ393. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "wyndmere-wrhz362",
+      "name": "Wyndmere (WRHZ362)",
+      "lat": 46.25447,
+      "lon": -97.15472,
+      "county": "richland-county",
+      "control_channels": [],
+      "frequencies": [
+        851737500,
+        851962500,
+        852237500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHZ362. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    },
+    {
+      "id": "ypsilanti-wrhy723",
+      "name": "Ypsilanti (WRHY723)",
+      "lat": 46.78958,
+      "lon": -98.58883,
+      "county": "stutsman-county",
+      "control_channels": [],
+      "frequencies": [
+        851837500,
+        852112500,
+        852337500
+      ],
+      "verification": "official_source",
+      "provenance": [
+        {
+          "source_id": "fcc-uls",
+          "source_ref": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "contributor": "openradio-maintainers",
+          "observed_at": "2026-12-27",
+          "verified_at": "2027-01-02",
+          "confidence": 60,
+          "notes": "Licensed base station, FCC callsign WRHY723. A licence does not prove the site or every channel is in use."
+        }
+      ]
+    }
+  ],
   "talkgroups": []
 }
